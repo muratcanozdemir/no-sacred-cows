@@ -1,0 +1,5 @@
+name = "no-sacred-cows"
+defaultTargets = ["Spinoza"]
+
+[[lean_lib]]
+name = "Spinoza"

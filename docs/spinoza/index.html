@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Of God: what Spinoza has to assume</title>
+<meta name="description" content="Spinoza's Ethics, Part I, in Lean 4, with an interactive premise explorer.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="wrap top"><a href="../"><strong>No sacred cows</strong></a><a href="https://github.com/muratcanozdemir/no-sacred-cows">Source on GitHub</a></header>
+<main class="wrap">
+
+<div class="hero">
+<div>
+<h1>What Spinoza has to assume</h1>
+<p>Build a world, and see whether Proposition 5 survives it.</p>
+<p><a href="#why">Read the write-up</a></p>
+</div>
+<section class="sheet" aria-labelledby="lab-h">
+<h2 id="lab-h">No two substances share an attribute</h2>
+<noscript><p>The explorer needs JavaScript. The write-up below does not.</p></noscript>
+<div class="row" id="presets"></div>
+<div class="scroll"><table id="world"><thead><tr><th>Substance</th><th>A</th><th>B</th><th>C</th><th></th></tr></thead><tbody></tbody></table></div>
+<div class="row"><button type="button" id="add">Add a substance</button><button type="button" id="search">Find a counterexample</button></div>
+<div id="premises"></div>
+<p class="verdict" id="verdict" role="status"></p>
+</section>
+</div>
+
+<div class="prose">
+<h2 id="why">The question</h2>
+<p>Spinoza wrote the <cite>Ethics</cite> “in geometrical order”: definitions, axioms, propositions, demonstrations. So I wrote them in <a href="https://lean-lang.org">Lean</a>, where a machine checks each proof. This does not show whether Spinoza is right. It shows what must be assumed for a conclusion to follow, in one translation of his words into logic.</p>
+<p>A <em>proof</em> shows that a conclusion follows from stated premises. A <em>countermodel</em> is a small made-up world where the premises hold and the conclusion fails.</p>
+
+<h2>Proposition 5</h2>
+<p>“There cannot exist in the universe two or more substances having the same nature or attribute.” Much of what follows rests on it.</p>
+<p>The demonstration does not rule out one substance with attributes A and B beside another with B and C. They differ, and they share B. This is Leibniz’s objection, pressed again by Jonathan Bennett. Yuki Nakamura had already <a href="https://arxiv.org/abs/2605.02331">checked it in Lean 4</a> before this project.</p>
+<div class="scroll"><table>
+<thead><tr><th>Added premise</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>Each substance has one attribute</td><td>P5 follows, but God cannot have many</td></tr>
+<tr><td>Share one attribute, share all</td><td>Equivalent to P5, so it assumes the conclusion</td></tr>
+<tr><td>God exists, and no substance’s attributes are a proper part of another’s</td><td>P5 and monism follow</td></tr>
+</tbody></table></div>
+<p>Every row also assumes that substances with the same attributes are identical. The third premise needs support in the text that I have not found.</p>
+
+<h2>God</h2>
+<p>With God’s existence and P5, there is no substance besides God. Everything is then in God, if everything is a substance or a mode of one.</p>
+<p>God’s existence is a premise here. The model only talks about things that already exist, so it cannot express Spinoza’s step from essence to existence. That argument is <strong>untested</strong>.</p>
+
+<h2>What follows from God</h2>
+<p>Proposition 16 says infinitely many things must follow from the divine nature. The premises formalised here allow a world containing only God, so they do not deliver it. Tschirnhaus asked Spinoza in 1676 how a definition alone yields more than one property. Spinoza’s reply names properties of God, not modes.</p>
+<p>Proposition 21 makes what follows from God’s absolute nature infinite. Can finite things follow at all?</p>
+<div class="sheet">
+<div class="row" role="group" aria-label="What follows from God means"><button type="button" data-follow="end" aria-pressed="true">Derivations must end</button><button type="button" data-follow="on" aria-pressed="false">Chains may run for ever</button></div>
+<ul class="chain" id="chain"><li>God</li><li>thing 0</li><li>thing 1</li><li>thing 2</li><li>and so on</li></ul>
+<p class="verdict" id="followv" role="status"></p>
+</div>
+<p>Don Garrett argues that “follows from” is not ordinary logical entailment, and that only the most perfect series of finite things is possible. That gives necessity if exactly one series is most perfect.</p>
+
+<h2>Causing and conceiving</h2>
+<p>Axiom 4 says knowledge of an effect depends on knowledge of its cause. Does it also say that what is conceived through something is caused by it? Many commentators say so. John Morrison argues that it does not, and rebuilds Proposition 25 with a different premise: what something inside God causes, God causes. His argument is valid, though that premise carries much of the weight.</p>
+
+<h2>Spinoza was asked</h2>
+<p>I had worried that God’s intellect, sharing nothing with ours, could not cause it. Spinoza was asked exactly this. He answered that effects generally differ from their causes in essence and existence (Letter 64).</p>
+
+<h2>Limits</h2>
+<ul>
+<li>12 of the 36 propositions of Part I are not formalised, and others only in part.</li>
+<li>“Equivalent to the conclusion” depends on how the premises were written.</li>
+<li>The literature survey was small and came after the first proofs.</li>
+<li>No Spinoza specialist has reviewed the translation into Lean.</li>
+</ul>
+
+<h2>Check it yourself</h2>
+<p>With Lean 4.37.1, run <code>lake build</code>. The proofs declare no axioms of their own and leave nothing unfinished. See <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Spinoza/of-god.md">all 36 propositions</a>, <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Spinoza/challenges.md">challenges to my readings</a> and <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Spinoza/literature.md">what was read</a>.</p>
+</div>
+</main>
+<footer class="wrap foot"><span>Text: Elwes translation, Project Gutenberg 3800</span><a href="https://github.com/muratcanozdemir/no-sacred-cows/tree/main/Spinoza">Lean sources</a></footer>
+<script src="lab.js"></script>
+</body>
+</html>
