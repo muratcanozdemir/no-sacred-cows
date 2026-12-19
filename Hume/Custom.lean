@@ -1,0 +1,124 @@
+import Hume.Induction
+
+/-! Sections V, VI and IX: custom, probability, the reason of animals. -/
+
+namespace Hume.H5
+
+/-- §5 ¶34. Belief that custom produces survives the discovery that no argument
+supports it. -/
+theorem a1 (argument custom believes : Prop) (by_custom : custom → believes)
+    (habit : custom) (_noArgument : ¬ argument) : believes :=
+  by_custom habit
+
+/-- That needs custom to be indifferent to the discovery: a mind could drop a
+habit on learning that nothing supports it. -/
+theorem a1_needs_independence :
+    ∃ (custom believes : Bool → Prop),
+      (∀ knowsNoArgument, custom knowsNoArgument) ∧ believes false ∧ ¬ believes true :=
+  ⟨fun _ => True, fun k => k = false, fun _ => trivial, rfl, by simp⟩
+
+/-- §5 ¶35-36. Not reason, therefore custom: valid if there is no third thing. -/
+theorem a2 {Cause : Type} (c reason custom : Cause) (only : c = reason ∨ c = custom)
+    (notReason : c ≠ reason) : c = custom :=
+  only.resolve_left notReason
+
+theorem a2_needs_only_two :
+    ∃ c reason custom : Fin 3, c ≠ reason ∧ c ≠ custom :=
+  ⟨2, 0, 1, by decide, by decide⟩
+
+/-- §5 ¶36. Custom is said to be the only hypothesis that explains why a
+thousand instances teach what one does not. Probability reckoned by Laplace's
+rule also grows with the instances. -/
+theorem a3_refutes_only :
+    (∀ n, n < n + 1) ∧ ∀ n : Nat, (n + 1) * (n + 3) < (n + 2) * (n + 2) := by
+  refine ⟨fun n => Nat.lt_succ_self n, fun n => ?_⟩
+  simp only [Nat.mul_add, Nat.add_mul]
+  omega
+
+/-- §5 ¶37. If each belief not seen or remembered rests on another, and no chain
+of grounds runs for ever, every belief rests in the end on something present. -/
+theorem a4 {B : Type} (ground : B → B → Prop) (present : B → Prop)
+    (grounded : ∀ b, ¬ present b → ∃ g, ground g b) (finite : WellFounded ground) (b : B) :
+    ∃ p, present p := by
+  induction finite.apply b with
+  | intro x _ ih =>
+    by_cases h : present x
+    · exact ⟨x, h⟩
+    · obtain ⟨g, hg⟩ := grounded x h
+      exact ih g hg
+
+/-- An endless chain grounds every belief with nothing present. -/
+theorem a4_needs_finite :
+    ∃ (ground : Nat → Nat → Prop) (present : Nat → Prop),
+      (∀ b, ∃ g, ground g b) ∧ ∀ b, ¬ present b :=
+  ⟨fun g b => g = b + 1, fun _ => False, fun b => ⟨b + 1, rfl⟩, fun _ h => h⟩
+
+/-- §5 ¶39. If believing were having one more idea, and the mind can add any idea
+to any thought, it could believe whatever it pleased. -/
+theorem a5 {I : Type} (available believed : List I → Prop) (assent : I)
+    (isIdea : ∀ c, assent ∈ c → believed c)
+    (authority : ∀ c i, available c → available (i :: c))
+    (c : List I) (h : available c) : ∃ c', available c' ∧ believed c' ∧ ∀ i ∈ c, i ∈ c' :=
+  ⟨assent :: c, authority c assent h, isIdea _ (List.mem_cons_self ..),
+    fun _ hi => List.mem_cons_of_mem _ hi⟩
+
+/-- §5 ¶40. Belief as a livelier conception. It separates belief from fiction
+only if no fiction is as lively as any belief. -/
+theorem a6 {P : Type} (believed : P → Prop) (vivacity : P → Nat) (t : Nat)
+    (def_ : ∀ p, believed p ↔ t ≤ vivacity p) (fiction belief : P)
+    (hb : believed belief) (hf : ¬ believed fiction) : vivacity fiction < vivacity belief := by
+  have h1 := (def_ belief).1 hb
+  have h2 : ¬ t ≤ vivacity fiction := fun h => hf ((def_ fiction).2 h)
+  omega
+
+/-- §5 ¶41-44. That resemblance and contiguity enliven an idea does not by itself
+show that the third relation does. -/
+theorem a7 : ∃ enlivens : Fin 3 → Prop, enlivens 0 ∧ enlivens 1 ∧ ¬ enlivens 2 :=
+  ⟨fun r => r ≠ 2, by decide, by decide, by simp⟩
+
+/-- §5 ¶45. Nature would not trust so needful an act to fallible reason: if she
+never trusts a needful act to anything fallible, this one is not reason's. -/
+theorem a8 {M : Type} (needful fallible usedFor : M → Prop) (reason : M)
+    (wisdom : ∀ m, usedFor m → ¬ fallible m) (errs : fallible reason)
+    (_vital : needful reason) : ¬ usedFor reason :=
+  fun h => wisdom reason h errs
+
+end Hume.H5
+
+namespace Hume.H6
+
+/-- §6 ¶46. A die with one figure on four faces and another on two: if every face
+is alike probable, the first figure is the more probable. -/
+theorem a1 : [true, true, true, true, false, false].count false <
+    [true, true, true, true, false, false].count true := by decide
+
+/-- §6 ¶47. A cause that never yet failed can fail next: carrying frequencies
+forward is the step of Section IV again. -/
+theorem a2 (n : Nat) : ∃ burned : History, (∀ i, i < n → burned i = true) ∧ burned n = false :=
+  extend n (fun _ => true) false
+
+end Hume.H6
+
+namespace Hume.H9
+
+/-- §9 ¶83-84. Animals infer without argument, so men do, if like performances
+have like causes. -/
+theorem a1 {Being Mechanism : Type} (infers : Being → Prop) (how : Being → Mechanism)
+    (analogy : ∀ x y, infers x → infers y → how x = how y) (dog man : Being)
+    (hd : infers dog) (hm : infers man) (m : Mechanism) (dogHow : how dog = m) :
+    how man = m :=
+  (analogy man dog hm hd).trans dogHow
+
+theorem a1_needs_analogy :
+    ∃ (infers : Bool → Prop) (how : Bool → Bool), infers false ∧ infers true ∧
+      how false ≠ how true :=
+  ⟨fun _ => True, id, trivial, trivial, by decide⟩
+
+/-- §9 ¶84, note. One experiment can suffice, through a general habit that kinds
+are uniform: a uniformity principle one level up. -/
+theorem a2 {Kind Thing : Type} (kind : Thing → Kind) (does : Thing → Prop)
+    (uniform : ∀ x y, kind x = kind y → (does x ↔ does y))
+    (first next : Thing) (same : kind first = kind next) (seen : does first) : does next :=
+  (uniform first next same).1 seen
+
+end Hume.H9

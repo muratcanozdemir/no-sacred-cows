@@ -1,0 +1,112 @@
+import Hume.Basic
+
+/-! Section X: miracles.
+
+Probabilities are counted out of a whole number of cases, so that the arithmetic
+is exact. -/
+
+namespace Hume.H10
+
+/-- §10 ¶86. "A weaker evidence can never destroy a stronger." True of one item
+against one: the difference keeps the stronger side. -/
+theorem a1 (strong weak : Nat) (h : weak < strong) : 0 < strong - weak := by omega
+
+/-- Several weaker items can outweigh it, if they add. -/
+theorem a1_needs_no_adding : ∃ strong weak₁ weak₂ : Nat,
+    weak₁ < strong ∧ weak₂ < strong ∧ strong < weak₁ + weak₂ :=
+  ⟨3, 2, 2, by decide, by decide, by decide⟩
+
+/-- §10 ¶87. "Deduct the smaller number from the greater, in order to know the
+exact force." 100 against 50 and 51 against 1 leave the same remainder, but one
+is two to one and the other fifty-one to one. -/
+theorem a2_refutes_subtraction : 100 - 50 = 51 - 1 ∧ 100 * 1 < 51 * 50 := by decide
+
+/-- §10 ¶88. If testimony has no authority but what observation gives it, then
+with nothing observed about witnesses it has none. -/
+theorem a3 (checked credit : Nat) (only : credit ≤ checked) (none : checked = 0) : credit = 0 := by
+  omega
+
+/-- §10 ¶90. "A uniform experience against every miraculous event": uniform only
+if the reports in dispute are left out of it. -/
+theorem a4 (experience : List Bool) (disputed : Bool) (h : disputed = true)
+    (counted : disputed ∈ experience) : ¬ ∀ e ∈ experience, e = false :=
+  fun uniform => by simp [uniform disputed counted] at h
+
+/-! #### §10 ¶91: the maxim -/
+
+/-- Earman's reading. Of `t` cases where the miracle is reported, it happened in
+`m`. "Falsehood more miraculous than the fact" then says only that the report is
+more often true than not. -/
+theorem a5_token (m t : Nat) (h : m ≤ t) : t - m < m ↔ t < 2 * m := by omega
+
+/-- Millican's reading. The event occurs `m` times in `d`; this kind of witness
+is wrong `f` times in `d`, whatever happened. Then a report is more often true
+than false exactly when the witness errs less often than the event occurs. -/
+theorem a5_type (d m f : Nat) (hm : m ≤ d) (hf : f ≤ d) :
+    (d - m) * f < m * (d - f) ↔ f < m := by
+  rw [Nat.sub_mul, Nat.mul_sub, Nat.mul_comm m f]
+  have h₁ : f * m ≤ d * f := Nat.mul_comm f m ▸ Nat.mul_le_mul hm (Nat.le_refl f)
+  have h₂ : f * m ≤ m * d := Nat.mul_comm f m ▸ Nat.mul_le_mul (Nat.le_refl m) hf
+  have h₃ : d * f < m * d ↔ f < m := by
+    rw [Nat.mul_comm m d]
+    exact ⟨fun h => Nat.lt_of_mul_lt_mul_left h,
+      fun h => Nat.mul_lt_mul_of_pos_left h (by omega)⟩
+  omega
+
+/-- A lottery of 1000 numbers, drawn 10000 times, each ten times. The paper is
+wrong one time in ten: more often than 79 comes up. When it is wrong it names
+some other number at random. -/
+theorem a5_refutes_maxim :
+    let draws := 10000
+    let draws79 := 10
+    let true79 := 9
+    let wrong := (draws - draws79) / 10
+    let false79 := wrong / 999
+    draws79 * 10 < draws ∧ false79 < true79 ∧ false79 = 1 := by decide
+
+/-- The revision: what matters is how often *this* false report is made. It must
+be rarer than the report being true. -/
+theorem a5_revised (true79 false79 : Nat) : false79 < true79 ↔
+    true79 + false79 < 2 * true79 := by omega
+
+/-- §10 ¶92-97. No testimony so far has been good enough: that does not settle
+what comes next. -/
+theorem a6 (n : Nat) : ∃ good : History, (∀ i, i < n → good i = false) ∧ good n = true :=
+  extend n (fun _ => false) true
+
+/-- §10 ¶93-94. If wonder and zeal make this kind of report err at least as often
+as the event happens, the report is not more likely true than not. -/
+theorem a7 (d m f : Nat) (hm : m ≤ d) (hf : f ≤ d) (biased : m ≤ f) :
+    ¬ (d - m) * f < m * (d - f) := by
+  rw [a5_type d m f hm hf]
+  omega
+
+/-- §10 ¶95. If each religion's miracle would establish it, and only one religion
+can be true, at most one of the miracles happened. -/
+theorem a8 {R : Type} (miracle true_ : R → Prop) (establishes : ∀ r, miracle r → true_ r)
+    (one : ∀ r s, true_ r → true_ s → r = s) (r s : R) (h : r ≠ s) :
+    ¬ (miracle r ∧ miracle s) :=
+  fun ⟨mr, ms⟩ => h (one r s (establishes r mr) (establishes s ms))
+
+theorem a8_needs_establishing :
+    ∃ (miracle true_ : Bool → Prop), miracle false ∧ miracle true ∧ ¬ true_ false :=
+  ⟨fun _ => True, fun r => r = true, trivial, trivial, Bool.false_ne_true⟩
+
+/-- §10 ¶98, "no human testimony can have such force as to prove a miracle".
+However long the odds against, independent witnesses each twice as likely to
+speak if it happened will pass them. -/
+theorem a9_refutes_never (against : Nat) : ∃ witnesses, against < 2 ^ witnesses :=
+  ⟨against, Nat.lt_two_pow_self⟩
+
+/-- Witnesses who all repeat one source are worth that source. -/
+theorem a9_needs_independence (odds : Nat → Nat) (copies : ∀ n, 0 < n → odds n = 2)
+    (against : Nat) (h : 2 ≤ against) : ∀ n, 0 < n → ¬ against < odds n :=
+  fun n hn h' => by rw [copies n hn] at h'; omega
+
+/-- §10 ¶99. The same witnesses can settle one marvel and not another: eight days
+of darkness, with analogies, against a dead queen's return. -/
+theorem a10 : ∃ d f darkness return_ : Nat, darkness ≤ d ∧ return_ ≤ d ∧
+    (d - darkness) * f < darkness * (d - f) ∧ ¬ (d - return_) * f < return_ * (d - f) :=
+  ⟨1000, 10, 20, 1, by decide, by decide, by decide, by decide⟩
+
+end Hume.H10

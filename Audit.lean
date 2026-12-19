@@ -1,4 +1,5 @@
 import Spinoza
+import Hume
 import Lean
 open Lean Meta
 
@@ -29,7 +30,7 @@ conclusions assumed literally, so both lists are a floor: a conclusion can be
 assumed in two or three hypotheses that merely chain into it, and many here are.
 "
 
-#eval show MetaM Unit from do
+def audit (root : Name) : MetaM Unit := do
   let env ← getEnv
   let mut total := 0
   let mut unsound : Array Name := #[]
@@ -39,25 +40,28 @@ assumed in two or three hypotheses that merely chain into it, and many here are.
     if let .thmInfo _ := info then
       let some m := env.getModuleIdxFor? n | continue
       let mod := env.header.moduleNames[m.toNat]!
-      if mod.getRoot != `Spinoza || n.isInternalDetail then continue
+      if mod.getRoot != root || n.isInternalDetail then continue
       total := total + 1
       -- no `sorry`, no axiom of our own
       if (← collectAxioms n).any (fun a => ![``propext, ``Classical.choice, ``Quot.sound].contains a) then
         unsound := unsound.push n
-      let short := s!"`{n.toString.replace "Spinoza." ""}`"
+      let short := s!"`{n.toString.replace s!"{root}." ""}`"
       match ← classify n info with
       | some "assumed" => assumed := assumed.push short
       | some _ => oneStep := oneStep.push short
       | none => pure ()
   let list (xs : Array String) :=
     if xs.isEmpty then "None." else ", ".intercalate (xs.qsort (· < ·)).toList
-  IO.FS.writeFile "Spinoza/assumed.md" <|
+  IO.FS.writeFile s!"{root}/assumed.md" <|
     intro total ++
     s!"\n## The conclusion is literally a hypothesis ({assumed.size})\n\n" ++
     s!"These check nothing.\n\n{list assumed}\n\n" ++
     s!"## The proof applies one hypothesis, once ({oneStep.size})\n\n" ++
     s!"The hypothesis does all the work. Some are fair: the demonstration is itself a\nsingle citation.\n\n" ++
     s!"{list oneStep}\n"
-  IO.println s!"total {total}, assumed {assumed.size}, oneStep {oneStep.size}"
+  IO.println s!"{root}: total {total}, assumed {assumed.size}, oneStep {oneStep.size}"
   unless unsound.isEmpty && assumed.isEmpty do
     throwError "audit failed: sorry or custom axiom in {unsound}; assumed {assumed}"
+
+#eval audit `Spinoza
+#eval audit `Hume
