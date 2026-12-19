@@ -172,6 +172,7 @@ last survey in `Spinoza/literature.md`.
 | A clear conception of something in a state is not one of the state (V, P4) | `E5.p4_not_of_the_whole` |
 | God's intellectual love clashes with V, P17 if it is love as III defines it (V, P35) | `E5.p35_against_p17` |
 | Eternity of a cause does not pass to its effect by I, A3 alone (V, P33) | `E5.p33_needs_inheritance` |
+| Honour from reason needs a belief that the praise is given, which the cited texts do not supply (IV, P58) | `E4.p58_needs_belief` |
 
 Full account of Part I: `Spinoza/of-god.md`.
 Account of Part II: `Spinoza/of-mind.md`. Much of it is not formalised.

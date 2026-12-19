@@ -197,10 +197,12 @@ theorem p20 (endeavour virtue : Nat → Nat) (def8 : ∀ m, virtue m = endeavour
     {a b : Nat} (h : endeavour a < endeavour b) : virtue a < virtue b := by
   rw [def8, def8]; exact h
 
-/-- P21: to desire to live well is to desire to live. -/
-theorem p21 (desiresWell desiresToBe : Prop) (includes : desiresWell → desiresToBe)
-    (h : desiresWell) : desiresToBe :=
-  includes h
+/-- P21: to desire to live well is to desire to live: the desire is the person's
+essence (definition of desire), which is the endeavour to persist (III, P7). -/
+theorem p21 (desiresWell endeavoursToPersist desiresToBe : Prop)
+    (def1 : desiresWell → endeavoursToPersist)
+    (p7 : endeavoursToPersist → desiresToBe) (h : desiresWell) : desiresToBe :=
+  p7 (def1 h)
 
 /-- P22 and corollary: no virtue is prior to the endeavour, which is the
 essence: one that were would make the essence prior to itself. -/
@@ -227,11 +229,14 @@ theorem p25 {T : Type} (forSakeOf : T → Prop) (basisOfVirtue : T → Prop)
     ∀ x, ¬ forSakeOf x :=
   fun x h => p22c x (would x h)
 
-/-- P26: what we endeavour from reason is to understand. -/
-theorem p26 {T : Type} (fromReason understanding : T → Prop)
-    (essence : ∀ x, fromReason x → understanding x) :
+/-- P26: what we endeavour from reason is to understand: it is the reasoning
+mind's effort to persist (III, P7), and that mind's essence is understanding
+(II, P40 note 2). -/
+theorem p26 {T : Type} (fromReason reasoningEffort understanding : T → Prop)
+    (p7 : ∀ x, fromReason x → reasoningEffort x)
+    (ii40 : ∀ x, reasoningEffort x → understanding x) :
     ∀ x, fromReason x → understanding x :=
-  essence
+  fun x h => ii40 x (p7 x h)
 
 /-- P27: we are certain of good only in what helps or hinders understanding. -/
 theorem p27 {T : Type} (certainGood adequate aids : T → Prop)
@@ -318,9 +323,10 @@ theorem p35c {T : Type} (useful agreement : T → Nat) (rational : T)
   fun a => p31c a rational (p35 a)
 
 /-- P36: the highest good of the virtuous is common to all. -/
-theorem p36 {Man : Type} (rational canKnowGod : Man → Prop)
-    (ii47 : ∀ m, canKnowGod m) : ∀ m, rational m → canKnowGod m :=
-  fun m _ => ii47 m
+theorem p36 {Man Good : Type} (highest : Good → Prop) (knowGod : Good)
+    (canHave : Man → Good → Prop) (p28 : ∀ g, highest g → g = knowGod)
+    (ii47 : ∀ m, canHave m knowGod) : ∀ m g, highest g → canHave m g :=
+  fun m g h => p28 g h ▸ ii47 m
 
 /-- P37: what the virtuous want for themselves they want for others, others'
 having it being useful to them. -/
@@ -377,10 +383,12 @@ theorem p45 (hate destroys bad good : Prop) (p39 : hate → destroys)
     (p37 : destroys → bad) (excl : bad → ¬ good) (h : hate) : ¬ good :=
   excl (p37 (p39 h))
 
-/-- P45 corollaries: what comes of hatred is bad. -/
-theorem p45c {A : Type} (fromHate bad : A → Prop) (p45 : ∀ a, fromHate a → bad a) :
+/-- P45 corollaries: what comes of hatred is bad: it aims at destroying a person
+(III, P39), and that is bad (P37). -/
+theorem p45c {A : Type} (fromHate aimsAtHarm bad : A → Prop)
+    (p39 : ∀ a, fromHate a → aimsAtHarm a) (p37 : ∀ a, aimsAtHarm a → bad a) :
     ∀ a, fromHate a → bad a :=
-  p45
+  fun a h => p37 a (p39 a h)
 
 /-- P46: one who lives by reason returns love for hatred, which alone removes it
 (III, P43). -/
@@ -395,10 +403,12 @@ theorem p47 (hope fear pain goodInItself : Prop) (fearPain : fear → pain)
     (hope → ¬ goodInItself) ∧ (fear → ¬ goodInItself) :=
   ⟨fun h => p41 (fearPain (def13 h)), fun h => p41 (fearPain h)⟩
 
-/-- P48: over-esteem and disparagement are bad, being against reason. -/
-theorem p48 {A : Type} (against bad : A → Prop) (p27 : ∀ a, against a → bad a)
-    (a : A) (h : against a) : bad a :=
-  p27 a h
+/-- P48: over-esteem and disparagement are bad: by their definitions they are
+against reason, and what is against reason is bad (P26, P27). -/
+theorem p48 {A : Type} (overEsteem against bad : A → Prop)
+    (def21 : ∀ a, overEsteem a → against a) (p27 : ∀ a, against a → bad a)
+    (a : A) (h : overEsteem a) : bad a :=
+  p27 a (def21 a h)
 
 /-- P49: over-esteem tends to make its object proud. -/
 theorem p49 (overrated pleased believes proud : Prop) (p41 : overrated → pleased)
@@ -454,36 +464,62 @@ theorem p57 {P : Type} (fosters checks seeks shuns : P → Prop)
     seeks flatterer ∧ shuns honest :=
   ⟨p13g _ f, p13b _ c⟩
 
-/-- P58: honour can arise from reason. -/
-theorem p58 {A : Type} (honour fromReason : A → Prop)
-    (def30 : ∃ a, honour a ∧ fromReason a) : ∃ a, honour a ∧ fromReason a :=
-  def30
+/-- P58: honour can arise from reason. Honour is joy in a deed of ours that we
+believe others praise (definition 30); what the reasonable praise is honourable
+(P37 note 1). The demonstration cites only these. It also needs the agent to
+believe that the praise is given. -/
+theorem p58 {Deed : Type} (byReason rejoiced praised believedPraised : Deed → Prop)
+    (some_ : ∃ d, byReason d ∧ rejoiced d)
+    (p37 : ∀ d, byReason d → praised d)
+    (belief : ∀ d, praised d → believedPraised d) :
+    ∃ d, byReason d ∧ rejoiced d ∧ believedPraised d :=
+  let ⟨d, r, j⟩ := some_
+  ⟨d, r, j, belief d (p37 d r)⟩
+
+/-- Without that belief the two cited texts do not give honour: praise may be
+given and not known. -/
+theorem p58_needs_belief :
+    ∃ (byReason rejoiced praised believedPraised : Unit → Prop),
+      (∃ d, byReason d ∧ rejoiced d) ∧ (∀ d, byReason d → praised d) ∧
+      ¬ ∃ d, byReason d ∧ rejoiced d ∧ believedPraised d :=
+  ⟨fun _ => True, fun _ => True, fun _ => True, fun _ => False,
+   ⟨(), trivial, trivial⟩, fun _ _ => trivial, fun ⟨_, _, _, h⟩ => h⟩
 
 /-! ### P59-P66: passion and reason -/
 
-/-- P59: whatever a passion can bring us to do, reason could, if passion adds no
-power of its own. -/
-theorem p59 {Deed : Type} (byPassion byReason : Deed → Prop)
-    (within : ∀ d, byPassion d → byReason d) (d : Deed) (h : byPassion d) : byReason d :=
-  within d h
+/-- P59: whatever a passion can bring us to do, reason could: pain only lessens
+our power, so determines nothing reason could not; pleasure, so far as it
+increases it, agrees with reason (P41, P43). -/
+theorem p59 {Deed : Type} (byPassion fromPain fromPleasure byReason : Deed → Prop)
+    (cases_ : ∀ d, byPassion d → fromPain d ∨ fromPleasure d)
+    (pain_ : ∀ d, fromPain d → byReason d)
+    (pleasure : ∀ d, fromPleasure d → byReason d)
+    (d : Deed) (h : byPassion d) : byReason d :=
+  (cases_ d h).elim (pain_ d) (pleasure d)
 
-/-- P60: desire from a local affect does not serve the whole man, the part not
-undoing its own power. -/
-theorem p60 {D : Type} (servesPartOnly servesWhole : D → Prop)
-    (p6 : ∀ d, servesPartOnly d → ¬ servesWhole d)
-    (d : D) (h : servesPartOnly d) : ¬ servesWhole d :=
-  p6 d h
+/-- P60: desire from a local affect does not serve the whole person: the part
+prevails (P6) and will not undo its own power (III, P6) so that the others may
+work. -/
+theorem p60 {D : Type} (fromLocal partPrevails restoresOthers servesWhole : D → Prop)
+    (p6 : ∀ d, fromLocal d → partPrevails d)
+    (iii6 : ∀ d, partPrevails d → ¬ restoresOthers d)
+    (whole : ∀ d, servesWhole d → restoresOthers d)
+    (d : D) (h : fromLocal d) : ¬ servesWhole d :=
+  fun s => iii6 d (p6 d h) (whole d s)
 
 /-- P61: desire from reason cannot be excessive, or our nature would exceed
 itself. -/
 theorem p61 (desire nature : Nat) (adequate : desire ≤ nature) : ¬ nature < desire :=
   Nat.not_lt.mpr adequate
 
-/-- P62: what reason conceives moves us equally, past, present or future. -/
-theorem p62 {Time Affect : Type} (affect : Time → Affect)
-    (eternity : ∀ s t, affect s = affect t) (past present : Time) :
-    affect past = affect present :=
-  eternity past present
+/-- P62: what reason conceives moves us equally, past, present or future: reason
+conceives it under the same necessity whatever the time (II, P44 corollary 2),
+and the affect goes with that conception. -/
+theorem p62 {Time Idea Affect : Type} (conceived : Time → Idea)
+    (affect : Idea → Affect) (ii44c : ∀ s t, conceived s = conceived t)
+    (past present : Time) :
+    affect (conceived past) = affect (conceived present) :=
+  congrArg affect (ii44c past present)
 
 /-- P63: one led by fear is not led by reason, the affects of reason being joy
 and desire (III, P59). -/

@@ -4,11 +4,14 @@ open Lean Meta
 
 /-- assumed: the conclusion is literally a hypothesis.
     oneStep: the proof is one hypothesis applied to other hypotheses only. -/
-def classify (n : Name) (info : ConstantInfo) : MetaM (Option String) := do
+def classify (_n : Name) (info : ConstantInfo) : MetaM (Option String) := do
   let some val := info.value? (allowOpaque := true) | return none
+  -- also catches a hypothesis `∀ x, P x → Q x` restated as the conclusion
   let direct ← forallTelescope info.type fun xs concl => do
-    for x in xs do
-      if (← inferType x) == concl then return true
+    for j in [0:xs.size + 1] do
+      let rest ← mkForallFVars (xs.extract j xs.size) concl
+      for x in xs.extract 0 j do
+        if (← inferType x) == rest then return true
     return false
   if direct then return some "assumed"
   lambdaTelescope val fun xs body => do
@@ -17,15 +20,38 @@ def classify (n : Name) (info : ConstantInfo) : MetaM (Option String) := do
       return some "oneStep"
     return none
 
+def intro (total : Nat) : String :=
+  s!"# Theorems that assume their point
+
+Written by `lake env lean Audit.lean`: a mechanical check over the {total} theorems
+in this project. It does not judge whether a premise is reasonable. It only finds
+conclusions assumed literally, so both lists are a floor: a conclusion can be
+assumed in two or three hypotheses that merely chain into it, and many here are.
+"
+
 #eval show MetaM Unit from do
   let env ← getEnv
   let mut total := 0
+  let mut assumed : Array String := #[]
+  let mut oneStep : Array String := #[]
   for (n, info) in env.constants.toList do
     if let .thmInfo _ := info then
       let some m := env.getModuleIdxFor? n | continue
       let mod := env.header.moduleNames[m.toNat]!
       if mod.getRoot != `Spinoza || n.isInternalDetail then continue
       total := total + 1
-      if let some k ← classify n info then
-        IO.println s!"{k} {mod.components.getLast!} {n}"
-  IO.println s!"total {total}"
+      let short := s!"`{n.toString.replace "Spinoza." ""}`"
+      match ← classify n info with
+      | some "assumed" => assumed := assumed.push short
+      | some _ => oneStep := oneStep.push short
+      | none => pure ()
+  let list (xs : Array String) :=
+    if xs.isEmpty then "None." else ", ".intercalate (xs.qsort (· < ·)).toList
+  IO.FS.writeFile "Spinoza/assumed.md" <|
+    intro total ++
+    s!"\n## The conclusion is literally a hypothesis ({assumed.size})\n\n" ++
+    s!"These check nothing.\n\n{list assumed}\n\n" ++
+    s!"## The proof applies one hypothesis, once ({oneStep.size})\n\n" ++
+    s!"The hypothesis does all the work. Some are fair: the demonstration is itself a\nsingle citation.\n\n" ++
+    s!"{list oneStep}\n"
+  IO.println s!"total {total}, assumed {assumed.size}, oneStep {oneStep.size}"

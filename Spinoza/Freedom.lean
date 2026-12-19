@@ -8,12 +8,15 @@ namespace Spinoza.E5
 
 /-! ### P1-P10: remedies for the affects -/
 
-/-- P1: images in the body are ordered as ideas in the mind are, by II, P7 both
-ways. -/
-theorem p1 {T : Type} (ideaOrder bodyOrder : T → T → Prop)
-    (ii7 : ∀ a b, ideaOrder a b ↔ bodyOrder a b) (a b : T) :
-    ideaOrder a b ↔ bodyOrder a b :=
-  ii7 a b
+/-- P1: images in the body are associated as ideas in the mind are: the mind's
+association is an order of ideas, the body's an order of things, and the two
+orders are one (II, P7). -/
+theorem p1 {T : Type} (mindLink bodyLink ideaOrder thingOrder : T → T → Prop)
+    (mind_ : ∀ a b, mindLink a b ↔ ideaOrder a b)
+    (body : ∀ a b, bodyLink a b ↔ thingOrder a b)
+    (ii7 : ∀ a b, ideaOrder a b ↔ thingOrder a b) (a b : T) :
+    mindLink a b ↔ bodyLink a b :=
+  (mind_ a b).trans ((ii7 a b).trans (body a b).symm)
 
 /-- P2: love and hate are joy and pain with the idea of an outside cause; without
 the idea they are gone. -/
@@ -35,10 +38,12 @@ theorem p3_needs_identity :
   ⟨(· = true), (· = false), fun _ => true,
    fun _ p c => Bool.noConfusion (p.symm.trans c), rfl, rfl⟩
 
-/-- P3 corollary: the better an affect is known, the more it is in our power. -/
-theorem p3c (known passive : Nat → Nat) (p3 : ∀ a b, known a < known b → passive b < passive a)
-    {a b : Nat} (h : known a < known b) : passive b < passive a :=
-  p3 a b h
+/-- P3 corollary: the better an affect is known, the more it is in our power, if
+what of it is known is just what is no longer passive (III, P3). -/
+theorem p3c (known passive : Nat → Nat) (total : Nat)
+    (iii3 : ∀ a, passive a + known a = total)
+    {a b : Nat} (h : known a < known b) : passive b < passive a := by
+  have := iii3 a; have := iii3 b; omega
 
 /-- P4: of every modification of the body we can form some clear conception,
 there being something in it common to all things. -/
@@ -66,10 +71,15 @@ theorem p5 (simple free necessary other : Nat) (same : simple = free)
     (p49 : necessary < free) (p11 : other < necessary) :
     necessary < simple ∧ other < simple := by omega
 
-/-- P6: understanding things as necessary, the mind is less subject to affects,
-compared with conceiving them simply. -/
-theorem p6 (simple necessary : Nat) (p5 : necessary < simple) : necessary < simple :=
-  p5
+/-- P6: understanding things as necessary, the mind is less subject to affects
+than when it conceives them simply (P5), and feels less towards each thing,
+seeing more causes besides it (I, P29; III, P48). -/
+theorem p6 (simple free necessary other : Nat) (same : simple = free)
+    (p49 : necessary < free) (p11 : other < necessary)
+    (causes toward : Nat → Nat) (i29 : causes simple < causes necessary)
+    (p48 : ∀ a b, causes a < causes b → toward b < toward a) :
+    necessary < simple ∧ toward necessary < toward simple :=
+  ⟨(p5 simple free necessary other same p49 p11).1, p48 _ _ i29⟩
 
 /-- Only compared with that. To one who took a thing to be contingent, learning
 that it is necessary strengthens the affect (IV, P11). -/
@@ -88,10 +98,13 @@ theorem p7 (rational : Nat) (other : Nat → Nat) (fades : ∀ t, other (t + 1) 
     | succ n ih => have := fades n; omega
   exact ⟨other 0, by have := h (other 0); omega⟩
 
-/-- P8: more concurrent causes, stronger affect. -/
-theorem p8 (strength : List Nat → Nat) (adds : ∀ c cs, 0 < c → strength cs < strength (c :: cs))
+/-- P8: more concurrent causes, stronger affect: several causes can do more than
+few (III, P7), and an affect is as strong as its cause is powerful (IV, P5). -/
+theorem p8 (power strength : List Nat → Nat)
+    (iii7 : ∀ c cs, 0 < c → power cs < power (c :: cs))
+    (iv5 : ∀ x y, power x < power y → strength x < strength y)
     (c : Nat) (cs : List Nat) (h : 0 < c) : strength cs < strength (c :: cs) :=
-  adds c cs h
+  iv5 _ _ (iii7 c cs h)
 
 /-- P9: the same strength spread over more causes weighs less on each. -/
 theorem p9 (strength few many : Nat) (some_ : 0 < few) (more : few ≤ many) :
@@ -122,11 +135,15 @@ theorem p11 {C : Type} (a b : C → Bool) (sub : ∀ c, a c = true → b c = tru
           · exact List.sublist_cons_self _ _
           · exact List.Sublist.refl _))
 
-/-- P12: images join more readily to what we understand clearly, that being
-aroused more often. -/
-theorem p12 (often joins : Nat → Nat) (ii18 : ∀ a b, often a < often b → joins a < joins b)
-    {other clear : Nat} (p11 : often other < often clear) : joins other < joins clear :=
-  ii18 _ _ p11
+/-- P12: images join more readily to what we understand clearly: that, being
+common properties or deduced from them, is aroused more often (P11), and what is
+aroused more often is more often joined (II, P18). -/
+theorem p12 (understood : Nat → Prop) (often joins : Nat → Nat)
+    (p11 : ∀ a b, understood a → ¬ understood b → often b < often a)
+    (ii18 : ∀ a b, often a < often b → joins a < joins b)
+    {clear other : Nat} (c : understood clear) (o : ¬ understood other) :
+    joins other < joins clear :=
+  ii18 _ _ (p11 _ _ c o)
 
 /-- P13: the more images it is joined with, the more often an image is lively. -/
 theorem p13 {C : Type} (a b : C → Bool) (sub : ∀ c, a c = true → b c = true)
@@ -257,12 +274,14 @@ theorem p32 (third joy godAsCause love : Prop) (p27 : third → joy)
     (p30 : third → godAsCause) (def6 : joy → godAsCause → love) (h : third) : love :=
   def6 (p27 h) (p30 h)
 
-/-- P33: that love is eternal, its cause being eternal, if eternity passes from
-cause to effect. -/
+/-- P33: that love is eternal: the knowledge it arises from is eternal, the mind
+causing it being so (P31), and the love likewise, if eternity passes from cause
+to effect (I, A3 is cited for this). -/
 theorem p33 {T : Type} (causes : T → T → Prop) (eternal : T → Prop)
-    (inherit : ∀ a b, causes a b → eternal a → eternal b) {knowledge love : T}
-    (c : causes knowledge love) (e : eternal knowledge) : eternal love :=
-  inherit _ _ c e
+    (inherit : ∀ a b, causes a b → eternal a → eternal b) {mind knowledge love : T}
+    (p23 : eternal mind) (p31 : causes mind knowledge)
+    (p32c : causes knowledge love) : eternal love :=
+  inherit _ _ p32c (inherit _ _ p31 p23)
 
 /-- I, A3 says an effect follows from its cause, not that it shares its
 eternity. -/
@@ -295,11 +314,15 @@ theorem p35_against_p17 (joy love : Prop) (p17 : ¬ joy) (def6 : love → joy)
     (p35 : love) : False :=
   p17 (def6 p35)
 
-/-- P36 and corollary: the mind's love of God is part of God's love of himself,
-so God loves men. -/
-theorem p36 {Act : Type} (ofMind ofGod : Act → Prop) (ii11 : ∀ a, ofMind a → ofGod a)
-    (a : Act) (h : ofMind a) : ofGod a :=
-  ii11 a h
+/-- P36 and corollary: the mind's love of God is an act of the mind regarding
+itself with God as cause (P32), that is, of God regarding himself (II, P11
+corollary), which is part of God's love of himself (P35). -/
+theorem p36 {Act : Type} (loveOfMind mindSelfRegard godSelfRegard loveOfGod : Act → Prop)
+    (p32 : ∀ a, loveOfMind a → mindSelfRegard a)
+    (ii11 : ∀ a, mindSelfRegard a → godSelfRegard a)
+    (p35 : ∀ a, godSelfRegard a → loveOfGod a)
+    (a : Act) (h : loveOfMind a) : loveOfGod a :=
+  p35 a (ii11 a (p32 a h))
 
 /-- P37: nothing can be contrary to that love, it being an eternal truth. -/
 theorem p37 {T : Type} (true_ : Prop) (contraryTo : T → Prop) (h : true_)

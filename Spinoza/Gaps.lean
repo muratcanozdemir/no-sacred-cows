@@ -18,12 +18,19 @@ theorem p4 {T A M : Type} (has : T → A → Prop) (modes : T → M → Prop)
     {s t : T} (ne : s ≠ t) : ¬ ∀ a, has s a ↔ has t a :=
   fun same => (distinguished s t ne).elim (fun h => h same) fun h => h (aside s t same)
 
-/-- P11, second proof: whatever nothing prevents from existing exists, and
-nothing can prevent God. -/
-theorem p11 {T : Type} (exists_ prevented : T → Prop)
-    (psr : ∀ x, ¬ prevented x → exists_ x) (god : T) (free : ¬ prevented god) :
-    exists_ god :=
-  psr god free
+/-- P11, second proof: had God no existence there would be a reason preventing
+it, within God's nature or outside it. Within, it would be a contradiction;
+outside, a substance of the same nature would be God (P5), and one of another
+nature can prevent nothing (P2, P3). -/
+theorem p11 {T : Type} (exists_ : T → Prop) (prevents sameNature : T → T → Prop)
+    (god : T) (psr : ¬ exists_ god → ∃ r, prevents r god)
+    (noContradiction : ¬ prevents god god)
+    (p5 : ∀ r, sameNature r god → r = god)
+    (p3 : ∀ r, ¬ sameNature r god → ¬ prevents r god) : exists_ god :=
+  Classical.byContradiction fun absent =>
+    let ⟨r, h⟩ := psr absent
+    (Classical.em (sameNature r god)).elim
+      (fun same => noContradiction (p5 r same ▸ h)) (fun other => p3 r other h)
 
 /-- The same two steps prove the existence of two beings that exclude each
 other, unless one of them is shown to be prevented. -/
@@ -143,38 +150,61 @@ theorem p14 {E : Type} (perceived : E → Bool) (happens : List E)
 theorem p15 {P I : Type} (idea : P → I) (parts : List P) (many : 2 ≤ parts.length) :
     2 ≤ (parts.map idea).length := by simpa using many
 
-/-- P16: the idea of an affection involves the natures of both bodies. -/
-theorem p16 {T : Type} (involves : T → T → Prop) (affection own external : T)
-    (ax1 : involves affection own ∧ involves affection external) :
-    involves affection own ∧ involves affection external :=
-  ax1
+/-- P16: the idea of an affection involves the natures of both bodies. The mode
+follows from both natures (the axiom after Lemma III), and the idea of an effect
+involves its causes (I, A4). -/
+theorem p16 {M I : Type} (followsFrom : M → M → Prop) (idea : M → I)
+    (involves : I → M → Prop) {affection own external : M}
+    (both : followsFrom affection own ∧ followsFrom affection external)
+    (i_a4 : ∀ e c, followsFrom e c → involves (idea e) c) :
+    involves (idea affection) own ∧ involves (idea affection) external :=
+  ⟨i_a4 _ _ both.1, i_a4 _ _ both.2⟩
 
 /-- P17: the mind regards an external body as present until something excludes
-it. -/
-theorem p17 (affected excluded present : Prop) (def_ : affected → ¬ excluded → present)
+it: while affected it has the idea of the mode (P12), which involves the external
+body's nature (P16) and so posits it. -/
+theorem p17 (affected hasIdea positsExternal excluded present : Prop)
+    (p12 : affected → hasIdea) (p16 : hasIdea → positsExternal)
+    (posits : positsExternal → ¬ excluded → present)
     (a : affected) (n : ¬ excluded) : present :=
-  def_ a n
+  posits (p16 (p12 a)) n
 
-/-- P18: bodies that have affected us together are recalled together. -/
-theorem p18 {A : Type} (together recalls : A → A → Prop)
-    (trace : ∀ a b, together a b → recalls a b) {a b : A} (h : together a b) :
-    recalls a b :=
-  trace a b h
+/-- P18: bodies that affected us together are recalled together: imagining one,
+the body is disposed as it then was (P17 corollary), and so disposed the mind
+imagined both. -/
+theorem p18 {Moment A : Type} (imagines : Moment → A → Prop)
+    (disposedAsThen : Moment → Prop) {a b : A}
+    (p17c : ∀ t, imagines t a → disposedAsThen t)
+    (hypothesis : ∀ t, disposedAsThen t → imagines t a ∧ imagines t b) :
+    ∀ t, imagines t a → imagines t b :=
+  fun t h => (hypothesis t (p17c t h)).2
 
-/-- P19: the mind knows its body only through ideas of its affections. -/
-theorem p19 {K : Type} (knowsBody viaAffections : K → Prop)
-    (ii9 : ∀ k, knowsBody k → viaAffections k) : ∀ k, knowsBody k → viaAffections k :=
-  ii9
+/-- P19: the mind knows its body only through ideas of its affections. Knowledge
+of the body not by way of an affection is in God as affected by many other ideas,
+so not in our mind (P9, P11 corollary). That the two ways are all there are is
+assumed. -/
+theorem p19 {K : Type} (ofBody inMind viaAffection direct : K → Prop)
+    (ways : ∀ k, ofBody k → viaAffection k ∨ direct k)
+    (ii11c : ∀ k, direct k → ¬ inMind k) :
+    ∀ k, ofBody k → inMind k → viaAffection k :=
+  fun k b m => (ways k b).resolve_right fun d => ii11c k d m
 
 /-- P20: there is in God an idea of the mind as of the body. -/
 theorem p20 {T : Type} (inGod : T → Prop) (ideaOf : T → T) (mind : T)
     (ii3 : ∀ x, inGod (ideaOf x)) : inGod (ideaOf mind) :=
   ii3 mind
 
-/-- P23: the mind knows itself only through ideas of the affections. -/
-theorem p23 {K : Type} (knowsSelf viaAffections : K → Prop)
-    (ii19 : ∀ k, knowsSelf k → viaAffections k) : ∀ k, knowsSelf k → viaAffections k :=
-  ii19
+/-- P23: the mind knows itself only through ideas of the affections. Direct
+self-knowledge would be referred to God as direct knowledge of the body is (P20),
+which the mind lacks (P19). -/
+theorem p23 {K : Type} (ofSelf inMind viaAffection directSelf directBody : K → Prop)
+    (ways : ∀ k, ofSelf k → viaAffection k ∨ directSelf k)
+    (p20 : ∀ k, directSelf k → inMind k → ∃ j, directBody j ∧ inMind j)
+    (p19 : ∀ j, directBody j → ¬ inMind j) :
+    ∀ k, ofSelf k → inMind k → viaAffection k :=
+  fun k s m => (ways k s).resolve_right fun d =>
+    let ⟨j, body, mj⟩ := p20 k d m
+    p19 j body mj
 
 /-- P24, P25, P27: no adequate idea of the body's parts, of external bodies or of
 the body, each being a particular. An instance of `no_adequate`. -/
@@ -291,16 +321,23 @@ theorem p44 {T : Type} (byReason asTheyAre necessary : T → Prop)
     ∀ x, byReason x → necessary x :=
   fun x h => i29 x (ii41 x h)
 
-/-- P45: every idea of an actual thing involves God's essence. -/
-theorem p45 {I T : Type} (conceptOf : I → T → Prop) (involvesGod : I → Prop)
-    (i15 : ∀ i x, conceptOf i x → involvesGod i) (i : I) (x : T) (h : conceptOf i x) :
-    involvesGod i :=
-  i15 i x h
+/-- P45: every idea of an actual thing involves God's essence: the thing has its
+cause in an attribute (P6), the idea of an effect involves its cause (I, A4),
+and an attribute expresses God's essence (I, D6). -/
+theorem p45 {I T : Type} (ideaOf involves : I → T → Prop) (attributeOf : T → T)
+    (involvesGod : I → Prop)
+    (ii6_a4 : ∀ i x, ideaOf i x → involves i (attributeOf x))
+    (i_d6 : ∀ i x, involves i (attributeOf x) → involvesGod i)
+    (i : I) (x : T) (h : ideaOf i x) : involvesGod i :=
+  i_d6 i x (ii6_a4 i x h)
 
-/-- P46: that knowledge is adequate, being in part and whole alike (P38). -/
-theorem p46 {I : Type} (common adequate : I → Prop) (p38 : ∀ i, common i → adequate i)
-    (god : I) (p45 : common god) : adequate god :=
-  p38 god p45
+/-- P46: that knowledge is adequate: every idea involves it (P45), so it is
+common, in part and whole alike, and what is common is adequately known (P38). -/
+theorem p46 {I : Type} (involves : I → I → Prop) (common adequate : I → Prop)
+    (god : I) (p45 : ∀ i, involves i god)
+    (universal : (∀ i, involves i god) → common god)
+    (p38 : ∀ i, common i → adequate i) : adequate god :=
+  p38 god (universal p45)
 
 /-- P48: there is no free will, each volition having a cause, and that a cause. -/
 theorem p48 {V : Type} (causes : V → V → Prop) (free : V → Prop)
@@ -308,12 +345,14 @@ theorem p48 {V : Type} (causes : V → V → Prop) (free : V → Prop)
     ¬ free v :=
   fun f => d7 v f (i28 v)
 
-/-- P49: volition and idea are one, neither being conceivable without the other,
-if that makes them one. -/
-theorem p49 {T : Type} (needs : T → T → Prop) (same : ∀ a b, needs a b → needs b a → a = b)
-    {volition idea : T} (ii_a3 : needs volition idea) (involves : needs idea volition) :
-    volition = idea :=
-  same _ _ ii_a3 involves
+/-- P49: volition and idea are one: neither can be or be conceived without the
+other, so each is of the other's essence (D2), "and is nothing besides". That
+last step is the premise that carries the identity. -/
+theorem p49 {T : Type} (needs ofEssence : T → T → Prop) {volition idea : T}
+    (ii_a3 : needs volition idea) (involves : needs idea volition)
+    (d2 : ∀ a b, needs a b → needs b a → ofEssence a b)
+    (nothingBesides : ∀ a b, ofEssence a b → a = b) : volition = idea :=
+  nothingBesides _ _ (d2 _ _ ii_a3 involves)
 
 /-- Mutual dependence does not by itself give identity. -/
 theorem p49_needs_identity :
@@ -344,10 +383,14 @@ theorem p9 {M : Type} (endeavours conscious : M → Prop) (mind : M)
     endeavours mind ∧ conscious mind :=
   ⟨p7, ii23 p7⟩
 
-/-- P10: an idea excluding our body's existence cannot be in our mind. -/
-theorem p10 {I : Type} (inMind excludesBody : I → Prop)
-    (p5 : ∀ i, excludesBody i → ¬ inMind i) (i : I) (h : excludesBody i) : ¬ inMind i :=
-  p5 i h
+/-- P10: an idea excluding our body's existence cannot be in our mind: what would
+destroy the body cannot be in it (P5), and what is not in the body has no idea in
+the mind of that body (II, P9 corollary; II, P13). -/
+theorem p10 {T I : Type} (inBody destroysBody : T → Prop) (inMind : I → Prop)
+    (idea : T → I) (p5 : ∀ x, destroysBody x → ¬ inBody x)
+    (ii9c : ∀ x, inMind (idea x) → inBody x) (x : T) (h : destroysBody x) :
+    ¬ inMind (idea x) :=
+  fun m => p5 x h (ii9c x m)
 
 end Spinoza.E3
 
@@ -389,11 +432,14 @@ theorem p12 {T : Type} (helps raises endeavoursToImagine : T → Prop)
     ∀ x, helps x → endeavoursToImagine x :=
   fun x h => p6 x (p11 x h)
 
-/-- P13: imagining what hinders, the mind endeavours to recall what excludes
-it. -/
-theorem p13 {T : Type} (hinders : T → Prop) (excludes endeavoursToRecall : T → T → Prop)
-    (p12 : ∀ x y, hinders x → excludes y x → endeavoursToRecall y x)
+/-- P13: imagining what hinders, the mind endeavours to recall what excludes it:
+the hindrance lasts until something excluding the thing is imagined (II, P17),
+and the mind endeavours after what ends a hindrance (P9, P12). -/
+theorem p13 {T : Type} (hinders : T → Prop)
+    (excludes relieves endeavoursToRecall : T → T → Prop)
+    (ii17 : ∀ x y, excludes y x → relieves y x)
+    (p9 : ∀ x y, hinders x → relieves y x → endeavoursToRecall y x)
     {x y : T} (h : hinders x) (e : excludes y x) : endeavoursToRecall y x :=
-  p12 x y h e
+  p9 x y h (ii17 x y e)
 
 end Spinoza.E3

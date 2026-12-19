@@ -375,3 +375,14 @@ claims still standing after the eighth survey.
 The notes read were those to I, P8 and P10, and II, P10 and P13, in addition to
 those listed in the eighth survey. Other notes have not been re-read against the
 claims.
+
+## Replacing assumed conclusions (19 December 2026)
+
+No new literature: the theorems were rebuilt from the demonstrations in the
+Elwes translation. The audit of the previous round missed universally quantified
+restatements. It reported 3 theorems whose conclusion was a hypothesis; there
+were 32. All were rewritten with the steps their demonstrations cite.
+
+One premise turned up that the demonstration does not cite: IV, P58 needs the
+agent to believe that the praise is given (`E4.p58_needs_belief`). Whether
+commentators have noticed this has not been searched.

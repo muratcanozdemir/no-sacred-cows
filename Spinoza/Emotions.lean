@@ -54,12 +54,15 @@ theorem p17_against_p5 {T : Type} (loves hates resembles : T → T → Prop)
     (p16 : resembles x liked → loves me x) : ¬ resembles x liked :=
   fun r => p5 (p17 loves hates resembles painful p16 r)
 
-/-- P18: past and future images move us as present ones do, if the affect is a
-function of the image and tense is no part of the image. -/
-theorem p18 {Image Tense Affect : Type} (affect : Image → Tense → Affect)
-    (image_alone : ∀ i s t, affect i s = affect i t) (i : Image)
-    (past present : Tense) : affect i past = affect i present :=
-  image_alone i past present
+/-- P18: past and future images move us as present ones do: the body's
+disposition is the same whatever the tense (II, P16 corollary 2), and the affect
+goes with the disposition. -/
+theorem p18 {Image Tense Disposition Affect : Type}
+    (disposition : Image → Tense → Disposition) (affect : Disposition → Affect)
+    (ii16c : ∀ i s t, disposition i s = disposition i t) (i : Image)
+    (past present : Tense) :
+    affect (disposition i past) = affect (disposition i present) :=
+  congrArg affect (ii16c i past present)
 
 /-! ### P19-P26: what befalls those we love and hate -/
 
@@ -76,18 +79,25 @@ theorem p19
     (conceivesDestroyed m x → pain m x) ∧ (conceivesKept m x → joy m x) :=
   ⟨lost m x h, kept m x h⟩
 
-/-- P20. -/
-theorem p20 (gone : ∀ m x, hates m x → conceivesDestroyed m x → joy m x)
+/-- P20: whoever conceives what they hate destroyed is glad: they strive to
+conceive what excludes it (P13), and what helps a striving gladdens (P11 note). -/
+theorem p20 (conceivesDestroyed conceivesExcluder strives : T → T → Prop)
+    (excluder : ∀ m x, conceivesDestroyed m x → conceivesExcluder m x)
+    (p13 : ∀ m x, hates m x → strives m x)
+    (p11 : ∀ m x, strives m x → conceivesExcluder m x → joy m x)
     {m x : T} (h : hates m x) (d : conceivesDestroyed m x) : joy m x :=
-  gone m x h d
+  p11 m x (p13 m x h) (excluder m x d)
 
 end Sympathy
 
-/-- P21: the lover's affect rises with the beloved's, if the help an image gives
-is proportional to the joy it shows. -/
-theorem p21 (mine : Nat → Nat) (proportional : ∀ a b, a ≤ b → mine a ≤ mine b)
-    {a b : Nat} (h : a ≤ b) : mine a ≤ mine b :=
-  proportional a b h
+/-- P21: the lover's joy rises with the beloved's: greater joy posits its subject
+more strongly (P11 note), and what posits the beloved's existence more helps the
+lover's striving more (P19). -/
+theorem p21 (posited help : Nat → Nat)
+    (p11 : ∀ a b, a ≤ b → posited a ≤ posited b)
+    (p19 : ∀ a b, a ≤ b → help a ≤ help b) {a b : Nat} (h : a ≤ b) :
+    help (posited a) ≤ help (posited b) :=
+  p19 _ _ (p11 a b h)
 
 /-- That premise is needed: an image can affirm that the beloved exists equally
 well whatever the beloved feels. -/
@@ -249,10 +259,13 @@ theorem p33 {T : Type} (loves similar pursuesLoveFrom pursuesGladdening : T → 
   as_cause m x (p29 m x h s)
 
 /-- P34: the more the beloved is affected towards us, the more our pleasure in
-ourselves. -/
-theorem p34 (selfJoy : Nat → Nat) (p30 : ∀ a b, a < b → selfJoy a < selfJoy b)
+ourselves: our striving to be loved (P33) is the more assisted, and assistance is
+pleasure (P11 note). -/
+theorem p34 (assisted selfJoy : Nat → Nat)
+    (p33 : ∀ a b, a < b → assisted a < assisted b)
+    (p11 : ∀ a b, assisted a < assisted b → selfJoy a < selfJoy b)
     {a b : Nat} (h : a < b) : selfJoy a < selfJoy b :=
-  p30 a b h
+  p11 a b (p33 a b h)
 
 /-- P35: jealousy. The striving to be closest is checked by the image of the
 beloved with a rival. -/
@@ -270,11 +283,13 @@ theorem p36 {C : Type} (attended gladdens wanted : C → Prop)
     ∀ c, attended c → wanted c :=
   fun c h => p28 c (p15 c h)
 
-/-- P36 corollary: missing one pains. -/
-theorem p36c {C : Type} (wanted missing pains : C → Prop)
-    (p19 : ∀ c, wanted c → missing c → pains c) {c : C} (w : wanted c)
+/-- P36 corollary: missing one pains: to miss it is to conceive what excludes it,
+and that pains a lover (P19). -/
+theorem p36c {C : Type} (wanted missing conceivedExcluded pains : C → Prop)
+    (excludes : ∀ c, missing c → conceivedExcluded c)
+    (p19 : ∀ c, wanted c → conceivedExcluded c → pains c) {c : C} (w : wanted c)
     (m : missing c) : pains c :=
-  p19 c w m
+  p19 c w (excludes c m)
 
 /-- P37: desire is as great as the affect it comes from, if the power spent in
 removing a pain or keeping a joy equals the power it touches. IV, P18 denies
@@ -342,10 +357,14 @@ theorem p41 {T : Type} (thinksLovedBy gladdened loves : T → T → Prop)
 theorem p41c (loves hates : Prop) (p41 : loves) (h : hates) : loves ∧ hates :=
   ⟨p41, h⟩
 
-/-- P42: a benefit given in hope of love and met without it pains. -/
-theorem p42 (hopesLove seesNone pain : Prop) (p33 : hopesLove)
-    (p19 : hopesLove → seesNone → pain) (h : seesNone) : pain :=
-  p19 p33 h
+/-- P42: a benefit given from love or hope of honour and met without gratitude
+pains: the giver seeks love in return (P33), and seeing none conceives what
+excludes it, which pains (P19). -/
+theorem p42 (benefits hopesLove seesNone conceivesExcluded pain : Prop)
+    (p33 : benefits → hopesLove) (excludes : seesNone → conceivesExcluded)
+    (p19 : hopesLove → conceivesExcluded → pain)
+    (b : benefits) (h : seesNone) : pain :=
+  p19 (p33 b) (excludes h)
 
 /-- P43: returned hatred increases hatred; love can destroy it, if stronger. -/
 theorem p43 (hate new_ love : Nat) (h : 0 < new_) :
@@ -419,10 +438,14 @@ theorem p52 {T : Type} (recalls : T → T → Prop) (leaves : T → Prop)
 
 /-! ### P53-P59: self-regard, kinds of affect, active affects -/
 
-/-- P53: contemplating its power the mind is glad, the more the more distinctly. -/
-theorem p53 (joy : Nat → Nat) (p11 : ∀ a b, a < b → joy a < joy b)
+/-- P53: contemplating its power the mind is glad, the more the more distinctly:
+such contemplation is taken to be a passage to greater perfection, which is joy
+(P11 note). -/
+theorem p53 (perfection joy : Nat → Nat)
+    (passage : ∀ a b, a < b → perfection a < perfection b)
+    (p11 : ∀ a b, perfection a < perfection b → joy a < joy b)
     {a b : Nat} (h : a < b) : joy a < joy b :=
-  p11 a b h
+  p11 a b (passage a b h)
 
 /-- P54: the mind strives to conceive only what affirms its power, its essence
 affirming only that. -/

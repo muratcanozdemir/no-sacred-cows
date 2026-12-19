@@ -90,3 +90,8 @@ theorem in `Gaps.lean`, named `E2.pN`: 1-5, 8, 9, 11, 12, 14-20, 23-37, 41, 42,
 
 Truth, essence and "perceives through" are still bare predicates, so these
 theorems say nothing about what those notions are.
+
+**Identity of will and intellect (P49).** The demonstration shows that volition
+and idea cannot be or be conceived without each other. That they are one rests on
+its last clause, "and is nothing besides", which is a premise of `E2.p49`
+(`nothingBesides`).
