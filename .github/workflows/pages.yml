@@ -18,7 +18,7 @@ jobs:
       - name: Audit (no sorry, no custom axiom, no assumed conclusion)
         run: |
           lake env lean Audit.lean
-          git diff --exit-code Spinoza/assumed.md Hume/assumed.md Kant/assumed.md Descartes/assumed.md Leibniz/assumed.md Berkeley/assumed.md
+          git diff --exit-code Spinoza/assumed.md Hume/assumed.md Kant/assumed.md Descartes/assumed.md Leibniz/assumed.md Berkeley/assumed.md Locke/assumed.md
       - name: Explorer agrees with Lean
         run: |
           lake env lean site/Explorer.lean > "$RUNNER_TEMP/table.txt"
@@ -33,6 +33,8 @@ jobs:
           node site/leibniz/test_lab.mjs "$RUNNER_TEMP/leibniz.txt"
           lake env lean site/berkeley/Explorer.lean > "$RUNNER_TEMP/berkeley.txt"
           node site/berkeley/test_lab.mjs "$RUNNER_TEMP/berkeley.txt"
+          lake env lean site/locke/Explorer.lean > "$RUNNER_TEMP/locke.txt"
+          node site/locke/test_lab.mjs "$RUNNER_TEMP/locke.txt"
       - name: Build the site
         run: python3 site/build.py
       - uses: actions/upload-pages-artifact@v3

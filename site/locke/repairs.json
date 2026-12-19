@@ -1,0 +1,30 @@
+[
+ {
+  "prop": "1a3",
+  "outcome": "resolved",
+  "text": "Read §1 as two principles: a place holds one thing of a kind, and a thing fills one place at a time. The second is assumed, not drawn from the first.",
+  "thm": "",
+  "source": "§1"
+ },
+ {
+  "prop": "1a4",
+  "outcome": "unresolved",
+  "text": "If bodies are told apart by place alone, co-located bodies are one; but that is the point in question, and Leibniz offers shadows and rays of light against it.",
+  "thm": "",
+  "source": "Leibniz, New Essays II.xxvii"
+ },
+ {
+  "prop": "3a3",
+  "outcome": "costly",
+  "text": "Take persons by chains and narrow desert to what consciousness reaches. The claim that one answers for all one's person did is given up.",
+  "thm": "desert_needs_narrowing",
+  "source": "§28"
+ },
+ {
+  "prop": "3a10",
+  "outcome": "costly",
+  "text": "With chains, the drunk and the sober man are one person if both recall anything the man did before, though neither recalls the other. It gives up necessity pair by pair.",
+  "thm": "shared_recollection_unites",
+  "source": "§24"
+ }
+]

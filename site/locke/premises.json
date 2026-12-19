@@ -1,0 +1,68 @@
+[
+ {
+  "title": "Existence has no gaps",
+  "premise": "What exists at two times exists at every time between.",
+  "props": [
+   "1a2",
+   "1a5"
+  ],
+  "source": "Related: Reid, Essay III ch. 4, that identity requires uninterrupted existence.",
+  "cost": "It cannot then hold of persons, which §25 lets stop and start.",
+  "thm": "History.one_beginning_if_unbroken"
+ },
+ {
+  "title": "A relation across times",
+  "premise": "There is a relation of being one life, or one consciousness, between things at different times, not settled by what each is at its time.",
+  "props": [
+   "1a8",
+   "2a1"
+  ],
+  "source": "§5, the continued organization; Alston and Bennett (1988) on the gap between the two.",
+  "cost": "The relation is taken as primitive.",
+  "thm": "snapshot_does_not_fix_persistence"
+ },
+ {
+  "title": "Persons are closed under chains",
+  "premise": "Stages joined by a chain of consciousness are one person, and only they.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Leibniz, New Essays II.xxvii, a mediating bond of consciousness; Winkler (1991), as Boeker reports, the ancestral of co-consciousness.",
+  "cost": "A person then has deeds that cannot be recollected, against §26.",
+  "thm": "chain_criterion_unique"
+ },
+ {
+  "title": "No chain, no identity",
+  "premise": "Stages that no chain of consciousness joins belong to different persons.",
+  "props": [
+   "2a6",
+   "3a6",
+   "3a8",
+   "3a11"
+  ],
+  "source": "§25, nothing but consciousness can unite remote existences; II.i.12, Castor and Pollux.",
+  "cost": "One shared recollection is enough to join two stages.",
+  "thm": "two_persons_iff"
+ },
+ {
+  "title": "Necessity pair by pair",
+  "premise": "What cannot itself be recollected is not the person's, whatever chains reach it.",
+  "props": [
+   "3a7"
+  ],
+  "source": "§26. Mackie, Strawson, LoLordo and Stuart are cited by Boeker as denying that the identity is transitive.",
+  "cost": "It cannot be held with the premise of chains: there are then no persons to count.",
+  "thm": "nontransitive_keeps_consciousness"
+ },
+ {
+  "title": "Desert is narrower than the person",
+  "premise": "One answers only for those of one's deeds that consciousness reaches.",
+  "props": [
+   "3a5",
+   "4a1"
+  ],
+  "source": "§28; Winkler's appropriation, as Boeker reports; related: Lucci (2020) on repentance.",
+  "cost": "Person no longer marks exactly what one answers for.",
+  "thm": "desert_needs_narrowing"
+ }
+]
