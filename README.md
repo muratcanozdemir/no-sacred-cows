@@ -10,26 +10,27 @@ Build: `lake build`
 
 ## Site
 
-Three books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
-Understanding* and Kant's *Groundwork of the Metaphysics of Morals*.
+Four books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Understanding*, Kant's *Groundwork of the Metaphysics of Morals* and Descartes's
+*Meditations*.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
 missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
-`site/kant/`.
+`site/kant/`, Descartes's in `site/descartes/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
-three texts (`site/ethics.json`, `site/hume/enquiry.json`,
-`site/kant/groundwork.json`), and writes `_site/`. Each philosopher has a subpath
-(`spinoza/`, `hume/`, `kant/`), and the front page lists them. Each proposition has a page, and a map
+four texts (`site/ethics.json`, `site/hume/enquiry.json`,
+`site/kant/groundwork.json`, `site/descartes/meditations.json`), and writes `_site/`. Each philosopher has a subpath
+(`spinoza/`, `hume/`, `kant/`, `descartes/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading, not
 reviewed by a Spinoza scholar.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
 with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
-`site/kant/Explorer.lean`), and the site builds.
+`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`), and the site builds.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
@@ -84,6 +85,32 @@ Project Gutenberg 5682.
 The main difficulties are known; `Kant/literature.md` says whose. Summary:
 `Kant/writeup.md`. Accounts: `of-the-good-will.md`, `of-the-imperative.md`,
 `of-freedom.md` in `Kant/`. Theorems that assume their point: `Kant/assumed.md`.
+
+## Descartes, *Meditations on the First Philosophy*
+
+All six Meditations, divided by us into 74 arguments. With the paragraphs listed
+as carrying none, they account for all 124. Each has a theorem or countermodel,
+which is not the same as each being proved. The text is Veitch's translation, as
+published by Standard Ebooks. Descartes's Replies to the first six sets of
+Objections (tr. Haldane and Ross) bear on the premises and repairs.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 21 | 35 | 7 | 11 | 0 |
+
+| Result | Theorem |
+|---|---|
+| "I was persuaded, so I existed" needs that what thinks exists (II) | `D2.a2_needs_presupposition` |
+| The thoughts do not say whether one subject has them all (II) | `D2.a7_not_recoverable` |
+| Clarity gives the rule of truth only if it is the first certainty's whole ground (III) | `D3.a1_needs_only_ground` |
+| An unknown faculty defeats the proof that I do not preserve myself (III) | `D3.a18_refutes_transparency` |
+| Every existence-including nature being had, anything is (V) | `D5.a4_needs_restriction` |
+| The circle yields nothing without a member certain on its own (V) | `Circle.needs_a_start`, `Circle.any_one` |
+| One nerve signal for two causes cannot be read rightly for both (VI) | `D6.a15`, `D6.a15_best` |
+
+The main difficulties are known; `Descartes/literature.md` says whose. Summary:
+`Descartes/writeup.md`. Accounts: `of-doubt.md`, `of-god.md`, `of-body.md` in
+`Descartes/`. Theorems that assume their point: `Descartes/assumed.md`.
 
 ## Spinoza: coverage
 

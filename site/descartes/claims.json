@@ -1,0 +1,829 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1,
+   2
+  ],
+  "claim": "Finding a ground of doubt in the principles brings down everything that rests on them.",
+  "quote": "the removal from below of the foundation necessarily involves the downfall of the whole edifice",
+  "uses": []
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   3,
+   4
+  ],
+  "claim": "What has once deceived us is never wholly to be trusted.",
+  "quote": "not to place absolute confidence in that by which we have even once been deceived",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   4,
+   5,
+   6
+  ],
+  "claim": "With no certain mark of waking, I am not certain that I have hands.",
+  "quote": "there exist no certain marks by which the state of waking can ever be distinguished from sleep",
+  "uses": []
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   6,
+   7
+  ],
+  "claim": "Even dream images are copied from real things, so the simplest things are real.",
+  "quote": "could not have been formed unless in the likeness of realities",
+  "uses": []
+ },
+ {
+  "id": "1a5",
+  "paras": [
+   8
+  ],
+  "claim": "Arithmetic and geometry remain certain whether I wake or sleep.",
+  "quote": "whether I am awake or dreaming, it remains true that two and three make five",
+  "uses": []
+ },
+ {
+  "id": "1a6",
+  "paras": [
+   9
+  ],
+  "claim": "A God who made me could have made me err even in a sum.",
+  "quote": "how do I know that I am not also deceived each time I add together two and three",
+  "uses": [
+   "1a5"
+  ]
+ },
+ {
+  "id": "1a7",
+  "paras": [
+   9
+  ],
+  "claim": "If constant deception is against God's goodness, so is occasional deception.",
+  "quote": "it would seem likewise to be contrary to his goodness to allow me to be occasionally deceived",
+  "uses": [
+   "veracity"
+  ]
+ },
+ {
+  "id": "1a8",
+  "paras": [
+   10
+  ],
+  "claim": "The less powerful the cause of my being, the likelier that I am always deceived.",
+  "quote": "will be increased exactly in proportion as the power possessed by the cause",
+  "uses": []
+ },
+ {
+  "id": "1a9",
+  "paras": [
+   11,
+   12
+  ],
+  "claim": "By assenting to nothing doubtful, and supposing it false, I shall not be deceived.",
+  "quote": "I cannot for the present yield too much to distrust",
+  "uses": []
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   13
+  ],
+  "claim": "I shall find something certain, or else know for certain that nothing is certain.",
+  "quote": "until I shall know with certainty that there is nothing certain",
+  "uses": []
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   15
+  ],
+  "claim": "I was persuaded that there was nothing; so I, who was persuaded, existed.",
+  "quote": "I assuredly existed, since I was persuaded",
+  "uses": [
+   "toThink"
+  ]
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   15
+  ],
+  "claim": "No deceiver can bring it about that I am nothing while I think I am something.",
+  "quote": "let him deceive me as he may, he can never bring it about that I am nothing",
+  "uses": [
+   "2a2",
+   "toThink"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   15
+  ],
+  "claim": "'I am, I exist' is necessarily true each time I express or conceive it.",
+  "quote": "is necessarily true each time it is expressed by me",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   18
+  ],
+  "claim": "Thought alone is inseparable from me; I am therefore only a thinking thing.",
+  "quote": "I am therefore, precisely speaking, only a thinking thing",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   19
+  ],
+  "claim": "My knowledge that I exist does not depend on anything I can only imagine.",
+  "quote": "the knowledge of my existence, thus precisely taken, is not dependent on things",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a7",
+  "paras": [
+   20,
+   21
+  ],
+  "claim": "It is one and the same I who doubts, understands, wills, imagines and perceives.",
+  "quote": "it is of itself so evident that it is I who doubt",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a8",
+  "paras": [
+   21
+  ],
+  "claim": "That I seem to see light, hear a noise and feel heat cannot be false.",
+  "quote": "it is certain that I seem to see light, hear a noise, and feel heat",
+  "uses": []
+ },
+ {
+  "id": "2a9",
+  "paras": [
+   23,
+   24
+  ],
+  "claim": "Every sensible quality of the wax changes, so what I knew of it came from no sense.",
+  "quote": "it could be nothing of all that I observed by means of the senses",
+  "uses": []
+ },
+ {
+  "id": "2a10",
+  "paras": [
+   24
+  ],
+  "claim": "The wax admits endlessly many shapes, which imagination cannot run through; so imagination does not grasp it.",
+  "quote": "I am, moreover, unable to compass this infinity by imagination",
+  "uses": [
+   "2a9"
+  ]
+ },
+ {
+  "id": "2a11",
+  "paras": [
+   25,
+   26
+  ],
+  "claim": "When I say I see men, I judge: the eyes give hats and cloaks that might cover machines.",
+  "quote": "yet what do I see from the window beyond hats and cloaks",
+  "uses": []
+ },
+ {
+  "id": "2a12",
+  "paras": [
+   27
+  ],
+  "claim": "If I judge that the wax exists because I see it, much more evidently do I exist.",
+  "quote": "it cannot be that when I see, or, which comes to the same thing, when I think I see, I myself who think am nothing",
+  "uses": [
+   "2a2",
+   "toThink"
+  ]
+ },
+ {
+  "id": "2a13",
+  "paras": [
+   28
+  ],
+  "claim": "Everything that helps to know a body shows my mind better still, so the mind is better known than the body.",
+  "quote": "there is nothing more easily or clearly apprehended than my own mind",
+  "uses": [
+   "2a12"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   30
+  ],
+  "claim": "What made the first truth certain is clear and distinct perception, so whatever is so perceived is true.",
+  "quote": "all that is very clearly and distinctly apprehended (conceived) is true",
+  "uses": [
+   "2a3",
+   "rule"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   31
+  ],
+  "claim": "In the objects of sense I clearly perceived only that I had ideas of them.",
+  "quote": "Nothing more than that the ideas and the thoughts of those objects were presented to my mind",
+  "uses": []
+ },
+ {
+  "id": "3a3",
+  "paras": [
+   32
+  ],
+  "claim": "While attending I cannot doubt what I clearly see; thinking of God's power I can.",
+  "quote": "Deceive me who may, no one will yet ever be able to bring it about that I am not",
+  "uses": [
+   "3a1",
+   "1a6"
+  ]
+ },
+ {
+  "id": "3a4",
+  "paras": [
+   34
+  ],
+  "claim": "Ideas taken in themselves cannot be false; only judgments can.",
+  "quote": "if these are considered only in themselves, and are not referred to any object beyond them, they cannot, properly speaking, be false",
+  "uses": []
+ },
+ {
+  "id": "3a5",
+  "paras": [
+   36,
+   37,
+   38
+  ],
+  "claim": "That an idea comes against my will does not show that it comes from outside me.",
+  "quote": "it may be that I possess some power not sufficiently known to myself",
+  "uses": []
+ },
+ {
+  "id": "3a6",
+  "paras": [
+   39
+  ],
+  "claim": "The two ideas of the sun cannot both be like it.",
+  "quote": "These two ideas cannot certainly both resemble the same sun",
+  "uses": []
+ },
+ {
+  "id": "3a7",
+  "paras": [
+   42
+  ],
+  "claim": "There must be at least as much reality in the efficient and total cause as in its effect.",
+  "quote": "there must at least be as much reality in the efficient and total cause as in its effect",
+  "uses": [
+   "cause"
+  ]
+ },
+ {
+  "id": "3a8",
+  "paras": [
+   41,
+   42
+  ],
+  "claim": "The cause of an idea has formally at least the reality the idea represents.",
+  "quote": "in which is found at least as much formal reality as the idea contains of objective",
+  "uses": [
+   "3a7",
+   "cause"
+  ]
+ },
+ {
+  "id": "3a9",
+  "paras": [
+   43
+  ],
+  "claim": "The regress from idea to idea cannot be infinite.",
+  "quote": "this regress cannot, nevertheless, be infinite",
+  "uses": [
+   "3a8"
+  ]
+ },
+ {
+  "id": "3a10",
+  "paras": [
+   47,
+   49
+  ],
+  "claim": "My ideas of bodies could have come from me, who am a substance.",
+  "quote": "it seems possible that they may be contained in me eminently",
+  "uses": [
+   "3a8"
+  ]
+ },
+ {
+  "id": "3a11",
+  "paras": [
+   48
+  ],
+  "claim": "Ideas that show nothing real may come from nothing in me.",
+  "quote": "they proceed from nothing",
+  "uses": [
+   "3a8"
+  ]
+ },
+ {
+  "id": "3a12",
+  "paras": [
+   45,
+   46,
+   50,
+   51
+  ],
+  "claim": "I have the idea of an infinite substance and am finite, so an infinite substance exists.",
+  "quote": "it is absolutely necessary to conclude, from all that I have before said, that God exists",
+  "uses": [
+   "3a8"
+  ]
+ },
+ {
+  "id": "3a13",
+  "paras": [
+   52
+  ],
+  "claim": "I could not know that I lack anything without the idea of a more perfect being.",
+  "quote": "how could I know that I doubt, desire, or that something is wanting to me",
+  "uses": [
+   "3a12"
+  ]
+ },
+ {
+  "id": "3a14",
+  "paras": [
+   53
+  ],
+  "claim": "The idea of God is the clearest, so it is not materially false.",
+  "quote": "there can be no one of itself more true",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "3a15",
+  "paras": [
+   54,
+   55
+  ],
+  "claim": "What I gain by degrees can never be the actual infinite.",
+  "quote": "it can never reach that point beyond which it shall be incapable of further increase",
+  "uses": [
+   "3a12"
+  ]
+ },
+ {
+  "id": "3a16",
+  "paras": [
+   57,
+   58
+  ],
+  "claim": "Had I made myself, I would have given myself every perfection.",
+  "quote": "I should have bestowed upon myself every perfection of which I possess the idea",
+  "uses": []
+ },
+ {
+  "id": "3a17",
+  "paras": [
+   59
+  ],
+  "claim": "The parts of my life are independent, so some cause must create me anew at each moment.",
+  "quote": "it does not follow that I must now exist, unless in this moment some cause create me anew",
+  "uses": []
+ },
+ {
+  "id": "3a18",
+  "paras": [
+   60
+  ],
+  "claim": "Were there in me a power to conserve myself I should be aware of it; I am aware of none.",
+  "quote": "if such a power resided in me, I should, without doubt, be conscious of it",
+  "uses": [
+   "3a17"
+  ]
+ },
+ {
+  "id": "3a19",
+  "paras": [
+   61,
+   62,
+   64
+  ],
+  "claim": "The causes that conserve me cannot go back without end, so the last is God.",
+  "quote": "there can be no infinite regress of causes",
+  "uses": [
+   "3a17"
+  ]
+ },
+ {
+  "id": "3a20",
+  "paras": [
+   63
+  ],
+  "claim": "Several partial causes could not have given me the idea of God's unity.",
+  "quote": "could certainly not be put into my mind by any cause from which I did not likewise receive the ideas of all the other perfections",
+  "uses": [
+   "3a8"
+  ]
+ },
+ {
+  "id": "3a21",
+  "paras": [
+   65
+  ],
+  "claim": "The idea of God is neither sensed nor made by me, so it is innate.",
+  "quote": "it is not in my power to take from or add to it",
+  "uses": [
+   "3a12"
+  ]
+ },
+ {
+  "id": "3a22",
+  "paras": [
+   66
+  ],
+  "claim": "God cannot be a deceiver, since all deceit springs from some defect.",
+  "quote": "all fraud and deception spring from some defect",
+  "uses": [
+   "3a12",
+   "veracity"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   69,
+   70
+  ],
+  "claim": "God has given me no faculty that errs when rightly used.",
+  "quote": "he has not given me a faculty that will ever lead me into error, provided I use it aright",
+  "uses": [
+   "3a22"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   71,
+   72
+  ],
+  "claim": "I can err because I am a mean between God and nothing.",
+  "quote": "it is not surprising I should fall into error",
+  "uses": [
+   "4a1"
+  ]
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   73
+  ],
+  "claim": "God's reasons pass my grasp, so what I cannot explain does not count against him.",
+  "quote": "there is an infinity of things in his power whose causes transcend the grasp of my mind",
+  "uses": []
+ },
+ {
+  "id": "4a4",
+  "paras": [
+   74
+  ],
+  "claim": "A thing imperfect by itself may belong to the most perfect whole.",
+  "quote": "may for all that be the most perfect possible, considered as forming part of the whole universe",
+  "uses": []
+ },
+ {
+  "id": "4a5",
+  "paras": [
+   75,
+   76,
+   77,
+   78,
+   79
+  ],
+  "claim": "Error comes from the will outrunning the understanding; who withholds assent from the unclear does not err.",
+  "quote": "if I abstain from judging of a thing when I do not conceive it with sufficient clearness and distinctness, it is plain that I act rightly",
+  "uses": [
+   "4a1",
+   "rule"
+  ]
+ },
+ {
+  "id": "4a6",
+  "paras": [
+   80,
+   81,
+   82,
+   83
+  ],
+  "claim": "I cannot complain that God did not make me unable to err: he owed me nothing.",
+  "quote": "God, who owed me nothing",
+  "uses": []
+ },
+ {
+  "id": "4a7",
+  "paras": [
+   84
+  ],
+  "claim": "Every clear and distinct conception is something, has God for author, and so is true.",
+  "quote": "must of necessity have God for its author",
+  "uses": [
+   "3a22",
+   "veracity",
+   "rule"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   87,
+   88,
+   89,
+   90
+  ],
+  "claim": "Mathematical natures are not invented by me, since I find in them properties I never thought of.",
+  "quote": "which accordingly cannot be said to have been invented by me",
+  "uses": []
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   91
+  ],
+  "claim": "Existence clearly pertains to the nature of God, so God exists.",
+  "quote": "an [actual and] eternal existence pertains to his nature",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   92,
+   93,
+   94
+  ],
+  "claim": "I cannot conceive God but as existing, so he really exists, though no mountain follows from the valley.",
+  "quote": "it follows that existence is inseparable from him, and therefore that he really exists",
+  "uses": [
+   "5a2"
+  ]
+ },
+ {
+  "id": "5a4",
+  "paras": [
+   95
+  ],
+  "claim": "The idea of God is no arbitrary supposition but a true and immutable nature, so its existence follows.",
+  "quote": "is the representation of a true and immutable nature",
+  "uses": [
+   "5a2"
+  ]
+ },
+ {
+  "id": "5a5",
+  "paras": [
+   95
+  ],
+  "claim": "It is impossible to conceive two or more Gods.",
+  "quote": "it is impossible to conceive two or more gods of this kind",
+  "uses": []
+ },
+ {
+  "id": "5a6",
+  "paras": [
+   97,
+   98,
+   99
+  ],
+  "claim": "Once I know God, what I remember having clearly perceived is certain.",
+  "quote": "provided only I remember that I once possessed a clear and distinct comprehension of it",
+  "uses": [
+   "5a8",
+   "3a22",
+   "rule"
+  ]
+ },
+ {
+  "id": "5a7",
+  "paras": [
+   96,
+   100
+  ],
+  "claim": "Before knowing God I could have no perfect knowledge of anything else.",
+  "quote": "before I knew him, I could have no perfect knowledge of any other thing",
+  "uses": [
+   "5a6"
+  ]
+ },
+ {
+  "id": "5a8",
+  "paras": [
+   99,
+   100
+  ],
+  "claim": "God, known by clear perception, assures me that clear perception is true.",
+  "quote": "thence inferred that all which I clearly and distinctly perceive is of necessity true",
+  "uses": [
+   "3a12",
+   "4a7"
+  ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   101
+  ],
+  "claim": "Material things can exist, as objects of pure mathematics.",
+  "quote": "there can be no doubt that God possesses the power of producing all the objects I am able distinctly to conceive",
+  "uses": [
+   "rule"
+  ]
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   102
+  ],
+  "claim": "Conceiving differs from imagining: I conceive a chiliogon and cannot picture it.",
+  "quote": "this special exertion of mind clearly shows the difference between imagination and pure intellection",
+  "uses": []
+ },
+ {
+  "id": "6a3",
+  "paras": [
+   103
+  ],
+  "claim": "Imagination makes it probable, not certain, that there are bodies.",
+  "quote": "but only with probability",
+  "uses": [
+   "6a2"
+  ]
+ },
+ {
+  "id": "6a5",
+  "paras": [
+   109
+  ],
+  "claim": "I clearly conceive mind without body and God can make what I so conceive, so they are distinct.",
+  "quote": "is entirely and truly distinct from my body, and may exist without it",
+  "uses": [
+   "2a5",
+   "rule"
+  ]
+ },
+ {
+  "id": "6a6",
+  "paras": [
+   109
+  ],
+  "claim": "I observe nothing else belonging to my essence, so my essence is only thinking.",
+  "quote": "I rightly conclude that my essence consists only in my being a thinking thing",
+  "uses": [
+   "2a5"
+  ]
+ },
+ {
+  "id": "6a7",
+  "paras": [
+   110
+  ],
+  "claim": "Imagining and sensing cannot be conceived without understanding, so they are its modes.",
+  "quote": "whence I perceive that they are distinct from myself as modes are from things",
+  "uses": []
+ },
+ {
+  "id": "6a8",
+  "paras": [
+   110
+  ],
+  "claim": "The power that causes my sensations is not in me, for it presupposes no thought and acts against my will.",
+  "quote": "this active faculty cannot be in me",
+  "uses": [
+   "3a18"
+  ]
+ },
+ {
+  "id": "6a9",
+  "paras": [
+   110
+  ],
+  "claim": "God is no deceiver, and I have a strong inclination I cannot correct, so bodies exist.",
+  "quote": "it must be concluded, that corporeal objects exist",
+  "uses": [
+   "6a8",
+   "3a22",
+   "veracity"
+  ]
+ },
+ {
+  "id": "6a10",
+  "paras": [
+   111,
+   112
+  ],
+  "claim": "Each teaching of nature has some truth, since nature is God's ordering.",
+  "quote": "in each of the dictates of nature there is some truth",
+  "uses": [
+   "3a22",
+   "veracity"
+  ]
+ },
+ {
+  "id": "6a11",
+  "paras": [
+   113
+  ],
+  "claim": "I am not lodged in my body as a pilot in a ship, since I feel pain.",
+  "quote": "that I am not only lodged in my body as a pilot in a vessel",
+  "uses": [
+   "6a9"
+  ]
+ },
+ {
+  "id": "6a12",
+  "paras": [
+   114,
+   115
+  ],
+  "claim": "Different sensations show different qualities in bodies, though not like the sensations.",
+  "quote": "there are in the bodies from which the diverse perceptions of the senses proceed, certain varieties corresponding to them",
+  "uses": [
+   "6a9"
+  ]
+ },
+ {
+  "id": "6a14",
+  "paras": [
+   119
+  ],
+  "claim": "Body is always divisible and mind wholly indivisible, so they are entirely different.",
+  "quote": "body, from its nature, is always divisible, and that mind is entirely indivisible",
+  "uses": [
+   "2a5"
+  ]
+ },
+ {
+  "id": "6a15",
+  "paras": [
+   120,
+   121,
+   122
+  ],
+  "claim": "One motion in the brain gives one sensation, and the most useful choice is the one usually right.",
+  "quote": "is the best fitted, and generally the most useful",
+  "uses": []
+ },
+ {
+  "id": "6a16",
+  "paras": [
+   123
+  ],
+  "claim": "It is much better to be deceived in sickness than continually, so the error is no charge against God.",
+  "quote": "it is much better that it should be deceitful in that instance",
+  "uses": [
+   "6a15",
+   "veracity"
+  ]
+ },
+ {
+  "id": "6a17",
+  "paras": [
+   124
+  ],
+  "claim": "What coheres with my memory and all my senses I perceive awake, for God is no deceiver.",
+  "quote": "I am perfectly sure that what I thus perceive occurs while I am awake",
+  "uses": [
+   "1a3",
+   "3a22",
+   "veracity"
+  ]
+ }
+]

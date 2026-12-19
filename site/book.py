@@ -16,7 +16,7 @@ COUNTERMODEL = r"refutes|needs|not_"
 # `sections` gives each section's number as printed and its title
 BOOKS = [
     {"slug": "hume", "folder": "Hume", "name": "Hume", "work": "enquiry", "short": "Enquiry",
-     "title": "An Enquiry concerning Human Understanding", "text": "Gutenberg 9662", "translator": "", "extent": "all twelve sections",
+     "title": "An Enquiry concerning Human Understanding", "text": "Project Gutenberg 9662", "translator": "", "extent": "all twelve sections",
      "sections": {k: (f"§{k}", t) for k, t in enumerate([
          "Of the different species of philosophy", "Of the origin of ideas", "Of the association of ideas",
          "Sceptical doubts", "Sceptical solution of these doubts", "Of probability",
@@ -25,11 +25,18 @@ BOOKS = [
      "accounts": {"of-ideas": [1, 2, 3], "of-induction": [4, 5, 6, 9], "of-necessity": [7, 8],
                   "of-miracles": [10], "of-scepticism": [11, 12]}},
     {"slug": "kant", "folder": "Kant", "name": "Kant", "work": "groundwork", "short": "Groundwork",
-     "title": "Groundwork of the Metaphysics of Morals", "text": "Gutenberg 5682", "translator": "tr. T. K. Abbott", "extent": "all three sections",
+     "title": "Groundwork of the Metaphysics of Morals", "text": "Project Gutenberg 5682", "translator": "tr. T. K. Abbott", "extent": "all three sections",
      "sections": {0: ("Preface", "Preface"), 1: ("I", "From common to philosophical knowledge of morality"),
                   2: ("II", "From popular philosophy to a metaphysic of morals"),
                   3: ("III", "To the critique of pure practical reason"), 4: ("Conclusion", "Concluding remark")},
      "accounts": {"of-the-good-will": [0, 1], "of-the-imperative": [2], "of-freedom": [3, 4]}},
+    {"slug": "descartes", "folder": "Descartes", "name": "Descartes", "work": "meditations", "short": "Meditations",
+     "title": "Meditations on the First Philosophy", "text": "Standard Ebooks", "translator": "tr. John Veitch", "extent": "all six Meditations",
+     "sections": {1: ("I", "Of the things of which we may doubt"), 2: ("II", "Of the nature of the human mind"),
+                  3: ("III", "Of God: that He exists"), 4: ("IV", "Of truth and error"),
+                  5: ("V", "Of the essence of material things, and again of God"),
+                  6: ("VI", "Of material things, and the real distinction of mind and body")},
+     "accounts": {"of-doubt": [1, 2], "of-god": [3, 4, 5], "of-body": [6]}},
 ]
 
 
@@ -93,7 +100,7 @@ def build(site, book, write):
             cited_by.setdefault(u, []).append(cid)
     name = lambda node: named(node) if node in claims else principles[node][0]
     by = f", {book['translator']}," if book["translator"] else ""
-    foot = (f'<span>Text: {who}’s <cite>{short}</cite>{by} (public domain), Project {book["text"]}</span>'
+    foot = (f'<span>Text: {who}’s <cite>{short}</cite>{by} (public domain), {book["text"]}</span>'
             f'<a href="{site.REPO}/blob/{site.SHA}/{folder}/literature.md">What was read</a>')
 
     def page(title, body, depth, script=""):

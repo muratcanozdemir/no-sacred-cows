@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the Cartesian circle starts</title>
+<meta name="description" content="Descartes's Meditations in Lean 4, with an interactive explorer of the Cartesian circle.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<header class="wrap top"><a href="../../"><strong>No sacred cows</strong></a><nav><a href="../">Descartes</a> <a href="../meditations/">Map of the <cite>Meditations</cite></a> <a href="../premises.html">Premises</a> <a href="./">Explorer</a> <a href="https://github.com/muratcanozdemir/no-sacred-cows">Source</a></nav></header>
+<main class="wrap">
+
+<div class="hero">
+<div>
+<h1>Where the circle starts</h1>
+<p>Choose what is certain before any argument. See what can then be got.</p>
+<p><a href="#why">Read the write-up</a> · <a href="../meditations/">All six <cite>Meditations</cite></a></p>
+</div>
+<section class="sheet" aria-labelledby="lab-h">
+<h2 id="lab-h">Certain without argument</h2>
+<noscript><p>The explorer needs JavaScript. The write-up below does not.</p></noscript>
+<div id="choices" class="row"></div>
+<ul class="verdict" id="certain" role="status"></ul>
+</section>
+</div>
+
+<div class="prose">
+<h2 id="why">The question</h2>
+<p>Descartes wants to find what cannot be doubted and to build on it. I wrote the arguments of the six <cite>Meditations</cite> in <a href="https://lean-lang.org">Lean</a>, where a machine checks each proof. This does not show whether Descartes is right. It shows what must be assumed for a conclusion to follow, in one translation of his words into logic.</p>
+
+<h2>What the explorer shows</h2>
+<p>He proves that God exists from premises he clearly perceives, and then that what he clearly perceives is true from the fact that God does not deceive. With nothing certain to begin with, none of the three is ever reached. With any one of them certain on its own, all three are (<a href="../meditations/5a8.html">V.8</a>). So the question is not whether the reasoning goes round but where it may begin, and each place to begin has texts against it.</p>
+<p>Reaching God does not reach what is only remembered. That takes a sound memory as well (<a href="../meditations/5a6.html">V.6</a>).</p>
+
+<h2>The first certainty</h2>
+<p>“I am, I exist” is true whenever it is thought. That does not make me a necessary being (<a href="../meditations/2a4.html">II.4</a>). It needs that whatever thinks exists (<a href="../meditations/2a2.html">II.2</a>), and it does not say that the thoughts have one owner (<a href="../meditations/2a7.html">II.7</a>).</p>
+<p>Descartes draws from it that whatever is as clearly perceived is true. But the first certainty has something the others lack: it cannot be thought and be false (<a href="../meditations/3a1.html">III.1</a>).</p>
+
+<h2>A premise he elsewhere denies himself</h2>
+<p>To show that he depends on God he says that he would know of any power in himself to keep himself in being. Earlier and later he allows that there may be a faculty in him that he does not know (<a href="../meditations/3a18.html">III.18</a>).</p>
+
+<h2>One argument that needs nothing added</h2>
+<p>A nerve gives the same signal whether the hurt is in the foot or along the way. Then no sensation can be right in both cases, and the best is the one that is right in the usual case (<a href="../meditations/6a15.html">VI.15</a>).</p>
+</div>
+</main>
+<footer class="wrap foot"><span>Text: Descartes’s <cite>Meditations</cite>, tr. John Veitch (public domain), Standard Ebooks</span><a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Descartes/literature.md">What was read</a></footer>
+<script src="lab.js"></script>
+</body>
+</html>

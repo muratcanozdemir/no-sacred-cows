@@ -1,0 +1,86 @@
+[
+ {
+  "prop": "2a2",
+  "status": "known",
+  "title": "The step from thinking to existing assumes that names name",
+  "thm": "D2.a2_needs_presupposition",
+  "note": "Hintikka 1962."
+ },
+ {
+  "prop": "2a7",
+  "status": "known",
+  "title": "The thoughts do not say who has them",
+  "thm": "D2.a7_not_recoverable",
+  "note": "Lichtenberg; Russell (in Newman, SEP)."
+ },
+ {
+  "prop": "2a4",
+  "status": "known",
+  "title": "'Necessarily true when conceived' is not 'I exist necessarily'",
+  "thm": "D2.a4_refutes_necessary",
+  "note": "A standard point about scope."
+ },
+ {
+  "prop": "3a18",
+  "status": "unsearched",
+  "title": "The self-awareness that proves God does not exclude the unknown faculty",
+  "thm": "D3.a18_refutes_transparency",
+  "note": "As limited in the Fourth Replies it covers powers I set myself to use; ¶110 has to exclude one that works without my will."
+ },
+ {
+  "prop": "3a1",
+  "status": "unsearched",
+  "title": "The first certainty has a ground that the rule of truth leaves out",
+  "thm": "D3.a1_needs_only_ground",
+  "note": "Hintikka separates the cogito from other certainties; the point as an objection to ¶30 was not searched for."
+ },
+ {
+  "prop": "5a4",
+  "status": "known",
+  "title": "Unrestricted existence-including natures prove anything",
+  "thm": "D5.a4_needs_restriction",
+  "note": "Caterus's existing lion (Nolan, SEP)."
+ },
+ {
+  "prop": "5a8",
+  "status": "known",
+  "title": "The circle closes only from a member certain on its own",
+  "thm": "Circle.needs_a_start",
+  "note": "Arnauld; the choices of member are surveyed by Newman."
+ },
+ {
+  "prop": "2a13",
+  "status": "known",
+  "title": "More grounds for a mind's existence are not by themselves knowledge of what it is",
+  "thm": "D2.a13_refutes_better_known",
+  "note": "Gassendi, Fifth Objections, as Descartes reports him in replying."
+ },
+ {
+  "prop": "1a8",
+  "status": "unsearched",
+  "title": "A weaker maker need not make deception likelier",
+  "thm": "D1.a8_refutes_monotone",
+  "note": ""
+ },
+ {
+  "prop": "3a18",
+  "status": "unsearched",
+  "title": "No mind can have a thought of every power its thoughts have",
+  "thm": "Minds.some_power_unthought",
+  "note": "Cantor's argument applied to ¶60; it needs a power to be fixed by which thoughts it bears on. Descartes claims awareness of acts, not of every power (Fourth Replies)."
+ },
+ {
+  "prop": "2a7",
+  "status": "unsearched",
+  "title": "A relay of subjects says exactly what one subject says",
+  "thm": "Minds.relay_says_the_same",
+  "note": "The idea is close to Kant's colliding balls and to Lichtenberg; this model of it was not searched for."
+ },
+ {
+  "prop": "6a15",
+  "status": "unsearched",
+  "title": "The defence of the nerves is a correct theorem about one signal and two causes",
+  "thm": "D6.a15",
+  "note": "Not a fault: one of the arguments that needs nothing added."
+ }
+]
