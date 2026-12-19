@@ -40,7 +40,8 @@
   "claim": "A sensible object cannot even be conceived apart from being perceived.",
   "quote": "my conceiving or imagining power does not extend beyond the possibility of real existence or perception",
   "uses": [
-   "1a3"
+   "1a3",
+   "0a2"
   ]
  },
  {
@@ -110,7 +111,8 @@
   "claim": "Primary qualities cannot be conceived without secondary ones, so they too are only in the mind.",
   "quote": "Where therefore the other sensible qualities are, there must these be also",
   "uses": [
-   "1a4"
+   "1a4",
+   "0a2"
   ]
  },
  {
@@ -574,5 +576,112 @@
   "uses": [
    "4a2"
   ]
+ },
+ {
+  "id": "0a1",
+  "paras": [
+   1010
+  ],
+  "claim": "No one can frame an idea of a hand or a motion with no particular shape, colour or speed.",
+  "quote": "it must have some particular shape and colour",
+  "uses": []
+ },
+ {
+  "id": "0a2",
+  "paras": [
+   1010
+  ],
+  "claim": "Only what could exist apart can be conceived apart.",
+  "quote": "I deny that I can abstract from one another, or conceive separately, those qualities which it is impossible should exist so separated",
+  "uses": [
+   "0a1",
+   "abstraction"
+  ]
+ },
+ {
+  "id": "0a3",
+  "paras": [
+   1011,
+   1012
+  ],
+  "claim": "A word or idea becomes general by standing for many particulars, not by abstraction.",
+  "quote": "becomes general by being made to represent or stand for all other particular ideas of the SAME SORT",
+  "uses": [
+   "0a1"
+  ]
+ },
+ {
+  "id": "0a4",
+  "paras": [
+   1013
+  ],
+  "claim": "Locke's triangle, neither oblique nor rectangle and yet all of these, cannot be framed.",
+  "quote": "ALL AND NONE of these at once",
+  "uses": [
+   "0a1"
+  ]
+ },
+ {
+  "id": "0a5",
+  "paras": [
+   1014
+  ],
+  "claim": "Abstract ideas are not needed for communication, since children talk without first making them.",
+  "quote": "a couple of children cannot prate together",
+  "uses": [
+   "0a3"
+  ]
+ },
+ {
+  "id": "0a6",
+  "paras": [
+   1015
+  ],
+  "claim": "Universality is a relation of signifying, not a kind of nature.",
+  "quote": "not consisting in the absolute, POSITIVE nature or conception of anything, but in the RELATION it bears to the particulars",
+  "uses": [
+   "0a3"
+  ]
+ },
+ {
+  "id": "0a7",
+  "paras": [
+   1016
+  ],
+  "claim": "What is proved with one particular triangle in view holds of all, if the proof mentions nothing peculiar to it.",
+  "quote": "there is not the least mention made of them in the proof",
+  "uses": [
+   "0a3"
+  ]
+ },
+ {
+  "id": "0a8",
+  "paras": [
+   1018
+  ],
+  "claim": "No general name has one settled idea, since a definition leaves size, colour and angle open.",
+  "quote": "there is NO ONE SETTLED IDEA which limits the signification of the word TRIANGLE",
+  "uses": [
+   "0a3"
+  ]
+ },
+ {
+  "id": "0a9",
+  "paras": [
+   1019,
+   1020
+  ],
+  "claim": "Words have other ends than raising ideas, and need not always stand for any.",
+  "quote": "communicating of ideas marked by words is not the chief and only end of language",
+  "uses": []
+ },
+ {
+  "id": "0a10",
+  "paras": [
+   1022
+  ],
+  "claim": "Attending to one's own bare ideas one cannot easily be mistaken.",
+  "quote": "I cannot be deceived in thinking I have an idea which I have not",
+  "uses": []
  }
 ]

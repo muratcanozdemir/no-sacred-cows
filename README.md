@@ -139,26 +139,27 @@ in `Leibniz/`. Theorems that assume their point: `Leibniz/assumed.md`.
 
 ## Berkeley, *A Treatise Concerning the Principles of Human Knowledge*
 
-All 156 sections of Part I, with 50 arguments as divided by us; the other
-sections are listed as carrying none. Each argument has a theorem or
-countermodel, which is not the same as each being proved. The Introduction is not
-formalised. The text is Project Gutenberg 4723.
+The Introduction and all 156 sections of Part I, with 60 arguments as divided by
+us; the other sections are listed as carrying none. Each argument has a theorem or
+countermodel, which is not the same as each being proved. The text is Project Gutenberg 4723.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 14 | 25 | 4 | 5 | 2 |
+| 18 | 29 | 5 | 5 | 3 |
 
 | Result | Theorem |
 |---|---|
 | Three premises about conceiving leave nothing unconceived (§23, after Kearns) | `master` |
 | Contents as bare propositions make conceiving anything conceive everything | `about_needs_structured_contents` |
 | The inseparability argument states the converse of what it needs (§10) | `converse_refutes_mind_only` |
+| Turned round, it holds just when colour cannot be disregarded (§10) | `inseparable_iff_attention` |
+| The particular diagram captures all only with an abstract figure (Intro.16) | `all_figures_iff_proved`, `settled_figures_need_cases` |
 | Likeness as shared quality is the conclusion it is brought to support (§8) | `likeness_iff_no_shared_quality` |
 | Hidden parts give a rule for any course of ideas (§60 to §66) | `hidden_parts_give_any_course` |
 | A cause for each idea is not one cause for all (§29, §30) | `each_caused_not_one_cause` |
 
 `Berkeley/literature.md` says what was known and what was read. Summary:
-`Berkeley/writeup.md`. Accounts: `of-principles.md`, `of-objections.md`,
+`Berkeley/writeup.md`. Accounts: `of-abstraction.md`, `of-principles.md`, `of-objections.md`,
 `of-nature.md`, `of-spirits.md` in `Berkeley/`. Theorems that assume their point:
 `Berkeley/assumed.md`.
 

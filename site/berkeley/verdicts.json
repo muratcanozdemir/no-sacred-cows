@@ -67,38 +67,40 @@
  },
  "1a10": {
   "v": "fails",
-  "note": "The inference needs that whatever is extended has colour. As worded it says that whatever has colour is extended, which leaves colourless extension outside.",
+  "note": "The sentence drawing the conclusion says that whatever has colour is extended, which leaves colourless extension outside. Turned round (§99), it is still about what ideas have, not what they can stand for: it then needs that colour cannot be left unattended when extension is considered.",
   "thm": [
    "converse_refutes_mind_only",
-   "extended_in_mind"
+   "extended_in_mind",
+   "inseparable_iff_attention"
   ]
  },
  "1a11": {
   "v": "premise",
-  "note": "A size can be settled while great and small are relative to a standard. It needs that what exists is great or small of itself, not only against a standard.",
+  "note": "If only comparisons are observed, doubling every size changes nothing seen, and there is a size all the while. It needs that what exists is great or small of itself.",
   "thm": [
-   "sized_but_not_great"
+   "absolute_size_needs_more_than_comparison"
   ]
  },
  "1a12": {
   "v": "fails",
-  "note": "The number is fixed once the unit is, whoever counts.",
+  "note": "Once it is settled what is counted, the order in which a mind takes things up makes no difference.",
   "thm": [
-   "unit_relativity_not_mental"
+   "number_not_from_the_mind"
   ]
  },
  "1a13": {
   "v": "fails",
-  "note": "Two eyes can see different figures where one of them sees the true one.",
+  "note": "Where either of two eyes could be the right one, no rule reads the figure off them, and yet one is right.",
   "thm": [
-   "relativity_refutes_mind_only"
+   "relativity_refutes_mind_only",
+   "no_privileged_eye"
   ]
  },
  "1a14": {
   "v": "follows",
-  "note": "The same appearances with different figures behind them cannot be read off.",
+  "note": "Whatever rule one follows from the appearances, some case the appearances allow makes it wrong.",
   "thm": [
-   "sense_does_not_say_which"
+   "no_privileged_eye"
   ]
  },
  "1a15": {
@@ -176,9 +178,10 @@
  },
  "1a24": {
   "v": "premise",
-  "note": "A cause for each idea is not one cause for all. It needs that order has a single author.",
+  "note": "A cause for each idea is not one cause for all, and nor is a common cause for every two. It needs that order has a single author.",
   "thm": [
-   "each_caused_not_one_cause"
+   "each_caused_not_one_cause",
+   "pairwise_common_not_common"
   ]
  },
  "1a25": {
@@ -284,9 +287,9 @@
  },
  "3a2": {
   "v": "restates",
-  "note": "If time is counted in ideas, a time without ideas is ruled out by the count.",
+  "note": "A spirit's own count has no empty moment; another clock could. The count does the work.",
   "thm": [
-   "soul_always_thinks"
+   "thoughtless_interval_needs_no_other_clock"
   ]
  },
  "4a1": {
@@ -305,9 +308,9 @@
  },
  "4a3": {
   "v": "premise",
-  "note": "Needs that motion is nothing but change of relation between bodies.",
+  "note": "Moving everything alike keeps every distance. It needs that motion is nothing but change of relation between bodies.",
   "thm": [
-   "one_body_cannot_move",
+   "whole_cannot_move",
    "lone_motion_needs_no_relation"
   ]
  },
@@ -367,6 +370,81 @@
   "note": "Generality alone requires no pain. It needs that no equally good laws do without it.",
   "thm": [
    "general_laws_not_need_pain"
+  ]
+ },
+ "0a1": {
+  "v": "premise",
+  "note": "An idea that only says what it says can leave a respect open with nothing inconsistent. It needs that every idea is settled in every respect, as an image is.",
+  "thm": [
+   "no_abstract_image",
+   "indeterminate_idea_needs_no_contradiction"
+  ]
+ },
+ "0a2": {
+  "v": "premise",
+  "note": "Attending to one quality and not another is a way of conceiving apart, which §16 allows. It needs that conceiving is not attending.",
+  "thm": [
+   "conceiving_apart_needs_more_than_attention",
+   "inseparable_iff_attention"
+  ]
+ },
+ "0a3": {
+  "v": "follows",
+  "note": "One particular idea, attended to in some respects, stands for every thing that agrees in them.",
+  "thm": [
+   "particular_stands_for_many"
+  ]
+ },
+ "0a4": {
+  "v": "premise",
+  "note": "No settled particular is neither. An idea that leaves the angle unsaid is not thereby inconsistent: it needs that an idea has the qualities it stands for.",
+  "thm": [
+   "no_abstract_image",
+   "indeterminate_idea_needs_no_contradiction"
+  ]
+ },
+ "0a5": {
+  "v": "open",
+  "note": "A word can do something without an idea behind it. That does not show how general words are learned.",
+  "thm": [
+   "significance_without_idea"
+  ]
+ },
+ "0a6": {
+  "v": "restates",
+  "note": "To stand for many is the definition offered.",
+  "thm": [
+   "particular_stands_for_many"
+  ]
+ },
+ "0a7": {
+  "v": "follows",
+  "note": "What is proved from what is mentioned holds of every figure with it. The converse, that nothing else holds of them all, calls on a figure with only that: the abstract one. With settled figures only, some truths need a proof by cases.",
+  "thm": [
+   "proof_extends",
+   "all_figures_iff_proved",
+   "settled_figures_need_cases"
+  ]
+ },
+ "0a8": {
+  "v": "follows",
+  "note": "A definition silent on size fits figures of different sizes.",
+  "thm": [
+   "definition_fits_many"
+  ]
+ },
+ "0a9": {
+  "v": "follows",
+  "note": "A word can move and stand for nothing.",
+  "thm": [
+   "significance_without_idea"
+  ]
+ },
+ "0a10": {
+  "v": "premise",
+  "note": "That an idea is mine does not show that all in it is noticed. It needs that it is.",
+  "thm": [
+   "transparency_needs_a_premise"
   ]
  }
 }

@@ -12,12 +12,6 @@ theorem gap_allows_doubt :
 theorem no_gap_no_doubt {W I : Type} (idea thing : W → I) (same : ∀ w, thing w = idea w)
     (v w : W) (h : idea v = idea w) : thing v = thing w := by rw [same, same, h]
 
-/-- §98: if a spirit's time is nothing but the count of its ideas, there is no
-moment of its time without one. -/
-theorem soul_always_thinks {I : Type} (ideas : List I) (moment : Fin ideas.length) :
-    ∃ i, ideas[moment] = i ∧ i ∈ ideas :=
-  ⟨_, rfl, List.getElem_mem _⟩
-
 /-- §101, §102: if everything about a sensible thing is perceived, nothing about
 it is hidden. -/
 theorem nothing_hidden {Q : Type} (of perceived : Q → Prop) (all : ∀ q, of q → perceived q) :
@@ -29,12 +23,6 @@ afterwards. -/
 theorem no_demonstration_from_observation (s : Nat → Bool) (seen : Nat) :
     ∃ t : Nat → Bool, (∀ n, n < seen → t n = s n) ∧ t seen ≠ s seen :=
   ⟨fun n => if n < seen then s n else !s n, fun n h => by simp [h], by simp⟩
-
-/-- §112: if motion is change of distance from another body, one body alone
-cannot move. -/
-theorem one_body_cannot_move {B : Type} (distance : Nat → B → B → Nat)
-    (alone : ∀ a b : B, a = b) (self : ∀ t a, distance t a a = 0) (a b : B) (s t : Nat) :
-    distance s a b = distance t a b := by rw [alone b a, self, self]
 
 /-- Unless there is motion that is no relation between bodies. -/
 theorem lone_motion_needs_no_relation :
@@ -56,5 +44,17 @@ theorem bucket_not_fixed_by_pail :
       (¬ ∃ f : Bool → Bool, ∀ s, hollow s = f (pail s)) ∧ ∀ s, hollow s = earth s := by
   refine ⟨fun _ => false, id, id, fun ⟨f, h⟩ => ?_, fun _ => rfl⟩
   exact Bool.noConfusion ((h false).trans (h true).symm)
+
+/-- §98: a spirit's own count of time has no moment without an idea. By another
+clock it may: the count is what rules out an interval of no thought. -/
+theorem thoughtless_interval_needs_no_other_clock :
+    ∃ stamp : Nat → Nat, (∀ n, stamp n < stamp (n+1)) ∧ ∃ time, ∀ n, stamp n ≠ time :=
+  ⟨fun n => 2 * n, fun n => by show 2 * n < 2 * (n+1); omega,
+    1, fun n h => by change 2 * n = 1 at h; omega⟩
+
+/-- §112 to §115: move every body the same way and every distance stays. If
+motion is change of distance, the whole cannot move. -/
+theorem whole_cannot_move {B : Type} (place : B → Nat) (shift : Nat) (a b : B) :
+    ((place a + shift) - (place b + shift)) = (place a - place b) := by omega
 
 end Berkeley

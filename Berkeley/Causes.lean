@@ -42,8 +42,7 @@ theorem owned_not_caused :
       (∀ i, ∃ m, has m i) ∧ ∀ i m, ¬ causes m i :=
   ⟨fun _ _ => True, fun _ _ => False, fun _ => ⟨(), trivial⟩, fun _ _ => id⟩
 
-end Berkeley
-namespace Berkeley
+
 
 /-- §25: every quality of each idea perceived, none of them a power, and yet
 each idea fixes the next. That ideas contain no power does not show they
@@ -64,5 +63,13 @@ unless all my producing is willing. -/
 theorem unwilled_needs_all_willing :
     ∃ (wills produces : Unit → Unit → Prop), (∀ m i, ¬ wills m i) ∧ ∀ m i, produces m i :=
   ⟨fun _ _ => False, fun _ _ => True, fun _ _ => id, fun _ _ => trivial⟩
+
+
+/-- §30: even a common cause for every *two* ideas does not give one cause of
+all. Three spirits, three ideas, each spirit the author of two. -/
+theorem pairwise_common_not_common :
+    ∃ causes : Fin 3 → Fin 3 → Prop,
+      (∀ i j, ∃ s, causes s i ∧ causes s j) ∧ ¬ ∃ s, ∀ i, causes s i := by
+  refine ⟨fun s i => s ≠ i, by decide, by decide⟩
 
 end Berkeley
