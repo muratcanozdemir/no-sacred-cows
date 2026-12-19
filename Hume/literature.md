@@ -1,0 +1,150 @@
+# Literature survey: Hume (19 December 2026)
+
+Done before any Lean. Not systematic: nine web searches, the sources below, and
+text searches in four primary works.
+
+## What is formalised, and from what text
+
+*An Enquiry concerning Human Understanding*, Project Gutenberg 9662, all twelve
+sections, paragraphs numbered 1 to 132 as in that file. "§4 ¶30" is Section IV,
+paragraph 30. Hume wrote in English, so there is no translator.
+
+## How much was read
+
+| Source | Read |
+|---|---|
+| Hume, *Enquiry* (Gutenberg 9662) | all 132 paragraphs and their footnotes; not the index |
+| P. Millican, "The Logic of Hume's Sceptical Doubts" (2001), [PDF](https://davidhume.org/scholarship/papers/millican/2001%20Logic%20of%20Hume%27s%20Doubts.pdf) | all |
+| P. Millican, "Earman on Hume on Miracles", [PDF](https://davidhume.org/scholarship/papers/millican/2013_Millican_Earman_Miracles.pdf) | all |
+| P. Millican, "Hume's Sceptical Doubts concerning Induction" (2002), [PDF](https://davidhume.org/scholarship/papers/millican/2002_Chapter4.pdf) | §7.2 (the gap) and the start of §8 only |
+| J. Earman, *Hume's Abject Failure* (2000), [PDF](https://sites.pitt.edu/~jearman/Earman2000HumeAbjectFailure.pdf) | pp. 38-42 (the maxim); the rest searched, not read |
+| [SEP, L. Henderson, "The Problem of Induction"](https://plato.stanford.edu/entries/induction-problem/) | introduction to §3.3; the rest by summary |
+| [SEP, "David Hume"](https://plato.stanford.edu/entries/hume/) | introduction to part of §2.3 |
+| [SEP, "Hume on Religion"](https://plato.stanford.edu/entries/hume-religion/) | §§1-3 and part of §4 |
+| [SEP, "Miracles"](https://plato.stanford.edu/entries/miracles/) | §§1 to 3.1.2 |
+| Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
+| Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
+| Hume, *Treatise* (Gutenberg 4705) | passages found by search |
+
+**Not read:** Stove (1965, 1973); Beauchamp and Rosenberg (1981); Baier (1991);
+Garrett (1997); Owen (1999); Strawson (1989); Wright (1983); Kail (2007);
+Coady (1992); Sober; Price (1768); Butler; Campbell. Where one is named below it
+is at second hand, from the sources above.
+
+## Earlier formalisations
+
+One search for a machine-checked treatment of Hume in Lean, Isabelle or Coq
+found none. That is weak evidence that there is none. There is much formal but
+not machine-checked work: Stove's probabilistic reconstruction, Bayesian
+readings of the miracles essay (Gillies, Sobel, Earman, Holder, Millican, at
+second hand except the last two), no-free-lunch theorems (Wolpert) and formal
+learning theory (Kelly, Schulte), these last known only from the summary of the
+SEP induction entry.
+
+## Readings of the contested premises
+
+### "Founded on reason" (§4)
+
+| Reading | Held by (as reported by Millican 2001) |
+|---|---|
+| Inductive inference is not deductively valid, so unwarranted | Flew, Stove |
+| Not deductively valid, so the deductivist idea of reason is rejected | Beauchamp, Baier |
+| We are not caused to infer by any argument that induction is reliable | Garrett, Noonan |
+| The inference uses no intermediate steps | Owen |
+| No source of evidence gives insight into why inferences should be reliable | Millican, Winkler |
+
+The SEP entry adds Okasha (demonstrative = a priori premises) and Salmon
+(demonstrative = deductive).
+
+### The Uniformity Principle
+
+Millican states it as: similar causes can be expected in future to have similar
+effects. SEP says the argument can be run without it, directly about one
+inference. Treatise 1.3.6 states it as "that instances, of which we have had no
+experience, must resemble those, of which we have had experience".
+
+### Where Section IV has a gap
+
+Millican (2002, §7.2): Hume rules out demonstrative arguments and arguments
+from experience, but not a priori probabilistic reasoning. Whether such
+reasoning can support the principle is disputed. Millican lists Laplace, De
+Finetti, Harrod, Williams, Stove, Mackie and Blackburn as having tried.
+
+### Necessary connexion and the two definitions (§7)
+
+| Reading | Held by (SEP) |
+|---|---|
+| "Old Humean": no objective necessary connexion, or none conceivable | Winkler, Millican |
+| "New Humean": such a connexion is conceivable and possible | Wright, Strawson, Kail |
+| The two definitions are not equivalent, co-intensive or co-extensive | common |
+| Construed properly they are co-extensive | Garrett (1997) |
+
+### The missing shade of blue (§2)
+
+Hume's counterexample to the Copy Principle. SEP: Hume is unperturbed because
+the case involves gradation; it cites Fogelin, Garrett and Durland.
+
+### Testimony and miracles (§10)
+
+| Reading of the maxim (¶91) | Held by |
+|---|---|
+| Token: the report makes the miracle more likely than not. Correct but trivial | Earman; Campbell said as much in 1762 |
+| Type: the kind of testimony is less often false than the event is frequent. Not trivial | Millican |
+| The type reading, taken strictly, is false (race results, lotteries) | Millican, after Butler, Campbell and Price |
+| Revised: the false report of *that* kind of event must be less probable than the event | Millican's proposal |
+| Enough independent witnesses overcome any prior | Babbage, Holder, Earman |
+| Independence is plausibly always violated | Ahmed; Millican adds it must be *known* |
+
+### A providence (§11) and scepticism (§12)
+
+SEP "Hume on Religion" reports the argument that the universe is a single
+effect, outside any species. No reply to §11 was found in what was read. On the
+external world SEP reports readings of Hume's scepticism from deep (Winkler) to
+naturalist (Garrett); it treats the *Treatise* more than §12.
+
+## What was already known
+
+| Result here | Prior work |
+|---|---|
+| Past agreement does not fix the future | Hume himself; standard |
+| The gap for a priori probability, and that the choice of prior decides | Millican; the SEP entry; Carnap's measures; no-free-lunch |
+| Laplace's rule gives (n+1)/(n+2) | Laplace 1814 |
+| The two definitions come apart | common; see above |
+| "If the first had not been" is not constant conjunction | the basis of counterfactual theories (D. Lewis 1973, not read) |
+| The missing shade refutes the Copy Principle as universal | Hume himself |
+| The token reading of the maxim is trivial | Earman, Campbell |
+| The type reading fails on lotteries | Millican, Price |
+| Independent witnesses | Babbage 1837 |
+| Liberty as "could if he chose" is not liberty to choose | a standard reply to conditional analyses (not read here) |
+| The Fork may condemn itself | a standard objection to verificationism (not read here) |
+| Infinite divisibility implies no infinitesimals | modern mathematics |
+
+Nothing in the list of results is claimed as new. Where the site marks a finding
+"No precedent found" or "Not searched", read that as a short search.
+
+## Sources for added premises
+
+Quoted from texts opened here:
+
+- Locke, *Essay* II.xxi.1: the idea of power comes from observing changes and
+  "concluding from what it has so constantly observed to have been, that the
+  like changes will for the future be made". The uniformity principle assumed.
+- Locke, II.xxi: liberty is a power "to do or forbear any particular action,
+  according to the determination or thought of the mind".
+- Locke, IV.xv-xvi: we should "proportion the assent to the different evidence
+  and probability of the thing"; the King of Siam and the Dutch ambassador, the
+  source of Hume's Indian prince.
+- Berkeley, *Principles* I.10: "extension, figure, and motion, abstracted from
+  all other qualities, are inconceivable".
+- Locke, II.xxvii.9: it is "impossible for any one to perceive without
+  perceiving that he does perceive"; IV.xiv.1: "He that will not eat till he has
+  demonstration that it will nourish him" will "sit still and perish";
+  IV.xvi.13: supernatural events "suitable to ends aimed at" by God may be the
+  fitter to procure belief.
+- *Treatise* 1.2.2: "whatever the mind clearly conceives includes the idea of
+  possible existence"; 1.3.2: "It is only causation, which produces such a
+  connexion"; 1.3.12, 1.3.15, 1.4.1 and 3.1.2, on hidden contrary causes, rules
+  for judging causes, natural necessity of belief and moral feeling.
+- *Treatise* 1.3.3 on the causal maxim; 1.3.6 on the uniformity principle and
+  "probability is founded on the presumption of a resemblance"; 1.3.14:
+  "necessity is something, that exists in the mind, not in objects".
