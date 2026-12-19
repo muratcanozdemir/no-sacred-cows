@@ -32,6 +32,7 @@ assumed in two or three hypotheses that merely chain into it, and many here are.
 #eval show MetaM Unit from do
   let env ← getEnv
   let mut total := 0
+  let mut unsound : Array Name := #[]
   let mut assumed : Array String := #[]
   let mut oneStep : Array String := #[]
   for (n, info) in env.constants.toList do
@@ -40,6 +41,9 @@ assumed in two or three hypotheses that merely chain into it, and many here are.
       let mod := env.header.moduleNames[m.toNat]!
       if mod.getRoot != `Spinoza || n.isInternalDetail then continue
       total := total + 1
+      -- no `sorry`, no axiom of our own
+      if (← collectAxioms n).any (fun a => ![``propext, ``Classical.choice, ``Quot.sound].contains a) then
+        unsound := unsound.push n
       let short := s!"`{n.toString.replace "Spinoza." ""}`"
       match ← classify n info with
       | some "assumed" => assumed := assumed.push short
@@ -55,3 +59,5 @@ assumed in two or three hypotheses that merely chain into it, and many here are.
     s!"The hypothesis does all the work. Some are fair: the demonstration is itself a\nsingle citation.\n\n" ++
     s!"{list oneStep}\n"
   IO.println s!"total {total}, assumed {assumed.size}, oneStep {oneStep.size}"
+  unless unsound.isEmpty && assumed.isEmpty do
+    throwError "audit failed: sorry or custom axiom in {unsound}; assumed {assumed}"

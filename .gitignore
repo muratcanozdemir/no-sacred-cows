@@ -1,3 +1,5 @@
 .lake/
 docs/chat.md
 .hallmark/
+_site/
+__pycache__/

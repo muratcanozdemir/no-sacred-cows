@@ -1,0 +1,233 @@
+"""Build the site into _site/ from the Lean sources, site/*.json and docs/.
+
+    python3 site/build.py
+
+Fails if a proposition has no verdict or no theorem, or a named theorem is gone.
+"""
+import json, os, re, shutil, subprocess
+from collections import Counter
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "_site"
+REPO = "https://github.com/muratcanozdemir/no-sacred-cows"
+SHA = os.environ.get("GITHUB_SHA", "main")
+PARTS = ["Of God", "Of the mind", "Of the emotions", "Of human bondage", "Of human freedom"]
+ROMAN = ["I", "II", "III", "IV", "V"]
+VERDICTS = {
+    "follows": ("F", "Follows", "The conclusion follows from the steps the demonstration gives. The steps themselves are assumed."),
+    "premise": ("P", "Needs a premise", "Something the demonstration does not supply had to be added."),
+    "restates": ("R", "Restates", "The hypotheses say nearly what the conclusion says, so the proof checks little."),
+    "fails": ("X", "Fails as written", "A countermodel shows a gap in the argument or part of it."),
+    "open": ("O", "Not proved", "A theorem bears on the proposition without proving it."),
+}
+STATUSES = [
+    ("unfound", "No precedent found", "Weak evidence: the searches were short and the main commentaries were not read."),
+    ("unsearched", "Not searched", "The literature has not been looked at for these."),
+    ("known", "Already known", "Others made these points first."),
+    ("withdrawn", "Withdrawn", "Claimed here, then found to be wrong or answered by Spinoza."),
+]
+REVIEW = ("The verdicts are one reading of the Lean theorems by an AI model (Claude), "
+          "not reviewed by a Spinoza scholar.")
+
+
+def binders(sig):
+    """Split `name binders : conclusion` at top level."""
+    depth, start, groups = 0, None, []
+    for i, c in enumerate(sig):
+        if c in "([{⦃":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif c in ")]}⦄":
+            depth -= 1
+            if depth == 0 and c == ")":
+                groups.append(sig[start + 1:i])
+        elif c == ":" and depth == 0 and sig[i:i + 2] != ":=":
+            return groups, sig[i + 1:]
+    return groups, ""
+
+
+def theorems():
+    found = {}
+    for path in sorted((ROOT / "Spinoza").glob("*.lean")):
+        lines, spaces = path.read_text(encoding="utf-8").split("\n"), []
+        for i, line in enumerate(lines):
+            if m := re.match(r"namespace (\S+)", line):
+                spaces.append(m[1])
+            elif (m := re.match(r"end (\S+)", line)) and spaces and spaces[-1] == m[1]:
+                spaces.pop()
+            elif m := re.match(r"theorem (\S+)", line):
+                end = i + 1
+                while end < len(lines) and lines[end].strip() and not re.match(
+                        r"(theorem|def|structure|/-|end|section|namespace|variable|inductive)\b", lines[end]):
+                    end += 1
+                source = "\n".join(lines[i:end])
+                head = source.split(":=")[0]
+                groups, conclusion = binders(head[len(m[0]):])
+                name = ".".join(spaces + [m[1]]).removeprefix("Spinoza.")
+                assert name not in found, name
+                found[name] = {"source": source, "hyps": groups, "goal": " ".join(conclusion.split()),
+                               "file": f"Spinoza/{path.name}", "line": i + 1}
+    return found
+
+
+def label(node):
+    part, kind, n = re.match(r"(\d)([pade])(\d+)", node).groups()
+    kinds = {"p": "P", "a": "A", "d": "D", "e": "Def. of the emotions "}
+    return f"{ROMAN[int(part) - 1]}, {kinds[kind]}{n}"
+
+
+def order(node):
+    part, kind, n = re.match(r"(\d)([pade])(\d+)", node).groups()
+    return int(part), "dape".index(kind), int(n)
+
+
+def page(title, body, depth=0, script=""):
+    up = "../" * depth
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)}</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}site.css">
+<link rel="stylesheet" href="{up}pages.css">
+</head>
+<body>
+<header class="wrap top"><a href="{up or './'}"><strong>No sacred cows</strong></a><nav><a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}spinoza/">Explorer</a> <a href="{REPO}">Source</a></nav></header>
+<main class="wrap">
+{body}
+</main>
+<footer class="wrap foot"><span>Text: R. H. M. Elwes’s translation (public domain), Project Gutenberg 3800</span><a href="{REPO}/blob/{SHA}/Spinoza/literature.md">What was read</a></footer>
+{script}
+</body>
+</html>
+"""
+
+
+def badge(v):
+    letter, name, _ = VERDICTS[v]
+    return f'<span class="badge v-{v}"><b aria-hidden="true">{letter}</b> {name}</span>'
+
+
+def key():
+    return "<dl class='key'>" + "".join(
+        f"<dt>{badge(v)}</dt><dd>{escape(d[2])}</dd>" for v, d in VERDICTS.items()) + "</dl>"
+
+
+def main():
+    load = lambda name: json.loads((ROOT / "site" / name).read_text(encoding="utf-8"))
+    props = {p["id"]: p for p in load("ethics.json")}
+    verdicts, findings, thms = load("verdicts.json"), load("findings.json"), theorems()
+    assert set(props) == set(verdicts), set(props) ^ set(verdicts)
+
+    mine = {}
+    for pid, v in verdicts.items():
+        part, n = pid.split("p")
+        auto = [t for t in thms if re.fullmatch(rf"E{part}\.p{n}(c\d*)?(_.*)?", t)]
+        auto.sort(key=lambda t: t != f"E{part}.p{n}")
+        missing = [t for t in v["thm"] if t not in thms]
+        assert not missing, (pid, missing)
+        mine[pid] = list(dict.fromkeys(v["thm"] + auto))
+        assert mine[pid], f"{pid} has no theorem"
+        assert v["v"] in VERDICTS, (pid, v["v"])
+        if v["v"] == "fails":
+            assert any(re.search("refutes|needs|not_|fails|candle|narrow", t) for t in mine[pid]), f"{pid}: no countermodel"
+    for f in findings:
+        assert f["thm"] in thms and f["prop"] in props, f
+
+    cites = {pid: [c for c in p["cites"] if "p" not in c or c in props] for pid, p in props.items()}
+    cited_by = {}
+    for pid, cs in cites.items():
+        for c in cs:
+            cited_by.setdefault(c, []).append(pid)
+
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    tracked = subprocess.run(["git", "ls-files", "docs"], cwd=ROOT, check=True, capture_output=True, text=True).stdout.split()
+    for f in tracked:
+        target = OUT / Path(f).relative_to("docs")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / f, target)
+    (OUT / "ethics").mkdir(parents=True, exist_ok=True)
+
+    def link(node, up=""):
+        return f'<a href="{up}{node}.html">{label(node)}</a>' if node in props else f"<span>{label(node)}</span>"
+
+    ids = list(props)
+    for i, pid in enumerate(ids):
+        p, v = props[pid], verdicts[pid]
+        part, n = map(int, pid.split("p"))
+        nav = " ".join(f'<a href="{ids[j]}.html">{w} {label(ids[j])}</a>'
+                       for j, w in ((i - 1, "←"), (i + 1, "→")) if 0 <= j < len(ids))
+        main_thm = thms[mine[pid][0]]
+        hyps = "".join(f"<li><code>{escape(' '.join(h.split()))}</code></li>" for h in main_thm["hyps"])
+        blocks = "".join(
+            f'<h3><a href="{REPO}/blob/{SHA}/{thms[t]["file"]}#L{thms[t]["line"]}"><code>{escape(t)}</code></a></h3>'
+            f'<pre><code>{escape(thms[t]["source"])}</code></pre>' for t in mine[pid])
+        body = f"""<p class="pager">{nav}</p>
+<div class="prose">
+<h1>{label(pid)}</h1>
+<p class="lead">{escape(p["statement"])}</p>
+<p>{badge(v["v"])} {escape(v["note"] or VERDICTS[v["v"]][2])}</p>
+<h2>Demonstration</h2>
+{"".join(f"<p>{escape(x)}</p>" for x in p["proof"]) or "<p>None is given.</p>"}
+<p><b>Cites:</b> {", ".join(link(c) for c in sorted(cites[pid], key=order)) or "nothing found"}</p>
+<p><b>Cited by:</b> {", ".join(link(c) for c in sorted(cited_by.get(pid, []), key=order)) or "nothing found"}</p>
+<p><a href="./#{pid}">Show on the map</a></p>
+<h2>What <code>{escape(mine[pid][0])}</code> assumes</h2>
+{f"<ul>{hyps}</ul>" if hyps else "<p>It has no hypotheses of its own: it is an example or countermodel, or takes its variables from its section.</p>"}
+<p><b>And concludes:</b> <code>{escape(main_thm["goal"])}</code></p>
+<h2>Lean</h2>
+</div>
+{blocks}
+<p class="prose">{REVIEW}</p>"""
+        (OUT / "ethics" / f"{pid}.html").write_text(page(f"Ethics {label(pid)}", body, 1), encoding="utf-8")
+
+    columns = []
+    for k in range(1, 6):
+        premises = sorted((c for c in cited_by if c not in props and c.startswith(str(k))), key=order)
+        pre = "".join(f'<button type="button" class="node premise" data-id="{c}">{label(c).split(", ")[1].replace("Def. of the emotions ", "E")}</button>' for c in premises)
+        cells = "".join(
+            f'<button type="button" class="node v-{verdicts[i]["v"]}" data-id="{i}" title="{label(i)}: {VERDICTS[verdicts[i]["v"]][1]}">{i.split("p")[1]}<small>{VERDICTS[verdicts[i]["v"]][0]}</small></button>'
+            for i in ids if i.startswith(f"{k}p"))
+        columns.append(f'<section><h2>{ROMAN[k-1]}. {PARTS[k-1]}</h2><h3>Definitions and axioms</h3><div class="grid">{pre}</div><h3>Propositions</h3><div class="grid">{cells}</div></section>')
+    graph = {node: {"label": label(node), "cites": cites.get(node, []), "href": f"{node}.html" if node in props else ""}
+             for node in set(ids) | set(cited_by)}
+    body = f"""<h1>Map of the <cite>Ethics</cite></h1>
+<p class="prose">Choose a proposition, definition or axiom to see what rests on it. The links are the citations in Spinoza’s demonstrations, picked out automatically, so some may be missing.</p>
+{key()}
+<p class="prose">{REVIEW}</p>
+<div id="panel" class="sheet" role="status">Nothing chosen.</div>
+<div class="map">{"".join(columns)}</div>"""
+    script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../map.js"></script>'
+    (OUT / "ethics" / "index.html").write_text(page("Map of the Ethics", body, 1, script), encoding="utf-8")
+
+    counts = Counter((pid.split("p")[0], v["v"]) for pid, v in verdicts.items())
+    total = Counter(v["v"] for v in verdicts.values())
+    rows = "".join(
+        f"<tr><th>{ROMAN[k-1]}. {PARTS[k-1]}</th>" + "".join(f"<td>{counts[(str(k), v)]}</td>" for v in VERDICTS) + "</tr>"
+        for k in range(1, 6))
+    lists = ""
+    for status, title, meaning in STATUSES:
+        items = "".join(
+            f'<li><a href="ethics/{f["prop"]}.html">{label(f["prop"])}</a>: {escape(f["title"])}. {escape(f["note"])}</li>'
+            for f in sorted(findings, key=lambda f: order(f["prop"])) if f["status"] == status)
+        if items:
+            lists += f"<h2>{title}</h2><p>{meaning}</p><ul>{items}</ul>"
+    body = f"""<h1>Arguments, taken apart.</h1>
+<p class="lead">Spinoza’s <cite>Ethics</cite> written in Lean, to find what its demonstrations have to assume. All {len(props)} propositions, each with a verdict.</p>
+<div class="scroll"><table><thead><tr><th>Part</th>{"".join(f"<th>{d[1]}</th>" for d in VERDICTS.values())}</tr></thead>
+<tbody>{rows}<tr><th>All</th>{"".join(f"<td>{total[v]}</td>" for v in VERDICTS)}</tr></tbody></table></div>
+{key()}
+<p class="prose">{REVIEW}</p>
+<div class="prose">{lists}</div>"""
+    (OUT / "index.html").write_text(page("No sacred cows", body), encoding="utf-8")
+    print(f"{len(props)} propositions, {len(thms)} theorems, {dict(total)}")
+
+
+if __name__ == "__main__":
+    main()

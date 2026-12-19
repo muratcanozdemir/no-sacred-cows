@@ -8,6 +8,18 @@ Site: https://muratcanozdemir.github.io/no-sacred-cows/
 
 Build: `lake build`
 
+## Site
+
+The site is generated, not written by hand: `python3 site/build.py` reads the
+Lean files, `site/verdicts.json`, `site/findings.json` and the Elwes text in
+`site/ethics.json`, and writes `_site/`. Each proposition has a page, and a map
+shows what cites what. The verdicts are one reading by an AI model (Claude), not
+reviewed by a Spinoza scholar.
+
+GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
+`sorry`, custom axiom or assumed conclusion, the explorer's JavaScript agrees
+with Lean (`site/Explorer.lean`), and the site builds.
+
 ## Coverage
 
 Every proposition of the *Ethics*, Parts I to V, has a theorem or a recorded

@@ -1,0 +1,1446 @@
+{
+"1p1": {
+"v": "follows",
+"note": "Proved in a weak form: a substance is not a mode. \"Prior\" is not modelled.",
+"thm": [
+"p1"
+]
+},
+"1p2": {
+"v": "follows",
+"note": "True by definition on one reading of \"different attributes\", false on the other.",
+"thm": [
+"p2",
+"p2_weak_reading_fails"
+]
+},
+"1p3": {
+"v": "follows",
+"note": "",
+"thm": [
+"p3_general",
+"p3"
+]
+},
+"1p4": {
+"v": "restates",
+"note": "Follows if modes differ only where attributes do, which is what \"setting aside\" the modes asserts.",
+"thm": []
+},
+"1p5": {
+"v": "fails",
+"note": "One substance with attributes A and B and another with B and C differ and share B (Leibniz). It follows with an added premise.",
+"thm": [
+"leibniz_refutes_p5",
+"p5",
+"shareAll_iff_p5",
+"p5_of_god",
+"twins_refutes_p5"
+]
+},
+"1p6": {
+"v": "follows",
+"note": "",
+"thm": [
+"no_external_cause",
+"p3"
+]
+},
+"1p7": {
+"v": "premise",
+"note": "Needs that everything has a cause.",
+"thm": [
+"p7"
+]
+},
+"1p8": {
+"v": "follows",
+"note": "Follows from P5, which itself needs a premise.",
+"thm": [
+"p8",
+"p8_not_from_p7"
+]
+},
+"1p9": {
+"v": "restates",
+"note": "D4 gives no link between reality and attributes; the note to P10 states one, nearly the conclusion.",
+"thm": [
+"p9_needs_measure"
+]
+},
+"1p10": {
+"v": "premise",
+"note": "Follows if an attribute is its substance, which then allows only one attribute each. The note rejects that.",
+"thm": [
+"p10_by_identity",
+"identified_attributes_collapse"
+]
+},
+"1p11": {
+"v": "premise",
+"note": "The second proof needs that nothing prevents God; the same steps would prove rivals to God.",
+"thm": [
+"void_godless"
+]
+},
+"1p12": {
+"v": "premise",
+"note": "Partly proved, if a whole is conceived through its parts.",
+"thm": [
+"indivisible_short",
+"no_substantial_parts"
+]
+},
+"1p13": {
+"v": "premise",
+"note": "As P12.",
+"thm": [
+"indivisible_short",
+"no_substantial_parts"
+]
+},
+"1p14": {
+"v": "follows",
+"note": "From P11 and P5.",
+"thm": [
+"p14"
+]
+},
+"1p15": {
+"v": "premise",
+"note": "Needs that whatever is not a substance is a mode of one.",
+"thm": [
+"p15"
+]
+},
+"1p16": {
+"v": "premise",
+"note": "\"Infinitely many\" needs two added premises; \"all\" does not follow from them.",
+"thm": [
+"p16_infinitely",
+"infinitely_not_all",
+"definition_alone"
+]
+},
+"1p17": {
+"v": "follows",
+"note": "Proved in part.",
+"thm": [
+"p17",
+"only_god_free"
+]
+},
+"1p18": {
+"v": "follows",
+"note": "From P15 and P16 corollary I.",
+"thm": [
+"p15",
+"god_causes_all"
+]
+},
+"1p19": {
+"v": "follows",
+"note": "With eternity read as necessary existence.",
+"thm": []
+},
+"1p20": {
+"v": "premise",
+"note": "Reading essence and existence as what holds in every world proves too much.",
+"thm": [
+"essence_is_any_necessary_existence"
+]
+},
+"1p21": {
+"v": "premise",
+"note": "Holds if what follows absolutely leaves nothing of its kind outside it.",
+"thm": []
+},
+"1p22": {
+"v": "premise",
+"note": "Follows from P21 if infinity is inherited.",
+"thm": []
+},
+"1p23": {
+"v": "premise",
+"note": "Holds if chains of infinite modes end.",
+"thm": [
+"p23",
+"p23_needs_wellfounded"
+]
+},
+"1p24": {
+"v": "premise",
+"note": "Needs a premise beyond D1.",
+"thm": [
+"p24",
+"p24_modal_clash",
+"d1_allows_caused_self_cause"
+]
+},
+"1p25": {
+"v": "premise",
+"note": "Needs the converse of Axiom 4, or Morrison's replacement for it.",
+"thm": [
+"p25_needs_converse",
+"p25_morrison"
+]
+},
+"1p26": {
+"v": "restates",
+"note": "Takes a determination to be a thing God causes.",
+"thm": []
+},
+"1p27": {
+"v": "premise",
+"note": "Holds for a necessary cause.",
+"thm": [
+"p27",
+"p27_needs_necessary_cause"
+]
+},
+"1p28": {
+"v": "premise",
+"note": "Fits with P21 only if causal chains never end.",
+"thm": [
+"regress_p28",
+"regress_follows_unending",
+"no_finite_things"
+]
+},
+"1p29": {
+"v": "premise",
+"note": "Holds given a necessary nature that determines the modes.",
+"thm": [
+"p33",
+"series_contingent"
+]
+},
+"1p30": {
+"v": "fails",
+"note": "\"Nothing else\" follows; \"must comprehend\" does not follow from Axiom 6.",
+"thm": [
+"p30_not_all",
+"p30_nothing_else"
+]
+},
+"1p31": {
+"v": "premise",
+"note": "Needs that intellect is not God himself.",
+"thm": [
+"p31"
+]
+},
+"1p32": {
+"v": "follows",
+"note": "For modes God causes.",
+"thm": [
+"only_god_free"
+]
+},
+"1p33": {
+"v": "restates",
+"note": "Given a necessary nature, the conclusion is equivalent to the premise.",
+"thm": [
+"determines_iff_necessitarian",
+"p33",
+"p33_garrett"
+]
+},
+"1p34": {
+"v": "premise",
+"note": "Same difficulty as P20.",
+"thm": [
+"necessary_coincide"
+]
+},
+"1p35": {
+"v": "restates",
+"note": "With \"in God's power\" read as possible, equivalent to P33.",
+"thm": [
+"p35_iff_necessitarian"
+]
+},
+"1p36": {
+"v": "fails",
+"note": "A world satisfies the other premises used while a thing causes nothing.",
+"thm": [
+"p36_fails"
+]
+},
+"2p1": {
+"v": "premise",
+"note": "Needs particular thoughts placed under an attribute.",
+"thm": []
+},
+"2p2": {
+"v": "premise",
+"note": "As P1.",
+"thm": []
+},
+"2p3": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p4": {
+"v": "premise",
+"note": "Needs a criterion for counting ideas.",
+"thm": []
+},
+"2p5": {
+"v": "premise",
+"note": "An instance of P6, with the same gap.",
+"thm": [
+"p6"
+]
+},
+"2p6": {
+"v": "premise",
+"note": "Needs that a mode involves no attribute but its own.",
+"thm": [
+"p6",
+"p6_needs_only_own"
+]
+},
+"2p7": {
+"v": "fails",
+"note": "Axiom 4 gives one direction only.",
+"thm": [
+"axiom4_not_enough",
+"thought_exceeds",
+"identity_not_enough"
+]
+},
+"2p8": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p9": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p10": {
+"v": "follows",
+"note": "The first proof clashes with I, P33 on one reading; the note gives a second.",
+"thm": [
+"p10",
+"a1_clash",
+"d2_collapses"
+]
+},
+"2p11": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p12": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p13": {
+"v": "premise",
+"note": "Needs each affection to occur in one thing only.",
+"thm": [
+"p13",
+"p13_needs_one_subject"
+]
+},
+"2p14": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p15": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p16": {
+"v": "restates",
+"note": "Close to restating the cited steps.",
+"thm": []
+},
+"2p17": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p18": {
+"v": "restates",
+"note": "The hypothesis taken from the demonstration says nearly what is concluded.",
+"thm": []
+},
+"2p19": {
+"v": "premise",
+"note": "Assumes there are only two ways for the mind to know its body.",
+"thm": []
+},
+"2p20": {
+"v": "restates",
+"note": "An instance of P3.",
+"thm": []
+},
+"2p21": {
+"v": "open",
+"note": "Not proved. A finite mind with ideas of all its ideas must have repeats.",
+"thm": [
+"reflection_repeats"
+]
+},
+"2p22": {
+"v": "open",
+"note": "Not proved. See P21.",
+"thm": [
+"reflection_repeats"
+]
+},
+"2p23": {
+"v": "premise",
+"note": "Assumes there are only two ways for the mind to know itself.",
+"thm": []
+},
+"2p24": {
+"v": "premise",
+"note": "Uses P9, no causal loops, and a finite mind (the last is added).",
+"thm": [
+"no_adequate"
+]
+},
+"2p25": {
+"v": "premise",
+"note": "Uses P9, no causal loops, and a finite mind (the last is added).",
+"thm": [
+"no_adequate"
+]
+},
+"2p26": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p27": {
+"v": "premise",
+"note": "Uses P9, no causal loops, and a finite mind (the last is added).",
+"thm": [
+"no_adequate"
+]
+},
+"2p28": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p29": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p30": {
+"v": "premise",
+"note": "Uses P9, no causal loops, and a finite mind (the last is added).",
+"thm": [
+"no_adequate"
+]
+},
+"2p31": {
+"v": "premise",
+"note": "Uses P9, no causal loops, and a finite mind (the last is added).",
+"thm": [
+"no_adequate"
+]
+},
+"2p32": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p33": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p34": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p35": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p36": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p37": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p38": {
+"v": "premise",
+"note": "Holds for an idea that depends on nothing; fails for one caused by ideas of particulars.",
+"thm": [
+"p38",
+"p38_not_from_particulars"
+]
+},
+"2p39": {
+"v": "premise",
+"note": "As P38.",
+"thm": [
+"p38"
+]
+},
+"2p40": {
+"v": "follows",
+"note": "",
+"thm": [
+"p40"
+]
+},
+"2p41": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p42": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p43": {
+"v": "open",
+"note": "Not proved. In a finite mind the ideas of ideas must repeat.",
+"thm": [
+"p43_repeats"
+]
+},
+"2p44": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p45": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p46": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"2p47": {
+"v": "premise",
+"note": "An instance of P38, given the idea depends on nothing.",
+"thm": [
+"p38"
+]
+},
+"2p48": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"2p49": {
+"v": "premise",
+"note": "That things which cannot be conceived apart are one rests on the clause \"and is nothing besides\".",
+"thm": []
+},
+"3p1": {
+"v": "premise",
+"note": "Needs one idea to each effect.",
+"thm": [
+"e3p1"
+]
+},
+"3p2": {
+"v": "premise",
+"note": "An instance of II, P6, with the same gap.",
+"thm": [
+"p6"
+]
+},
+"3p3": {
+"v": "premise",
+"note": "\"Passive only from inadequate ideas\" needs one idea to each effect.",
+"thm": [
+"e3p3_passive",
+"e3p3_needs_one_source"
+]
+},
+"3p4": {
+"v": "fails",
+"note": "A lit candle: its definition holds of it now and it ends itself.",
+"thm": [
+"candle_affirms_and_ends",
+"p4_of_invariant"
+]
+},
+"3p5": {
+"v": "premise",
+"note": "Needs that what a part destroys, the whole destroys.",
+"thm": [
+"e3p5"
+]
+},
+"3p6": {
+"v": "fails",
+"note": "A thing that does nothing never harms itself, yet strives for nothing.",
+"thm": [
+"p6_not_from_p4"
+]
+},
+"3p7": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p8": {
+"v": "restates",
+"note": "On the inertial reading, the same statement as P6.",
+"thm": []
+},
+"3p9": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p10": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p11": {
+"v": "restates",
+"note": "From the proportion of powers stated in II, P13, note.",
+"thm": [
+"p11_needs_power_preserved"
+]
+},
+"3p12": {
+"v": "premise",
+"note": "Needs more than persisting.",
+"thm": [
+"p12_needs_more"
+]
+},
+"3p13": {
+"v": "premise",
+"note": "Needs more than persisting.",
+"thm": [
+"p12_needs_more"
+]
+},
+"3p14": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p15": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p16": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p17": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p18": {
+"v": "premise",
+"note": "Assumes the affect depends on the image and not on tense.",
+"thm": []
+},
+"3p19": {
+"v": "restates",
+"note": "The demonstration's steps are taken as premises.",
+"thm": []
+},
+"3p20": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p21": {
+"v": "premise",
+"note": "The proportion of the two affects is assumed, and is needed.",
+"thm": []
+},
+"3p22": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p23": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p24": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p25": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p26": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p27": {
+"v": "premise",
+"note": "Assumes that representing a like body's affect is having one.",
+"thm": []
+},
+"3p28": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p29": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p30": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p31": {
+"v": "premise",
+"note": "Needs the two loves to add.",
+"thm": []
+},
+"3p32": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p33": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p34": {
+"v": "restates",
+"note": "The proportion is assumed.",
+"thm": []
+},
+"3p35": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p36": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p37": {
+"v": "restates",
+"note": "The proportion is assumed.",
+"thm": []
+},
+"3p38": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p39": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p40": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p41": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p42": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p43": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p44": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p45": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p46": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p47": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p48": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p49": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p50": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p51": {
+"v": "open",
+"note": "Only shown consistent: an example where two are affected differently.",
+"thm": []
+},
+"3p52": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p53": {
+"v": "restates",
+"note": "The proportion is essentially assumed.",
+"thm": []
+},
+"3p54": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p55": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p56": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"3p57": {
+"v": "premise",
+"note": "Holds with the object held fixed, since by P56 affects differ with objects.",
+"thm": []
+},
+"3p58": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"3p59": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p1": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p2": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p3": {
+"v": "fails",
+"note": "A stronger thing for every thing does not make man \"infinitely surpassed\".",
+"thm": []
+},
+"4p4": {
+"v": "premise",
+"note": "The reductio applies I, P21 to what does not follow from an attribute absolutely.",
+"thm": []
+},
+"4p5": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p6": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p7": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p8": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p9": {
+"v": "premise",
+"note": "Follows if intensity is what asserts existence less what excludes it.",
+"thm": []
+},
+"4p10": {
+"v": "premise",
+"note": "Follows if intensity is what asserts existence less what excludes it.",
+"thm": []
+},
+"4p11": {
+"v": "premise",
+"note": "Follows if intensity is what asserts existence less what excludes it.",
+"thm": []
+},
+"4p12": {
+"v": "premise",
+"note": "Follows if intensity is what asserts existence less what excludes it.",
+"thm": []
+},
+"4p13": {
+"v": "premise",
+"note": "Follows if intensity is what asserts existence less what excludes it.",
+"thm": []
+},
+"4p14": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p15": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p16": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p17": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p18": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p19": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p20": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p21": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p22": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p23": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p24": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p25": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p26": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p27": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p28": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p29": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p30": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p31": {
+"v": "premise",
+"note": "That what agrees is not indifferent is a premise here; Spinoza argues it from III, P6.",
+"thm": []
+},
+"4p32": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p33": {
+"v": "open",
+"note": "Only shown consistent: an example where one man's affect differs.",
+"thm": []
+},
+"4p34": {
+"v": "open",
+"note": "Only shown consistent: an example of two who hate each other.",
+"thm": []
+},
+"4p35": {
+"v": "fails",
+"note": "\"Good for human nature, hence for each man\" fails for a good only one can have. P36 is Spinoza's answer.",
+"thm": []
+},
+"4p36": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p37": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p38": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p39": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p40": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p41": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p42": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p43": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p44": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p45": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p46": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p47": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p48": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p49": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p50": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p51": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p52": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p53": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p54": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p55": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p56": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p57": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p58": {
+"v": "follows",
+"note": "Takes a case where the praise is believed, which a \"can\" claim allows.",
+"thm": []
+},
+"4p59": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p60": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p61": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p62": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p63": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p64": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p65": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"4p66": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p67": {
+"v": "premise",
+"note": "Death must be thought of only through fear.",
+"thm": []
+},
+"4p68": {
+"v": "follows",
+"note": "By P4 no one is born free, so of actual men it is empty.",
+"thm": []
+},
+"4p69": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p70": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p71": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"4p72": {
+"v": "fails",
+"note": "The universal rule \"break faith only to escape death\" leaves common laws possible.",
+"thm": []
+},
+"4p73": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p1": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p2": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p3": {
+"v": "premise",
+"note": "Needs the idea of a passion to be the passion (II, P21).",
+"thm": []
+},
+"5p4": {
+"v": "follows",
+"note": "Gives a clear conception of something in each state, as the note allows.",
+"thm": []
+},
+"5p5": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p6": {
+"v": "follows",
+"note": "Less subject only compared with conceiving simply (P5).",
+"thm": []
+},
+"5p7": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p8": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p9": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p10": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p11": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p12": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p13": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p14": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p15": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p16": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p17": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p18": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p19": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p20": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p21": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p22": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p23": {
+"v": "premise",
+"note": "The eternal idea in God must belong to the mind.",
+"thm": []
+},
+"5p24": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p25": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p26": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p27": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p28": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p29": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p30": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p31": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p32": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p33": {
+"v": "premise",
+"note": "Eternity must pass from cause to effect, which I, Axiom 3 alone does not give.",
+"thm": []
+},
+"5p34": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p35": {
+"v": "premise",
+"note": "If God's intellectual love is love as III defines it, this clashes with P17.",
+"thm": []
+},
+"5p36": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p37": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p38": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p39": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p40": {
+"v": "restates",
+"note": "",
+"thm": []
+},
+"5p41": {
+"v": "follows",
+"note": "",
+"thm": []
+},
+"5p42": {
+"v": "follows",
+"note": "",
+"thm": []
+}
+}
