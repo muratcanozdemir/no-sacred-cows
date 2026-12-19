@@ -74,10 +74,30 @@ theorem a5_refutes_maxim :
     let false79 := wrong / 999
     draws79 * 10 < draws ∧ false79 < true79 ∧ false79 = 1 := by decide
 
-/-- The revision: what matters is how often *this* false report is made. It must
-be rarer than the report being true. -/
-theorem a5_revised (true79 false79 : Nat) : false79 < true79 ↔
-    true79 + false79 < 2 * true79 := by omega
+/-- The maxim is still enough. Let the witness err `f` times in `d`, and let `q`
+of the `d` cases without the event yield this very false report, which is no more
+often than the witness errs. If errors are rarer than the event, the report is
+more likely true than false, however the errors are spread. So the maxim is never
+too lenient. Its "not till then" is what fails. -/
+theorem a5_sufficient (d m f q : Nat) (hm : m ≤ d) (hf : f ≤ d) (one : q ≤ f) (maxim : f < m) :
+    (d - m) * q < m * (d - f) :=
+  Nat.lt_of_le_of_lt (Nat.mul_le_mul_left _ one) ((a5_type d m f hm hf).2 maxim)
+
+/-- Millican's revised maxim. The event occurs `m` times in `d` and is reported
+in `s` of each `d` of those; it fails to occur and is reported all the same in `q`
+of each `d`. A credible report needs `q < m`, provided the event is no likelier
+than its going unreported when it happens. -/
+theorem a5_revised (d m s q : Nat) (rare : s ≤ d - m) (credible : (d - m) * q < m * s) :
+    q < m := by
+  have h : (d - m) * q < (d - m) * m :=
+    Nat.lt_of_lt_of_le credible (Nat.mul_comm m (d - m) ▸ Nat.mul_le_mul_left m rare)
+  exact Nat.lt_of_mul_lt_mul_left h
+
+/-- Without the proviso: an event that happens nine times in ten can be credibly
+reported by a witness who reports it falsely as often. -/
+theorem a5_revised_needs_rarity : ∃ d m s q : Nat,
+    m ≤ d ∧ s ≤ d ∧ q ≤ d ∧ (d - m) * q < m * s ∧ ¬ q < m :=
+  ⟨10, 9, 10, 9, by decide, by decide, by decide, by decide, by decide⟩
 
 /-- §10 ¶92-97. No testimony so far has been good enough: that does not settle
 what comes next. -/

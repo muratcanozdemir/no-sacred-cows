@@ -10,8 +10,13 @@ The maxim (§10.5) can be read three ways. Of a single report it says only that
 the report is more likely true than not (Earman). Of a kind of witness, who errs
 at a fixed rate whatever happened, it is exactly right for yes-or-no reports
 (`H10.a5_type`) and wrong for a lottery, where errors are spread over many
-numbers (`H10.a5_refutes_maxim`, after Millican, Price and others). The revision
-asks how often that very false report is made.
+numbers (`H10.a5_refutes_maxim`, after Millican, Price and others).
+
+The failure is one-sided. Errors rarer than the event always make a report
+credible (`H10.a5_sufficient`); what is false is that nothing else can. Millican's
+revision asks how often that very false report is made (`H10.a5_revised`), and
+needs the event to be no likelier than its going unreported
+(`H10.a5_revised_needs_rarity`).
 
 That no testimony *can* prove a miracle (§10.9) does not follow from none having
 done so, and independent witnesses pass any odds. Hume's case then rests on the
@@ -28,7 +33,7 @@ them and not about evidence in general.
 | §10.2 | fails | The remainder does not measure the proportion. | `H10.a2_refutes_subtraction` |
 | §10.3 | premise | Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses. | `H10.a3`, `H10.a3_needs_reduction` |
 | §10.4 | premise | The experience is uniform only if the disputed reports are not counted in it. | `H10.a4`, `H10.a4_needs_exclusion` |
-| §10.5 | fails | Read of one report it is trivial (Earman). Read of a kind of witness it is true for yes-or-no reports and false for a lottery (Millican). | `H10.a5_token`, `H10.a5_type`, `H10.a5_refutes_maxim`, `H10.a5_revised` |
+| §10.5 | fails | Read of one report it is trivial (Earman). Read of a kind of witness it is enough to make a report credible, but not needed: it rightly decides yes-or-no reports and wrongly rejects a lottery (Millican). | `H10.a5_token`, `H10.a5_type`, `H10.a5_refutes_maxim`, `H10.a5_sufficient`, `H10.a5_revised`, `H10.a5_revised_needs_rarity` |
 | §10.6 | open | A claim about the historical record. No proof could settle it. | `H10.a6` |
 | §10.7 | premise | Needs how often such reports err; then the rest is arithmetic. | `H10.a7`, `H10.a7_needs_bias` |
 | §10.8 | premise | Needs that each miracle would establish its religion. | `H10.a8`, `H10.a8_needs_establishing` |
@@ -45,7 +50,7 @@ What was read for each source is in `literature.md`.
 | §10.2 | Resolved by a charitable reading. Weigh by proportion, as in Laplace and as ¶87 begins by saying, and drop the subtraction. | Locke, Essay IV.xvi: proportion the assent |
 | §10.3 | Observation of witnesses and of nature is had independently of the reports being judged. | Related: Locke, Essay IV.xv-xvi, assent proportioned to the evidence, with the King of Siam who could not believe in ice. |
 | §10.4 | Observation of witnesses and of nature is had independently of the reports being judged. | Related: Locke, Essay IV.xv-xvi, assent proportioned to the evidence, with the King of Siam who could not believe in ice. |
-| §10.5 | Resolved at a cost. Ask that this very false report be rarer than the event (Millican's revision). It is needed but is then no short cut: it depends on what was reported. | Millican, 'Earman on Hume on Miracles' |
+| §10.5 | Resolved at a cost. Drop 'and not till then': errors rarer than the event do make a report credible, however they are spread. Or ask that this very false report be rarer than the event (Millican's revision), which is needed when the event is no likelier than its going unreported. Either way the maxim no longer dismisses a report unexamined. | Millican, 'Earman on Hume on Miracles' and 'Weighing Up Hume's Of Miracles' (2025) |
 | §10.7 | Reports of marvels in a religious cause are false at least as often as the marvels happen. | None beyond Hume's own cases. |
 | §10.8 | Each miracle is evidence for one system and against the others. | Related: Locke, Essay IV.xvi.13, on supernatural events "suitable to ends aimed at" by God, which well attested procure belief. |
 | §10.9 | Resolved at a cost. Add that witnesses to religious miracles are never known to be independent. The conclusion then rests on that fact about them. | Millican; Ahmed, as reported by the SEP |

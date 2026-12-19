@@ -1,4 +1,4 @@
-# Literature survey: Hume (19 December 2026)
+# Literature survey: Hume (19 December 2026, three passes)
 
 Done before any Lean. Not systematic: nine web searches, the sources below, and
 text searches in four primary works.
@@ -22,17 +22,24 @@ paragraph 30. Hume wrote in English, so there is no translator.
 | [SEP, "David Hume"](https://plato.stanford.edu/entries/hume/) | introduction to part of §2.3 |
 | [SEP, "Hume on Religion"](https://plato.stanford.edu/entries/hume-religion/) | §§1-3 and part of §4 |
 | [SEP, "Miracles"](https://plato.stanford.edu/entries/miracles/) | §§1 to 3.1.2 |
+| P. Millican, "Weighing Up Hume's 'Of Miracles'" (2025) | all |
+| P. Millican, "Hume on Free Will and Moral Responsibility" (2023) | §§1-7 and most of §8 |
+| P. Millican, "Hume's Fork, and his Theory of Relations" (2017) | §6, the start of §7 and the note on the Fork's own status |
+| P. Millican, "Hume, Naturalism and Scepticism" (2025) | §§1-3 and part of §4 |
+| P. Millican, "Hume as Regularity Theorist" (2024) | the conclusion |
+| D. Garrett and P. Millican, *Reason, Induction and Causation* (IASH, 2011) | the opening exchange on induction |
+| R. Price, *Four Dissertations* (1767), [scan](https://archive.org/details/fourdissertation00pric) | the lottery passage, about pp. 410-12 |
 | Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
 | Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
 | Hume, *Treatise* (Gutenberg 4705) | passages found by search |
 
-A second pass asked for more. The NDPR review of Garrett and a Garrett-Millican
-talk refused automated access.
+Millican's papers are at [davidhume.org](https://davidhume.org/scholarship/millican);
+others there were not opened.
 
 **Not read:** Stove (1965, 1973); Beauchamp and Rosenberg (1981); Baier (1991);
 Garrett (1997); Owen (1999); Strawson (1989); Wright (1983); Kail (2007);
-Coady (1992); Sober; Price (1768); Butler; Campbell. Where one is named below it
-is at second hand, from the sources above.
+Coady (1992); Sober; Butler; Campbell, whose *Dissertation* was fetched but only
+searched. Where one is named below it is at second hand, from the sources above.
 
 ## Earlier formalisations
 
@@ -123,6 +130,36 @@ of the cause without the effect (Stove's deductivist reading) but that a priori
 the pairing is arbitrary; and the Uniformity Principle differs from "the same
 cause always produces the same effect" (Treatise, T 173-4).
 
+### Miracles, liberty, the Fork (third pass)
+
+- **Millican (2025) on the maxim.** It is committed to an *Independence
+  Assumption*: a kind of testimony is true or false at rates independent of the
+  event. It gets a yes-or-no test right and is "consistently out" where a report
+  can be false in several ways. His revision asks for the probability of that
+  false report. He also holds that rarity and miracle should be kept apart: what
+  justifies rejecting miracle reports is the lack of evidence for anything
+  supernatural, not the proof of the law violated.
+- **Price (1767)** argues that testimony wrong once in ten times communicates its
+  probability to any event, and puts a newspaper's report of a lottery drawing to
+  anyone who rejects reports of what is rarer than a falsehood.
+- **Liberty.** Millican (2023) reads "hypothetical liberty" as two-way: had I
+  willed otherwise I would have done otherwise. Hume's account of responsibility
+  rests on that and not on the will's being undetermined. He judges the argument
+  for determinism "by no means compelling".
+- **Definitions of cause.** Millican (2024) holds that causal necessity is for
+  Hume objective regularity, and that the transition to the second definition is
+  "a fudge".
+- **The Fork.** Whether it condemns itself is an "old chestnut": Millican (2017)
+  inclines to call it a conceptual truth, and notes other options.
+- **§12.** Millican (2025) reads the answer to the Pyrrhonist as an argument, not
+  a mere appeal to nature: our faculties have default authority, and the sceptic
+  can offer no benefit for withdrawing it.
+- **Induction.** Garrett (2011): the conclusion is about what causes probable
+  inferences, namely no mediating inference. Millican there accepts that the
+  notion of reason in the argument is Hume's own, though broader than a faculty
+  of inference. Millican (2021) no longer reads "a priori" in Section IV as
+  allowing current awareness, as he did in 2002.
+
 ## What was already known
 
 | Result here | Prior work |
@@ -138,6 +175,7 @@ cause always produces the same effect" (Treatise, T 173-4).
 | The missing shade refutes the Copy Principle as universal | Hume himself |
 | The token reading of the maxim is trivial | Earman, Campbell |
 | The type reading fails on lotteries | Millican, Price |
+| The maxim is too strict, not too lenient | implicit in Millican 2025 |
 | Independent witnesses | Babbage 1837 |
 | Liberty as "could if he chose" is not liberty to choose | a standard reply to conditional analyses (not read here) |
 | The Fork may condemn itself | a standard objection to verificationism (not read here) |

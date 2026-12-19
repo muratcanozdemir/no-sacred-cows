@@ -130,4 +130,14 @@ theorem a10 {V : Type} (abstract experimental keep : V → Prop)
     ¬ keep rulebook :=
   fun h => (rule _ h).elim notAbstract notExperimental
 
+/-- The same rulebook survives a rule that keeps any demonstrative reasoning,
+if demonstration reaches beyond quantity and number: the rule then does not
+condemn itself. -/
+theorem a10_needs_narrow_abstract :
+    ∃ abstract experimental demonstrative keep : Unit → Prop,
+      ¬ abstract () ∧ ¬ experimental () ∧ keep () ∧
+      ∀ v, keep v → demonstrative v ∨ experimental v :=
+  ⟨fun _ => False, fun _ => False, fun _ => True, fun _ => True, id, id, trivial,
+    fun _ _ => Or.inl trivial⟩
+
 end Hume.H12

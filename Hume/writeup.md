@@ -89,7 +89,8 @@ character.
 "No testimony is sufficient to establish a miracle, unless ... its falsehood
 would be more miraculous." Said of one report, this is trivial, as Earman
 argues. Said of a kind of witness who errs at a fixed rate, it is exactly right
-for a yes-or-no question (`H10.a5_type`) and wrong for a lottery: a paper wrong
+for a yes-or-no question (`H10.a5_type`). In general it is enough to make a
+report credible (`H10.a5_sufficient`) but not needed. A lottery shows it: a paper wrong
 one time in ten is still to be believed when it names number 79 out of a
 thousand (`H10.a5_refutes_maxim`). The point is Millican's and, before him,
 Price's.
