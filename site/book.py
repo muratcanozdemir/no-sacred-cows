@@ -54,6 +54,35 @@ BOOKS = [
      "sections": {1: ("I", "Things and lives, §1–10"), 2: ("II", "Persons and consciousness, §11–16"),
                   3: ("III", "The cases, §17–27"), 4: ("IV", "A forensic term, §28–31")},
      "accounts": {"of-things": [1], "of-persons": [2, 3, 4]}},
+    {"slug": "anselm", "folder": "Anselm", "name": "Anselm", "work": "proslogion", "short": "Proslogion", "proof": True,
+     "title": "Proslogion II to IV, with Gaunilo and the reply", "text": "the 1903 edition", "translator": "tr. S. N. Deane", "extent": "selected passages of the Proslogion, of Gaunilo and of Anselm’s reply",
+     "sections": {1: ("II", "That God exists"), 2: ("III–IV", "That God cannot be conceived not to exist"),
+                  3: ("Gaunilo", "On behalf of the fool"), 4: ("Reply", "Anselm’s answer")},
+     "accounts": {"of-the-argument": [1, 2, 3, 4]}},
+    {"slug": "avicenna", "folder": "Avicenna", "name": "Avicenna", "work": "najat", "short": "proof", "proof": True,
+     "title": "The proof of the Necessary Existent", "text": "quoted briefly", "translator": "tr. McGinnis and Reisman, Inati, Hourani",
+     "foot": "<span>Short quotations: <cite>Najāt</cite> tr. McGinnis and Reisman, <cite>Ishārāt</cite> tr. Inati, <cite>ʿArshiyya</cite> tr. Hourani</span>",
+     "extent": "selected passages of three works",
+     "sections": {1: ("Najāt", "The totality of possible things"), 2: ("Ishārāt", "The chain"), 3: ("ʿArshiyya", "The short version"), 4: ("Nature", "Necessity and unity")},
+     "accounts": {"of-the-argument": [1, 2, 3, 4]}},
+    {"slug": "aquinas", "folder": "Aquinas", "name": "Aquinas", "work": "summa", "short": "Summa", "proof": True,
+     "title": "Summa Theologiae I, question 2, article 3: the Five Ways", "text": "Project Gutenberg 17611", "translator": "tr. Fathers of the English Dominican Province", "extent": "the body of the article",
+     "sections": {1: ("I", "From motion"), 2: ("II", "From efficient causes"), 3: ("III", "From possibility and necessity"),
+                  4: ("IV", "From degrees"), 5: ("V", "From the governance of things")},
+     "accounts": {"of-the-ways": [1, 2, 3, 4, 5]}},
+    {"slug": "clarke", "folder": "Clarke", "name": "Clarke", "work": "demonstration", "short": "Demonstration", "proof": True,
+     "title": "A Demonstration of the Being and Attributes of God", "text": "an early nineteenth-century printing", "translator": "", "extent": "propositions I, II, III and VII",
+     "sections": {1: ("I", "Something from eternity"), 2: ("II", "An independent being"), 3: ("III", "Self-existence"), 4: ("VII", "Unity")},
+     "accounts": {"of-the-argument": [1, 2, 3, 4]}},
+    {"slug": "paley", "folder": "Paley", "name": "Paley", "work": "theology", "short": "Natural Theology", "proof": True,
+     "title": "Natural Theology, chapters I to III", "text": "an early nineteenth-century printing", "translator": "", "extent": "selected passages of chapters I to III",
+     "sections": {1: ("I", "The watch"), 2: ("II", "The watch that makes watches"), 3: ("III", "The application")},
+     "accounts": {"of-the-argument": [1, 2, 3]}},
+    {"slug": "godel", "folder": "Godel", "name": "Gödel", "work": "ontological", "short": "Ontological proof", "proof": True,
+     "title": "The ontological proof of 1970, with Scott’s version", "text": "", "translator": "", "extent": "the axioms and theorems",
+     "foot": "<span>The axioms are stated in our words after Scott’s version; Gödel’s manuscript is not quoted</span>",
+     "sections": {1: ("A", "The axioms"), 2: ("T", "What follows"), 3: ("C", "Collapse")},
+     "accounts": {"of-the-argument": [1, 2, 3]}},
 ]
 
 
@@ -117,7 +146,8 @@ def build(site, book, write):
             cited_by.setdefault(u, []).append(cid)
     name = lambda node: named(node) if node in claims else principles[node][0]
     by = f", {book['translator']}," if book["translator"] else ""
-    foot = (f'<span>Text: {who}’s <cite>{short}</cite>{by} (public domain), {book["text"]}</span>'
+    stated = book.get("foot") or f'<span>Text: {who}’s <cite>{short}</cite>{by} (public domain), {book["text"]}</span>'
+    foot = (stated +
             f'<a href="{site.REPO}/blob/{site.SHA}/{folder}/literature.md">What was read</a>')
 
     def page(title, body, depth, script=""):
@@ -147,8 +177,9 @@ def build(site, book, write):
             if r["prop"] == cid:
                 extra += f'<p><b>{site.OUTCOMES[r["outcome"]]}:</b> {escape(r["text"])}{source(r["thm"])}</p>'
         link = lambda node: f'<a href="{node}.html">{named(node)}</a>' if node in claims else f"<span>{escape(name(node))}</span>"
+        mark = "" if book.get("proof") else "¶"
         text = "".join(
-            f'<p><b>¶{paras[n].get("label", n)}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>{who}’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
+            f'<p><b>{mark}{paras[n].get("label", n)}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>{who}’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
             for n in c["paras"])
         main_thm = thms[v["thm"][0]]
         hyps = "".join(f"<li><code>{escape(' '.join(h.split()))}</code></li>" for h in main_thm["hyps"])

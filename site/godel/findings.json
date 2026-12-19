@@ -1,0 +1,30 @@
+[
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "The manuscript's axioms are inconsistent",
+  "thm": "manuscript_refutes_itself",
+  "note": "Benzmüller and Woltzenlogel Paleo (2016)."
+ },
+ {
+  "prop": "3a1",
+  "status": "known",
+  "title": "Modal collapse",
+  "thm": "modal_collapse",
+  "note": "Sobel (1987)."
+ },
+ {
+  "prop": "1a3",
+  "status": "known",
+  "title": "Three premises without worlds give a Godlike being",
+  "thm": "short_proof",
+  "note": "Benzmüller's simplified variant (2022)."
+ },
+ {
+  "prop": "1a1",
+  "status": "unsearched",
+  "title": "Any individual can be the Godlike one",
+  "thm": "any_individual_can_be_god",
+  "note": "Close to old complaints that positivity is unexplained; this form was not looked for."
+ }
+]

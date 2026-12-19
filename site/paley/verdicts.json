@@ -1,0 +1,49 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "What we know of some contrivances does not reach the next. It needs that whatever shows contrivance had an intelligent contriver.",
+  "thm": [
+   "analogy_needs_premise",
+   "eye_has_contriver"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "The watch can favour design over chance without making design the more probable. It needs a comparison of the hypotheses beforehand.",
+  "thm": [
+   "likelihood_needs_priors",
+   "equal_priors"
+  ]
+ },
+ "2a1": {
+  "v": "restates",
+  "note": "This is the premise of the whole book, stated as if it were analytic. If “design” means made by a designer, then what needs proof is that the eye is designed.",
+  "thm": [
+   "eye_has_contriver"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "It needs that a contriver is not merely a previous maker. Then length makes no difference.",
+  "thm": [
+   "regress_needs_authorship",
+   "length_makes_no_difference"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "Fit to an end can come from keeping what works, with no foresight, where small steps lead to it. It needs that there is no such path.",
+  "thm": [
+   "selection_needs_path",
+   "selection_reaches"
+  ]
+ },
+ "3a2": {
+  "v": "follows",
+  "note": "From the premise, for the eye and for each contrivance. Not one author for all.",
+  "thm": [
+   "eye_has_contriver",
+   "one_contriver_not_given"
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "The watch had a maker.",
+  "quote": "the watch must have had a maker",
+  "uses": [
+   "contrivance"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   2
+  ],
+  "claim": "Chance combination does not account for it.",
+  "quote": "one out of possible combinations of material forms",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   3
+  ],
+  "claim": "Design implies a designer, contrivance a contriver.",
+  "quote": "There cannot be design without a designer",
+  "uses": [
+   "contrivance"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   4
+  ],
+  "claim": "An endless series of watches making watches supplies no contriver.",
+  "quote": "can no more support itself",
+  "uses": [
+   "2a1"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   5
+  ],
+  "claim": "The works of nature show contrivance, as the watch did.",
+  "quote": "exists in the works of nature",
+  "uses": [
+   "contrivance"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   6
+  ],
+  "claim": "So the eye was made for vision, by one who intended it.",
+  "quote": "precisely the same proof that the eye was made for vision",
+  "uses": [
+   "3a1",
+   "2a1"
+  ]
+ }
+]

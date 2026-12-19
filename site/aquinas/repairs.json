@@ -1,0 +1,23 @@
+[
+ {
+  "prop": "3a1",
+  "outcome": "costly",
+  "text": "Take finitely many things, each gone for good in time, and endless time: then there is a time with none. It gives up endless generation, which the same author says reason cannot exclude.",
+  "thm": "finitely_many_perish",
+  "source": "Summa I.46.2"
+ },
+ {
+  "prop": "4a1",
+  "outcome": "unresolved",
+  "text": "Finitely many things have a greatest among them, which need not be a perfection, nor a cause of anything.",
+  "thm": "finite_has_greatest",
+  "source": "Metaphysics II.1"
+ },
+ {
+  "prop": "5a2",
+  "outcome": "unresolved",
+  "text": "An argument from the single order of nature to a single director is needed; question 11 offers one, not formalised here.",
+  "thm": "directors_not_one",
+  "source": "Summa I.11.3"
+ }
+]

@@ -1,0 +1,45 @@
+[
+ {
+  "title": "The mover has what it gives",
+  "premise": "Whatever moves a thing to be F is itself actually F.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Aristotle, Physics III and VIII; Metaphysics II.1. Aquinas elsewhere allows causes that have the effect in a higher way, at second hand.",
+  "cost": "Without univocity the step against self-motion is lost.",
+  "thm": "nothing_moves_itself"
+ },
+ {
+  "title": "Derivation from a first",
+  "premise": "Whatever is at work in a series has its work, at some finite remove, from a member nothing else moves.",
+  "props": [
+   "1a2",
+   "1a3",
+   "2a2",
+   "3a3"
+  ],
+  "source": "Aristotle, Physics VIII.5, the stick and the hand. The distinction of series ordered per se from per accidens (Summa I.46.2 ad 7), at second hand.",
+  "cost": "It is the denial of an endless series, stated positively.",
+  "thm": "derived_iff_acc"
+ },
+ {
+  "title": "Moments in succession",
+  "premise": "After any moment there is a next, and what exists then had something before it.",
+  "props": [
+   "3a2"
+  ],
+  "source": "Aristotle, Physics VI, against indivisible moments, which cuts the other way.",
+  "cost": "Aristotle's time has no next moment, so the premise is not the tradition's.",
+  "thm": "nothing_stays_nothing"
+ },
+ {
+  "title": "Ends only by direction",
+  "premise": "What lacks intelligence tends to an end only if an intelligent being directs it.",
+  "props": [
+   "5a1"
+  ],
+  "source": "Summa I-II.1.2; the arrow and the archer. Aristotle, Physics II.8, has ends in nature without a director.",
+  "cost": "Gives a director for each thing, not one for all.",
+  "thm": "some_director"
+ }
+]

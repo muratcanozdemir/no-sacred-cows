@@ -1,0 +1,70 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1,
+   2,
+   4
+  ],
+  "claim": "Of a property and its negation exactly one is positive.",
+  "quote": "A property is positive just when its negation is not positive",
+  "uses": [
+   "positive"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   5
+  ],
+  "claim": "The axioms of the 1970 manuscript.",
+  "quote": "Gödel's manuscript of 1970 leaves out that x has it",
+  "uses": [
+   "positive"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   6
+  ],
+  "claim": "Positive properties are possibly instanced.",
+  "quote": "Positive properties are possibly instanced",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   7
+  ],
+  "claim": "Necessarily something is Godlike.",
+  "quote": "necessarily something is Godlike",
+  "uses": [
+   "2a1"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   3
+  ],
+  "claim": "Godlikeness is positive, and so instanced.",
+  "quote": "having every positive property, is positive",
+  "uses": [
+   "positive"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   8
+  ],
+  "claim": "Whatever is true is necessarily true.",
+  "quote": "whatever is true is necessarily true",
+  "uses": [
+   "2a2"
+  ]
+ }
+]

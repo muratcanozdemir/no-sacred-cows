@@ -1,0 +1,33 @@
+[
+ {
+  "title": "One cause of the totality",
+  "premise": "If there are possible things, one thing gives existence to all of them together.",
+  "props": [
+   "1a2",
+   "2a1"
+  ],
+  "source": "Ishārāt IV.12, which argues for an external cause; Hume (Dialogues IX) denies it. Related: al-Ghazali's Incoherence, against the philosophers on endless causes, read here only at second hand.",
+  "cost": "The premise does all the work an argument against infinite regress would do.",
+  "thm": "necessary_exists"
+ },
+ {
+  "title": "Existence waits on the whole series",
+  "premise": "A thing exists only if it is uncaused or some cause of it already exists, with no endless going back.",
+  "props": [
+   "3a1"
+  ],
+  "source": "ʿArshiyya, “that is impossible”; related: Aristotle, Metaphysics II.2.",
+  "cost": "It is the denial of the infinite regress that the Najāt's version did without.",
+  "thm": "possibles_terminate"
+ },
+ {
+  "title": "Causes necessitate",
+  "premise": "Wherever a cause exists, its effect does.",
+  "props": [
+   "4a1"
+  ],
+  "source": "Najāt, that the possible must become necessary through its cause. al-Ghazali rejects necessary connection (Tahafut, discussion 17), at second hand.",
+  "cost": "With a necessary cause nothing that follows from it could fail to exist.",
+  "thm": "effects_in_every_world"
+ }
+]

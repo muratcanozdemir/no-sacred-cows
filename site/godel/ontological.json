@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "label": "Ax. 1",
+  "section": 1,
+  "text": "A property is positive just when its negation is not positive.",
+  "notes": []
+ },
+ {
+  "n": 2,
+  "label": "Ax. 2",
+  "section": 1,
+  "text": "A property necessarily entailed by a positive property is positive.",
+  "notes": []
+ },
+ {
+  "n": 3,
+  "label": "Ax. 3",
+  "section": 1,
+  "text": "Being Godlike, that is, having every positive property, is positive.",
+  "notes": []
+ },
+ {
+  "n": 4,
+  "label": "Ax. 4",
+  "section": 1,
+  "text": "A positive property is necessarily positive.",
+  "notes": []
+ },
+ {
+  "n": 5,
+  "label": "Ax. 5",
+  "section": 1,
+  "text": "Necessary existence is positive: a thing has it when every essence of the thing is necessarily instanced. In Scott's version an essence of x is a property that x has and that necessarily entails every property of x. Gödel's manuscript of 1970 leaves out that x has it.",
+  "notes": []
+ },
+ {
+  "n": 6,
+  "label": "Th.",
+  "section": 2,
+  "text": "Positive properties are possibly instanced; so possibly something is Godlike.",
+  "notes": []
+ },
+ {
+  "n": 7,
+  "label": "Th.",
+  "section": 2,
+  "text": "Being Godlike is an essence of whatever is Godlike; so necessarily something is Godlike.",
+  "notes": []
+ },
+ {
+  "n": 8,
+  "label": "Sobel",
+  "section": 3,
+  "text": "From the axioms it follows that whatever is true is necessarily true.",
+  "notes": []
+ }
+]

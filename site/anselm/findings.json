@@ -1,0 +1,30 @@
+[
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "The premise about greatness carries the conclusion",
+  "thm": "premise_is_the_conclusion",
+  "note": "That the premises are no easier to grant than the conclusion is an old complaint; Lewis (1970) puts it as a choice between readings."
+ },
+ {
+  "prop": "1a3",
+  "status": "known",
+  "title": "The argument is valid without modal logic",
+  "thm": "exists_in_reality",
+  "note": "Barnes (1972) and Oppenheimer and Zalta (1991)."
+ },
+ {
+  "prop": "3a2",
+  "status": "unsearched",
+  "title": "The island needs a premise Anselm's argument does not",
+  "thm": "parody_not_from_premises",
+  "note": "The point that parodies can be resisted this way is familiar; this exact countermodel was not looked for."
+ },
+ {
+  "prop": "4a1",
+  "status": "unsearched",
+  "title": "The reply's argument needs no comparison of the real with the unreal",
+  "thm": "reply_one_without_comparison",
+  "note": "The second argument has been discussed since Malcolm (1960); this form of the point was not looked for."
+ }
+]

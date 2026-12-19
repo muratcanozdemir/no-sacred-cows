@@ -1,0 +1,30 @@
+[
+ {
+  "prop": "1a4",
+  "status": "known",
+  "title": "The proof does not rule out an infinite regress",
+  "thm": "necessary_exists",
+  "note": "Stated in the text and by its commentators."
+ },
+ {
+  "prop": "2a1",
+  "status": "known",
+  "title": "Many causes together are not excluded",
+  "thm": "plural_cause_needs_no_outside",
+  "note": "Morvarid (2022)."
+ },
+ {
+  "prop": "1a4",
+  "status": "unsearched",
+  "title": "With finitely many things and no circle, no premise about the whole is needed",
+  "thm": "finite_needs_no_totality",
+  "note": "Elementary; it was not looked for."
+ },
+ {
+  "prop": "4a1",
+  "status": "known",
+  "title": "Necessitation leaves nothing that could have been otherwise",
+  "thm": "effects_in_every_world",
+  "note": "The long-standing charge of necessitarianism, which Avicennans in part accept."
+ }
+]

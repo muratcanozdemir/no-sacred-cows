@@ -1,0 +1,12 @@
+[
+ {
+  "title": "The axioms of positivity",
+  "premise": "Positivity takes exactly one of each property and its negation, and passes to whatever is necessarily entailed.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Leibniz on perfections as simple positive qualities whose compatibility must be shown (Monadology §45).",
+  "cost": "The axioms do not say which properties, or which being.",
+  "thm": "any_individual_can_be_god"
+ }
+]

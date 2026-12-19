@@ -1,0 +1,125 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "Whatever is in motion is moved by another.",
+  "quote": "whatever is in motion must be put in motion by another",
+  "uses": [
+   "act"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   1
+  ],
+  "claim": "The series of movers cannot go on to infinity.",
+  "quote": "this cannot go on to infinity",
+  "uses": [
+   "series"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   1
+  ],
+  "claim": "So there is a first mover, moved by no other, which is God.",
+  "quote": "it is necessary to arrive at a first mover",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   2
+  ],
+  "claim": "Nothing is the efficient cause of itself.",
+  "quote": "for so it would be prior to itself",
+  "uses": [
+   "order"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   2
+  ],
+  "claim": "Without a first cause there would be no effects, so there is a first.",
+  "quote": "if there be no first cause among efficient causes, there will be no ultimate",
+  "uses": [
+   "2a1",
+   "series"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   3
+  ],
+  "claim": "If everything can not-be, at one time nothing existed.",
+  "quote": "if everything is possible not to be, then at one time there could have been nothing",
+  "uses": [
+   "perish"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   3
+  ],
+  "claim": "Had there been nothing, there would be nothing now.",
+  "quote": "even now there would be nothing in existence",
+  "uses": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "3a3",
+  "paras": [
+   3
+  ],
+  "claim": "Necessary beings cannot get their necessity from one another without end.",
+  "quote": "having of itself its own necessity",
+  "uses": [
+   "series",
+   "3a2"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   4
+  ],
+  "claim": "More and less are said by nearness to a maximum, so there is a maximum.",
+  "quote": "there is something which is truest, something best",
+  "uses": [
+   "degrees"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   5
+  ],
+  "claim": "What lacks intelligence and acts for an end is directed by an intelligent being.",
+  "quote": "unless it be directed by some being endowed with knowledge and intelligence",
+  "uses": [
+   "ends"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   5
+  ],
+  "claim": "So one intelligent being directs all natural things.",
+  "quote": "some intelligent being exists by whom all natural things are directed",
+  "uses": [
+   "5a1"
+  ]
+ }
+]

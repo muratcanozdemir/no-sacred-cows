@@ -1,0 +1,37 @@
+[
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "The regress step assumes a first",
+  "thm": "series_needs_derivation",
+  "note": "A standard charge; defenders answer with series ordered per se."
+ },
+ {
+  "prop": "3a1",
+  "status": "known",
+  "title": "The third way shifts its quantifiers",
+  "thm": "shift_refutes_third_way",
+  "note": "Kenny (1969) and many since."
+ },
+ {
+  "prop": "3a1",
+  "status": "unsearched",
+  "title": "The shift is sound with finitely many things and endless time",
+  "thm": "finitely_many_perish",
+  "note": "Elementary; defences with added premises exist and were not read."
+ },
+ {
+  "prop": "3a2",
+  "status": "unsearched",
+  "title": "The second half of the third way needs discrete time",
+  "thm": "nothing_then_something_not_excluded",
+  "note": "It was not looked for."
+ },
+ {
+  "prop": "5a2",
+  "status": "known",
+  "title": "Each thing's director need not be one director",
+  "thm": "directors_not_one",
+  "note": "The same shift, widely noted."
+ }
+]

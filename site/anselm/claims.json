@@ -1,0 +1,125 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "Who understands the words has in mind a being than which nothing greater can be conceived.",
+  "quote": "understands what he hears, and what he understands is in his understanding",
+  "uses": [
+   "words"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   2
+  ],
+  "claim": "What exists only in the understanding can be surpassed.",
+  "quote": "then it can be conceived to exist in reality; which is greater",
+  "uses": [
+   "greater"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   2
+  ],
+  "claim": "Therefore the being than which nothing greater can be conceived exists in reality.",
+  "quote": "the very being, than which nothing greater can be conceived, is one, than which a greater can be conceived",
+  "uses": [
+   "1a1",
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   2
+  ],
+  "claim": "There is one such being: “that” than which.",
+  "quote": "that, than which nothing greater can be conceived, cannot exist in the understanding alone",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   3
+  ],
+  "claim": "What cannot be conceived not to exist is greater, so the unsurpassed cannot be so conceived.",
+  "quote": "this is greater than one which can be conceived not to exist",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   4
+  ],
+  "claim": "The fool says in words what cannot be conceived in fact.",
+  "quote": "although this is possible according to the words",
+  "uses": [
+   "2a1",
+   "words"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   5
+  ],
+  "claim": "If understanding the words puts a thing in the understanding, unreal things are there too.",
+  "quote": "all manner of unreal objects",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   6
+  ],
+  "claim": "By the same reasoning the most excellent island exists.",
+  "quote": "any land which really exists will be more excellent than it",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   7
+  ],
+  "claim": "What does not exist could be conceived to begin; the unsurpassed could not; so it exists.",
+  "quote": "can be conceived to exist through a beginning",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   8
+  ],
+  "claim": "No other description will carry the reasoning.",
+  "quote": "except that than which a greater cannot be conceived",
+  "uses": [
+   "3a2"
+  ]
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   9
+  ],
+  "claim": "“Greater than all others” does not support the argument as “than which none greater can be conceived” does.",
+  "quote": "cannot be demonstrated in the same way",
+  "uses": [
+   "1a2"
+  ]
+ }
+]

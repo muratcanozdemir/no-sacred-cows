@@ -1,0 +1,32 @@
+[
+ {
+  "title": "The series has a ground",
+  "premise": "The whole of the dependent beings depends on some independent being.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Leibniz, On the Ultimate Origination of Things (1697); Wollaston's hanging chain, quoted in Clarke's note. Hume (Dialogues IX) denies that the whole needs a cause beyond its parts.",
+  "cost": "It is close to the conclusion.",
+  "thm": "independent_exists"
+ },
+ {
+  "title": "Grounded in another or in itself",
+  "premise": "Whatever exists either depends on another or exists necessarily.",
+  "props": [
+   "3a1"
+  ],
+  "source": "Clarke, I; Leibniz, Monadology §32. Waterland pressed Clarke on what grounds necessity itself, at second hand.",
+  "cost": "If every contingent truth also needs a necessitating reason, nothing is contingent.",
+  "thm": "independent_is_necessary"
+ },
+ {
+  "title": "Independent things come apart",
+  "premise": "Of two independent beings, either could exist without the other.",
+  "props": [
+   "4a1"
+  ],
+  "source": "Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise.",
+  "cost": "Hume turns the same principle against necessary existence.",
+  "thm": "only_one_necessary"
+ }
+]

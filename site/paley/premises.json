@@ -1,0 +1,42 @@
+[
+ {
+  "title": "No contrivance without a contriver",
+  "premise": "Whatever shows relation of parts to an end had an intelligent author.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Cicero, De natura deorum II, the sundial; Ray, The Wisdom of God (1691). Hume, Dialogues II, V and VIII, attacks it before Paley. At second hand.",
+  "cost": "Applied to the designer, it starts a regress unless the designer shows no contrivance.",
+  "thm": "designer_regress"
+ },
+ {
+  "title": "The hypotheses start level",
+  "premise": "Before the mark is seen, design is not much less probable than its absence.",
+  "props": [
+   "1a2"
+  ],
+  "source": "Sober's likelihood reading, which holds that priors are what the argument cannot supply.",
+  "cost": "The premise is what the atheist denies.",
+  "thm": "equal_priors"
+ },
+ {
+  "title": "The author, not the parent",
+  "premise": "What produced a thing from a mechanism it did not arrange is not its contriver.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Paley's own distinction of the carpenter and the stream of water (II).",
+  "cost": "It applies also to any mind that was itself produced.",
+  "thm": "length_makes_no_difference"
+ },
+ {
+  "title": "No path of small gains",
+  "premise": "There is no series of small improvements leading to the eye, each kept.",
+  "props": [
+   "3a1"
+  ],
+  "source": "Paley rejects a “principle of order” and the winnowing of chance forms (ch. V, at second hand); Darwin (1859) supplies the path.",
+  "cost": "An empirical premise, about which biology has since had much to say.",
+  "thm": "selection_needs_path"
+ }
+]

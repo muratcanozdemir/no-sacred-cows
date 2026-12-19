@@ -344,6 +344,23 @@ def home():
 <p><cite>A Treatise Concerning the Principles of Human Knowledge</cite>, the arguments of the Introduction and Part I.</p>
 <h2><a href="locke/">Locke</a></h2>
 <p><cite>An Essay Concerning Human Understanding</cite>, the chapter on identity and diversity.</p>
+</div>
+<h1 id="god">Proofs of God</h1>
+<p class="lead">Arguments for the existence of God, each on its own pages.</p>
+<div class="prose">
+<h2><a href="anselm/">Anselm</a></h2>
+<p>The argument from that than which nothing greater can be conceived, with Gaunilo’s island.</p>
+<h2><a href="avicenna/">Avicenna</a></h2>
+<p>The proof that the totality of possible things needs a necessary cause.</p>
+<h2><a href="aquinas/">Aquinas</a></h2>
+<p>The Five Ways.</p>
+<h2><a href="clarke/">Clarke</a></h2>
+<p>From dependent beings to one self-existent being.</p>
+<h2><a href="paley/">Paley</a></h2>
+<p>From the watch to the contriver.</p>
+<h2><a href="godel/">Gödel</a></h2>
+<p>The ontological proof from positive properties.</p>
+<p>Other arguments for God are inside the books above: <a href="descartes/">Descartes</a>, <a href="spinoza/">Spinoza</a>, <a href="leibniz/">Leibniz</a> and <a href="berkeley/">Berkeley</a>.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

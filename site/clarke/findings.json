@@ -1,0 +1,23 @@
+[
+ {
+  "prop": "2a3",
+  "status": "known",
+  "title": "A necessary series of contingent members is not excluded",
+  "thm": "composition_refutes_whole",
+  "note": "Rowe (1975)."
+ },
+ {
+  "prop": "2a2",
+  "status": "known",
+  "title": "The argument does not need the series to be finite",
+  "thm": "independent_exists",
+  "note": "Rowe; Clarke says so himself."
+ },
+ {
+  "prop": "3a1",
+  "status": "known",
+  "title": "A necessitating reason carries necessity to what it explains",
+  "thm": "freedom_needs_unnecessitating_reason",
+  "note": "The dilemma for the principle of sufficient reason (van Inwagen, Bennett), at second hand."
+ }
+]
