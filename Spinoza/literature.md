@@ -297,3 +297,65 @@ literature, apart from those above. Treat none of them as new. Several are
 obvious places to press (III, P40 and P47; IV, P72; V, P35 against P17) and are
 likely to have been discussed. We found no earlier formalisation of Parts III,
 IV or V; the search was short.
+
+## Eighth survey: checking the findings (19 December 2026)
+
+Done **after** the Lean, to test what the accounts claimed. Several claims did
+not survive, partly on the literature and partly on re-reading Spinoza.
+
+| Source | Read |
+|---|---|
+| Elwes translation | the demonstrations and notes behind each claim below, again |
+| J. Harmat, ["Fluctuatio animi"](https://parrhesiajournal.org/wp-content/uploads/2024/08/6.-Jonathan-Harmat-Fluctuatio-Animi-On-the-Role-of-%E2%80%98Vacillation-of-Mind-in-Spinozas-Ethics.pdf), *Parrhesia* 39 (2024) | passages on P17 and contrariety |
+| L. Shapiro, ["Spinoza on the Association of Affects"](https://lisacshapiro.org/wp-content/uploads/2012/04/shapirospinozaassociationaffects-fin.pdf) | passages on P17 |
+| I. MacLean-Evans, ["External Conditions, Internal Rationality"](https://jss.rug.nl/article/download/38201/36935/53166) (on suicide) | passages on suicide, lying and Bennett |
+| J. Grey, [review of Nadler, *Think Least of Death*](https://greyjohn.msu.domains/wp-content/uploads/2023/08/Grey-on-Nadler-2020-Spinoza.pdf) | all |
+| O. Koistinen, ["Bennett on Spinoza's Philosophical Psychotherapy"](https://www.bu.edu/wcp/Papers/Mode/ModeKois.htm) | all, through a fetching tool |
+| [IEP, "Spinoza: Moral Philosophy"](https://iep.utm.edu/spin-mor/) | about the first two thirds |
+| [A. Pruss, "Spinoza and Kant on reason and universalizability"](http://alexanderpruss.blogspot.com/2011/12/spinoza-and-kant-on-reason-and.html) (blog) | the post |
+| Melamed on V, P35; Bennett and Della Rocca on III, P27; Koistinen ed., *Cambridge Companion*, on IV, P18 and V, P6 | **search summaries only** |
+
+**Not read** (refused or not found): Garrett, "A Free Man Always Acts Honestly,
+Not Deceptively"; Bennett, *A Study of Spinoza's Ethics*; Della Rocca on the
+imitation of affects.
+
+### Claims withdrawn or narrowed
+
+| Claim made | What is the case |
+|---|---|
+| III, P40 needs a further premise to turn hatred back on the other | The demonstration states it: by hypothesis I conceive no other cause of the pain (`E3.p40_by_hypothesis`) |
+| III, P47 covers only things like us | True of the first demonstration only. The note gives a second that does not use likeness |
+| IV, P18 cannot hold with III, P37 | Only if P37 makes joy and pain yield equal desires. It says each desire grows with its affect, which is compatible (`E4.p18_with_monotone_p37`) |
+| III, P28 needs a step from imagining to acting | The demonstration supplies it from the equality of mind's and body's endeavour |
+| IV, P4: the axiom only says something *can* destroy him | Spinoza does not argue from the axiom alone; his reductio is not formalised |
+| IV, P31 needs that agreement is not indifferent | The demonstration argues this from III, P6 |
+| V, P4 gives a conception of something in a state, not of it | Spinoza's note says as much: "if not absolutely, at any rate in part" |
+| III, P17 clashes with P5 | Answered by the note (different parts of the body) and IV, D5; Shapiro reads it through parts |
+
+### Claims that are not new
+
+| Claim | Precedent |
+|---|---|
+| III, P4 and P6 gaps | Bennett; SEP. Barbone and Rice answer Bennett on suicide (MacLean-Evans) |
+| III, P12: persisting is not gaining power | close to Viljanen (summary) |
+| III, P27 assumes representing is having | Bennett, as summarised: confuses representation with imitation |
+| IV, P35 needs a good that is not competed for | Spinoza's note to P34 and P36; IEP cites Della Rocca 2004, Kisner 2009, Grey 2013 |
+| IV, P72 and self-preservation | A known difficulty (IEP, citing Garrett 1990). Garrett's solution and Nadler's rejection of it: Grey's review |
+| V, P35 against P17 | Melamed is reported to call it an apparent flat contradiction (summary) |
+
+On IV, P72, Pruss also holds that the step fails for a narrower rule, but that
+the narrower rule defeats itself another way, since the lies would stop being
+believed. `E4.p72_narrow_rule` does not address that.
+
+### Claims with no precedent found
+
+This is weak evidence: the searches were short and the main commentaries were not
+read.
+
+- IV, P3: a stronger thing for every thing does not give "infinitely
+  surpassed".
+- V, P33: I, A3 alone does not pass eternity from cause to effect. I, P21-P22
+  may supply what is needed.
+- V, P6 and IV, P11. Not a clash: V, P5 uses IV, P11 and compares only with
+  conceiving simply.
+- III, P3: a joint effect of adequate and inadequate ideas. Not searched.

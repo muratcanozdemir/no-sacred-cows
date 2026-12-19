@@ -41,8 +41,9 @@ theorem p3_needs_unbounded :
   simp only [Nat.mul_add, Nat.add_mul]
   omega
 
-/-- P4: man undergoes changes he is not the adequate cause of, provided
-something stronger does act on him. -/
+/-- P4, by a shortcut from the axiom: man undergoes changes he is not the
+adequate cause of, provided something stronger does act on him. Spinoza's own
+argument is a reductio through God's power, which is not formalised here. -/
 theorem p4 {T Change : Type} (stronger : T → T → Prop) (actsOn : T → T → Prop)
     (causes : T → Change → Prop) (man : T) (ax : ∃ y, stronger y man)
     (acts : ∀ y, stronger y man → actsOn y man)
@@ -164,14 +165,23 @@ pain only ours. -/
 theorem p18 (own outside fromJoy fromPain : Nat) (j : fromJoy = own + outside)
     (p : fromPain = own) (h : 0 < outside) : fromPain < fromJoy := by omega
 
-/-- III, P37 makes desire as great as its affect. With a joy and a pain of equal
-size, that and P18 cannot both hold. -/
+/-- If III, P37 made desire equal to its affect, the same way for joy and pain,
+it could not hold with P18. -/
 theorem p18_against_p37 (desireJoy desirePain : Nat → Nat)
     (p37j : ∀ a, desireJoy a = a) (p37p : ∀ a, desirePain a = a)
     (p18 : ∀ a, 0 < a → desirePain a < desireJoy a) : False := by
   have := p18 1 Nat.one_pos
   rw [p37j, p37p] at this
   exact Nat.lt_irrefl 1 this
+
+/-- But P37 only says each desire grows with its affect. That fits P18. -/
+theorem p18_with_monotone_p37 :
+    ∃ desireJoy desirePain : Nat → Nat,
+      (∀ a b, a < b → desireJoy a < desireJoy b) ∧
+      (∀ a b, a < b → desirePain a < desirePain b) ∧
+      ∀ a, 0 < a → desirePain a < desireJoy a :=
+  ⟨fun a => 2 * a, fun a => a, fun a b h => by show 2 * a < 2 * b; omega, fun _ _ h => h,
+   fun a h => by show a < 2 * a; omega⟩
 
 /-! ### P19-P28: virtue -/
 

@@ -158,20 +158,20 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | Not harming oneself does not give resisting threats (P6) | `p6_not_from_p4` |
 | Parallel causes do not give parallel power (P11) | `p11_needs_power_preserved` |
 | Persisting does not give seeking more power (P12) | `p12_needs_more` |
-| Imitating another's hatred of me gives hatred of me, not of them (P40) | `E3.p40_imitation_keeps_object` |
-| Imitation covers only things like us (P47) | `E3.p47_needs_likeness` |
 
 ## Bondage and freedom (IV, V)
+
+None of these is claimed as new, and Spinoza answers some in his notes. See the
+last survey in `Spinoza/literature.md`.
 
 | Result | Theorem |
 |---|---|
 | Something stronger than everything does not mean man is infinitely surpassed (IV, P3) | `E4.p3_needs_unbounded` |
-| IV, P18 cannot hold with III, P37 read as desire equal to affect | `E4.p18_against_p37` |
 | "Good for human nature" is not "good for each" when a good cannot be shared (IV, P35) | `E4.p35_needs_common_good` |
 | "Break faith only to escape death" can be universal without ending common laws (IV, P72) | `E4.p72_narrow_rule` |
 | A clear conception of something in a state is not one of the state (V, P4) | `E5.p4_not_of_the_whole` |
 | God's intellectual love clashes with V, P17 if it is love as III defines it (V, P35) | `E5.p35_against_p17` |
-| Eternity of a cause does not pass to its effect by I, A3 (V, P33) | `E5.p33_needs_inheritance` |
+| Eternity of a cause does not pass to its effect by I, A3 alone (V, P33) | `E5.p33_needs_inheritance` |
 
 Full account of Part I: `Spinoza/of-god.md`.
 Account of Part II: `Spinoza/of-mind.md`. Much of it is not formalised.

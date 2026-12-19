@@ -16,10 +16,10 @@ from earlier ones. Three kinds:
 |---|---|---|
 | 1 | the translation cites IV, P3 where the step is III, P4 | `E4.p1` |
 | 3 | a stronger thing for every thing does not make man "infinitely surpassed" | `E4.p3`, `E4.p3_needs_unbounded` |
-| 4 | the axiom says something *can* destroy him, not that anything acts | `E4.p4`, `E4.p4_needs_action` |
+| 4 | formalised only by a shortcut from the axiom; Spinoza's reductio through God's power is not | `E4.p4`, `E4.p4_needs_action` |
 | 9 to 13 | follow if intensity is what asserts existence less what excludes it | `E4.p9` to `E4.p13` |
-| 18 | cannot hold together with III, P37 read as desire equal to affect | `E4.p18`, `E4.p18_against_p37` |
-| 31 | needs that what agrees with us is not merely indifferent | `E4.p31`, `E4.p31c` |
+| 18 | fits III, P37, which only makes each desire grow with its affect | `E4.p18`, `E4.p18_with_monotone_p37` |
+| 31 | the demonstration argues from III, P6 that what agrees is not indifferent; that step is a hypothesis here | `E4.p31`, `E4.p31c` |
 | 35 | "good for human nature, hence for each man" fails for a good only one can have | `E4.p35`, `E4.p35_needs_common_good` |
 | 67 | death must be thought of only through fear | `E4.p67` |
 | 68 | by P4 no one is born free, so of actual men it is empty (Spinoza's note says as much) | `E4.p68`, `E4.p68_vacuous` |
@@ -30,5 +30,5 @@ formalised. Good and evil are taken as the demonstrations use them, without a
 theory of the "model of human nature".
 
 On P35, Spinoza's answer is that the highest good is not rivalrous (P36), so the
-countermodel shows what P36 is doing rather than refuting P35. On P72, the
-countermodel meets the argument as written; defences of it were not read.
+countermodel shows what P36 is doing rather than refuting P35. The difficulty at
+P72 is well known; Garrett's solution was read only as reported. The countermodel meets the argument as written; defences of it were not read.

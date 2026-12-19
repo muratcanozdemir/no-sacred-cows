@@ -108,23 +108,26 @@ demonstrations are short chains of earlier results, and the Lean confirms that
 the chain closes once each link is written down as a hypothesis. It does not show
 that the links are true, and a few theorems assume nearly what they conclude.
 
-What the exercise is good for is finding the places where a link is missing:
+Checking the failures against the literature and against Spinoza's own notes
+thinned them out. Several that I first reported were answered in his text: the
+turn from being hated to hating (III, P40), joy at an enemy's harm (III, P47),
+and the strength of desire (IV, P18).
 
-- **Self-destruction** (III, P4). A definition can hold of a thing now and the
-  thing can still end by itself.
-- **Endeavour** (III, P6 and P12). Not harming yourself is not resisting harm,
-  and persisting is not seeking more power.
-- **Hatred returned** (III, P40). Imitating someone's hatred of me gives hatred
-  of me. Turning it back on them is a further step.
-- **The common good** (IV, P35). Reason's agreement needs goods that one person's
-  having does not take from another.
-- **Good faith** (IV, P72). The universal rule "break faith only to escape death"
-  does not end common laws.
-- **God's love** (V, P35). If it is the affect defined in Part III, it clashes
-  with V, P17, which gives God no joy.
+What remains:
 
-The first two are known objections. I have not checked the others against the
-literature and do not claim them as new.
+- **Self-destruction and endeavour** (III, P4 and P6). Bennett's objections.
+- **Imitation** (III, P27). Representing a feeling is not having it. Also
+  Bennett's.
+- **The common good** (IV, P35). It rests on a good that is not competed for,
+  as Spinoza says himself.
+- **Good faith** (IV, P72). The tension with self-preservation is well known. A
+  rule of breaking faith only to escape death leaves common laws possible,
+  though it may defeat itself in another way.
+- **God's love** (V, P35). The clash with V, P17 is known.
+- **Two small points with no precedent found:** "infinitely surpassed" (IV, P3)
+  and the eternity of love (V, P33). The search for them was short.
+
+I do not claim that any of this is new.
 
 ## What is not new
 

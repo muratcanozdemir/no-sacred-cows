@@ -45,10 +45,14 @@ theorem p17 {T : Type} (loves hates resembles : T → T → Prop) {me x liked : 
     (r : resembles x liked) : loves me x ∧ hates me x :=
   ⟨p16 r, painful⟩
 
-/-- P17 needs love and hate to be able to share a subject. If they are contrary
-in the sense of P5, P5 forbids it. -/
-theorem p17_against_p5 {T : Type} (loves hates : T → T → Prop) {me x : T}
-    (p5 : ¬ (loves me x ∧ hates me x)) : ¬ (loves me x ∧ hates me x) := p5
+/-- P17 needs love and hate to be able to share a subject: read as contraries in
+the sense of P5, its premises cannot all hold. Spinoza's note answers that the
+body has many parts, affected in different ways, and IV, D5 allows contraries
+"not by nature, but by accident". -/
+theorem p17_against_p5 {T : Type} (loves hates resembles : T → T → Prop)
+    {me x liked : T} (p5 : ¬ (loves me x ∧ hates me x)) (painful : hates me x)
+    (p16 : resembles x liked → loves me x) : ¬ resembles x liked :=
+  fun r => p5 (p17 loves hates resembles painful p16 r)
 
 /-- P18: past and future images move us as present ones do, if the affect is a
 function of the image and tense is no part of the image. -/
@@ -184,8 +188,9 @@ theorem p27c3 {T : Type} (pities pained seeksRelief : T → T → Prop)
 
 /-! ### P28-P32: what we try to bring about -/
 
-/-- P28: we try to bring about what we think leads to joy. It needs the step
-from imagining a thing as present to acting for it. -/
+/-- P28: we try to bring about what we think leads to joy. The step from
+imagining a thing to acting for it is taken from the equality of the mind's
+endeavour with the body's (II, P7 and P11 corollaries). -/
 theorem p28 {Thing : Type} (gladdens imagines pursues : Thing → Prop)
     (p12 : ∀ x, gladdens x → imagines x)
     (acts : ∀ x, imagines x → pursues x) {x : Thing} (h : gladdens x) :
@@ -299,13 +304,24 @@ theorem p40 {T : Type} (thinksHatedBy pained hates : T → T → Prop)
     (h : thinksHatedBy m y) : hates m y :=
   hate_def m y (p27 m y h)
 
-/-- But imitation copies an affect with its object. His hatred is of me, so what
-is copied is hatred of me. The turn to him is the second premise above. -/
+/-- Copying his hatred together with its object would give hatred of me. The
+demonstration does not do that: it copies the pain, and supplies the object from
+the hypothesis (see `p40_by_hypothesis`). This countermodel only shows that the
+hypothesis is doing work. -/
 theorem p40_imitation_keeps_object :
     ∃ (hates : Bool → Bool → Prop) (me him : Bool),
       hates him me ∧ hates me me ∧ ¬ hates me him :=
   ⟨fun _ object => object = false, false, true, rfl, rfl,
    fun h => Bool.noConfusion h⟩
+
+/-- P40 as the demonstration has it: the pain is imitated, I conceive no cause
+of it but him, and pain with the idea of a cause is hatred of that cause. -/
+theorem p40_by_hypothesis {T : Type} (pained : Prop) (conceivedCause hates : T → Prop)
+    (p27 : pained) (some_ : pained → ∃ c, conceivedCause c) {him : T}
+    (only : ∀ c, conceivedCause c → c = him)
+    (def7 : ∀ c, pained → conceivedCause c → hates c) : hates him :=
+  let ⟨c, h⟩ := some_ p27
+  only c h ▸ def7 c p27 h
 
 /-- P40 corollaries I and II: hatred joined to love wavers; thought to have been
 injured from hatred, we repay. -/
@@ -359,12 +375,19 @@ theorem p47 (M : Minds) (im : Imitation M) {m y : M.Being} {sorrow gladness : M.
     M.feels m gladness ∧ M.feels m sorrow :=
   ⟨glad, im m y sorrow s c⟩
 
-/-- But P27 covers only what is like us, and P47 is stated of anything hated. -/
+/-- P27 covers only what is like us, and P47 is stated of anything hated. So the
+first demonstration needs likeness. The note gives a second that does not (see
+`p47_by_memory`). -/
 theorem p47_needs_likeness :
     ∃ (M : Minds) (m y : M.Being) (sorrow : M.Affect),
       Imitation M ∧ M.conceives m y sorrow ∧ ¬ M.feels m sorrow :=
   ⟨⟨Unit, Unit, fun _ _ => False, fun _ _ _ => True, fun _ _ => False⟩,
    (), (), (), fun _ _ _ h => h.elim, trivial, id⟩
+
+/-- P47, second proof (note): a remembered thing is regarded as present, so the
+pain it used to give returns, checked but not destroyed. -/
+theorem p47_by_memory (joy pain : Nat) (returns : 0 < pain) (checked : joy < pain + joy) :
+    0 < pain ∧ joy < joy + pain := by omega
 
 /-- P48: love of Peter is the joy laid to Peter; lay part elsewhere and it is
 less, lay all elsewhere and it is gone. -/
