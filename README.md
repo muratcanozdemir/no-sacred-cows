@@ -36,7 +36,7 @@ hypotheses. The text is Project Gutenberg 9662.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 17 | 34 | 4 | 14 | 6 |
+| 16 | 35 | 4 | 14 | 6 |
 
 | Result | Theorem |
 |---|---|

@@ -254,4 +254,16 @@ theorem a11_needs_same_way :
       infers false ∧ ¬ argues false ∧ infers true ∧ argues true :=
   ⟨fun _ => True, fun a => a = true, trivial, Bool.false_ne_true, trivial, rfl⟩
 
+/-- ¶33's own step. What a child argues must be simple enough for us to produce;
+we can produce no such argument; so the child does not argue. -/
+theorem a11_child {Argument : Type} (childUses weCanGive : Argument → Prop)
+    (simple : ∀ a, childUses a → weCanGive a) (none : ∀ a, ¬ weCanGive a) :
+    ∀ a, ¬ childUses a :=
+  fun a h => none a (simple a h)
+
+/-- A child might follow a reason that no one can state. -/
+theorem a11_needs_simplicity :
+    ∃ childUses weCanGive : Unit → Prop, childUses () ∧ ∀ a, ¬ weCanGive a :=
+  ⟨fun _ => True, fun _ => False, trivial, fun _ h => h⟩
+
 end Hume.H4

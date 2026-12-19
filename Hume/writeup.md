@@ -28,7 +28,7 @@ work is in seeing which premise each one needs.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 17 | 34 | 4 | 14 | 6 |
+| 16 | 35 | 4 | 14 | 6 |
 
 ## Induction
 
@@ -71,6 +71,12 @@ The Copy Principle, that every idea copies an impression, has a counterexample
 in Hume's own hand: the shade of blue never seen but imagined. He keeps the
 principle and, in the next paragraph, turns it into a test for empty words. The
 test needs the principle without exceptions.
+
+The mind, Hume says, compounds, transposes, augments and diminishes what sense
+gives it, and adds no material. Only compounding plainly adds none. A higher
+degree than any met is new unless degrees are not material
+(`H2.a2_needs_no_new_degree`). Locke's answer, that enlarging is compounding of
+ideas of one kind, fits numbers better than shades.
 
 ## Cause, liberty
 

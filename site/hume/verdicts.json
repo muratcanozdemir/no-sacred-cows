@@ -29,10 +29,11 @@
   ]
  },
  "2a2": {
-  "v": "follows",
-  "note": "If compounding is the only operation, no new material appears.",
+  "v": "premise",
+  "note": "Compounding adds no new material. ¶13 also allows augmenting and diminishing: needs that a higher or lower degree of a quality met is not new material.",
   "thm": [
-   "H2.a2"
+   "H2.a2",
+   "H2.a2_needs_no_new_degree"
   ]
  },
  "2a3": {
@@ -159,10 +160,12 @@
  },
  "4a11": {
   "v": "premise",
-  "note": "Needs that adults draw the inference the same way children do. It shows how we infer, not that the inference lacks support.",
+  "note": "Needs that what a child argues we could state, and that adults draw the inference the same way. It shows how we infer, not that the inference lacks support.",
   "thm": [
    "H4.a11",
-   "H4.a11_needs_same_way"
+   "H4.a11_needs_same_way",
+   "H4.a11_child",
+   "H4.a11_needs_simplicity"
   ]
  },
  "5a1": {
@@ -274,7 +277,7 @@
  },
  "7a3": {
   "v": "premise",
-  "note": "Needs that whatever power is felt is known through and through.",
+  "note": "Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise.",
   "thm": [
    "H7.a3",
    "H7.a3_needs_transparency"
@@ -444,10 +447,11 @@
  },
  "10a9": {
   "v": "fails",
-  "note": "From 'none has' to 'none can' is the step §4 refuses; independent witnesses pass any odds.",
+  "note": "From 'none has' to 'none can' is the step §4 refuses. Witnesses independent given the facts pass any odds; witnesses who merely do not hear one another need not (Ahmed).",
   "thm": [
    "H10.a9_refutes_never",
-   "H10.a9_needs_independence"
+   "H10.a9_needs_independence",
+   "H10.a9_needs_conditional_independence"
   ]
  },
  "10a10": {
@@ -534,7 +538,7 @@
  },
  "12a5": {
   "v": "fails",
-  "note": "Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction.",
+  "note": "Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction. Hume's footnote proposes its own way out: no ideas of quantity are abstract.",
   "thm": [
    "H12.a5_refutes_contradiction",
    "H12.a5_refutes_infinitesimal",

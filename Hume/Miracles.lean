@@ -137,6 +137,35 @@ theorem a9_needs_independence (odds : Nat → Nat) (copies : ∀ n, 0 < n → od
     (against : Nat) (h : 2 ≤ against) : ∀ n, 0 < n → ¬ against < odds n :=
   fun n hn h' => by rw [copies n hn] at h'; omega
 
+/-- Ahmed's point, at its extreme. No witness hears another, yet all may share a
+liability that we do not know of. Take `k` equally likely cases. If the event
+happened, `n` witnesses all report it in every case. If it did not, they all
+report it in the one case where they are all taken in. However many they are,
+their agreement favours the event `k` to `1` and no more. -/
+def allReport (k n : Nat) (says : Nat → Bool) : Nat :=
+  ((List.range k).filter fun c => (List.range n).all fun _ => says c).length
+
+theorem a9_needs_conditional_independence (k n : Nat) (hk : 0 < k) (hn : 0 < n) :
+    allReport k n (fun _ => true) = k * allReport k n (fun c => c == 0) := by
+  have every : ∀ b : Bool, ((List.range n).all fun _ => b) = b := by
+    intro b
+    cases b
+    · cases n with
+      | zero => omega
+      | succ m => simp [List.range_succ]
+    · simp
+  have one : ∀ m, ((List.range (m + 1)).filter fun c => c == 0).length = 1 := by
+    intro m
+    induction m with
+    | zero => decide
+    | succ m ih => rw [List.range_succ, List.filter_append, List.length_append, ih]; simp
+  cases k with
+  | zero => omega
+  | succ m =>
+    have all : ((List.range (m + 1)).filter fun _ => true) = List.range (m + 1) :=
+      List.filter_eq_self.2 fun _ _ => rfl
+    simp only [allReport, every, one, all, List.length_range, Nat.mul_one]
+
 /-- §10 ¶99. The same witnesses can settle one marvel and not another: eight days
 of darkness, with analogies, against a dead queen's return. -/
 theorem a10 : ∃ d f darkness return_ : Nat, darkness ≤ d ∧ return_ ≤ d ∧

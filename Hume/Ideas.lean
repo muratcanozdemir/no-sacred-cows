@@ -68,6 +68,14 @@ theorem a2 {S : Type} (sensed : S → Prop) (i : Idea S) (h : i.From sensed) :
     · exact ihx h.1 s h'
     · exact ihy h.2 s h'
 
+/-- ¶13 also names augmenting and diminishing, which compounding does not cover.
+A degree one above a degree met need not have been met: the step is new material
+unless a higher degree of a quality met counts as the same material. ¶16's shade
+is such a case. -/
+theorem a2_needs_no_new_degree :
+    ∃ (met_ : Nat → Prop) (degree : Nat), met_ degree ∧ ¬ met_ (degree + 1) :=
+  ⟨fun d => d = 0, 0, rfl, by decide⟩
+
 /-- §2 ¶14. Every idea surveyed so far was copied, and the next one need not be. -/
 theorem a3_needs_projection (n : Nat) :
     ∃ copied : History, (∀ i, i < n → copied i = true) ∧ copied n = false :=

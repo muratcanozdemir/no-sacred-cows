@@ -40,6 +40,11 @@ relation as the passing on of all authority.
 **A tension.** §6 assigns equal probability to the faces of a die before any
 throw. That is an assignment of the kind the second horn needs not to help.
 
+**Infants (§4.11).** Hume's step has two parts. What a child argued we could
+state, and we cannot (`H4.a11_child`), so the child does not argue; and adults
+infer as children do. Drop the first and a child may follow a reason no one can
+state (`H4.a11_needs_simplicity`).
+
 **What fails as written.** §4.9 says reason would conclude as much from one
 instance as from a hundred. Probability by rule does not.
 
@@ -59,7 +64,7 @@ instance as from a hundred. Probability by rule does not.
 | §4.8 | premise | The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too. | `H4.a8`, `H4.a8_sequences`, `H4.a8_needs_no_apriori`, `H4.weight_splits`, `H4.a8_needs_restriction`, `H4.a8_regress`, `H4.a8_needs_one_principle`, `H4.a8_needs_all_authority`, `H4.a8_exchange_needs_more`, `H4.a8_most_samples_match`, `H4.a8_needs_prior` |
 | §4.9 | fails | Probability by Laplace's rule says more after a hundred instances than after one. | `H4.a9_refutes_invariance`, `H4.a9_demonstrative` |
 | §4.10 | follows | The look can go on without the power. | `H4.a10` |
-| §4.11 | premise | Needs that adults draw the inference the same way children do. It shows how we infer, not that the inference lacks support. | `H4.a11`, `H4.a11_needs_same_way` |
+| §4.11 | premise | Needs that what a child argues we could state, and that adults draw the inference the same way. It shows how we infer, not that the inference lacks support. | `H4.a11`, `H4.a11_needs_same_way`, `H4.a11_child`, `H4.a11_needs_simplicity` |
 | §5.1 | premise | Needs that custom is indifferent to what we find out about it. | `H5.a1`, `H5.a1_needs_independence` |
 | §5.2 | premise | Elimination needs that reason and custom are the only candidates. | `H5.a2`, `H5.a2_needs_only_two` |
 | §5.3 | fails | Probability by rule grows with the instances too. | `H5.a3_refutes_only` |
@@ -84,7 +89,7 @@ What was read for each source is in `literature.md`.
 | §4.3 | What the mind clearly conceives could be so, and distinct events can be combined in any way. | Treatise 1.2.2, "an established maxim in metaphysics, That whatever the mind clearly conceives, includes the idea of possible existence". |
 | §4.8 | No probability reckoned before experience makes the unobserved likely to resemble the observed. | None found. Millican names this as the gap in the argument. |
 | §4.9 | Resolved by a charitable reading. Read 'reason' as demonstrative reason: identical instances entail no more about the next than one does. It holds too of probability if every run is equally likely, which is what 4a8's premise allows. | Treatise 1.3.6 separates knowledge and probability |
-| §4.11 | Like performances in different beings have like causes. | Treatise 1.3.16 offers this as a touchstone for any system. |
+| §4.11 | Like performances in different beings have like causes. For infants: whatever they argue is simple enough for a philosopher to state. | Treatise 1.3.16 offers this as a touchstone for any system. |
 | §5.1 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
 | §5.2 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
 | §5.3 | Resolved by a charitable reading. Say that custom is the only explanation once probability has been shown to rest on it, which is 4a8 and its premise. | Treatise 1.3.6 |
@@ -92,5 +97,5 @@ What was read for each source is in `literature.md`.
 | §5.8 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
 | §6.1 | Each face of a die is to be thought as probable as any other. | Related: Treatise 1.3.11 divides probability into that founded on chances and on causes. |
 | §6.2 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
-| §9.1 | Like performances in different beings have like causes. | Treatise 1.3.16 offers this as a touchstone for any system. |
+| §9.1 | Like performances in different beings have like causes. For infants: whatever they argue is simple enough for a philosopher to state. | Treatise 1.3.16 offers this as a touchstone for any system. |
 | §9.2 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
