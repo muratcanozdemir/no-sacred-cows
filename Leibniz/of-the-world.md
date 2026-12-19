@@ -18,7 +18,7 @@ for each (VI.3).
 |---|---|---|---|
 | IV.1 | premise | Two closed things of different make can agree for ever with no one adjusting either. It needs that dependence is either physical or arranged. | `agreement_needs_no_likeness` |
 | IV.2 | premise | Needs that neither of two substances is the more distinct in every respect. | `mutuality_needs_neither_dominant` |
-| IV.3 | follows | The principle of reason applied to a choice. At most one world can have such a reason. | `reason_unique` |
+| IV.3 | follows | The principle of sufficient reason (§32) applied to the choice. | `choice_has_reason`, `reason_unique` |
 | IV.4 | premise | Other rankings could ground a choice. It needs that only perfection is a reason. | `choice_needs_only_perfection` |
 | IV.5 | premise | Needs that there is one best world. With no maximum or a tie at the top nothing has a reason. | `reason_unique`, `best_needs_maximum`, `no_maximum_no_reason`, `tie_no_reason` |
 | IV.6 | premise | A closed monad that keeps step with a universe all of which it feels must differ for every difference in it. It needs that it feels all. | `Monad.mirrors`, `isolated_need_not_mirror` |
@@ -31,11 +31,11 @@ for each (VI.3).
 | V.3 | premise | A mirror that only keeps differences can scramble order. It needs expression as Leibniz defines it to Arnauld, a constant and ruled relation, taken to carry order over. | `order_needs_more_than_faithfulness` |
 | V.4 | premise | It follows if a body expresses matter part by part: what keeps the part relation cannot put endless division into a division that ends. Keeping differences alone does not need it, since one partless thing can do that. | `body_divided_without_end`, `expression_carries_division`, `expression_needs_no_parts`, `finite_portion_cannot_express` |
 | V.5 | premise | Endless division puts no life anywhere. It needs that each portion has an entelechy of its own. | `life_needs_more_than_division` |
-| V.6 | follows | If every portion leaves in time, none stays for ever. | `no_matter_for_ever` |
-| V.7 | follows | Given that the soul lasts and is never without a body (§72). | `animal_lasts` |
+| V.6 | restates | The hypothesis, that every portion leaves in time, is the conclusion in other words. | `no_matter_for_ever` |
+| V.7 | restates | That the soul lasts and is never without a body is assumed, and that is the conclusion. | `animal_lasts` |
 | V.8 | follows | Two closed things each keeping step with one universe agree for ever. | `agree_of_one_universe` |
 | V.9 | fails | Conserving force and total direction does not fix how bodies move. Something else could still choose. | `conservation_not_determination`, `any_parting_conserves` |
-| V.10 | follows | What keeps to its own law goes as it would alone. | `as_if_no_souls` |
+| V.10 | restates | That each body follows its own law whatever the soul does is assumed. | `as_if_no_souls` |
 | VI.1 | restates | That the state is as good as its monarch is what is being said. | `best_city` |
 | VI.2 | premise | A law of nature may allow no history in which that happens. It needs that the best world is one where it does. | `requital_needs_such_a_world` |
 | VI.3 | fails | The best whole need not be best for each part, as Theodicy §214 allows. | `best_whole_not_best_part`, `best_whole_any_loss` |

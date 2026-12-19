@@ -1,7 +1,7 @@
 {
  "1a1": {
-  "v": "follows",
-  "note": "With possible read as caused, this is excluded middle.",
+  "v": "restates",
+  "note": "With possible read as not necessary, this is excluded middle.",
   "thm": [
    "either"
   ]

@@ -100,10 +100,8 @@
  },
  "2a3": {
   "v": "follows",
-  "note": "The chain can hold while what it is made of changes.",
-  "thm": [
-   "persons_and_souls_cross"
-  ]
+  "note": "Self reaches as far as what is felt; the severed hand is not.",
+  "thm": ["severed_hand", "persons_and_souls_cross"]
  },
  "2a4": {
   "v": "follows",
@@ -113,8 +111,8 @@
   ]
  },
  "2a5": {
-  "v": "follows",
-  "note": "Where consciousness suffices, a deed that was done and is recalled is one's own. Only a deed never done is left for goodness to rule out.",
+  "v": "restates",
+  "note": "That whatever seems done was done by the same person is assumed.",
   "thm": [
    "recalled_deeds_are_ones_own"
   ]
@@ -130,10 +128,8 @@
  },
  "3a1": {
   "v": "follows",
-  "note": "The chain runs from one body to another.",
-  "thm": [
-   "persons_and_souls_cross"
-  ]
+  "note": "Consciousness for the person, the body too for the man (§15).",
+  "thm": ["prince_and_cobbler", "persons_and_souls_cross"]
  },
  "3a2": {
   "v": "follows",
@@ -152,8 +148,8 @@
   ]
  },
  "3a4": {
-  "v": "follows",
-  "note": "Self goes where the chain goes.",
+  "v": "restates",
+  "note": "That the finger would be the person is the account of self applied to the case supposed.",
   "thm": [
    "persons_and_souls_cross"
   ]
@@ -192,11 +188,8 @@
  },
  "3a9": {
   "v": "follows",
-  "note": "Each account of man can come apart from the chains.",
-  "thm": [
-   "persons_and_souls_cross",
-   "separate_streams_two_persons"
-  ]
+  "note": "Case by case: on each of the three accounts one man can have two streams of consciousness.",
+  "thm": ["no_account_of_man_gives_the_person", "persons_and_souls_cross", "separate_streams_two_persons"]
  },
  "3a10": {
   "v": "fails",

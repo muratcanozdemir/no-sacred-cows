@@ -29,9 +29,9 @@ do not contradict, taken in two relations, goes through (III.9).
 | III.7 | premise | The argument is valid. It needs that spontaneity in thought is freedom in action. | `K3.a7`, `K3.a7_needs_practical` |
 | III.8 | premise | Needs that what grounds has the authority to govern. | `K3.a8`, `K3.a8_needs_priority` |
 | III.9 | follows | A model has both; in one and the same relation they could not hold. | `K3.a9`, `K3.a9_needs_two_relations` |
-| III.10 | follows | If all that is known is sensible. | `K3.a10` |
+| III.10 | follows | To borrow an object would be to claim to know it. | `K3.a10_text`, `K3.a10` |
 | III.11 | follows | From the stated account of explanation. | `K3.a11` |
-| III.12 | follows | A cause outside experience is not known to have its effect. | `K3.a12` |
+| III.12 | follows | Binding through interest would be heteronomy, which gives no moral law. | `K3.a12_text`, `K3.a12` |
 | Conclusion.1 | follows | From the two premises as Kant states them. | `K4.a1` |
 
 ## Premises, repairs and sources

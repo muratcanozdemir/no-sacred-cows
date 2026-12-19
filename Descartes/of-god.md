@@ -19,7 +19,7 @@ memory (V.6).
 | III.1 | premise | Valid if clarity is the only ground of that certainty. The first truth has another: it is true wherever it is thought. | `D3.a1`, `D3.a1_needs_only_ground` |
 | III.2 | follows | What two like appearances disagree about was not perceived. | `D3.a2` |
 | III.3 | follows | Each attended truth may be beyond doubt while the general rule is not. | `D3.a3` |
-| III.4 | follows | That I picture something is true whether or not there is such a thing. | `D3.a4` |
+| III.4 | follows | An idea referred to nothing beyond itself claims nothing, so it cannot be false. | `D3.a4_text`, `D3.a4` |
 | III.5 | follows | A source I do not command need not be outside me. | `D3.a5` |
 | III.6 | follows | Two different sizes cannot both be its size. | `D3.a6` |
 | III.7 | premise | Nothing from nothing gives a cause. That the cause has what the effect has is a further premise. Two causes together can be in more states than both have between them. | `D3.a7`, `D3.a7_needs_transmission`, `Minds.jointly_more` |
@@ -30,12 +30,12 @@ memory (V.6).
 | III.12 | follows | Given the principle for ideas, the step is valid. Everything rests on that principle. | `D3.a12` |
 | III.13 | fails | To know a lack it is enough that something is greater. Nothing greatest is needed. Descartes replies that the power to conceive something greater comes from the idea of God (Fifth Replies). | `D3.a13_refutes_needs_perfect` |
 | III.14 | restates | This applies the rule of truth to the idea. | `D3.a14` |
-| III.15 | follows | At every stage there is more to get. | `D3.a15` |
+| III.15 | restates | That every stage of knowing is finite is built into the use of numbers. | `D3.a15` |
 | III.16 | premise | Needs that the power to make a thinking thing includes the power and the will to perfect it. | `D3.a16`, `D3.a16_needs_one_power` |
 | III.17 | premise | Independence leaves every history open, uncaused persistence too. It needs that whatever exists has then a cause. | `D3.a17`, `D3.a17_needs_reason` |
 | III.18 | premise | Needs that a power to conserve myself could not work unknown to me. Descartes holds that we are aware of acts, and of a power when we set ourselves to use it (Fourth Replies), which does not reach a power that works unwilled. Nor could it: however thoughts get their contents, some power of the mind is the content of none. | `D3.a18`, `D3.a18_needs_transparency`, `D3.a18_refutes_transparency`, `Minds.some_power_unthought` |
 | III.19 | premise | Needs that chains of conserving causes end. | `D3.a19`, `D3.a19_needs_end` |
-| III.20 | follows | Given that unity is shown and causes have what is shown. | `D3.a20` |
+| III.20 | follows | Giving the idea of the unity gives the ideas of all that is united, and a cause has what it gives. | `D3.a20_text`, `D3.a20` |
 | III.21 | premise | Needs that what I make I can alter. What is built by rule may admit no change. | `D3.a21`, `D3.a21_needs_alterable` |
 | III.22 | premise | Valid given that premise, which a physician's kind lie questions, as the Second Objections did. Descartes allows God such words, and denies him only the corrupting of our faculty of judging. | `D3.a22`, `D3.a22_needs_defect` |
 | IV.1 | restates | Given that giving such a faculty would be deceiving. | `D4.a1` |

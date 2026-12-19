@@ -27,7 +27,7 @@ that positive natures never exclude one another (III.11).
 | III.10 | premise | Needs that what is possible from here can see back here, as in the modal logic S5. | `exists_if_possible`, `ontological_needs_symmetry` |
 | III.11 | premise | Two positive natures can still exclude one another. It needs that none do. Leibniz has a second way that leaves the perfections out: if a being of itself is impossible, so is every being by another (GP IV 406). That proves a necessary being from any possible one, if borrowed being ends somewhere, but not that it has every perfection. | `god_possible_iff_nothing_excludes`, `positive_need_not_be_possible`, `necessary_being_from_any_possible`, `second_way_needs_the_line_to_end` |
 | III.12 | follows | Given that every being by another has its being from another, and that this line ends. It cannot be the endless series of causes of §37. | `all_through_the_being_of_itself`, `from_contingent` |
-| III.13 | follows | What holds however one chooses does not depend on the choice. | `not_by_will` |
+| III.13 | follows | With §33: the opposite of a necessary truth is impossible, whatever is chosen. | `necessary_under_any_choice`, `not_by_will` |
 
 ## Premises, repairs and sources
 

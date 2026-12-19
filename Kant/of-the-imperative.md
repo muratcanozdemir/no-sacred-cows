@@ -40,7 +40,7 @@ together (II.32).
 | II.2 | follows | No finite run of cases settles the next. | `K2.a2` |
 | II.3 | follows | The same examples fit standards that part elsewhere. | `K2.a3` |
 | II.4 | follows | From what an imperative is: it addresses a will that may fail to do what is good. | `K2.a4` |
-| II.5 | follows | Either it commands for the sake of something or it does not. | `K2.a5` |
+| II.5 | restates | An instance of excluded middle: the two kinds are defined as having an end or not. | `K2.a5` |
 | II.6 | follows | For a will that reason guides. | `K2.a6`, `K2.a6_needs_rational` |
 | II.7 | premise | Needs that the rival ideas of one's happiness share no necessary means. | `K2.a7`, `K2.a7_needs_no_shared_means` |
 | II.8 | follows | A command that binds only those with a purpose binds no one who lacks it. | `K2.a8` |
@@ -61,7 +61,7 @@ together (II.32).
 | II.23 | fails | A reason of one form for all, which each has toward themself, leaves two options: each for themself, or each for all. Nothing said chooses the second. | `Reasons.egoism_refutes_impartiality`, `Reasons.four_kinds`, `Reasons.egoism_or_all`, `Reasons.all_needs_one_other`, `K2.a23_refutes_step`, `K2.a23_needs_shared_reason` |
 | II.24 | premise | Needs that one cannot share an end that is reached when one is gone. | `K2.a24`, `K2.a24_needs_survival` |
 | II.25 | follows | If assent needs knowledge and the plan needs ignorance. | `K2.a25` |
-| II.26 | follows | It asks no help of one who would gladly forgo it. | `K2.a26` |
+| II.26 | follows | The rule permits what one would consent to, which duty may forbid. | `K2.a26_text`, `K2.a26` |
 | II.27 | premise | Needs that an end in itself is to be advanced and not only left unharmed. | `K2.a27`, `K2.a27_needs_advance` |
 | II.28 | premise | Needs that respect for a person as an end means taking up their ends. | `K2.a28`, `K2.a28_needs_sharing` |
 | II.29 | premise | Needs that whoever is bound by the law as an end gives it. | `K2.a29`, `K2.a29_needs_autonomy` |

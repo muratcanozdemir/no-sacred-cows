@@ -307,10 +307,8 @@
  },
  "7a7": {
   "v": "follows",
-  "note": "Exactly similar instances add no quality; what is new is in the mind.",
-  "thm": [
-   "H7.a7"
-  ]
+  "note": "By the Copy Principle: the instances add no quality, so the source is the felt transition.",
+  "thm": ["H7.a7_text", "H7.a7"]
  },
  "7a8": {
   "v": "fails",
@@ -328,8 +326,8 @@
   ]
  },
  "8a1": {
-  "v": "follows",
-  "note": "Without recurring kinds there would be nothing to conjoin.",
+  "v": "open",
+  "note": "Only that without recurring kinds nothing is conjoined. The account of necessity is not proved.",
   "thm": [
    "H8.a1"
   ]

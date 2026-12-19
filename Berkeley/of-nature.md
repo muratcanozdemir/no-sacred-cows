@@ -17,7 +17,7 @@ bucket without an explanation.
 |---|---|---|---|
 | III.1 | follows | Where thing and idea are two, the same ideas allow different things; where they are one, they do not. | `gap_allows_doubt`, `no_gap_no_doubt` |
 | III.2 | restates | A spirit's own count has no empty moment; another clock could. The count does the work. | `thoughtless_interval_needs_no_other_clock` |
-| IV.1 | follows | If everything in a sensible thing is perceived. | `nothing_hidden` |
+| IV.1 | follows | From §1 and §25. | `nothing_hidden_in_ideas`, `nothing_hidden` |
 | IV.2 | follows | Another rule agrees with everything observed and parts later. | `no_demonstration_from_observation` |
 | IV.3 | premise | Moving everything alike keeps every distance. It needs that motion is nothing but change of relation between bodies. | `whole_cannot_move`, `lone_motion_needs_no_relation` |
 | IV.4 | restates | The requirement of force is put into what 'moved' means. | `force_picks_the_mover` |

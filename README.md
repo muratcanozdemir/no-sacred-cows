@@ -45,7 +45,7 @@ hypotheses. The text is Project Gutenberg 9662.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 16 | 35 | 4 | 14 | 6 |
+| 15 | 35 | 4 | 14 | 7 |
 
 | Result | Theorem |
 |---|---|
@@ -73,7 +73,7 @@ Project Gutenberg 5682.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 35 | 21 | 5 | 12 | 1 |
+| 32 | 21 | 8 | 12 | 1 |
 
 | Result | Theorem |
 |---|---|
@@ -100,7 +100,7 @@ Objections (tr. Haldane and Ross) bear on the premises and repairs.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 21 | 35 | 7 | 11 | 0 |
+| 19 | 35 | 9 | 11 | 0 |
 
 | Result | Theorem |
 |---|---|
@@ -124,7 +124,7 @@ not the same as each being proved. The text is Latta's translation.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 16 | 27 | 5 | 5 | 0 |
+| 13 | 27 | 8 | 5 | 0 |
 
 | Result | Theorem |
 |---|---|
@@ -147,7 +147,7 @@ countermodel, which is not the same as each being proved. The text is Project Gu
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 18 | 29 | 5 | 5 | 3 |
+| 17 | 30 | 5 | 5 | 4 |
 
 | Result | Theorem |
 |---|---|
@@ -173,7 +173,7 @@ being proved. The text is Project Gutenberg 10615.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 11 | 12 | 4 | 4 | 0 |
+| 9 | 12 | 6 | 4 | 0 |
 
 | Result | Theorem |
 |---|---|
@@ -196,9 +196,9 @@ are known; each `literature.md` says whose, and what was read.
 | Proof | Text | Follows | Needs a premise | Restates | Fails | Chief finding |
 |---|---|---|---|---|---|---|
 | Anselm, `Anselm/` | *Proslogion* II to IV, Gaunilo, the reply | 4 | 4 | 1 | 2 | The island follows only if what surpasses an island is an island (`parody_not_from_premises`) |
-| Avicenna, `Avicenna/` | excerpts on the Necessary Existent | 3 | 4 | 1 | 0 | The premise is one cause of the whole (`needs_one_cause`) |
+| Avicenna, `Avicenna/` | excerpts on the Necessary Existent | 2 | 4 | 2 | 0 | The premise is one cause of the whole (`needs_one_cause`) |
 | Aquinas, `Aquinas/` | *Summa* I.2.3 | 1 | 7 | 0 | 3 | The third way shifts its quantifiers (`shift_refutes_third_way`) |
-| Clarke, `Clarke/` | *Demonstration* I to III, VII | 2 | 3 | 1 | 2 | A series of contingent things need not be contingent (`composition_refutes_whole`) |
+| Clarke, `Clarke/` | *Demonstration* I to III, VII | 1 | 3 | 2 | 2 | A series of contingent things need not be contingent (`composition_refutes_whole`) |
 | Paley, `Paley/` | *Natural Theology* I to III | 1 | 4 | 1 | 0 | A contriver of nature must show no contrivance (`designer_regress`) |
 | Gödel, `Godel/` | the 1970 proof, Scott's version | 3 | 1 | 1 | 1 | The axioms collapse necessity (`modal_collapse`) |
 

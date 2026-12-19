@@ -1,10 +1,8 @@
 {
 "1p1": {
 "v": "follows",
-"note": "Proved in a weak form: a substance is not a mode. \"Prior\" is not modelled.",
-"thm": [
-"p1"
-]
+"note": "Reads \"prior\" as one-way dependence: the mode is conceived through the substance, and not the reverse.",
+"thm": ["p1_prior", "p1"]
 },
 "1p2": {
 "v": "follows",
@@ -124,23 +122,20 @@
 },
 "1p17": {
 "v": "follows",
-"note": "Proved in part.",
-"thm": [
-"p17",
-"only_god_free"
-]
+"note": "Reads \"constrained\" as determined from outside (D7); by P15 nothing is outside God. No sufficient reason is needed.",
+"thm": ["E1.p17_text", "p17", "only_god_free"]
 },
 "1p18": {
-"v": "follows",
-"note": "From P15 and P16 corollary I.",
+"v": "restates",
+"note": "P15 and P16, corollary I, give the two halves, and \"indwelling cause\" is the two together.",
 "thm": [
 "p15",
 "god_causes_all"
 ]
 },
 "1p19": {
-"v": "follows",
-"note": "With eternity read as necessary existence.",
+"v": "restates",
+"note": "That the attributes exist necessarily, which P11 says only of God, is assumed.",
 "thm": []
 },
 "1p20": {
@@ -518,11 +513,8 @@
 },
 "2p43": {
 "v": "follows",
-"note": "Reads the idea of an idea as the idea itself, as the note to P21 does.",
-"thm": [
-"E2.p43",
-"p43_repeats"
-]
+"note": "From P20 and P11, corollary, with being assured read as having the idea of the idea.",
+"thm": ["E2.p43_text", "E2.p43", "p43_repeats"]
 },
 "2p44": {
 "v": "follows",
@@ -612,8 +604,8 @@
 },
 "3p9": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P3, P7, P8 and II, P23.",
+"thm": ["E3.p9_text"]
 },
 "3p10": {
 "v": "follows",
@@ -643,8 +635,8 @@
 },
 "3p14": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From D3, II, P18 and II, P16, corollary 2, which carries the affect with the image.",
+"thm": ["E3.p14_text"]
 },
 "3p15": {
 "v": "follows",
@@ -653,13 +645,13 @@
 },
 "3p16": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "The resemblance brings the other object to mind (II, P18), and with it the affect (P15).",
+"thm": ["E3.p16_text"]
 },
 "3p17": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Hatred from the note to P13, love from P16.",
+"thm": ["E3.p17_text"]
 },
 "3p18": {
 "v": "premise",
@@ -682,24 +674,24 @@
 "thm": []
 },
 "3p22": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "That what gladdens the loved one gladdens us, with that person as cause, is assumed; the rest is the definition of love.",
 "thm": []
 },
 "3p23": {
-"v": "follows",
-"note": "",
+"v": "open",
+"note": "Only the pleasure at the hated one's pain. The pain at their pleasure and the proportion are not proved.",
 "thm": []
 },
 "3p24": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "Like P22, the hypothesis names the one hated as cause; the rest is a definition.",
 "thm": []
 },
 "3p25": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P21, P12, P13 and II, P17, for ourselves and for what we love.",
+"thm": ["E3.p25_text"]
 },
 "3p26": {
 "v": "follows",
@@ -713,8 +705,8 @@
 },
 "3p28": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Both halves: pursuit from P12 and the pace of body with mind, removal from P20.",
+"thm": ["E3.p28_text"]
 },
 "3p29": {
 "v": "follows",
@@ -722,8 +714,8 @@
 "thm": []
 },
 "3p30": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "That one regards oneself as the cause is assumed.",
 "thm": []
 },
 "3p31": {
@@ -733,8 +725,8 @@
 },
 "3p32": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P27 and P28: the other's possession hinders ours, and we strive against what hinders.",
+"thm": ["E3.p32_text"]
 },
 "3p33": {
 "v": "follows",
@@ -763,8 +755,8 @@
 },
 "3p38": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Endeavour grows with love and the pain of thwarting it with the endeavour; that this adds to the hatred's own pain is in the demonstration.",
+"thm": ["E3.p38_text"]
 },
 "3p39": {
 "v": "restates",
@@ -778,8 +770,8 @@
 },
 "3p41": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Proved as P40 is: the only cause we conceive for the pleasure is the one who loves us.",
+"thm": ["E3.p41_by_hypothesis"]
 },
 "3p42": {
 "v": "follows",
@@ -797,9 +789,9 @@
 "thm": []
 },
 "3p45": {
-"v": "follows",
-"note": "",
-"thm": []
+"v": "premise",
+"note": "The demonstration cites P40, which asks that the loved one take the hatred to be undeserved. The proposition does not say so.",
+"thm": ["E3.p45_text", "E3.p45_needs_no_cause"]
 },
 "3p46": {
 "v": "restates",
@@ -808,8 +800,8 @@
 },
 "3p47": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "By the second proof in the note, which covers any hated thing, like us or not.",
+"thm": ["E3.p47_by_note"]
 },
 "3p48": {
 "v": "restates",
@@ -836,8 +828,8 @@
 },
 "3p52": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From II, P18 and the demonstration's claim that the mind passes on only to what it recalls, which it takes both ways.",
+"thm": ["E3.p52_text"]
 },
 "3p53": {
 "v": "restates",
@@ -866,8 +858,8 @@
 },
 "3p58": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From II, P40, note, II, P43, III, P53 and P9.",
+"thm": ["E3.p58_text"]
 },
 "3p59": {
 "v": "follows",
@@ -901,8 +893,8 @@
 },
 "4p6": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "On the reading that some passion can, not that each can.",
+"thm": ["E4.p6_text"]
 },
 "4p7": {
 "v": "restates",
@@ -941,8 +933,8 @@
 },
 "4p14": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P1 and P7, taking an emotion's force to be something positive in it.",
+"thm": ["E4.p14_text"]
 },
 "4p15": {
 "v": "follows",
@@ -1016,13 +1008,13 @@
 },
 "4p29": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From II, P6 and IV, P8, with something in common read as a shared attribute.",
+"thm": ["E4.p29_text"]
 },
 "4p30": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P8, III, P4 and P5.",
+"thm": ["E4.p30_text"]
 },
 "4p31": {
 "v": "premise",
@@ -1062,8 +1054,8 @@
 },
 "4p37": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "The second clause from II, P11 and P47: more knowledge, more of the essence that desire is.",
+"thm": ["E4.p37_more"]
 },
 "4p38": {
 "v": "follows",
@@ -1076,8 +1068,8 @@
 "thm": []
 },
 "4p40": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "The half about discord is assumed.",
 "thm": []
 },
 "4p41": {
@@ -1087,18 +1079,18 @@
 },
 "4p42": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Mirth has no excess because it keeps the parts in proportion.",
+"thm": ["E4.p42_text"]
 },
 "4p43": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "That a local pleasure can be strong comes from P6, and that pain can match it from P3 and P5.",
+"thm": ["E4.p43_text"]
 },
 "4p44": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "Love from the note to III, P11, desire from III, P37.",
+"thm": ["E4.p44_text"]
 },
 "4p45": {
 "v": "follows",
@@ -1146,19 +1138,19 @@
 "thm": []
 },
 "4p54": {
-"v": "follows",
-"note": "",
+"v": "open",
+"note": "Only that repentance does not arise from reason. Not that the penitent is doubly wretched.",
 "thm": []
 },
 "4p55": {
-"v": "follows",
-"note": "",
+"v": "open",
+"note": "Only that the estimate is wrong. Not that this shows extreme ignorance.",
 "thm": []
 },
 "4p56": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From P22, corollary, II, P43 and P24.",
+"thm": ["E4.p56_text"]
 },
 "4p57": {
 "v": "follows",
@@ -1241,8 +1233,8 @@
 "thm": []
 },
 "4p73": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "That the state adds the help of others to what one has alone is written into the sum.",
 "thm": []
 },
 "5p1": {
@@ -1262,7 +1254,7 @@
 },
 "5p4": {
 "v": "follows",
-"note": "Gives a clear conception of something in each state, as the note allows.",
+"note": "On the reading of the note, \"at any rate in part\": a clear conception of something in each state. A countermodel shows it is not one of the whole state.",
 "thm": []
 },
 "5p5": {
@@ -1286,8 +1278,8 @@
 "thm": []
 },
 "5p9": {
-"v": "follows",
-"note": "",
+"v": "open",
+"note": "Only that each cause gets a smaller share. Not that the emotion is less hurtful.",
 "thm": []
 },
 "5p10": {
@@ -1317,8 +1309,8 @@
 },
 "5p15": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "The proportion comes from III, P53.",
+"thm": ["E5.p15_text"]
 },
 "5p16": {
 "v": "restates",
@@ -1327,8 +1319,8 @@
 },
 "5p17": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From II, P32, I, P20 and the definitions of pleasure and pain.",
+"thm": ["E5.p17_text"]
 },
 "5p18": {
 "v": "follows",
@@ -1341,14 +1333,14 @@
 "thm": []
 },
 "5p20": {
-"v": "follows",
-"note": "",
+"v": "open",
+"note": "Only that the love admits no envy. Not that it grows with the number who share it.",
 "thm": []
 },
 "5p21": {
 "v": "follows",
-"note": "",
-"thm": []
+"note": "From II, P26, II, P8, corollary and the note to II, P18.",
+"thm": ["E5.p21_text"]
 },
 "5p22": {
 "v": "follows",
@@ -1446,13 +1438,13 @@
 "thm": []
 },
 "5p41": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "That Part IV's grounds give the primacy is assumed; the conclusion adds nothing to it.",
 "thm": []
 },
 "5p42": {
-"v": "follows",
-"note": "",
+"v": "restates",
+"note": "That blessedness is virtue is assumed as a definition. \"Contrariwise\" is not modelled.",
 "thm": []
 }
 }
