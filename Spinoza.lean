@@ -18,3 +18,5 @@ import Spinoza.Effects
 import Spinoza.Mind
 import Spinoza.Knowledge
 import Spinoza.Reason
+import Spinoza.Affects
+import Spinoza.Emotions

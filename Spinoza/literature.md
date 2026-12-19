@@ -217,3 +217,83 @@ Done before the Lean in `Reason.lean`.
   or with a further idea of it (search summary).
 - **P48, P49.** Usually read as rejecting Descartes's separate faculty of will.
 - We found no earlier formalisation of these. The search was short.
+
+## Sixth survey: Part III, P1-P13 (19 December 2026)
+
+Done before the Lean in `Affects.lean`.
+
+| Source | Read |
+|---|---|
+| Elwes translation | III, preface, definitions, postulates, P1-P13 with demonstrations and notes |
+| [SEP, "Spinoza's Psychological Theory"](https://plato.stanford.edu/entries/spinoza-psychological/) (revised 2024) | sections 1.1-1.3 and most of 2.1-2.2, through a fetching tool |
+| J. Bennett, ["Teleology and Spinoza's Conatus"](https://www.earlymoderntexts.com/assets/jfb/telcon.pdf), *Midwest Studies in Philosophy* 8 (1983) | §§8-12 and a little of the earlier part |
+| Della Rocca, Garrett, Viljanen, Lin on the conatus argument | **search summaries only** |
+
+**Not read** (access refused or no authorised open copy found): Garrett,
+"Spinoza's *Conatus* Argument" (2002); Della Rocca (1996, 2008); Lin (2004);
+Viljanen's chapter.
+
+### Readings
+
+- **P4.** Bennett: faulty, because it runs together what a thing's nature makes
+  logically necessary and what its state at one time causes later. SEP: not
+  clearly self-evident; apparent self-destroyers such as a lit candle would have
+  to be denied to be genuine things. Garrett is reported (SEP) to treat at
+  least some apparent self-destruction, such as suicide (IV, P20, note), as
+  destruction by external causes.
+- **P4 to P6.** Bennett: a sequence of invalidities, ending in a slide from "if
+  y does it, it does not harm y" to "if it would help y, y does it". SEP: not
+  striving to destroy oneself is not yet striving to persevere. Garrett is
+  reported (review, search summary) to defend the argument using a notion of
+  inherence.
+- **The repair by inertia.** A thing strives to do F if it does F unless
+  external causes prevent it (Della Rocca, search summary; SEP cites Curley for
+  something similar). SEP says this fits ill with Spinoza's account of human
+  motivation.
+- **P12, P13.** Bennett: openly teleological, against the Appendix to Part I.
+  Viljanen is reported (search summary) to raise them against the inertial
+  reading. SEP reports Garrett and Lin as denying that Spinoza rejects all
+  teleology, and Carriero as arguing that he does.
+
+### What was already known
+
+- `p6_not_from_p4` is Bennett's objection, and SEP's. `candle_affirms_and_ends`
+  is the standard candle case with Bennett's temporal diagnosis.
+  `p12_needs_more` is close to Viljanen's problem as summarised.
+- We found no machine-checked formalisation of Part III. A search summary
+  mentions an informal formal reconstruction in *Cosmos and History*. The search
+  was short.
+
+## Seventh survey: Part III, P14 on, and Parts IV and V (19 December 2026)
+
+Done before the Lean in `Emotions.lean`, `Bondage.lean` and `Freedom.lean`. It
+is the thinnest of the surveys relative to the ground covered.
+
+| Source | Read |
+|---|---|
+| Elwes translation | III, P14-P59 with demonstrations, the definitions of the affects; IV, definitions, axiom, P1-P73; V, preface, axioms, P1-P42 |
+| J. Bennett, "Teleology and Spinoza's Conatus" | as above |
+| SEP, "Spinoza's Epistemology and Philosophy of Mind" (revised 2026) | up to about two fifths; the section on eternity **by summary only** |
+| SEP, "Spinoza" | up to about two fifths; Parts IV and V **by summary only** |
+| SEP, "Spinoza's Moral Philosophy"; IEP, "Spinoza: Ethics" | **not read** (no page at the address tried) |
+| Commentary on III, P17 and P27; IV, P67-P73; V, P23 | **search summaries only** |
+
+### Readings
+
+- **III, P27.** Imitation of the affects is treated as basic to Spinoza's account
+  of social life; Della Rocca, Moreau and Steinberg are cited on it (search
+  summary).
+- **IV, the free man.** Often said to be an ideal no one can reach; Nadler,
+  Kisner and others discuss it (search summary).
+- **V, P23.** One paper separates readings on which the mind's eternity is a way
+  of knowing that lasts no longer than the body from readings on which the mind
+  is literally eternal (Parchment, search summary). Bennett dismisses the
+  doctrine and Nadler denies it is personal immortality (SEP, by summary).
+
+### What was already known
+
+We did not check the particular points found in Parts III to V against the
+literature, apart from those above. Treat none of them as new. Several are
+obvious places to press (III, P40 and P47; IV, P72; V, P35 against P17) and are
+likely to have been discussed. We found no earlier formalisation of Parts III,
+IV or V; the search was short.
