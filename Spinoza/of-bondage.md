@@ -22,7 +22,6 @@ from earlier ones. Three kinds:
 | 18 | fits III, P37, which only makes each desire grow with its affect | `E4.p18`, `E4.p18_with_monotone_p37` |
 | 31 | the demonstration argues from III, P6 that what agrees is not indifferent; that step is a hypothesis here | `E4.p31`, `E4.p31c` |
 | 35 | "good for human nature, hence for each man" fails for a good only one can have | `E4.p35`, `E4.p35_needs_common_good` |
-| 58 | honour from reason needs the agent to believe the praise is given, which the cited texts do not supply | `E4.p58`, `E4.p58_needs_belief` |
 | 67 | death must be thought of only through fear | `E4.p67` |
 | 68 | by P4 no one is born free, so of actual men it is empty (Spinoza's note says as much) | `E4.p68`, `E4.p68_vacuous` |
 | 72 | the universal rule "break faith only to escape death" leaves common laws possible | `E4.p72`, `E4.p72_narrow_rule` |

@@ -383,6 +383,22 @@ Elwes translation. The audit of the previous round missed universally quantified
 restatements. It reported 3 theorems whose conclusion was a hypothesis; there
 were 32. All were rewritten with the steps their demonstrations cite.
 
-One premise turned up that the demonstration does not cite: IV, P58 needs the
-agent to believe that the praise is given (`E4.p58_needs_belief`). Whether
-commentators have noticed this has not been searched.
+`E4.p58` takes a premise the demonstration does not cite: the agent believes
+the praise is given. See the next survey.
+
+## Ninth survey: IV, P58 (19 December 2026)
+
+| Source | What was read |
+|---|---|
+| Elwes translation | III, P30 and note, P53; definitions of the affects 25, 26, 30; IV, P37 with note 1, P52 with note, P58 with note; V, P36 with note |
+| C. Carlisle, "Spinoza's Acquiescentia", *Journal of the History of Philosophy* 55:2 (2017), 209-236, accepted manuscript from [King's Research Portal](https://kclpure.kcl.ac.uk/ws/files/52353233/SPINOZA_S_ACQUIESCENTIA_JHP_revised_version.pdf) | the passages on praise, *gloria* and V, P36; the rest only searched by keyword |
+| N. Naaman-Zauderer, on *acquiescentia* and power, [*Journal of Modern Philosophy*](https://jmphil.org/article/id/1917/) (2024) | **not read** (the site refused automated access); a search summary of the abstract only |
+| D. Rutherford, "Salvation as a State of Mind" (1999) | **not read**; cited at second hand |
+
+- **Already known:** *gloria* and self-approval are closely tied (V, P36 note;
+  Carlisle, who stresses how self-approval depends on others' praise).
+- **No finding.** P58 claims that honour *can* arise from reason. A reasonable
+  agent praised by reasonable others, and aware of it, is enough, and nothing
+  read rules that out. `E4.p58_needs_belief` shows only that the two cited texts
+  do not by themselves make honour occur, which the proposition does not claim.
+  It was briefly listed as a result and has been removed.

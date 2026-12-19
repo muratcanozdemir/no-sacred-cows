@@ -466,8 +466,9 @@ theorem p57 {P : Type} (fosters checks seeks shuns : P → Prop)
 
 /-- P58: honour can arise from reason. Honour is joy in a deed of ours that we
 believe others praise (definition 30); what the reasonable praise is honourable
-(P37 note 1). The demonstration cites only these. It also needs the agent to
-believe that the praise is given. -/
+(P37 note 1). The proposition says only that it *can* arise, so it is enough
+that a reasonable agent may believe the praise is given: `belief` supplies such
+a case. -/
 theorem p58 {Deed : Type} (byReason rejoiced praised believedPraised : Deed → Prop)
     (some_ : ∃ d, byReason d ∧ rejoiced d)
     (p37 : ∀ d, byReason d → praised d)
@@ -476,8 +477,8 @@ theorem p58 {Deed : Type} (byReason rejoiced praised believedPraised : Deed → 
   let ⟨d, r, j⟩ := some_
   ⟨d, r, j, belief d (p37 d r)⟩
 
-/-- Without that belief the two cited texts do not give honour: praise may be
-given and not known. -/
+/-- The belief is not idle: praiseworthy deeds done with joy are not yet honour.
+This is no objection to P58, which claims a possibility. -/
 theorem p58_needs_belief :
     ∃ (byReason rejoiced praised believedPraised : Unit → Prop),
       (∃ d, byReason d ∧ rejoiced d) ∧ (∀ d, byReason d → praised d) ∧
