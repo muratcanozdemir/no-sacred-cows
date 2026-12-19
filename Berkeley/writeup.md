@@ -8,7 +8,7 @@ matter in it and a God behind its order? I wrote the arguments of Part I of the
 
 This does not show whether Berkeley is right. It shows what has to be assumed for
 a conclusion to follow, in one translation of his words into logic. The division
-into 60 arguments is mine. With the sections listed as carrying none, it accounts
+into 61 arguments is mine. With the sections listed as carrying none, it accounts
 for the 25 of the Introduction and the 156 of Part I.
 
 ## How to read a result
@@ -39,6 +39,15 @@ written down there is little left to do; the content is in the premise.
   of extension lacks colour" rules out conceiving colourless extension just when
   colour cannot be left out of account. Introduction §16 lets one leave things out
   of account.
+- **Locke's triangle** (`likeness_in_every_respect_stands_for_one`). An idea may
+  leave the angle unsaid without contradiction. It cannot if ideas stand for
+  things only by exact likeness, which is Pearce's account of Berkeley's case.
+- **Locke as attention** (`omission_is_attention`,
+  `omission_needs_no_particular`). Read Locke's abstraction as attending to part
+  of a particular, as Winkler and Ayers do, and the case against the triangle
+  does not touch it; §16 grants the attention. The case that abstract ideas are
+  useless then holds just when some particular is to hand. Dropping every
+  go-between (`any_go_between_can_be_dropped`) drops Berkeley's particular too.
 - **The particular triangle** (`all_figures_iff_proved`,
   `settled_figures_need_cases`). Berkeley's method is sound. That it reaches
   everything true of all triangles calls on a figure with only the mentioned
@@ -65,6 +74,7 @@ The difficulties with the first argument, the master argument and §146 are know
 
 The text is one transcription with its editor's notes. A quality is modelled as
 something a thing has or lacks, which leaves out degrees and determinables. The
-*Dialogues* were read only in passages. None of the standard monographs was
-obtained, Winkler's among them. The models are small; many only show that a premise does not follow by
+*Dialogues* were read only in passages. The books of Winkler, Pappas and
+Rickless were not obtained; where their views appear they are reported from
+others or from an abstract. The models are small; many only show that a premise does not follow by
 logic.

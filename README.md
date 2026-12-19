@@ -139,7 +139,7 @@ in `Leibniz/`. Theorems that assume their point: `Leibniz/assumed.md`.
 
 ## Berkeley, *A Treatise Concerning the Principles of Human Knowledge*
 
-The Introduction and all 156 sections of Part I, with 60 arguments as divided by
+The Introduction and all 156 sections of Part I, with 61 arguments as divided by
 us; the other sections are listed as carrying none. Each argument has a theorem or
 countermodel, which is not the same as each being proved. The text is Project Gutenberg 4723.
 

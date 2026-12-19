@@ -19,13 +19,14 @@ refuse (I.10).
 | Intro.1 | premise | An idea that only says what it says can leave a respect open with nothing inconsistent. It needs that every idea is settled in every respect, as an image is. | `no_abstract_image`, `indeterminate_idea_needs_no_contradiction` |
 | Intro.2 | premise | Attending to one quality and not another is a way of conceiving apart, which §16 allows. It needs that conceiving is not attending. | `conceiving_apart_needs_more_than_attention`, `inseparable_iff_attention` |
 | Intro.3 | follows | One particular idea, attended to in some respects, stands for every thing that agrees in them. | `particular_stands_for_many` |
-| Intro.4 | premise | No settled particular is neither. An idea that leaves the angle unsaid is not thereby inconsistent: it needs that an idea has the qualities it stands for. | `no_abstract_image`, `indeterminate_idea_needs_no_contradiction` |
+| Intro.4 | premise | No settled particular is neither. An idea that leaves the angle unsaid is not thereby inconsistent: it needs that an idea has the qualities it stands for, as it does if it stands for things only by being like them in every respect. A particular attended in part, which §16 grants, is untouched. | `no_abstract_image`, `indeterminate_idea_needs_no_contradiction`, `likeness_in_every_respect_stands_for_one` |
 | Intro.5 | open | A word can do something without an idea behind it. That does not show how general words are learned. | `significance_without_idea` |
 | Intro.6 | restates | To stand for many is the definition offered. | `particular_stands_for_many` |
 | Intro.7 | follows | What is proved from what is mentioned holds of every figure with it. The converse, that nothing else holds of them all, calls on a figure with only that: the abstract one. With settled figures only, some truths need a proof by cases. | `proof_extends`, `all_figures_iff_proved`, `settled_figures_need_cases` |
 | Intro.8 | follows | A definition silent on size fits figures of different sizes. | `definition_fits_many` |
 | Intro.9 | follows | A word can move and stand for nothing. | `significance_without_idea` |
 | Intro.10 | premise | That an idea is mine does not show that all in it is noticed. It needs that it is. | `transparency_needs_a_premise` |
+| Intro.11 | premise | A particular attended in part stands for all that an idea omitting the rest would, if some particular agrees with it. It needs that one always does. Dropping go-betweens altogether would drop the particular too. | `omission_needs_no_particular`, `omission_is_attention`, `any_go_between_can_be_dropped` |
 
 ## Premises, repairs and sources
 
@@ -33,7 +34,8 @@ What was read for each source is in `literature.md`.
 
 | § | Premise added, or repair | Source |
 |---|---|---|
-| Intro.1 | An idea has the qualities it stands for, and is settled in every one. | The UW reconstruction from Berkeley's draft: an impossibility cannot be conceived, and nothing abstract can exist. Related: Winkler and Pitcher, as Atherton's notes report. |
+| Intro.1 | An idea has the qualities it stands for, and is settled in every one. | Berkeley's draft Introduction: an impossibility cannot be conceived, and nothing abstract can exist (Jesseph; Winkler, as Pearce reports). Pearce (ch. 2): ideas obey the principle of determinacy, and represent by exact resemblance. |
 | Intro.2 | To consider one quality and disregard another is not to conceive them apart. | Introduction §16 allows the attention; Principles §5 denies the separation. |
-| Intro.4 | An idea has the qualities it stands for, and is settled in every one. | The UW reconstruction from Berkeley's draft: an impossibility cannot be conceived, and nothing abstract can exist. Related: Winkler and Pitcher, as Atherton's notes report. |
+| Intro.4 | An idea has the qualities it stands for, and is settled in every one. | Berkeley's draft Introduction: an impossibility cannot be conceived, and nothing abstract can exist (Jesseph; Winkler, as Pearce reports). Pearce (ch. 2): ideas obey the principle of determinacy, and represent by exact resemblance. |
 | Intro.10 | Whatever is in an idea is noticed by whoever has it. | Introduction §22; Principles §25, §87. |
+| Intro.11 | Whatever an idea omitting some respects would mark out, some particular idea agrees with it in the others. | Descartes, Meditation VI, is the case against: a thousand-sided figure is understood and not imagined. |

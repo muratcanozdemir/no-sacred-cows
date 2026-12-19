@@ -397,10 +397,11 @@
  },
  "0a4": {
   "v": "premise",
-  "note": "No settled particular is neither. An idea that leaves the angle unsaid is not thereby inconsistent: it needs that an idea has the qualities it stands for.",
+  "note": "No settled particular is neither. An idea that leaves the angle unsaid is not thereby inconsistent: it needs that an idea has the qualities it stands for, as it does if it stands for things only by being like them in every respect. A particular attended in part, which §16 grants, is untouched.",
   "thm": [
    "no_abstract_image",
-   "indeterminate_idea_needs_no_contradiction"
+   "indeterminate_idea_needs_no_contradiction",
+   "likeness_in_every_respect_stands_for_one"
   ]
  },
  "0a5": {
@@ -445,6 +446,15 @@
   "note": "That an idea is mine does not show that all in it is noticed. It needs that it is.",
   "thm": [
    "transparency_needs_a_premise"
+  ]
+ },
+ "0a11": {
+  "v": "premise",
+  "note": "A particular attended in part stands for all that an idea omitting the rest would, if some particular agrees with it. It needs that one always does. Dropping go-betweens altogether would drop the particular too.",
+  "thm": [
+   "omission_needs_no_particular",
+   "omission_is_attention",
+   "any_go_between_can_be_dropped"
   ]
  }
 }

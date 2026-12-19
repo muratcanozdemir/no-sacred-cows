@@ -6,9 +6,19 @@
    "0a1",
    "0a4"
   ],
-  "source": "The UW reconstruction from Berkeley's draft: an impossibility cannot be conceived, and nothing abstract can exist. Related: Winkler and Pitcher, as Atherton's notes report.",
+  "source": "Berkeley's draft Introduction: an impossibility cannot be conceived, and nothing abstract can exist (Jesseph; Winkler, as Pearce reports). Pearce (ch. 2): ideas obey the principle of determinacy, and represent by exact resemblance.",
   "cost": "It is the point at issue with Locke, whose idea only omits.",
   "thm": "indeterminate_idea_needs_no_contradiction"
+ },
+ {
+  "title": "Every general idea has an instance in mind",
+  "premise": "Whatever an idea omitting some respects would mark out, some particular idea agrees with it in the others.",
+  "props": [
+   "0a11"
+  ],
+  "source": "Descartes, Meditation VI, is the case against: a thousand-sided figure is understood and not imagined.",
+  "cost": "Without it, abstract ideas have a use where no particular can be had, unless a definition with no idea does the work.",
+  "thm": "omission_is_attention"
  },
  {
   "title": "Conceiving is not attending",
