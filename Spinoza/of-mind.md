@@ -1,4 +1,4 @@
-# Of mind: Part II, propositions 1 to 13
+# Of mind: Part II
 
 Elwes translation (Project Gutenberg 3800), with Lean 4 proofs in `Spinoza/`.
 Every result is about these formalisations. Prior work: `literature.md`.
@@ -8,14 +8,14 @@ Every result is about these formalisations. Prior work: `literature.md`.
 | 1 | not proved separately | needs a premise placing particular thoughts under an attribute |
 | 2 | not proved separately | as P1 |
 | 3 | not proved separately | the demonstration takes God's power to think these things and applies I, P35 |
-| 4 | not formalised | needs a criterion for counting ideas |
+| 4 | `E2`, steps assumed | needs a criterion for counting ideas |
 | 5 | instance of P6 | `p6` |
 | 6 | needs more than I, P10 | `p6`, `p6_needs_only_own` |
 | 7 | Axiom 4 gives one direction; ideas of one attribute's modes do not exhaust Thought | `axiom4_not_enough`, `thought_exceeds` |
-| 8 | not formalised | needs formal essences and duration |
-| 9 | not formalised | should follow from I, P28 and a two-way P7 |
+| 8 | `E2`, steps assumed | needs formal essences and duration |
+| 9 | `E2`, steps assumed | should follow from I, P28 and a two-way P7 |
 | 10 | follows from D2 and A1, but A1 clashes with I, P33 on a modal reading | `p10`, `a1_clash`, `d2_collapses` |
-| 11 | not formalised | needs priority among modes of thinking |
+| 11 | `E2`, steps assumed | needs priority among modes of thinking |
 | 12 | taken as a premise of P13 | `p13` |
 | 13 | first half needs each affection to occur in one thing only | `p13`, `p13_needs_one_subject` |
 
@@ -30,18 +30,19 @@ Every result is about these formalisations. Prior work: `literature.md`.
    Part I needs the same distinction.
 4. **P13.** A body's affections are also affections of anything it is part of,
    unless something rules that out. The second half of P13 ("and nothing else"),
-   which uses I, P36 and A5, is not formalised.
+   which uses I, P36 and A5, is not formalised. The note after each row's
+   "needs" says what a fuller formalisation would have to model.
 
 ## Propositions 14 to 31
 
 | P | Status | Note or theorem |
 |---|---|---|
-| 14-18 | not formalised | need composite bodies, images and association |
-| 19, 23, 26 | not formalised | turn on "perceives through", which I have not modelled |
-| 20 | not formalised | instance of P3 |
+| 14-18 | `E2`, steps assumed | need composite bodies, images and association |
+| 19, 23, 26 | `E2`, steps assumed | turn on "perceives through", which I have not modelled |
+| 20 | `E2`, steps assumed | instance of P3 |
 | 21, 22 | a finite mind with ideas of all its ideas must have repeats | `reflection_repeats` |
 | 24, 25, 27, 30, 31 | follow together from P9, no causal loops and a finite mind | `no_adequate` |
-| 28, 29 | not formalised | need confusedness |
+| 28, 29 | `E2`, steps assumed | need confusedness |
 
 **Finite minds.** The same premises that give these five propositions give more:
 *no* idea of a particular thing is adequate in such a mind (`no_adequate`). So
@@ -57,16 +58,16 @@ a finite mind.
 
 | P | Status | Note or theorem |
 |---|---|---|
-| 32-36, 41, 42 | not formalised | turn on truth as agreement and falsity as privation |
-| 37 | not formalised | needs essence |
+| 32-36, 41, 42 | `E2`, steps assumed | turn on truth as agreement and falsity as privation |
+| 37 | `E2`, steps assumed | needs essence |
 | 38, 39 | hold for an idea that depends on nothing; fail for one caused by ideas of particulars | `p38`, `p38_not_from_particulars` |
 | 40 | follows | `p40` |
 | 43 | in a finite mind the ideas of ideas must repeat | `p43_repeats` |
 | 44 | instance of I, P29 for true ideas | no theorem |
-| 45, 46 | not formalised | need "involves God's essence" |
+| 45, 46 | `E2`, steps assumed | need "involves God's essence" |
 | 47 | instance of P38, given that the idea depends on nothing | `p38` |
 | 48 | instance of P9 for volitions | no theorem |
-| 49 | not formalised | the demonstration asserts that the idea cannot be without the affirmation |
+| 49 | `E2`, steps assumed | the demonstration asserts that the idea cannot be without the affirmation |
 
 **Common notions.** The demonstration of P38 says the idea is adequate in God
 insofar as he has the ideas of the body's affections. Those are ideas of
@@ -74,3 +75,18 @@ particulars. If the common notion is *caused* by them, it is not adequate in a
 finite mind (`p38_not_from_particulars`). So it must be had without being caused
 by them, which is how those who call adequate ideas innate read it. This depends
 on reading adequacy causally.
+
+## The rest, proposition by proposition
+
+The rows above marked "steps assumed" or "not proved separately" now have a
+theorem in `Gaps.lean`, named `E2.pN`: 1-5, 8, 9, 11, 12, 14-20, 23-37, 41, 42,
+44-46, 48 and 49. Most take the demonstration's steps as hypotheses. In 16, 19,
+20, 23 and 48 they are close to restating it. These need more than that:
+
+| P | What was found | Theorem |
+|---|---|---|
+| 24, 25, 27, 30, 31 | instances of `no_adequate` | `E2.p24` and following |
+| 49 | two things that cannot be conceived apart need not be one | `E2.p49`, `E2.p49_needs_identity` |
+
+Truth, essence and "perceives through" are still bare predicates, so these
+theorems say nothing about what those notions are.
