@@ -10,21 +10,22 @@ Build: `lake build`
 
 ## Site
 
-Six books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Seven books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
 Understanding*, Kant's *Groundwork of the Metaphysics of Morals*, Descartes's
-*Meditations*, Leibniz's *Monadology* and Berkeley's *Principles*.
+*Meditations*, Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on
+identity in Locke's *Essay*.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
 missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
 `site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`,
-Berkeley's in `site/berkeley/`.
+Berkeley's in `site/berkeley/`, Locke's in `site/locke/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
-six texts (`site/ethics.json`, `site/hume/enquiry.json`,
-`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`, `site/berkeley/treatise.json`), and writes `_site/`. Each philosopher has a subpath
-(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`, `berkeley/`), and the front page lists them. Each proposition has a page, and a map
+seven texts (`site/ethics.json`, `site/hume/enquiry.json`,
+`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`, `site/berkeley/treatise.json`, `site/locke/essay.json`), and writes `_site/`. Each philosopher has a subpath
+(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`, `berkeley/`, `locke/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading, not
 reviewed by a Spinoza scholar.
 
@@ -32,7 +33,7 @@ GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
 with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
 `site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`,
-`site/berkeley/Explorer.lean`), and the site builds.
+`site/berkeley/Explorer.lean`, `site/locke/Explorer.lean`), and the site builds.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
@@ -162,6 +163,28 @@ countermodel, which is not the same as each being proved. The text is Project Gu
 `Berkeley/writeup.md`. Accounts: `of-abstraction.md`, `of-principles.md`, `of-objections.md`,
 `of-nature.md`, `of-spirits.md` in `Berkeley/`. Theorems that assume their point:
 `Berkeley/assumed.md`.
+
+## Locke, *Essay*, II.xxvii, "Of Identity and Diversity"
+
+All 31 sections of the chapter, with 31 arguments as divided by us; §29 carries
+none. Each argument has a theorem or countermodel, which is not the same as each
+being proved. The text is Project Gutenberg 10615.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 11 | 12 | 4 | 4 | 0 |
+
+| Result | Theorem |
+|---|---|
+| Four claims about persons and desert clash, and no three of them do | `four_claims_iff`, `any_three_consistent` |
+| Sufficiency alone settles sameness and never difference | `sufficiency_settles_only_sameness` |
+| Without transitivity there are no persons to count | `persons_countable_iff` |
+| Chains give the person deeds that cannot be recollected (§26) | `chain_repair_not_pairwise` |
+| One shared recollection makes two into one | `shared_recollection_unites` |
+
+The main difficulties are known; `Locke/literature.md` says whose. Summary:
+`Locke/writeup.md`. Accounts: `of-things.md`, `of-persons.md` in `Locke/`.
+Theorems that assume their point: `Locke/assumed.md`.
 
 ## Spinoza: coverage
 

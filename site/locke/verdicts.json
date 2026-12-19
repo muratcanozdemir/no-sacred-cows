@@ -1,0 +1,240 @@
+{
+ "1a1": {
+  "v": "follows",
+  "note": "Two things of a kind beginning together would be in one place together.",
+  "thm": [
+   "History.not_two_things_one_beginning"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "A thing that stops and starts again excludes nothing from any place. It needs that existence has no gaps.",
+  "thm": [
+   "two_beginnings_not_excluded",
+   "History.one_beginning_if_unbroken"
+  ]
+ },
+ "1a3": {
+  "v": "fails",
+  "note": "Exclusion limits how many things a place holds, not how many places a thing fills.",
+  "thm": [
+   "two_places_not_excluded"
+  ]
+ },
+ "1a4": {
+  "v": "fails",
+  "note": "Sharing a place does not by logic make two things one.",
+  "thm": [
+   "sharing_a_place_is_not_identity"
+  ]
+ },
+ "1a5": {
+  "v": "premise",
+  "note": "What perishes as it begins could still come back. It needs that existence has no gaps.",
+  "thm": [
+   "momentary_needs_no_gaps",
+   "History.momentary_at_one_time"
+  ]
+ },
+ "1a6": {
+  "v": "restates",
+  "note": "That a thing's existence marks it off is what its having one beginning says.",
+  "thm": [
+   "History.one_beginning_if_unbroken"
+  ]
+ },
+ "1a7": {
+  "v": "follows",
+  "note": "A mass keeps its atoms; the oak does not. So they are two, of two kinds.",
+  "thm": [
+   "oak_outlasts_its_masses",
+   "coincidents_differ_in_kind"
+  ]
+ },
+ "1a8": {
+  "v": "premise",
+  "note": "An account of what an organised body is at a time does not say which bodies at different times are one. A relation across times is assumed.",
+  "thm": [
+   "snapshot_does_not_fix_persistence"
+  ]
+ },
+ "1a9": {
+  "v": "follows",
+  "note": "A soul that made a man could not pass from a man to a hog.",
+  "thm": [
+   "soul_criterion_forbids_transmigration"
+  ]
+ },
+ "1a10": {
+  "v": "follows",
+  "note": "Substance, man and person can agree or differ in any combination.",
+  "thm": [
+   "three_identities_independent",
+   "relative_identity_can_diverge",
+   "sortals_cannot_diverge"
+  ]
+ },
+ "1a11": {
+  "v": "restates",
+  "note": "A definition applied to a dull man and a clever parrot.",
+  "thm": [
+   "man_by_shape"
+  ]
+ },
+ "2a1": {
+  "v": "premise",
+  "note": "The step from a time to across times is not given by the first. A relation between times is assumed.",
+  "thm": [
+   "snapshot_does_not_fix_persistence"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "Consciousness can be both sufficient and necessary only if it is already transitive. Chains of consciousness supply a determinate identity.",
+  "thm": [
+   "officer_refutes_criterion",
+   "criterion_iff_transitive",
+   "persons_countable_iff",
+   "chain_criterion_unique"
+  ]
+ },
+ "2a3": {
+  "v": "follows",
+  "note": "The chain can hold while what it is made of changes.",
+  "thm": [
+   "persons_and_souls_cross"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "From sufficiency: a chain may run through two souls.",
+  "thm": [
+   "persons_and_souls_cross"
+  ]
+ },
+ "2a5": {
+  "v": "follows",
+  "note": "Where consciousness suffices, a deed that was done and is recalled is one's own. Only a deed never done is left for goodness to rule out.",
+  "thm": [
+   "recalled_deeds_are_ones_own"
+  ]
+ },
+ "2a6": {
+  "v": "premise",
+  "note": "Sufficiency alone never makes two persons. It needs that consciousness is necessary.",
+  "thm": [
+   "separation_needs_more",
+   "two_persons_iff",
+   "persons_and_souls_cross"
+  ]
+ },
+ "3a1": {
+  "v": "follows",
+  "note": "The chain runs from one body to another.",
+  "thm": [
+   "persons_and_souls_cross"
+  ]
+ },
+ "3a2": {
+  "v": "follows",
+  "note": "This is sufficiency, and chains carry it any distance.",
+  "thm": [
+   "sufficiency_settles_only_sameness"
+  ]
+ },
+ "3a3": {
+  "v": "fails",
+  "note": "With persons by chains, accountability for all the person did cannot be joined to §28. Any three of the four claims are consistent.",
+  "thm": [
+   "chain_repair_refutes_desert",
+   "four_claims_iff",
+   "any_three_consistent"
+  ]
+ },
+ "3a4": {
+  "v": "follows",
+  "note": "Self goes where the chain goes.",
+  "thm": [
+   "persons_and_souls_cross"
+  ]
+ },
+ "3a5": {
+  "v": "premise",
+  "note": "Identity by chains is too wide to fix desert. Desert has to be narrowed to what consciousness reaches.",
+  "thm": [
+   "desert_needs_narrowing",
+   "chains_outrun_memory"
+  ]
+ },
+ "3a6": {
+  "v": "premise",
+  "note": "It needs necessity.",
+  "thm": [
+   "separation_needs_more",
+   "separate_streams_two_persons"
+  ]
+ },
+ "3a7": {
+  "v": "premise",
+  "note": "It needs necessity pair by pair, which chains deny.",
+  "thm": [
+   "chain_repair_not_pairwise",
+   "nontransitive_no_persons"
+  ]
+ },
+ "3a8": {
+  "v": "premise",
+  "note": "It needs that the two recall nothing in common; one shared recollection makes them one.",
+  "thm": [
+   "separation_needs_more",
+   "shared_recollection_unites"
+  ]
+ },
+ "3a9": {
+  "v": "follows",
+  "note": "Each account of man can come apart from the chains.",
+  "thm": [
+   "persons_and_souls_cross",
+   "separate_streams_two_persons"
+  ]
+ },
+ "3a10": {
+  "v": "fails",
+  "note": "If consciousness is necessary pair by pair, two who recall nothing of each other are two.",
+  "thm": [
+   "drunk_sober_not_one",
+   "shared_recollection_unites"
+  ]
+ },
+ "3a11": {
+  "v": "premise",
+  "note": "Two follows where no chain joins them. Each then begins again every day, so §1 cannot be applied to persons.",
+  "thm": [
+   "intermittent_person_not_unbroken",
+   "two_persons_iff",
+   "separate_streams_two_persons"
+  ]
+ },
+ "3a12": {
+  "v": "restates",
+  "note": "It states necessity.",
+  "thm": [
+   "chain_repair_not_pairwise"
+  ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "With persons by chains, desert must be narrower than the person.",
+  "thm": [
+   "desert_needs_narrowing",
+   "chains_outrun_memory"
+  ]
+ },
+ "4a2": {
+  "v": "restates",
+  "note": "It says the criterion is in the idea; it does not give one.",
+  "thm": [
+   "three_identities_independent"
+  ]
+ }
+}

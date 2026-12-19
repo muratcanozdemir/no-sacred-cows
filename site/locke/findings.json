@@ -1,0 +1,51 @@
+[
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "Persons with gaps begin more than once",
+  "thm": "two_beginnings_not_excluded",
+  "note": "Reid presses the clash with a consciousness criterion."
+ },
+ {
+  "prop": "2a2",
+  "status": "known",
+  "title": "Consciousness cannot be both sufficient and necessary",
+  "thm": "officer_refutes_criterion",
+  "note": "Berkeley (Alciphron VII.8) and Reid (the brave officer)."
+ },
+ {
+  "prop": "2a2",
+  "status": "known",
+  "title": "Chains give a determinate identity",
+  "thm": "chain_criterion_unique",
+  "note": "Leibniz in outline, then Grice and Perry; Winkler for Locke."
+ },
+ {
+  "prop": "2a5",
+  "status": "known",
+  "title": "A transferred consciousness cannot punish one for another's deed",
+  "thm": "recalled_deeds_are_ones_own",
+  "note": "Strawson, as Uzgalis reports."
+ },
+ {
+  "prop": "3a3",
+  "status": "unsearched",
+  "title": "Four claims about persons clash and no three do",
+  "thm": "any_three_consistent",
+  "note": "Elementary logic. It was not looked for."
+ },
+ {
+  "prop": "3a7",
+  "status": "unsearched",
+  "title": "§22 and §26 ask for more than chains give",
+  "thm": "chain_repair_not_pairwise",
+  "note": "The text is well known; whether it has been put to the chain reading in these words was not looked for."
+ },
+ {
+  "prop": "3a8",
+  "status": "unsearched",
+  "title": "One shared recollection makes madman and sober man one",
+  "thm": "shared_recollection_unites",
+  "note": "It was not looked for."
+ }
+]

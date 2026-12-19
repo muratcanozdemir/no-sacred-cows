@@ -342,6 +342,8 @@ def home():
 <p><cite>Monadology</cite>, the arguments of all ninety sections.</p>
 <h2><a href="berkeley/">Berkeley</a></h2>
 <p><cite>A Treatise Concerning the Principles of Human Knowledge</cite>, the arguments of the Introduction and Part I.</p>
+<h2><a href="locke/">Locke</a></h2>
+<p><cite>An Essay Concerning Human Understanding</cite>, the chapter on identity and diversity.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

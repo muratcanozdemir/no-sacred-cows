@@ -1,0 +1,357 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "Two things cannot have one beginning.",
+  "quote": "nor two things one beginning",
+  "uses": [
+   "exclusion"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   1
+  ],
+  "claim": "One thing cannot have two beginnings.",
+  "quote": "one thing cannot have two beginnings of existence",
+  "uses": [
+   "exclusion"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   1
+  ],
+  "claim": "One and the same thing cannot be in different places.",
+  "quote": "or one and the same thing in different places",
+  "uses": [
+   "exclusion"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   2
+  ],
+  "claim": "Were two bodies in one place, all bodies might be one.",
+  "quote": "all bodies must be one and the same",
+  "uses": [
+   "exclusion"
+  ]
+ },
+ {
+  "id": "1a5",
+  "paras": [
+   3
+  ],
+  "claim": "No motion or thought can be the same at different times.",
+  "quote": "no motion or thought, considered as at different times, can be the same",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a6",
+  "paras": [
+   4
+  ],
+  "claim": "Existence itself individuates.",
+  "quote": "is existence itself",
+  "uses": [
+   "1a1",
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a7",
+  "paras": [
+   4
+  ],
+  "claim": "An oak stays the same while its mass of matter does not.",
+  "quote": "identity is not applied to the same thing",
+  "uses": [
+   "1a4"
+  ]
+ },
+ {
+  "id": "1a8",
+  "paras": [
+   5,
+   6
+  ],
+  "claim": "A plant or animal is one by partaking of one life.",
+  "quote": "partaking of one common life",
+  "uses": [
+   "1a7"
+  ]
+ },
+ {
+  "id": "1a9",
+  "paras": [
+   7
+  ],
+  "claim": "The soul alone cannot make the same man.",
+  "quote": "it will be possible that those men, living in distant ages",
+  "uses": [
+   "1a8"
+  ]
+ },
+ {
+  "id": "1a10",
+  "paras": [
+   8
+  ],
+  "claim": "Sameness goes with the idea a name stands for.",
+  "quote": "such must be the identity",
+  "uses": [
+   "ideas"
+  ]
+ },
+ {
+  "id": "1a11",
+  "paras": [
+   9,
+   10
+  ],
+  "claim": "A man is an animal of a certain shape.",
+  "quote": "nothing else but of an animal of such a certain form",
+  "uses": [
+   "1a10"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   11
+  ],
+  "claim": "From what a person is at a time, consciousness gives what makes a person the same over time.",
+  "quote": "in this alone consists personal identity",
+  "uses": [
+   "1a10"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   12
+  ],
+  "claim": "Consciousness alone makes one person, whatever the substances.",
+  "quote": "personal identity depends on that only",
+  "uses": [
+   "2a1",
+   "consciousness"
+  ]
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   13
+  ],
+  "claim": "A limb cut off is no longer self; the person remains.",
+  "quote": "the SUBSTANCE whereof personal self consisted at one time may be varied at another",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   14,
+   15
+  ],
+  "claim": "Two thinking substances could make one person.",
+  "quote": "it will be possible that two thinking substances may make but one person",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   15
+  ],
+  "claim": "God's goodness rules out a consciousness transferred so as to punish one for another's deed.",
+  "quote": "best resolved into the goodness of God",
+  "uses": [
+   "2a4",
+   "desert"
+  ]
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   16
+  ],
+  "claim": "One soul without consciousness of its past would be two persons.",
+  "quote": "personal identity, reaching no further than consciousness reaches",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   17
+  ],
+  "claim": "The prince in the cobbler's body is the same person and another man.",
+  "quote": "he would be the same PERSON with the prince",
+  "uses": [
+   "2a2",
+   "1a11"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   18
+  ],
+  "claim": "Consciousness unites actions however remote into one person.",
+  "quote": "unites existences and actions very remote in time",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "3a3",
+  "paras": [
+   18
+  ],
+  "claim": "One is as accountable for a deed of long ago, so appropriated, as for one just done, and persons are one thing across them.",
+  "quote": "as justly accountable",
+  "uses": [
+   "3a2",
+   "desert"
+  ]
+ },
+ {
+  "id": "3a4",
+  "paras": [
+   19
+  ],
+  "claim": "Were consciousness to go with the little finger, the finger would be the person.",
+  "quote": "the little finger would be the person",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "3a5",
+  "paras": [
+   20
+  ],
+  "claim": "All right and justice of reward and punishment is founded in personal identity.",
+  "quote": "founded all the right and justice of reward and punishment",
+  "uses": [
+   "3a3",
+   "desert"
+  ]
+ },
+ {
+  "id": "3a6",
+  "paras": [
+   21
+  ],
+  "claim": "Socrates waking and sleeping, without a common consciousness, is not one person.",
+  "quote": "Socrates waking and sleeping is not the same person",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "3a7",
+  "paras": [
+   22
+  ],
+  "claim": "What is forgotten beyond retrieval is not the same person's.",
+  "quote": "the same person that did those actions",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "3a8",
+  "paras": [
+   22
+  ],
+  "claim": "A madman and the same man sober are two persons.",
+  "quote": "making them two persons",
+  "uses": [
+   "3a7"
+  ]
+ },
+ {
+  "id": "3a9",
+  "paras": [
+   23
+  ],
+  "claim": "On any account of a man, a person goes by consciousness.",
+  "quote": "it is impossible to make personal identity to consist in anything but consciousness",
+  "uses": [
+   "2a2",
+   "1a9"
+  ]
+ },
+ {
+  "id": "3a10",
+  "paras": [
+   24
+  ],
+  "claim": "A man drunk and sober is one person, as a sleepwalker is.",
+  "quote": "Just as much the same person",
+  "uses": [
+   "3a6"
+  ]
+ },
+ {
+  "id": "3a11",
+  "paras": [
+   25
+  ],
+  "claim": "A day-man and a night-man would be two persons in one body.",
+  "quote": "as distinct persons as Socrates and Plato",
+  "uses": [
+   "2a2",
+   "1a2"
+  ]
+ },
+ {
+  "id": "3a12",
+  "paras": [
+   26,
+   27
+  ],
+  "claim": "Nothing is mine that I cannot recollect and make my own.",
+  "quote": "which I cannot recollect",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   28
+  ],
+  "claim": "There is no reward or punishment for what consciousness cannot appropriate.",
+  "quote": "it can be no more concerned in than if they had never been done",
+  "uses": [
+   "3a5",
+   "desert"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   30,
+   31
+  ],
+  "claim": "Once the idea is fixed, there can be no doubt what is the same.",
+  "quote": "there can arise no doubt about it",
+  "uses": [
+   "1a10"
+  ]
+ }
+]

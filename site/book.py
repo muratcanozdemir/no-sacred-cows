@@ -49,6 +49,11 @@ BOOKS = [
                   3: ("III", "Consequences, §85–100"), 4: ("IV", "Natural philosophy and mathematics, §101–134"),
                   5: ("V", "Spirits and God, §135–156")},
      "accounts": {"of-abstraction": [0], "of-principles": [1], "of-objections": [2], "of-nature": [3, 4], "of-spirits": [5]}},
+    {"slug": "locke", "folder": "Locke", "name": "Locke", "work": "essay", "short": "Essay",
+     "title": "An Essay Concerning Human Understanding, II.xxvii, Of Identity and Diversity", "text": "Project Gutenberg 10615", "translator": "", "extent": "all 31 sections of the chapter",
+     "sections": {1: ("I", "Things and lives, §1–10"), 2: ("II", "Persons and consciousness, §11–16"),
+                  3: ("III", "The cases, §17–27"), 4: ("IV", "A forensic term, §28–31")},
+     "accounts": {"of-things": [1], "of-persons": [2, 3, 4]}},
 ]
 
 
