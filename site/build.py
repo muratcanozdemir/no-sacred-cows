@@ -320,7 +320,8 @@ def main():
 <div class="prose">{lists}</div>"""
     (spinoza / "index.html").write_text(page("Spinoza: verdicts", body, 1), encoding="utf-8")
     print(f"{len(props)} propositions, {len(thms)} theorems, {dict(total)}")
-    hume.build(sys.modules[__name__], write="--accounts" in sys.argv)
+    for b in book.BOOKS:
+        book.build(sys.modules[__name__], b, write="--accounts" in sys.argv)
     home()
 
 
@@ -339,6 +340,5 @@ def home():
 
 
 if __name__ == "__main__":
-    sys.path.insert(0, str(ROOT / "site" / "hume"))
-    import pages as hume
+    import book
     main()
