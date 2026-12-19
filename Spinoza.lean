@@ -24,3 +24,4 @@ import Spinoza.Bondage
 import Spinoza.Freedom
 import Spinoza.Gaps
 import Spinoza.Repairs
+import Spinoza.Readings

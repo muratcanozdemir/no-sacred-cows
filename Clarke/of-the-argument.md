@@ -15,7 +15,7 @@ and repairs with their sources.
 | II.1 | fails | There may also be several independent beings, or beings that depend on one another in a circle. | `one_needs_more` |
 | II.2 | premise | It needs that the series as a whole has a ground. Nothing in logic requires one. | `series_needs_ground`, `independent_exists` |
 | II.3 | fails | The series may be there in every world though no member is. | `composition_refutes_whole` |
-| II.4 | follows | With the empty world granted as possible, the series is not necessary. The possibility is assumed. | `empty_world_blocks` |
+| II.4 | restates | That there could have been nothing is assumed. | `empty_world_blocks` |
 | III.1 | premise | It needs that whatever has no external ground has one in its own necessity. | `self_existence_needs_ground`, `independent_is_necessary` |
 | VII.1 | premise | It needs that independent beings can exist apart. A being that exists necessarily then leaves no room for another. | `uniqueness_needs_separability`, `only_one_necessary` |
 

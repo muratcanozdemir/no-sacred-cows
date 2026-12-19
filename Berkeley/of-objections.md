@@ -21,7 +21,7 @@ more.
 | II.4 | follows | It claims only that this does not follow. | `other_spirit_keeps` |
 | II.5 | fails | Parts without end can stay within one length. | `endless_parts_not_endless_extent` |
 | II.6 | premise | Needs two ways of being in a mind, by attribute and by idea. | `one_way_of_being_in_refutes_unextended`, `unextended_needs_two_ways` |
-| II.7 | follows | The course of ideas is by itself one account of it, though a poor one. | `phenomena_without_bodies` |
+| II.7 | follows | Explanations use only figure and motion, which he has argued are ideas. | `explained_without_matter`, `phenomena_without_bodies` |
 | II.8 | premise | A truth about what would be perceived is no present perception. It needs the second sense of 'exists' in §3. | `percipi_needs_actual` |
 | II.9 | premise | A course of visible ideas can lack any rule, and hidden states can supply one for any course whatever. It needs that the rules be of one particular kind. | `visible_rule_needs_more`, `hidden_parts_give_any_course` |
 | II.10 | premise | Needs that what neither acts, perceives, is perceived nor is anywhere is nothing. | `negations_not_nothing` |

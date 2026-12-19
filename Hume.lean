@@ -6,3 +6,4 @@ import Hume.Necessity
 import Hume.Miracles
 import Hume.Providence
 import Hume.Scepticism
+import Hume.Readings

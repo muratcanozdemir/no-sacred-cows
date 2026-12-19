@@ -31,8 +31,8 @@
   ]
  },
  "1a2": {
-  "v": "follows",
-  "note": "One case in which a thing is bad is enough.",
+  "v": "restates",
+  "note": "That there is a case where they are bad is assumed.",
   "thm": [
    "K1.a2"
   ]
@@ -62,14 +62,12 @@
  },
  "1a6": {
   "v": "follows",
-  "note": "The same deed can come from either motive.",
-  "thm": [
-   "K1.a6"
-  ]
+  "note": "Duty and the dealer's advantage ask for the same act.",
+  "thm": ["K1.a6_two_reasons", "K1.a6"]
  },
  "1a7": {
-  "v": "follows",
-  "note": "With duty required for worth. Kant's examples take inclination away, so they do not say what an act is worth where both motives are present.",
+  "v": "restates",
+  "note": "That worth requires duty is assumed.",
   "thm": [
    "K1.a7",
    "K1.a7_needs_reading"
@@ -162,8 +160,8 @@
   ]
  },
  "2a5": {
-  "v": "follows",
-  "note": "Either it commands for the sake of something or it does not.",
+  "v": "restates",
+  "note": "An instance of excluded middle: the two kinds are defined as having an end or not.",
   "thm": [
    "K2.a5"
   ]
@@ -340,10 +338,8 @@
  },
  "2a26": {
   "v": "follows",
-  "note": "It asks no help of one who would gladly forgo it.",
-  "thm": [
-   "K2.a26"
-  ]
+  "note": "The rule permits what one would consent to, which duty may forbid.",
+  "thm": ["K2.a26_text", "K2.a26"]
  },
  "2a27": {
   "v": "premise",
@@ -551,10 +547,8 @@
  },
  "3a10": {
   "v": "follows",
-  "note": "If all that is known is sensible.",
-  "thm": [
-   "K3.a10"
-  ]
+  "note": "To borrow an object would be to claim to know it.",
+  "thm": ["K3.a10_text", "K3.a10"]
  },
  "3a11": {
   "v": "follows",
@@ -565,10 +559,8 @@
  },
  "3a12": {
   "v": "follows",
-  "note": "A cause outside experience is not known to have its effect.",
-  "thm": [
-   "K3.a12"
-  ]
+  "note": "Binding through interest would be heteronomy, which gives no moral law.",
+  "thm": ["K3.a12_text", "K3.a12"]
  },
  "4a1": {
   "v": "follows",

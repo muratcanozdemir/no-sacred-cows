@@ -28,7 +28,7 @@ work is in seeing which premise each one needs.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 16 | 35 | 4 | 14 | 6 |
+| 15 | 35 | 4 | 14 | 7 |
 
 ## Induction
 

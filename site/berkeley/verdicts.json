@@ -185,8 +185,8 @@
   ]
  },
  "1a25": {
-  "v": "follows",
-  "note": "Once reality is defined by the author, the marks are only signs of it.",
+  "v": "open",
+  "note": "Only that vividness does not settle which ideas are real. Not that order and coherence do.",
   "thm": [
    "marks_do_not_settle_reality"
   ]
@@ -236,10 +236,8 @@
  },
  "2a7": {
   "v": "follows",
-  "note": "The course of ideas is by itself one account of it, though a poor one.",
-  "thm": [
-   "phenomena_without_bodies"
-  ]
+  "note": "Explanations use only figure and motion, which he has argued are ideas.",
+  "thm": ["explained_without_matter", "phenomena_without_bodies"]
  },
  "2a8": {
   "v": "premise",
@@ -294,10 +292,8 @@
  },
  "4a1": {
   "v": "follows",
-  "note": "If everything in a sensible thing is perceived.",
-  "thm": [
-   "nothing_hidden"
-  ]
+  "note": "From §1 and §25.",
+  "thm": ["nothing_hidden_in_ideas", "nothing_hidden"]
  },
  "4a2": {
   "v": "follows",
@@ -429,10 +425,8 @@
  },
  "0a8": {
   "v": "follows",
-  "note": "A definition silent on size fits figures of different sizes.",
-  "thm": [
-   "definition_fits_many"
-  ]
+  "note": "From general names standing for many particulars that differ.",
+  "thm": ["no_one_settled_idea", "definition_fits_many"]
  },
  "0a9": {
   "v": "follows",

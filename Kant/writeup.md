@@ -52,7 +52,7 @@ happen is for the reader to judge.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 35 | 21 | 5 | 12 | 1 |
+| 32 | 21 | 8 | 12 | 1 |
 
 ## What the book has to assume
 

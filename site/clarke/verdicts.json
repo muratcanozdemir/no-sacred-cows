@@ -36,8 +36,8 @@
   ]
  },
  "2a4": {
-  "v": "follows",
-  "note": "With the empty world granted as possible, the series is not necessary. The possibility is assumed.",
+  "v": "restates",
+  "note": "That there could have been nothing is assumed.",
   "thm": [
    "empty_world_blocks"
   ]

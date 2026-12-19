@@ -32,11 +32,11 @@ thinks exists (II.2), and it does not by itself give one owner to the thoughts
 | II.1 | fails | The second cannot be had: whoever knows it knows something. | `D2.a1_refutes_second` |
 | II.2 | premise | Needs that whatever thinks exists. Logic with names that may be empty does not give it. | `D2.a2`, `D2.a2_needs_presupposition` |
 | II.3 | premise | The same premise: to be deceived is to believe, and it must be that believers are. | `D2.a3`, `D2.a3_needs_presupposition` |
-| II.4 | follows | True wherever it is thought. It is not thereby true everywhere: I am not a necessary being. | `D2.a4`, `D2.a4_refutes_necessary` |
+| II.4 | follows | Conceiving it is thinking, and what thinks exists, as II.3 says of being persuaded. | `D2.a4_text`, `D2.a4`, `D2.a4_refutes_necessary` |
 | II.5 | fails | As a claim about what I know it holds. As a claim about what I am it does not follow, as ¶19, the Preface and the Second Replies allow. | `D2.a5_refutes_only`, `D2.a5` |
 | II.6 | follows | What stays certain while a thing is supposed away does not rest on it. | `D2.a6` |
 | II.7 | premise | Nothing read off the thoughts says whether one has them all. That one does is an added premise. A relay of subjects handing on one memory says exactly what one lasting subject says. | `D2.a7`, `D2.a7_not_recoverable`, `Minds.relay_says_the_same` |
-| II.8 | follows | Given that to judge that I seem is to seem. | `D2.a8` |
+| II.8 | restates | That judging that I seem is seeming is assumed, and it is the conclusion. | `D2.a8` |
 | II.9 | fails | No lasting quality is needed to follow a thing: qualities may overlap step by step. | `D2.a9_refutes_no_sensory`, `D2.a9` |
 | II.10 | premise | Needs that imagination holds a stock of pictures. A rule for picturing would reach each shape. | `D2.a10`, `D2.a10_needs_stock` |
 | II.11 | follows | What the same appearance leaves open is not given by the appearance. | `D2.a11` |

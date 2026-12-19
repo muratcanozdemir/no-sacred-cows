@@ -50,16 +50,16 @@ essentially assumed.
 | 18 | assumes the affect depends on the image and not on tense | `E3.p18` |
 | 19, 20 | the demonstration's steps are taken as premises | `E3.p19`, `E3.p20` |
 | 21 | the proportion of the two affects is assumed, and is needed | `E3.p21`, `E3.p21_needs_degree` |
-| 22-26 | follow as short chains | `E3.p22` to `E3.p26` |
+| 22-26 | 25 and 26 are short chains, and so is the first half of 23; the second half of 23 is not proved; 22 and 24 assume what they conclude |
 | 27 | assumes that representing a like body's affect is having one | `E3.p27`, `E3.p27_needs_imitation` |
 | 27 corollaries | II needs contrary affects to exclude each other | `E3.p27c1` to `E3.p27c3` |
 | 28 | the step from imagining to acting comes from the equality of mind's and body's endeavour | `E3.p28`, `E3.p28_needs_action` |
-| 29, 30, 32 | follow as short chains | `E3.p29`, `E3.p30`, `E3.p32` |
+| 29, 30, 32 | 29 and 32 are short chains; 30 assumes the step to be shown |
 | 31 | needs the two loves to add | `E3.p31`, `E3.p31_needs_addition`, `E3.p31c` |
 | 33-39 | follow as chains; proportions assumed (34, 37) | `E3.p33` to `E3.p39` |
 | 40, 41 | the pain is imitated and the hypothesis supplies its object | `E3.p40_by_hypothesis`, `E3.p41` |
-| 42-46 | follow as short chains | `E3.p42` to `E3.p46` |
-| 47 | the first proof covers only things like us; the note's second proof does not need that | `E3.p47`, `E3.p47_by_memory` |
+| 42-46 | short chains; 45 also needs that the loved one takes the hatred to be undeserved |
+| 47 | the first proof covers only things like us; the note's second proof covers any hated thing |
 | 48-55 | follow as short chains or sums; 51 needs an object that brings out the difference in constitution | `E3.p48` to `E3.p55c`, `E3.p51_from_bodies` |
 | 56, 57 | 57 holds only with the object held fixed, since by 56 affects differ with objects | `E3.p56`, `E3.p57`, `E3.p57_needs_same_object` |
 | 58, 59 | follow from the premises the demonstrations cite | `E3.p58`, `E3.p59` |
@@ -87,4 +87,5 @@ What was read for each source is in `literature.md`.
 | 21 | needs a premise | The strength of one affect rises with the strength of what feeds it, and affects toward one object add. | none found in what was read |
 | 27 | needs a premise | To represent the affect of a body like one's own is to have a like affect. | Aristotle, Rhetoric II.8: we pity those like us, because the same misfortune seems likely to befall us. Hobbes, Leviathan, introduction: the likeness of passions lets each read the others by reading himself. Neither says that representing an affect is having it. |
 | 31 | needs a premise | The strength of one affect rises with the strength of what feeds it, and affects toward one object add. | none found in what was read |
+| 45 | needs a premise | The one we love takes the hatred shown them to be undeserved. | III, P40, which the demonstration cites, states this condition. |
 | 57 | needs a premise | Affects are compared for one object. | none found in what was read |

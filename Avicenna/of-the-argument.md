@@ -10,7 +10,7 @@ and repairs with their sources.
 
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
-| Najāt.1 | follows | With possible read as caused, this is excluded middle. | `either` |
+| Najāt.1 | restates | With possible read as not necessary, this is excluded middle. | `either` |
 | Najāt.2 | premise | A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members. | `needs_one_cause`, `circle_refutes_one_cause` |
 | Najāt.3 | follows | A cause of the whole causes each member, itself included. | `no_member_causes_whole`, `cause_is_outside` |
 | Najāt.4 | follows | Valid from the two premises, and no premise against an infinite regress is used. | `necessary_exists`, `finite_needs_no_totality` |

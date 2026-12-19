@@ -23,7 +23,7 @@ refuse (I.10).
 | Intro.5 | open | A word can do something without an idea behind it. That does not show how general words are learned. | `significance_without_idea` |
 | Intro.6 | restates | To stand for many is the definition offered. | `particular_stands_for_many` |
 | Intro.7 | follows | What is proved from what is mentioned holds of every figure with it. The converse, that nothing else holds of them all, calls on a figure with only that: the abstract one. With settled figures only, some truths need a proof by cases. | `proof_extends`, `all_figures_iff_proved`, `settled_figures_need_cases` |
-| Intro.8 | follows | A definition silent on size fits figures of different sizes. | `definition_fits_many` |
+| Intro.8 | follows | From general names standing for many particulars that differ. | `no_one_settled_idea`, `definition_fits_many` |
 | Intro.9 | follows | A word can move and stand for nothing. | `significance_without_idea` |
 | Intro.10 | premise | That an idea is mine does not show that all in it is noticed. It needs that it is. | `transparency_needs_a_premise` |
 | Intro.11 | premise | A particular attended in part stands for all that an idea omitting the rest would, if some particular agrees with it. It needs that one always does. Dropping go-betweens altogether would drop the particular too. | `omission_needs_no_particular`, `omission_is_attention`, `any_go_between_can_be_dropped` |

@@ -16,11 +16,11 @@ SHA = os.environ.get("GITHUB_SHA", "main")
 PARTS = ["Of God", "Of the mind", "Of the emotions", "Of human bondage", "Of human freedom"]
 ROMAN = ["I", "II", "III", "IV", "V"]
 VERDICTS = {
-    "follows": ("F", "Follows", "The conclusion follows from the steps the demonstration gives. The steps themselves are assumed."),
+    "follows": ("F", "Follows", "The whole conclusion follows from steps the demonstration gives, none of which is the conclusion over again. The steps themselves are assumed."),
     "premise": ("P", "Needs a premise", "Something the demonstration does not supply had to be added."),
     "restates": ("R", "Restates", "The hypotheses say nearly what the conclusion says, so the proof checks little."),
     "fails": ("X", "Fails as written", "A countermodel shows a gap in the argument or part of it."),
-    "open": ("O", "Not proved", "A theorem bears on the proposition without proving it."),
+    "open": ("O", "Not proved", "A theorem bears on the proposition without proving all of it."),
 }
 STATUSES = [
     ("unfound", "No precedent found", "Weak evidence: the searches were short and the main commentaries were not read."),

@@ -28,10 +28,10 @@ acts to depend on character, which is less (§8.5).
 | §7.4 | premise | The same premise as for the body. | `H7.a4`, `H7.a4_needs_transparency` |
 | §7.5 | follows | The rule, applied evenly, reaches the Deity. | `H7.a5` |
 | §7.6 | follows | If the search is complete. ¶59 finds the source it missed. | `H7.a6` |
-| §7.7 | follows | Exactly similar instances add no quality; what is new is in the mind. | `H7.a7` |
+| §7.7 | follows | By the Copy Principle: the instances add no quality, so the source is the felt transition. | `H7.a7_text`, `H7.a7` |
 | §7.8 | fails | The two do not pick out the same pairs. | `H7.a8_refutes_equivalence`, `H7.a8_ideal` |
 | §7.9 | fails | Constant conjunction does not give it. | `H7.a9_not_counterfactual` |
-| §8.1 | follows | Without recurring kinds there would be nothing to conjoin. | `H8.a1` |
+| §8.1 | open | Only that without recurring kinds nothing is conjoined. The account of necessity is not proved. | `H8.a1` |
 | §8.2 | premise | Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record. | `H8.a2_needs_more_than_record` |
 | §8.3 | fails | The power to do as one chooses can belong to someone who could not choose otherwise. | `H8.a3_needs_only_this_liberty` |
 | §8.4 | restates | With cause defined as constant conjunction, a cause that does not necessitate is ruled out by definition. | `H8.a4`, `H8.a4_needs_definition` |

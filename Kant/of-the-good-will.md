@@ -26,12 +26,12 @@ yet settled, and two tests of form alone already disagree.
 | Preface.2 | fails | It can give contrary ones. Nothing makes it often: two different principles may agree on every case that arises. | `K0.a2_refutes_often`, `K0.a2` |
 | Preface.3 | follows | Two principles can agree on every case tried and differ on the next. | `K0.a3` |
 | I.1 | premise | The talents are each shown to be bad in some setting. That nothing else is left needs a case against everything else. | `K1.a1`, `K1.a1_needs_exhaustive` |
-| I.2 | follows | One case in which a thing is bad is enough. | `K1.a2` |
+| I.2 | restates | That there is a case where they are bad is assumed. | `K1.a2` |
 | I.3 | restates | The hypothesis, that the worth is fixed by the willing, is the conclusion. | `K1.a3` |
 | I.4 | premise | Follows from the principle that nature fits each organ to its purpose, which is assumed, not argued. | `K1.a4`, `K1.a4_needs_fitness` |
 | I.5 | premise | Needs that happiness and a good will are the only purposes it could have. | `K1.a5`, `K1.a5_needs_two` |
-| I.6 | follows | The same deed can come from either motive. | `K1.a6` |
-| I.7 | follows | With duty required for worth. Kant's examples take inclination away, so they do not say what an act is worth where both motives are present. | `K1.a7`, `K1.a7_needs_reading` |
+| I.6 | follows | Duty and the dealer's advantage ask for the same act. | `K1.a6_two_reasons`, `K1.a6` |
+| I.7 | restates | That worth requires duty is assumed. | `K1.a7`, `K1.a7_needs_reading` |
 | I.8 | premise | Needs that the means to keeping a duty is a duty, and that discontent does lead to transgression, not only that it may. | `K1.a8`, `K1.a8_needs_necessity` |
 | I.9 | follows | Given that only what can be done at will can be commanded. | `K1.a9` |
 | I.10 | follows | Given that nothing peculiar to a good will is among the effects. | `K1.a10` |

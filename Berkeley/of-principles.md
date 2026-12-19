@@ -41,7 +41,7 @@ shared quality, is the conclusion against matter in another form.
 | I.22 | follows | If an idea could be like a spirit only by being active. | `no_idea_of_spirit` |
 | I.23 | premise | Needs that I produce nothing except by willing it knowingly, and that each idea has a cause. | `unwilled_needs_all_willing`, `uncaused_needs_a_premise`, `owned_not_caused` |
 | I.24 | premise | A cause for each idea is not one cause for all, and nor is a common cause for every two. It needs that order has a single author. | `each_caused_not_one_cause`, `pairwise_common_not_common` |
-| I.25 | follows | Once reality is defined by the author, the marks are only signs of it. | `marks_do_not_settle_reality` |
+| I.25 | open | Only that vividness does not settle which ideas are real. Not that order and coherence do. | `marks_do_not_settle_reality` |
 
 ## Premises, repairs and sources
 

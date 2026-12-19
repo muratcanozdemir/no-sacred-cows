@@ -229,10 +229,8 @@
  },
  "3a13": {
   "v": "follows",
-  "note": "What holds however one chooses does not depend on the choice.",
-  "thm": [
-   "not_by_will"
-  ]
+  "note": "With §33: the opposite of a necessary truth is impossible, whatever is chosen.",
+  "thm": ["necessary_under_any_choice", "not_by_will"]
  },
  "4a1": {
   "v": "premise",
@@ -250,10 +248,8 @@
  },
  "4a3": {
   "v": "follows",
-  "note": "The principle of reason applied to a choice. At most one world can have such a reason.",
-  "thm": [
-   "reason_unique"
-  ]
+  "note": "The principle of sufficient reason (§32) applied to the choice.",
+  "thm": ["choice_has_reason", "reason_unique"]
  },
  "4a4": {
   "v": "premise",
@@ -350,15 +346,15 @@
   ]
  },
  "5a6": {
-  "v": "follows",
-  "note": "If every portion leaves in time, none stays for ever.",
+  "v": "restates",
+  "note": "The hypothesis, that every portion leaves in time, is the conclusion in other words.",
   "thm": [
    "no_matter_for_ever"
   ]
  },
  "5a7": {
-  "v": "follows",
-  "note": "Given that the soul lasts and is never without a body (§72).",
+  "v": "restates",
+  "note": "That the soul lasts and is never without a body is assumed, and that is the conclusion.",
   "thm": [
    "animal_lasts"
   ]
@@ -379,8 +375,8 @@
   ]
  },
  "5a10": {
-  "v": "follows",
-  "note": "What keeps to its own law goes as it would alone.",
+  "v": "restates",
+  "note": "That each body follows its own law whatever the soul does is assumed.",
   "thm": [
    "as_if_no_souls"
   ]

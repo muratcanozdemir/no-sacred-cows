@@ -59,19 +59,19 @@ past. That avoids the circle and admits the false memory of §15.
 |---|---|---|---|
 | II.1 | premise | The step from a time to across times is not given by the first. A relation between times is assumed. | `snapshot_does_not_fix_persistence` |
 | II.2 | premise | Consciousness can be both sufficient and necessary only if it is already transitive. Chains of consciousness supply a determinate identity. | `officer_refutes_criterion`, `criterion_iff_transitive`, `persons_countable_iff`, `chain_criterion_unique` |
-| II.3 | follows | The chain can hold while what it is made of changes. | `persons_and_souls_cross` |
+| II.3 | follows | Self reaches as far as what is felt; the severed hand is not. | `severed_hand`, `persons_and_souls_cross` |
 | II.4 | follows | From sufficiency: a chain may run through two souls. | `persons_and_souls_cross` |
-| II.5 | follows | Where consciousness suffices, a deed that was done and is recalled is one's own. Only a deed never done is left for goodness to rule out. | `recalled_deeds_are_ones_own` |
+| II.5 | restates | That whatever seems done was done by the same person is assumed. | `recalled_deeds_are_ones_own` |
 | II.6 | premise | Sufficiency alone never makes two persons. It needs that consciousness is necessary. | `separation_needs_more`, `two_persons_iff`, `persons_and_souls_cross` |
-| III.1 | follows | The chain runs from one body to another. | `persons_and_souls_cross` |
+| III.1 | follows | Consciousness for the person, the body too for the man (§15). | `prince_and_cobbler`, `persons_and_souls_cross` |
 | III.2 | follows | This is sufficiency, and chains carry it any distance. | `sufficiency_settles_only_sameness` |
 | III.3 | fails | With persons by chains, accountability for all the person did cannot be joined to §28. Any three of the four claims are consistent. | `chain_repair_refutes_desert`, `four_claims_iff`, `any_three_consistent` |
-| III.4 | follows | Self goes where the chain goes. | `persons_and_souls_cross` |
+| III.4 | restates | That the finger would be the person is the account of self applied to the case supposed. | `persons_and_souls_cross` |
 | III.5 | premise | Identity by chains is too wide to fix desert. Desert has to be narrowed to what consciousness reaches. | `desert_needs_narrowing`, `chains_outrun_memory` |
 | III.6 | premise | It needs necessity. | `separation_needs_more`, `separate_streams_two_persons` |
 | III.7 | premise | It needs necessity pair by pair, which chains deny. | `chain_repair_not_pairwise`, `nontransitive_no_persons` |
 | III.8 | premise | It needs that the two recall nothing in common; one shared recollection makes them one. | `separation_needs_more`, `shared_recollection_unites` |
-| III.9 | follows | Each account of man can come apart from the chains. | `persons_and_souls_cross`, `separate_streams_two_persons` |
+| III.9 | follows | Case by case: on each of the three accounts one man can have two streams of consciousness. | `no_account_of_man_gives_the_person`, `persons_and_souls_cross`, `separate_streams_two_persons` |
 | III.10 | fails | If consciousness is necessary pair by pair, two who recall nothing of each other are two. | `drunk_sober_not_one`, `shared_recollection_unites` |
 | III.11 | premise | Two follows where no chain joins them. Each then begins again every day, so §1 cannot be applied to persons. | `intermittent_person_not_unbroken`, `two_persons_iff`, `separate_streams_two_persons` |
 | III.12 | restates | It states necessity. | `chain_repair_not_pairwise` |

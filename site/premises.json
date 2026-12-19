@@ -335,5 +335,15 @@
   "source": "Descartes, Passions of the Soul, distinguishes a \"purely intellectual joy that arises in the soul through an action of the soul alone\" from joy as a passion (J. Bennett's version). The note to V, P33 says Spinoza's love lacks the transition that defines pleasure.",
   "cost": "It then is not love as III defines it.",
   "thm": "E5.p35_against_p17"
+ },
+ {
+  "title": "The loved one has given no cause",
+  "premise": "The one we love takes the hatred shown them to be undeserved.",
+  "props": [
+   "3p45"
+  ],
+  "source": "III, P40, which the demonstration cites, states this condition.",
+  "cost": "Narrower than the proposition, which puts no such condition.",
+  "thm": "E3.p45_needs_no_cause"
  }
 ]

@@ -91,11 +91,8 @@
  },
  "2a4": {
   "v": "follows",
-  "note": "True wherever it is thought. It is not thereby true everywhere: I am not a necessary being.",
-  "thm": [
-   "D2.a4",
-   "D2.a4_refutes_necessary"
-  ]
+  "note": "Conceiving it is thinking, and what thinks exists, as II.3 says of being persuaded.",
+  "thm": ["D2.a4_text", "D2.a4", "D2.a4_refutes_necessary"]
  },
  "2a5": {
   "v": "fails",
@@ -122,8 +119,8 @@
   ]
  },
  "2a8": {
-  "v": "follows",
-  "note": "Given that to judge that I seem is to seem.",
+  "v": "restates",
+  "note": "That judging that I seem is seeming is assumed, and it is the conclusion.",
   "thm": [
    "D2.a8"
   ]
@@ -191,10 +188,8 @@
  },
  "3a4": {
   "v": "follows",
-  "note": "That I picture something is true whether or not there is such a thing.",
-  "thm": [
-   "D3.a4"
-  ]
+  "note": "An idea referred to nothing beyond itself claims nothing, so it cannot be false.",
+  "thm": ["D3.a4_text", "D3.a4"]
  },
  "3a5": {
   "v": "follows",
@@ -271,8 +266,8 @@
   ]
  },
  "3a15": {
-  "v": "follows",
-  "note": "At every stage there is more to get.",
+  "v": "restates",
+  "note": "That every stage of knowing is finite is built into the use of numbers.",
   "thm": [
    "D3.a15"
   ]
@@ -313,10 +308,8 @@
  },
  "3a20": {
   "v": "follows",
-  "note": "Given that unity is shown and causes have what is shown.",
-  "thm": [
-   "D3.a20"
-  ]
+  "note": "Giving the idea of the unity gives the ideas of all that is united, and a cause has what it gives.",
+  "thm": ["D3.a20_text", "D3.a20"]
  },
  "3a21": {
   "v": "premise",
