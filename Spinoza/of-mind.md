@@ -31,3 +31,24 @@ Every result is about these formalisations. Prior work: `literature.md`.
 4. **P13.** A body's affections are also affections of anything it is part of,
    unless something rules that out. The second half of P13 ("and nothing else"),
    which uses I, P36 and A5, is not formalised.
+
+## Propositions 14 to 31
+
+| P | Status | Note or theorem |
+|---|---|---|
+| 14-18 | not formalised | need composite bodies, images and association |
+| 19, 23, 26 | not formalised | turn on "perceives through", which I have not modelled |
+| 20 | not formalised | instance of P3 |
+| 21, 22 | a finite mind with ideas of all its ideas must have repeats | `reflection_repeats` |
+| 24, 25, 27, 30, 31 | follow together from P9, no causal loops and a finite mind | `no_adequate` |
+| 28, 29 | not formalised | need confusedness |
+
+**Finite minds.** The same premises that give these five propositions give more:
+*no* idea of a particular thing is adequate in such a mind (`no_adequate`). So
+whatever P38 to P40 save as adequate cannot be ideas of particular things. This
+is the known difficulty, not a new one. "Finitely many ideas" is my premise; P15
+says only "a great number".
+
+**Ideas of ideas.** The note to P21 goes on to infinity, and also says the idea
+of an idea is just the idea considered without its object. Only the second fits
+a finite mind.

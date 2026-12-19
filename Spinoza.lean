@@ -16,3 +16,4 @@ import Spinoza.Infinity
 import Spinoza.Essence
 import Spinoza.Effects
 import Spinoza.Mind
+import Spinoza.Knowledge

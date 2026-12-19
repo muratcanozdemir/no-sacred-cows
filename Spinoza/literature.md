@@ -179,3 +179,23 @@ Done before the Lean in `Mind.lean`.
 - The formalisations we found (Nakamura; Sierra Márquez; skbaek's Coq file) do
   not treat Part II. A Prover9 study may treat some of it (search summary only).
   The search was short.
+
+## Fourth survey: Part II, P14-P31 (19 December 2026)
+
+Done before the Lean in `Knowledge.lean`.
+
+| Source | Read |
+|---|---|
+| Elwes translation | II, P14-P31 with demonstrations, corollaries and notes |
+| SEP, "Spinoza's Epistemology and Philosophy of Mind" | as above |
+| Della Rocca and Bennett on adequacy; K. Hübner on representation and identity | **search summaries only** |
+
+- **Adequacy.** A common reading: an idea is adequate in a mind when its causes
+  are inside that mind. Della Rocca (2001) is reported to argue that the
+  infinite regress of causes then puts adequate ideas of particular things out
+  of a finite mind's reach. `no_adequate` is that argument, so it is not new.
+- **Ideas of ideas.** The note to P21 says the idea of an idea is the idea
+  itself considered without its object. Read so, there is no regress.
+- **P13 again.** A further search found nothing stating the part-and-whole
+  difficulty of `p13_needs_one_subject`. Garrett on individuation was not found
+  or read, so this is no evidence that it is new.
