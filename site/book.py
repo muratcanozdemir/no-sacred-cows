@@ -1,4 +1,5 @@
-"""The Hume pages, built by site/build.py into _site/hume/.
+"""The pages of a book divided by hand into arguments, built by site/build.py
+into _site/<slug>/.
 
 Fails if a quotation is not in the paragraph it is given for, if a paragraph is
 neither covered by an argument nor listed as carrying none, if an argument has no
@@ -9,41 +10,55 @@ import json
 from collections import Counter
 from html import escape
 
-SECTIONS = ["Of the different species of philosophy", "Of the origin of ideas", "Of the association of ideas",
-            "Sceptical doubts", "Sceptical solution of these doubts", "Of probability",
-            "Of the idea of necessary connexion", "Of liberty and necessity", "Of the reason of animals",
-            "Of miracles", "Of a particular providence and of a future state", "Of the sceptical philosophy"]
-ACCOUNTS = {"of-ideas": [1, 2, 3], "of-induction": [4, 5, 6, 9], "of-necessity": [7, 8],
-            "of-miracles": [10], "of-scepticism": [11, 12]}
-REVIEW = ("The division into arguments, the verdicts and the notes are one reading, "
-          "not reviewed by a Hume scholar.")
+# a countermodel is a theorem named for what it shows
 COUNTERMODEL = r"refutes|needs|not_"
+
+# `sections` gives each section's number as printed and its title
+BOOKS = [
+    {"slug": "hume", "folder": "Hume", "name": "Hume", "work": "enquiry", "short": "Enquiry",
+     "title": "An Enquiry concerning Human Understanding", "text": "Gutenberg 9662", "translator": "", "extent": "all twelve sections",
+     "sections": {k: (f"§{k}", t) for k, t in enumerate([
+         "Of the different species of philosophy", "Of the origin of ideas", "Of the association of ideas",
+         "Sceptical doubts", "Sceptical solution of these doubts", "Of probability",
+         "Of the idea of necessary connexion", "Of liberty and necessity", "Of the reason of animals",
+         "Of miracles", "Of a particular providence and of a future state", "Of the sceptical philosophy"], 1)},
+     "accounts": {"of-ideas": [1, 2, 3], "of-induction": [4, 5, 6, 9], "of-necessity": [7, 8],
+                  "of-miracles": [10], "of-scepticism": [11, 12]}},
+]
 
 
 def section(cid):
     return int(cid.split("a")[0])
 
 
-def label(cid):
-    return f"§{section(cid)}.{cid.split('a')[1]}"
-
-
 def order(cid):
     return tuple(map(int, cid.split("a")))
 
 
-def hume_key(site):
+def label(book, cid):
+    return f"{book['sections'][section(cid)][0]}.{cid.split('a')[1]}"
+
+
+def heading(book, k):
+    mark, title = book["sections"][k]
+    return title if mark in ("Preface", "Conclusion") else f"{mark}. {title}"
+
+
+def key_for(site):
     return site.key().replace("the demonstration", "the argument").replace("the proposition", "the argument")
 
 
-def build(site, write):
+def build(site, book, write):
     root, out = site.ROOT, site.OUT
-    load = lambda name: json.loads((root / "site" / "hume" / name).read_text(encoding="utf-8"))
-    paras = {p["n"]: p for p in load("enquiry.json")}
+    slug, who, work, short, folder = (book[k] for k in ("slug", "name", "work", "short", "folder"))
+    review = f"The division into arguments, the verdicts and the notes are one reading, not reviewed by a {who} scholar."
+    named = lambda cid: label(book, cid)
+    load = lambda name: json.loads((root / "site" / slug / name).read_text(encoding="utf-8"))
+    paras = {p["n"]: p for p in load(f"{work}.json")}
     claims = {c["id"]: c for c in load("claims.json")}
     verdicts, principles, silent = load("verdicts.json"), load("principles.json"), load("no_argument.json")
     premises, repairs, findings = load("premises.json"), load("repairs.json"), load("findings.json")
-    thms = site.theorems("Hume")
+    thms = site.theorems(folder)
 
     assert set(claims) == set(verdicts), set(claims) ^ set(verdicts)
     covered = {n for c in claims.values() for n in c["paras"]} | {int(n) for n in silent}
@@ -64,18 +79,19 @@ def build(site, write):
         assert set(ids) == wanted and len(ids) == len(wanted), (verdict, set(ids) ^ wanted)
     for entry in premises + repairs + findings:
         assert not entry["thm"] or entry["thm"] in thms, entry["thm"]
-    accounts(root, verdicts, premises, repairs, write)
+    accounts(root, book, verdicts, premises, repairs, write)
 
     cited_by = {}
     for cid, c in claims.items():
         for u in c["uses"]:
             cited_by.setdefault(u, []).append(cid)
-    name = lambda node: label(node) if node in claims else principles[node][0]
-    foot = ('<span>Text: Hume’s <cite>Enquiry</cite> (public domain), Project Gutenberg 9662</span>'
-            f'<a href="{site.REPO}/blob/{site.SHA}/Hume/literature.md">What was read</a>')
+    name = lambda node: named(node) if node in claims else principles[node][0]
+    by = f", {book['translator']}," if book["translator"] else ""
+    foot = (f'<span>Text: {who}’s <cite>{short}</cite>{by} (public domain), Project {book["text"]}</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/{folder}/literature.md">What was read</a>')
 
     def page(title, body, depth, script=""):
-        nav = site.section_nav("../" * depth, "hume", "Hume", "enquiry", "Enquiry")
+        nav = site.section_nav("../" * depth, slug, who, work, short)
         return site.page(title, body, depth, script, nav=nav, foot=foot)
 
     def url(t):
@@ -84,13 +100,13 @@ def build(site, write):
     def source(t):
         return f' <a href="{url(t)}"><code>{escape(t)}</code></a>' if t else ""
 
-    hume = out / "hume"
-    (hume / "enquiry").mkdir(parents=True, exist_ok=True)
+    home = out / slug
+    (home / work).mkdir(parents=True, exist_ok=True)
 
     ids = sorted(claims, key=order)
     for i, cid in enumerate(ids):
         c, v = claims[cid], verdicts[cid]
-        pager = " ".join(f'<a href="{ids[j]}.html">{w} {label(ids[j])}</a>'
+        pager = " ".join(f'<a href="{ids[j]}.html">{w} {named(ids[j])}</a>'
                          for j, w in ((i - 1, "←"), (i + 1, "→")) if 0 <= j < len(ids))
         extra = ""
         for f in premises:
@@ -100,9 +116,9 @@ def build(site, write):
         for r in repairs:
             if r["prop"] == cid:
                 extra += f'<p><b>{site.OUTCOMES[r["outcome"]]}:</b> {escape(r["text"])}{source(r["thm"])}</p>'
-        link = lambda node: f'<a href="{node}.html">{label(node)}</a>' if node in claims else f"<span>{escape(name(node))}</span>"
+        link = lambda node: f'<a href="{node}.html">{named(node)}</a>' if node in claims else f"<span>{escape(name(node))}</span>"
         text = "".join(
-            f'<p><b>¶{n}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>Hume’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
+            f'<p><b>¶{n}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>{who}’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
             for n in c["paras"])
         main_thm = thms[v["thm"][0]]
         hyps = "".join(f"<li><code>{escape(' '.join(h.split()))}</code></li>" for h in main_thm["hyps"])
@@ -110,7 +126,7 @@ def build(site, write):
                          for t in v["thm"])
         body = f"""<p class="pager">{pager}</p>
 <div class="prose">
-<h1>{label(cid)}</h1>
+<h1>{named(cid)}</h1>
 <p class="lead">{escape(c["claim"])}</p>
 <blockquote><p>“{escape(c["quote"])}”</p></blockquote>
 <p>{site.badge(v["v"])} {escape(v["note"])}</p>
@@ -124,92 +140,90 @@ def build(site, write):
 <h2>Lean</h2>
 </div>
 {blocks}
-<div class="prose"><h2>The text</h2>{text}<p>{REVIEW}</p></div>"""
-        (hume / "enquiry" / f"{cid}.html").write_text(page(f"Enquiry {label(cid)}", body, 2), encoding="utf-8")
+<div class="prose"><h2>The text</h2>{text}<p>{review}</p></div>"""
+        (home / work / f"{cid}.html").write_text(page(f"{short} {named(cid)}", body, 2), encoding="utf-8")
 
     pre = "".join(f'<button type="button" class="node premise" data-id="{k}" style="width:auto;padding-inline:.4rem">{escape(n)}</button>'
                   for k, (n, _) in principles.items())
     columns = []
-    for k, title in enumerate(SECTIONS, 1):
+    for k in book["sections"]:
         cells = "".join(
             f'<button type="button" class="node v-{verdicts[i]["v"]}" data-id="{i}" title="{escape(claims[i]["claim"])}">{i.split("a")[1]}<small>{site.VERDICTS[verdicts[i]["v"]][0]}</small></button>'
             for i in ids if section(i) == k)
-        columns.append(f'<section><h2>§{k}. {title}</h2><div class="grid">{cells}</div></section>')
+        columns.append(f'<section><h2>{heading(book, k)}</h2><div class="grid">{cells}</div></section>')
     graph = {node: {"label": name(node), "cites": claims[node]["uses"] if node in claims else [],
                     "href": f"{node}.html" if node in claims else ""} for node in [*claims, *principles]}
-    body = f"""<h1>Map of the <cite>Enquiry</cite></h1>
-<p class="prose">Choose an argument or a principle to see what rests on it. Hume does not number his arguments or cite them, so both the division and the links were made by hand.</p>
-{hume_key(site)}
-<p class="prose">{REVIEW}</p>
+    body = f"""<h1>Map of the <cite>{short}</cite></h1>
+<p class="prose">Choose an argument or a principle to see what rests on it. {who} does not number his arguments or cite them, so both the division and the links were made by hand.</p>
+{key_for(site)}
+<p class="prose">{review}</p>
 <div id="panel" class="sheet" role="status" data-noun="arguments">Nothing chosen.</div>
 <h2>Principles</h2>
 <div class="grid">{pre}</div>
 <div class="map">{"".join(columns)}</div>"""
     script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../../map.js"></script>'
-    (hume / "enquiry" / "index.html").write_text(page("Map of the Enquiry", body, 2, script), encoding="utf-8")
+    (home / work / "index.html").write_text(page(f"Map of the {short}", body, 2, script), encoding="utf-8")
 
     counts = Counter((section(c), v["v"]) for c, v in verdicts.items())
     total = Counter(v["v"] for v in verdicts.values())
-    rows = "".join(f"<tr><th>§{k}. {t}</th>" + "".join(f"<td>{counts[(k, v)]}</td>" for v in site.VERDICTS) + "</tr>"
-                   for k, t in enumerate(SECTIONS, 1))
+    rows = "".join(f"<tr><th>{heading(book, k)}</th>" + "".join(f"<td>{counts[(k, v)]}</td>" for v in site.VERDICTS) + "</tr>"
+                   for k in book["sections"])
     lists = ""
     for status, title, meaning in site.STATUSES:
-        items = "".join(f'<li><a href="enquiry/{f["prop"]}.html">{label(f["prop"])}</a>: {escape(f["title"])}. {escape(f["note"])}</li>'
+        items = "".join(f'<li><a href="{work}/{f["prop"]}.html">{named(f["prop"])}</a>: {escape(f["title"])}. {escape(f["note"])}</li>'
                         for f in sorted(findings, key=lambda f: order(f["prop"])) if f["status"] == status)
         if items:
-            lists += f"<h2>{title}</h2><p>{meaning.replace('Spinoza', 'Hume')}</p><ul>{items}</ul>"
-    body = f"""<h1>Hume, taken apart.</h1>
-<p class="lead"><cite>An Enquiry concerning Human Understanding</cite> written in Lean, to find what its arguments have to assume. {len(claims)} arguments from all twelve sections, each with a verdict.</p>
+            lists += f"<h2>{title}</h2><p>{meaning.replace('Spinoza', who)}</p><ul>{items}</ul>"
+    body = f"""<h1>{who}, taken apart.</h1>
+<p class="lead"><cite>{book["title"]}</cite> written in Lean, to find what its arguments have to assume. {len(claims)} arguments from {book["extent"]}, each with a verdict.</p>
 <div class="scroll"><table><thead><tr><th>Section</th>{"".join(f"<th>{d[1]}</th>" for d in site.VERDICTS.values())}</tr></thead>
 <tbody>{rows}<tr><th>All</th>{"".join(f"<td>{total[v]}</td>" for v in site.VERDICTS)}</tr></tbody></table></div>
-{hume_key(site)}
-<p class="prose">{REVIEW}</p>
+{key_for(site)}
+<p class="prose">{review}</p>
 <div class="prose">{lists}</div>"""
-    (hume / "index.html").write_text(page("Hume: verdicts", body, 1), encoding="utf-8")
+    (home / "index.html").write_text(page(f"{who}: verdicts", body, 1), encoding="utf-8")
 
-    where = lambda f: ", ".join(f'<a href="enquiry/{p}.html">{label(p)}</a>' for p in f["props"])
+    where = lambda f: ", ".join(f'<a href="{work}/{p}.html">{named(p)}</a>' for p in f["props"])
     index = "".join(f'<tr><th><a href="#f{i}">{escape(f["title"])}</a></th><td>{len(f["props"])}</td><td>{escape(f["source"])}</td></tr>'
                     for i, f in enumerate(premises))
     fams = "".join(f'<h2 id="f{i}">{escape(f["title"])}</h2><p class="lead">{escape(f["premise"])}</p><p><b>Used in:</b> {where(f)}</p>'
                    f'<p><b>Source:</b> {escape(f["source"])}</p><p><b>Cost or limit:</b> {escape(f["cost"])}</p><p><b>Lean:</b>{source(f["thm"])}</p>'
                    for i, f in enumerate(premises))
-    fixes = "".join(f'<li><a href="enquiry/{r["prop"]}.html">{label(r["prop"])}</a>, {site.OUTCOMES[r["outcome"]].lower()}: {escape(r["text"])}{source(r["thm"])}</li>'
+    fixes = "".join(f'<li><a href="{work}/{r["prop"]}.html">{named(r["prop"])}</a>, {site.OUTCOMES[r["outcome"]].lower()}: {escape(r["text"])}{source(r["thm"])}</li>'
                     for r in repairs)
     body = f"""<h1>Premises and repairs</h1>
 <div class="prose">
-<p>What had to be added, gathered into {len(premises)} premises, with the nearest source found in Hume’s intellectual surroundings. None has been shown to be the weakest that would do. “Related” means the source says something nearby, not the premise itself.</p>
+<p>What had to be added, gathered into {len(premises)} premises, with the nearest source found in {who}’s intellectual surroundings. None has been shown to be the weakest that would do. “Related” means the source says something nearby, not the premise itself.</p>
 <div class="scroll"><table><thead><tr><th>Premise</th><th>Arguments</th><th>Source</th></tr></thead><tbody>{index}</tbody></table></div>
 <h2 id="fails">Where the argument fails as written</h2>
 <ul>{fixes}</ul>
 {fams}
 </div>"""
-    (hume / "premises.html").write_text(page("Hume: premises and repairs", body, 1), encoding="utf-8")
-    print(f"Hume: {len(claims)} arguments, {len(thms)} theorems, {dict(total)}")
+    (home / "premises.html").write_text(page(f"{who}: premises and repairs", body, 1), encoding="utf-8")
+    print(f"{who}: {len(claims)} arguments, {len(thms)} theorems, {dict(total)}")
 
 
-MARK = "<!-- Generated by `python3 site/build.py --accounts`; edit site/hume/*.json instead. -->"
-
-
-def accounts(root, verdicts, premises, repairs, write):
+def accounts(root, book, verdicts, premises, repairs, write):
     """The verdicts, premises and repairs of each group of sections, for its account."""
+    mark = f"<!-- Generated by `python3 site/build.py --accounts`; edit site/{book['slug']}/*.json instead. -->"
     cell = lambda text: text.replace("|", "\\|")
     outcomes = {"resolved": "Resolved by a charitable reading", "costly": "Resolved at a cost", "unresolved": "Not resolved"}
-    for fname, sections in ACCOUNTS.items():
+    for fname, sections in book["accounts"].items():
         ids = sorted((c for c in verdicts if section(c) in sections), key=order)
         table = "".join(
-            f'| {label(c)} | {verdicts[c]["v"]} | {cell(verdicts[c]["note"])} | {", ".join(f"`{t}`" for t in verdicts[c]["thm"])} |\n'
+            f'| {label(book, c)} | {verdicts[c]["v"]} | {cell(verdicts[c]["note"])} | {", ".join(f"`{t}`" for t in verdicts[c]["thm"])} |\n'
             for c in ids)
         rows = ""
         for c in ids:
-            rows += "".join(f'| {label(c)} | {cell(outcomes[r["outcome"]] + ". " + r["text"])} | {cell(r["source"])} |\n'
+            rows += "".join(f'| {label(book, c)} | {cell(outcomes[r["outcome"]] + ". " + r["text"])} | {cell(r["source"])} |\n'
                             for r in repairs if r["prop"] == c)
-            rows += "".join(f'| {label(c)} | {cell(f["premise"])} | {cell(f["source"])} |\n' for f in premises if c in f["props"])
-        generated = (f"{MARK}\n\n## Every argument\n\n| § | Verdict | Note | Theorems |\n|---|---|---|---|\n{table}\n"
+            rows += "".join(f'| {label(book, c)} | {cell(f["premise"])} | {cell(f["source"])} |\n' for f in premises if c in f["props"])
+        generated = (f"{mark}\n\n## Every argument\n\n| § | Verdict | Note | Theorems |\n|---|---|---|---|\n{table}\n"
                      "## Premises, repairs and sources\n\nWhat was read for each source is in `literature.md`.\n\n"
                      f"| § | Premise added, or repair | Source |\n|---|---|---|\n{rows}")
-        path = root / "Hume" / f"{fname}.md"
+        path = root / book["folder"] / f"{fname}.md"
         old = path.read_text(encoding="utf-8")
-        new = old.split(MARK)[0].rstrip("\n") + "\n\n" + generated
+        new = old.split(mark)[0].rstrip("\n") + "\n\n" + generated
         if write:
             path.write_text(new, encoding="utf-8")
         else:
