@@ -1,5 +1,5 @@
 name = "no-sacred-cows"
-defaultTargets = ["Spinoza", "Hume", "Kant", "Descartes", "Leibniz", "Berkeley", "Locke"]
+defaultTargets = ["Spinoza", "Hume", "Kant", "Descartes", "Leibniz", "Berkeley", "Locke", "Anselm", "Avicenna", "Aquinas", "Clarke", "Paley", "Godel"]
 
 [[lean_lib]]
 name = "Spinoza"
@@ -21,3 +21,21 @@ name = "Berkeley"
 
 [[lean_lib]]
 name = "Locke"
+
+[[lean_lib]]
+name = "Anselm"
+
+[[lean_lib]]
+name = "Avicenna"
+
+[[lean_lib]]
+name = "Aquinas"
+
+[[lean_lib]]
+name = "Clarke"
+
+[[lean_lib]]
+name = "Paley"
+
+[[lean_lib]]
+name = "Godel"
