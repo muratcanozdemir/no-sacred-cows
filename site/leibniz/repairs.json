@@ -1,0 +1,37 @@
+[
+ {
+  "prop": "3a4",
+  "outcome": "costly",
+  "text": "Say the necessary being chooses, and that the choice is certain without being necessary. The sufficiency of God's existence alone then has to be given up, and the reason of the choice is moral necessity.",
+  "thm": "choosing_reason_not_necessitating",
+  "source": "Theodicy §201 and §234; Clarke V §4 to §9"
+ },
+ {
+  "prop": "3a6",
+  "outcome": "costly",
+  "text": "Add that the necessary being has no limit of its own either. §41 and §42 assume it.",
+  "thm": "outside_not_enough",
+  "source": "Monadology §42"
+ },
+ {
+  "prop": "4a8",
+  "outcome": "resolved",
+  "text": "Read it as: no objection has succeeded. The proof offered is the a priori one of §60.",
+  "thm": "harmony_not_proved",
+  "source": "§60 begins the a priori reasons"
+ },
+ {
+  "prop": "5a9",
+  "outcome": "costly",
+  "text": "Add that the laws of impact settle each outcome. Then the two conservation laws are not what shuts the soul out.",
+  "thm": "conservation_not_determination",
+  "source": "Theodicy §345 on the laws of motion"
+ },
+ {
+  "prop": "6a3",
+  "outcome": "costly",
+  "text": "Read 'best for ourselves' as said to those who take the good of the whole as their own, which §90 goes on to require.",
+  "thm": "best_whole_not_best_part",
+  "source": "§90's condition; Theodicy §214"
+ }
+]

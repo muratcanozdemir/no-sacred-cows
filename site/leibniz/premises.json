@@ -1,0 +1,218 @@
+[
+ {
+  "title": "Borrowed reality ends",
+  "premise": "Whatever has only borrowed reality borrows it, in the end, from what borrows none.",
+  "props": [
+   "1a1"
+  ],
+  "source": "To De Volder, 30 June 1704: what is aggregated has only borrowed reality, so there are indivisible unities.",
+  "cost": "It is a principle of grounding, not of parts: matter is divided without end.",
+  "thm": "units_without_last_part"
+ },
+ {
+  "title": "Extension means parts",
+  "premise": "Whatever is extended has parts.",
+  "props": [
+   "1a2"
+  ],
+  "source": "To De Volder, 30 June 1704, treats extension as the repetition of something.",
+  "cost": "It excludes by premise the atoms Leibniz argues against.",
+  "thm": "extension_needs_parts"
+ },
+ {
+  "title": "Nature only rearranges",
+  "premise": "Natural beginnings and endings are puttings together and takings apart, and all influence works by moving parts.",
+  "props": [
+   "1a3",
+   "1a5",
+   "4a1"
+  ],
+  "source": "Related: Monadology §7 gives it for motion inside a thing; §51 denies physical influence.",
+  "cost": "Creation, annihilation and any other kind of action are left to God.",
+  "thm": "windowless_needs_more"
+ },
+ {
+  "title": "No symmetry",
+  "premise": "No rearrangement of the monads leaves every relation as it was.",
+  "props": [
+   "1a7"
+  ],
+  "source": "Theodicy §49; Clarke V §21 to §26, from God's need of a reason.",
+  "cost": "It holds of the created world by wisdom, not of every model (Clarke V §25).",
+  "thm": "indiscernibles_not_from_change"
+ },
+ {
+  "title": "Something is kept",
+  "premise": "Every natural change keeps something and alters something.",
+  "props": [
+   "1a9"
+  ],
+  "source": "Monadology §13, from gradual change.",
+  "cost": "One quantity changing gradually keeps nothing but its identity.",
+  "thm": "multiplicity_needs_something_kept"
+ },
+ {
+  "title": "Simple substances are uniform",
+  "premise": "What we find in our own soul as a simple substance holds of all.",
+  "props": [
+   "1a10"
+  ],
+  "source": "To De Volder, 30 June 1704: nature is uniform, and other simple substances cannot differ infinitely from ours.",
+  "cost": "It carries the whole step from one case to all.",
+  "thm": "from_one_needs_uniformity"
+ },
+ {
+  "title": "A whole has only what its parts have",
+  "premise": "Whatever a compound has, some part of it has.",
+  "props": [
+   "1a11"
+  ],
+  "source": "Related: Rutherford and Crane read the mill through the unity of the perceiver.",
+  "cost": "Arrangements have properties no part has.",
+  "thm": "mill_needs_parts_only"
+ },
+ {
+  "title": "One successor",
+  "premise": "A state and its inner principle settle the next state.",
+  "props": [
+   "2a3"
+  ],
+  "source": "Theodicy §360 and §403; Discourse §14.",
+  "cost": "It is determinism inside each monad.",
+  "thm": "future_needs_one_successor"
+ },
+ {
+  "title": "Endless analysis",
+  "premise": "A contingent truth has a predicate that no finite part of the subject's concept settles.",
+  "props": [
+   "3a1"
+  ],
+  "source": "Generales Inquisitiones §61, §66, §134 and §136; Hawthorne and Cover (at second hand).",
+  "cost": "Rodriguez-Pereyra and Lodge: single constituents are still proved in finitely many steps.",
+  "thm": "contingency_needs_endless_predicate"
+ },
+ {
+  "title": "The series needs a reason",
+  "premise": "The whole series of contingent things is itself a fact that needs a reason.",
+  "props": [
+   "3a3"
+  ],
+  "source": "Monadology §37; Theodicy §7.",
+  "cost": "Hume's Cleanthes denies it.",
+  "thm": "series_not_fixed_by_members"
+ },
+ {
+  "title": "Only one ground",
+  "premise": "There are not two beings each sufficient for the whole.",
+  "props": [
+   "3a5"
+  ],
+  "source": "Related: Monadology §39, from the connexion of all things.",
+  "cost": "Connexion of the effects does not show one cause.",
+  "thm": "unity_needs_more_than_sufficiency"
+ },
+ {
+  "title": "Possibility rests on actuality",
+  "premise": "What is real in a possibility is founded in something that exists.",
+  "props": [
+   "3a9"
+  ],
+  "source": "Theodicy §184 to §189.",
+  "cost": "Those who take necessary truths to need no truthmaker deny it.",
+  "thm": "truths_not_grounded_in_beings"
+ },
+ {
+  "title": "Possibility looks back",
+  "premise": "If something is possible from here, here is possible from there.",
+  "props": [
+   "3a10"
+  ],
+  "source": "A letter on the Cartesian demonstration (GP IV 405–406) draws 'if the necessary being is possible, it exists' from its definition as what exists by its essence. That possibility looks back is our reconstruction of the step.",
+  "cost": "The weaker modal logic B is enough; S5 is more than is used.",
+  "thm": "ontological_needs_symmetry"
+ },
+ {
+  "title": "Positive natures are compatible",
+  "premise": "No purely positive natures exclude one another.",
+  "props": [
+   "3a11"
+  ],
+  "source": "Monadology §45; Generales Inquisitiones §68 and §69 ask for compatibility to be shown.",
+  "cost": "Leibniz says it is unknown whence incompossibility arises (GP VII 194, in Messina and Rutherford).",
+  "thm": "positive_need_not_be_possible"
+ },
+ {
+  "title": "Distinctness goes both ways",
+  "premise": "Of two substances each is the more distinct in some respect.",
+  "props": [
+   "4a2"
+  ],
+  "source": "Related: Monadology §52.",
+  "cost": "It is asserted of all pairs.",
+  "thm": "mutuality_needs_neither_dominant"
+ },
+ {
+  "title": "One best by one measure",
+  "premise": "Perfection is the only reason for choosing a world, it takes variety and order together, and exactly one world has most.",
+  "props": [
+   "4a4",
+   "4a5",
+   "4a7"
+  ],
+  "source": "Theodicy §8 and §208; Discourse §6; Clarke V §9.",
+  "cost": "With an endless ascent of worlds or a tie God could not create (Theodicy §8, §416).",
+  "thm": "best_needs_maximum"
+ },
+ {
+  "title": "Everything makes a difference to everything",
+  "premise": "Each difference anywhere sooner or later makes a difference at every place, and no two differences cancel.",
+  "props": [
+   "4a6",
+   "4a9",
+   "5a1"
+  ],
+  "source": "Theodicy §9 and §360; Monadology §61. To Arnauld, 9 October 1687: every least change anywhere has a proportional change in every substance.",
+  "cost": "Being connected is not enough; effects must also stay readable.",
+  "thm": "reading_all_needs_no_cancelling"
+ },
+ {
+  "title": "Order is carried over",
+  "premise": "A representation of an ordered thing keeps its order.",
+  "props": [
+   "5a3"
+  ],
+  "source": "To Arnauld, 9 October 1687: one thing expresses another when there is a constant and ruled relation between what can be said of each, as a projection in perspective expresses its ground plan.",
+  "cost": "The definition does not say which relations are kept.",
+  "thm": "order_needs_more_than_faithfulness"
+ },
+ {
+  "title": "Bodies express part by part",
+  "premise": "A body expresses matter by its parts: what is part of what there is matched among them.",
+  "props": [
+   "5a4"
+  ],
+  "source": "To Arnauld, 9 October 1687, defines expression as a constant and ruled relation. That for a body it runs part to part is our reading.",
+  "cost": "It cannot hold of monads, which express without parts.",
+  "thm": "expression_needs_no_parts"
+ },
+ {
+  "title": "An entelechy in every portion",
+  "premise": "Each portion of matter has a living principle of its own.",
+  "props": [
+   "5a5"
+  ],
+  "source": "Related: Monadology §66 to §70.",
+  "cost": "It is nearly the conclusion.",
+  "thm": "life_needs_more_than_division"
+ },
+ {
+  "title": "The best world requites",
+  "premise": "In the best world the laws of nature bring about what justice asks.",
+  "props": [
+   "6a2"
+  ],
+  "source": "Related: Monadology §87 to §89.",
+  "cost": "It is not derived from the laws.",
+  "thm": "requital_needs_such_a_world"
+ }
+]

@@ -1,0 +1,410 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "Compounds all the way down are consistent. It needs that what a compound owes its reality to comes to an end. That need not be an end of dividing: every portion can be divided again and still rest on units that are no part of it.",
+  "thm": [
+   "simples_of_division_ending",
+   "simples_not_without_end",
+   "units_without_last_part"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "An atom with a size and no parts is not ruled out by logic. It needs that whatever is extended has parts.",
+  "thm": [
+   "extension_needs_parts"
+  ]
+ },
+ "1a3": {
+  "v": "premise",
+  "note": "It needs that nature only puts together and takes apart.",
+  "thm": [
+   "rearranging_keeps",
+   "lasting_needs_only_rearrangement"
+  ]
+ },
+ "1a4": {
+  "v": "follows",
+  "note": "A thing without parts has nothing to come or go by but the whole of itself.",
+  "thm": [
+   "simple_all_at_once"
+  ]
+ },
+ "1a5": {
+  "v": "premise",
+  "note": "No inner motion is possible without parts, but a change of quality from outside is still conceivable. It needs that all influence works by moving parts.",
+  "thm": [
+   "inner_law_of_no_influence",
+   "windowless_needs_more"
+  ]
+ },
+ "1a6": {
+  "v": "follows",
+  "note": "In a full world, exchanging units that are all alike changes nothing.",
+  "thm": [
+   "no_quality_no_change"
+  ]
+ },
+ "1a7": {
+  "v": "premise",
+  "note": "That qualities differ enough for change to show does not make each differ from each. It needs that the universe has no symmetry, which Leibniz asserts (Theodicy §49).",
+  "thm": [
+   "identity_of_indiscernibles_iff",
+   "indiscernibles_not_from_change",
+   "mirroring_allows_twins",
+   "symmetry_persists"
+  ]
+ },
+ "1a8": {
+  "v": "follows",
+  "note": "If nothing outside makes a difference to what comes next, the next state is fixed, if at all, by the thing itself.",
+  "thm": [
+   "inner_law_of_no_influence"
+  ]
+ },
+ "1a9": {
+  "v": "premise",
+  "note": "If something is kept and something changed there are two things. That every gradual change keeps something is added.",
+  "thm": [
+   "two_aspects",
+   "multiplicity_needs_something_kept"
+  ]
+ },
+ "1a10": {
+  "v": "premise",
+  "note": "From one case to all needs that simple substances are alike in this.",
+  "thm": [
+   "from_one_to_all",
+   "from_one_needs_uniformity"
+  ]
+ },
+ "1a11": {
+  "v": "premise",
+  "note": "Looking at the parts of a mill shows only parts. An arrangement can have what no part has, so it needs that a whole has only what some part has.",
+  "thm": [
+   "mill",
+   "every_wheel_counts",
+   "mill_needs_parts_only"
+  ]
+ },
+ "2a1": {
+  "v": "follows",
+  "note": "What later behaves differently was different before, if the present settles the future.",
+  "thm": [
+   "differed_before"
+  ]
+ },
+ "2a2": {
+  "v": "restates",
+  "note": "Every way it is affected is called its perception.",
+  "thm": [
+   "always_perceiving"
+  ]
+ },
+ "2a3": {
+  "v": "premise",
+  "note": "A change from within need not have only one possible outcome. It needs that it has.",
+  "thm": [
+   "Monad.follows",
+   "future_needs_one_successor"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "Given that a perception comes only from a perception.",
+  "thm": [
+   "perceived_before"
+  ]
+ },
+ "2a5": {
+  "v": "restates",
+  "note": "Stupor is the state with nothing marked.",
+  "thm": [
+   "always_stupor"
+  ]
+ },
+ "2a6": {
+  "v": "follows",
+  "note": "Whatever rule memory follows, some course of events makes it wrong every day.",
+  "thm": [
+   "every_expectation_can_fail",
+   "memory_not_enough"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "If contingent truths are those with no finite analysis, they need predicates that no finite part of a concept settles; a predicate about any one constituent is proved in finitely many steps.",
+  "thm": [
+   "prevails_unprovable",
+   "not_prevails_unprovable",
+   "contingency_needs_endless_predicate",
+   "each_inclination_provable"
+  ]
+ },
+ "3a2": {
+  "v": "follows",
+  "note": "An identity cannot be denied.",
+  "thm": [
+   "identity_undeniable"
+  ]
+ },
+ "3a3": {
+  "v": "premise",
+  "note": "Each member can have its reason in the one before, for ever, while nothing says why this whole history. It needs that the principle of reason applies to the series as one more fact.",
+  "thm": [
+   "series_not_fixed_by_members",
+   "histories_differ_nowhere_or_everywhere"
+  ]
+ },
+ "3a4": {
+  "v": "fails",
+  "note": "A reason that is necessary and sufficient makes what it explains necessary, against §33, down any chain that begins with it. Only a chain of reasons with no first member escapes, and then nothing necessary grounds it.",
+  "thm": [
+   "necessary_reason_refutes_contingency",
+   "collapse_down_any_chain",
+   "endless_reasons_need_no_necessity",
+   "choosing_reason_not_necessitating"
+  ]
+ },
+ "3a5": {
+  "v": "premise",
+  "note": "That one ground would suffice does not show there is no second.",
+  "thm": [
+   "unity_needs_more_than_sufficiency"
+  ]
+ },
+ "3a6": {
+  "v": "fails",
+  "note": "Nothing outside limiting it leaves it free to be limited of itself, as §42 says creatures are.",
+  "thm": [
+   "outside_not_enough"
+  ]
+ },
+ "3a7": {
+  "v": "restates",
+  "note": "Perfection is defined as positive reality without limits.",
+  "thm": [
+   "unbounded_exceeds"
+  ]
+ },
+ "3a8": {
+  "v": "restates",
+  "note": "A creature is what differs from God in being limited.",
+  "thm": [
+   "creatures_limited"
+  ]
+ },
+ "3a9": {
+  "v": "premise",
+  "note": "A necessary truth holds with no beings at all. It needs that what is real in a possibility rests on something actual.",
+  "thm": [
+   "truths_not_grounded_in_beings"
+  ]
+ },
+ "3a10": {
+  "v": "premise",
+  "note": "Needs that what is possible from here can see back here, as in the modal logic S5.",
+  "thm": [
+   "exists_if_possible",
+   "ontological_needs_symmetry"
+  ]
+ },
+ "3a11": {
+  "v": "premise",
+  "note": "Two positive natures can still exclude one another. It needs that none do. Leibniz has a second way that leaves the perfections out: if a being of itself is impossible, so is every being by another (GP IV 406). That proves a necessary being from any possible one, if borrowed being ends somewhere, but not that it has every perfection.",
+  "thm": [
+   "god_possible_iff_nothing_excludes",
+   "positive_need_not_be_possible",
+   "necessary_being_from_any_possible",
+   "second_way_needs_the_line_to_end"
+  ]
+ },
+ "3a12": {
+  "v": "follows",
+  "note": "Given that every being by another has its being from another, and that this line ends. It cannot be the endless series of causes of §37.",
+  "thm": [
+   "all_through_the_being_of_itself",
+   "from_contingent"
+  ]
+ },
+ "3a13": {
+  "v": "follows",
+  "note": "What holds however one chooses does not depend on the choice.",
+  "thm": [
+   "not_by_will"
+  ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "Two closed things of different make can agree for ever with no one adjusting either. It needs that dependence is either physical or arranged.",
+  "thm": [
+   "agreement_needs_no_likeness"
+  ]
+ },
+ "4a2": {
+  "v": "premise",
+  "note": "Needs that neither of two substances is the more distinct in every respect.",
+  "thm": [
+   "mutuality_needs_neither_dominant"
+  ]
+ },
+ "4a3": {
+  "v": "follows",
+  "note": "The principle of reason applied to a choice. At most one world can have such a reason.",
+  "thm": [
+   "reason_unique"
+  ]
+ },
+ "4a4": {
+  "v": "premise",
+  "note": "Other rankings could ground a choice. It needs that only perfection is a reason.",
+  "thm": [
+   "choice_needs_only_perfection"
+  ]
+ },
+ "4a5": {
+  "v": "premise",
+  "note": "Needs that there is one best world. With no maximum or a tie at the top nothing has a reason.",
+  "thm": [
+   "reason_unique",
+   "best_needs_maximum",
+   "no_maximum_no_reason",
+   "tie_no_reason"
+  ]
+ },
+ "4a6": {
+  "v": "premise",
+  "note": "A closed monad that keeps step with a universe all of which it feels must differ for every difference in it. It needs that it feels all.",
+  "thm": [
+   "Monad.mirrors",
+   "isolated_need_not_mirror"
+  ]
+ },
+ "4a7": {
+  "v": "premise",
+  "note": "Variety and order can pull apart. It needs one measure on which they reach their best together.",
+  "thm": [
+   "variety_and_order_needs_one_measure",
+   "any_unmatched_world_best_by_some_measure"
+  ]
+ },
+ "4a8": {
+  "v": "fails",
+  "note": "A universe without the harmony is possible too.",
+  "thm": [
+   "harmony_not_proved"
+  ]
+ },
+ "4a9": {
+  "v": "premise",
+  "note": "God's regard to every part does not by itself give each the whole. It needs that everything makes a difference to everything.",
+  "thm": [
+   "Monad.mirrors",
+   "isolated_need_not_mirror"
+  ]
+ },
+ "4a10": {
+  "v": "follows",
+  "note": "Two representations can each keep every difference and still differ.",
+  "thm": [
+   "same_object_other_manner"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "Being reached by everything is not enough to read everything: effects can add up alike, or die away. It needs that they never do.",
+  "thm": [
+   "reading_all_needs_no_cancelling",
+   "effect_need_not_reach"
+  ]
+ },
+ "5a2": {
+  "v": "follows",
+  "note": "A faithful image of a faithful image is faithful.",
+  "thm": [
+   "through_body"
+  ]
+ },
+ "5a3": {
+  "v": "premise",
+  "note": "A mirror that only keeps differences can scramble order. It needs expression as Leibniz defines it to Arnauld, a constant and ruled relation, taken to carry order over.",
+  "thm": [
+   "order_needs_more_than_faithfulness"
+  ]
+ },
+ "5a4": {
+  "v": "premise",
+  "note": "It follows if a body expresses matter part by part: what keeps the part relation cannot put endless division into a division that ends. Keeping differences alone does not need it, since one partless thing can do that.",
+  "thm": [
+   "body_divided_without_end",
+   "expression_carries_division",
+   "expression_needs_no_parts",
+   "finite_portion_cannot_express"
+  ]
+ },
+ "5a5": {
+  "v": "premise",
+  "note": "Endless division puts no life anywhere. It needs that each portion has an entelechy of its own.",
+  "thm": [
+   "life_needs_more_than_division"
+  ]
+ },
+ "5a6": {
+  "v": "follows",
+  "note": "If every portion leaves in time, none stays for ever.",
+  "thm": [
+   "no_matter_for_ever"
+  ]
+ },
+ "5a7": {
+  "v": "follows",
+  "note": "Given that the soul lasts and is never without a body (§72).",
+  "thm": [
+   "animal_lasts"
+  ]
+ },
+ "5a8": {
+  "v": "follows",
+  "note": "Two closed things each keeping step with one universe agree for ever.",
+  "thm": [
+   "agree_of_one_universe"
+  ]
+ },
+ "5a9": {
+  "v": "fails",
+  "note": "Conserving force and total direction does not fix how bodies move. Something else could still choose.",
+  "thm": [
+   "conservation_not_determination",
+   "any_parting_conserves"
+  ]
+ },
+ "5a10": {
+  "v": "follows",
+  "note": "What keeps to its own law goes as it would alone.",
+  "thm": [
+   "as_if_no_souls"
+  ]
+ },
+ "6a1": {
+  "v": "restates",
+  "note": "That the state is as good as its monarch is what is being said.",
+  "thm": [
+   "best_city"
+  ]
+ },
+ "6a2": {
+  "v": "premise",
+  "note": "A law of nature may allow no history in which that happens. It needs that the best world is one where it does.",
+  "thm": [
+   "requital_needs_such_a_world"
+  ]
+ },
+ "6a3": {
+  "v": "fails",
+  "note": "The best whole need not be best for each part, as Theodicy §214 allows.",
+  "thm": [
+   "best_whole_not_best_part",
+   "best_whole_any_loss"
+  ]
+ }
+}

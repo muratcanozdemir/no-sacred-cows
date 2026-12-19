@@ -37,6 +37,12 @@ BOOKS = [
                   5: ("V", "Of the essence of material things, and again of God"),
                   6: ("VI", "Of material things, and the real distinction of mind and body")},
      "accounts": {"of-doubt": [1, 2], "of-god": [3, 4, 5], "of-body": [6]}},
+    {"slug": "leibniz", "folder": "Leibniz", "name": "Leibniz", "work": "monadology", "short": "Monadology",
+     "title": "Monadology", "text": "from a transcription", "translator": "tr. Robert Latta", "extent": "all ninety sections",
+     "sections": {1: ("I", "Simple substances, §1–18"), 2: ("II", "Souls and minds, §19–30"),
+                  3: ("III", "The two principles and God, §31–48"), 4: ("IV", "The world God chose, §49–60"),
+                  5: ("V", "Bodies and living things, §61–82"), 6: ("VI", "The city of God, §83–90")},
+     "accounts": {"of-substances": [1, 2], "of-god": [3], "of-the-world": [4, 5, 6]}},
 ]
 
 
