@@ -83,6 +83,10 @@ theorem a8 {M : Type} (needful fallible usedFor : M → Prop) (reason : M)
     (_vital : needful reason) : ¬ usedFor reason :=
   fun h => wisdom reason h errs
 
+theorem a8_needs_wisdom :
+    ∃ needful fallible usedFor : Unit → Prop, needful () ∧ fallible () ∧ usedFor () :=
+  ⟨fun _ => True, fun _ => True, fun _ => True, trivial, trivial, trivial⟩
+
 end Hume.H5
 
 namespace Hume.H6
@@ -92,9 +96,17 @@ is alike probable, the first figure is the more probable. -/
 theorem a1 : [true, true, true, true, false, false].count false <
     [true, true, true, true, false, false].count true := by decide
 
-/-- §6 ¶47. A cause that never yet failed can fail next: carrying frequencies
-forward is the step of Section IV again. -/
-theorem a2 (n : Nat) : ∃ burned : History, (∀ i, i < n → burned i = true) ∧ burned n = false :=
+/-- §6 ¶46. The premise is needed: a loaded die favours the two faces. -/
+theorem a1_needs_equal_chances : [1, 1, 1, 1].sum < [5, 5].sum := by decide
+
+/-- §6 ¶47. Carrying a uniform past forward, if the cause goes on as it has. -/
+theorem a2 (burned : History) (goesOn : ∀ i, burned i = burned 0) (first : burned 0 = true)
+    (n : Nat) : burned n = true :=
+  (goesOn n).trans first
+
+/-- A cause that never yet failed can fail next. -/
+theorem a2_needs_uniformity (n : Nat) :
+    ∃ burned : History, (∀ i, i < n → burned i = true) ∧ burned n = false :=
   extend n (fun _ => true) false
 
 end Hume.H6
@@ -120,5 +132,10 @@ theorem a2 {Kind Thing : Type} (kind : Thing → Kind) (does : Thing → Prop)
     (uniform : ∀ x y, kind x = kind y → (does x ↔ does y))
     (first next : Thing) (same : kind first = kind next) (seen : does first) : does next :=
   (uniform first next same).1 seen
+
+theorem a2_needs_uniform_kind :
+    ∃ (kind : Bool → Unit) (does : Bool → Prop),
+      kind false = kind true ∧ does false ∧ ¬ does true :=
+  ⟨fun _ => (), fun t => t = false, rfl, rfl, by simp⟩
 
 end Hume.H9

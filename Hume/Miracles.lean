@@ -26,11 +26,21 @@ with nothing observed about witnesses it has none. -/
 theorem a3 (checked credit : Nat) (only : credit ≤ checked) (none : checked = 0) : credit = 0 := by
   omega
 
+/-- A witness trusted before any check has credit with nothing observed. -/
+theorem a3_needs_reduction : ∃ byDefault checked credit : Nat,
+    credit = byDefault + checked ∧ checked = 0 ∧ 0 < credit :=
+  ⟨1, 0, 1, rfl, rfl, Nat.one_pos⟩
+
 /-- §10 ¶90. "A uniform experience against every miraculous event": uniform only
 if the reports in dispute are left out of it. -/
 theorem a4 (experience : List Bool) (disputed : Bool) (h : disputed = true)
     (counted : disputed ∈ experience) : ¬ ∀ e ∈ experience, e = false :=
   fun uniform => by simp [uniform disputed counted] at h
+
+/-- Leave the report out and the experience is uniform; count it and it is not. -/
+theorem a4_needs_exclusion : ∃ experience : List Bool,
+    (∀ e ∈ experience.erase true, e = false) ∧ ¬ ∀ e ∈ experience, e = false :=
+  ⟨[false, true], by decide, by decide⟩
 
 /-! #### §10 ¶91: the maxim -/
 
@@ -80,6 +90,10 @@ theorem a7 (d m f : Nat) (hm : m ≤ d) (hf : f ≤ d) (biased : m ≤ f) :
     ¬ (d - m) * f < m * (d - f) := by
   rw [a5_type d m f hm hf]
   omega
+
+/-- Without that premise: witnesses who err less often than the event occurs. -/
+theorem a7_needs_bias : ∃ d m f : Nat, ¬ m ≤ f ∧ (d - m) * f < m * (d - f) :=
+  ⟨100, 10, 1, by decide, by decide⟩
 
 /-- §10 ¶95. If each religion's miracle would establish it, and only one religion
 can be true, at most one of the miracles happened. -/

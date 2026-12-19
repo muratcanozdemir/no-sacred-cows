@@ -36,6 +36,10 @@ theorem a3 {Thing : Type} (man twoFeet : Thing → Prop)
     (met walker : Thing) (hm : man met) (two : twoFeet met) (hw : man walker) : twoFeet walker :=
   uniform met walker hm hw two
 
+theorem a3_needs_uniform_kind :
+    ∃ man twoFeet : Bool → Prop, man false ∧ twoFeet false ∧ man true ∧ ¬ twoFeet true :=
+  ⟨fun _ => True, fun x => x = false, trivial, rfl, trivial, by simp⟩
+
 /-- §11 ¶113. The Deity falls under no kind, so analogy gives nothing, if analogy
 runs only through kinds. -/
 theorem a4 {Thing Kind : Type} (kind : Thing → Kind → Prop) (analogy : Thing → Prop)

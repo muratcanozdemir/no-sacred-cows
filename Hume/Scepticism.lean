@@ -48,6 +48,11 @@ theorem a4 {Q : Type} (conceivedOnlyWith existsOnlyWith : Q → Q → Prop) (inM
     inMind extension :=
   follows _ _ (conceptionBinds _ _ h) c
 
+theorem a4_needs_binding :
+    ∃ conceivedOnlyWith existsOnlyWith : Bool → Bool → Prop,
+      conceivedOnlyWith true false ∧ ¬ existsOnlyWith true false :=
+  ⟨fun _ _ => True, fun _ _ => False, trivial, id⟩
+
 /-! #### §12 ¶124-125: infinite divisibility
 
 Halve a length again and again: the `n`th part is one of `2^n`. -/
@@ -65,6 +70,21 @@ theorem a5_time (n : Nat) : 2 ^ n - 1 < 2 ^ n := by
   have := Nat.two_pow_pos n
   omega
 
+/-- ¶124's own example, the angle of contact between a circle and its tangent.
+Order angles by their size in straight lines first, and by how the curve bends
+second. -/
+def Below (a b : Nat × Nat) : Prop := a.1 < b.1 ∨ (a.1 = b.1 ∧ a.2 < b.2)
+
+/-- Every angle of contact is more than nothing and less than every angle between
+straight lines, and there is no end of smaller ones. It is strange and it is not
+contradictory: no angle is below itself. -/
+theorem a5_refutes_contradiction :
+    (∀ c, 0 < c → Below (0, 0) (0, c) ∧ ∀ straight, 0 < straight → Below (0, c) (straight, 0)) ∧
+    (∀ c, Below (0, c) (0, c + 1)) ∧ ∀ a, ¬ Below a a := by
+  refine ⟨fun c hc => ⟨Or.inr ⟨rfl, hc⟩, fun _ hs => Or.inl hs⟩,
+    fun c => Or.inr ⟨rfl, Nat.lt_succ_self c⟩, fun a h => ?_⟩
+  rcases h with h | ⟨_, h⟩ <;> exact Nat.lt_irrefl _ h
+
 /-- §12 ¶128. If nothing is done without belief, a doubt that removed all belief
 would end all action. -/
 theorem a6 {Person : Type} (acts believes : Person → Prop) (needs : ∀ p, acts p → believes p)
@@ -80,6 +100,9 @@ a stone falls needs, and we lack the second, we lack the first. -/
 theorem a7 (stone worlds : Prop) (harder : worlds → stone) (cannot : ¬ stone) : ¬ worlds :=
   fun h => cannot (harder h)
 
+theorem a7_needs_ordering : ∃ stone worlds : Prop, worlds ∧ ¬ stone :=
+  ⟨False, True, trivial, id⟩
+
 /-- §12 ¶131. A demonstration that is not about quantity or number. -/
 theorem a8_refutes_only_quantity {T : Type} (red round coloured : T → Prop)
     (all : ∀ x, red x → coloured x) (some_ : ∃ x, red x ∧ round x) :
@@ -92,6 +115,12 @@ holds in every conceivable world. -/
 theorem a9 {World Thing : Type} (exists_ : World → Thing → Prop) (empty : World)
     (nothing : ∀ x, ¬ exists_ empty x) : ¬ ∀ w, ∃ x, exists_ w x :=
   fun h => let ⟨x, hx⟩ := h empty; nothing x hx
+
+/-- If something, a number say, exists in every conceivable world, then some
+existence can be demonstrated. -/
+theorem a9_needs_empty_world :
+    ∃ exists_ : Bool → Nat → Prop, ∀ w, ∃ x, exists_ w x :=
+  ⟨fun _ _ => True, fun _ => ⟨0, trivial⟩⟩
 
 /-- §12 ¶132. Keep what reasons about quantity or about matters of fact; burn the
 rest. A volume holding only this rule does neither. -/

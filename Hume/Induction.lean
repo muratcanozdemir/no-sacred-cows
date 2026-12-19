@@ -45,6 +45,12 @@ theorem a3 {A E : Type} (e₁ e₂ : E) (distinct : e₁ ≠ e₂) (rule : A →
   · exact ⟨fun _ => e₂, fun h' => distinct (h ▸ h'.symm)⟩
   · exact ⟨fun _ => e₁, fun h' => h h'.symm⟩
 
+/-- With only one way the world can go, a rule fixed beforehand is right. -/
+theorem a3_needs_free_combination {A E : Type} (law : A → E) (a : A) :
+    ∃ (possible : (A → E) → Prop) (rule : A → E), possible law ∧
+      ∀ world, possible world → world a = rule a :=
+  ⟨fun w => w = law, law, rfl, fun _ h => h ▸ rfl⟩
+
 /-- §4 ¶26-27. Any finite record of a law fits another law that parts from it. -/
 theorem a4 (law : Nat → Nat) (n : Nat) :
     ∃ other : Nat → Nat, (∀ i, i < n → other i = law i) ∧ other n ≠ law n := by
@@ -149,6 +155,72 @@ theorem a8_needs_no_apriori (n : Nat) :
     weight (n + 1) (n + 1) = (n + 1) * weight (n + 1) n := by
   have e : n + 1 - n = 1 := by omega
   simp [weight, e, fact]
+
+/-! #### Replies to the second horn
+
+The Uniformity Principle cannot say that *whatever* has held will go on holding.
+Goodman's point: "seen before time `n`" has held of everything seen. -/
+theorem a8_needs_restriction (n : Nat) :
+    ¬ ∀ quality : Nat → Prop, (∀ i, i < n → quality i) → quality n :=
+  fun h => Nat.lt_irrefl n (h (fun i => i < n) (fun _ hi => hi))
+
+/-- Sober and Okasha: each inference may rest on its own presupposition, without
+any one principle behind them all. That each has one does not give one for all. -/
+theorem a8_needs_one_principle :
+    ∃ rests : Bool → Bool → Prop, (∀ i, ∃ p, rests i p) ∧ ¬ ∃ p, ∀ i, rests i p :=
+  ⟨Eq, fun i => ⟨i, rfl⟩, fun ⟨_, h⟩ => Bool.false_ne_true ((h false).trans (h true).symm)⟩
+
+/-- Then there is no circle but a regress. It helps only if the regress may run
+for ever: where every warrant is borrowed from an earlier one and no chain of
+borrowing is endless, nothing is warranted. -/
+theorem a8_regress {C : Type} (from_ : C → C → Prop) (warranted : C → Prop)
+    (borrowed : ∀ c, warranted c → ∃ p, from_ p c ∧ warranted p)
+    (ends : WellFounded from_) (c : C) : ¬ warranted c := by
+  induction ends.apply c with
+  | intro x _ ih =>
+    intro h
+    obtain ⟨p, hp, hw⟩ := borrowed x h
+    exact ih p hp hw
+
+/-- Millican's step from "facts rest on uniformity" and "uniformity does not rest
+on reason" to "facts do not rest on reason" is not given by "rests on" being
+transitive and never circular. Facts might rest on reason by another road. It
+needs that they have no authority but what comes through the principle. -/
+theorem a8_needs_all_authority :
+    ∃ on : Fin 3 → Fin 3 → Prop, (∀ x y z, on x y → on y z → on x z) ∧ (∀ x, ¬ on x x) ∧
+      on 0 1 ∧ ¬ on 1 2 ∧ on 0 2 :=
+  ⟨fun x y => x = 0 ∧ y ≠ 0, fun _ _ _ h h' => ⟨h.1, h'.2⟩, fun x h => h.2 h.1,
+    ⟨rfl, by decide⟩, fun h => absurd h.1 (by decide), ⟨rfl, by decide⟩⟩
+
+/-- Both priors of this section ignore the order of the outcomes. So ignoring
+order ("exchangeability") is not enough to make the past count. -/
+theorem a8_exchange_needs_more (r s : List Bool) (h : r.Perm s) :
+    weight r.length (r.count true) = weight s.length (s.count true) := by
+  rw [h.length_eq, h.count_eq]
+
+/-! #### Williams and Stove: samples match their populations
+
+A population of twenty, `k` of them nourishing, and samples of ten. -/
+
+def choose (n k : Nat) : Nat := if k ≤ n then fact n / (fact k * fact (n - k)) else 0
+
+/-- The number of samples of ten that contain `j` nourishing ones. -/
+def samples (k j : Nat) : Nat := choose k j * choose (20 - k) (10 - j)
+
+/-- Those whose share is within a fifth of the population's. -/
+def matching (k : Nat) : Nat :=
+  ((List.range 11).filter fun j => decide (k ≤ 2 * j + 4 ∧ 2 * j ≤ k + 4)).map (samples k)
+    |>.sum
+
+/-- Whatever the population is like, most samples match it. -/
+theorem a8_most_samples_match : ∀ k, k < 21 → 2 * matching k > choose 20 10 := by decide
+
+/-- That does not make it probable, of a sample in hand, that *it* matches. Let
+populations half nourishing be a million times as common as wholly nourishing
+ones, and draw ten that all nourish: most likely the population is half. Hacking
+and Maher's objection. -/
+theorem a8_needs_prior :
+    1000000 * samples 10 10 > 1 * samples 20 10 ∧ 0 < samples 20 10 := by decide
 
 /-- §4 ¶31. "If this conclusion were formed by reason, it would be as perfect
 upon one instance." Reason of Laplace's kind gives 2/3 after one instance and

@@ -16,6 +16,10 @@ theorem a2 {Object : Type} (seesPower foreseesFirst : Object → Prop)
     (noForesight : ∀ x, ¬ foreseesFirst x) : ∀ x, ¬ seesPower x :=
   fun x h => noForesight x (power_shows x h)
 
+theorem a2_needs_foresight :
+    ∃ seesPower foreseesFirst : Unit → Prop, seesPower () ∧ ¬ foreseesFirst () :=
+  ⟨fun _ => True, fun _ => False, trivial, id⟩
+
 /-- §7 ¶52. Were we conscious of the power of the will, we should know how far it
 reaches and why it stops. We learn that only by trying. -/
 theorem a3 (conscious knowsLimits : Prop) (power_shows : conscious → knowsLimits)
@@ -31,6 +35,10 @@ theorem a4 {Faculty : Type} (conscious knows : Faculty → Prop)
     (power_shows : ∀ f, conscious f → knows f) (overIdeas : Faculty)
     (ignorant : ¬ knows overIdeas) : ¬ conscious overIdeas :=
   fun h => ignorant (power_shows _ h)
+
+theorem a4_needs_transparency :
+    ∃ conscious knows : Unit → Prop, conscious () ∧ ¬ knows () :=
+  ⟨fun _ => True, fun _ => False, trivial, id⟩
 
 /-- §7 ¶57. The theory holds that the Deity has power, and we no more know how.
 So the rule "not knowing how, deny the power" cannot be one it relies on. -/
@@ -145,6 +153,10 @@ theorem a6 {Near Whole Feeling : Type} (blame : Near → Whole → Feeling)
     (n : Near) (best plain : Whole) (h : resentment (blame n plain)) :
     resentment (blame n best) :=
   natural n plain best ▸ h
+
+theorem a6_needs_nearness :
+    ∃ blame : Unit → Bool → Bool, blame () false ≠ blame () true :=
+  ⟨fun _ w => w, Bool.false_ne_true⟩
 
 /-- §8 ¶78, ¶81. The second horn. If guilt passes back along necessary causes,
 it reaches the first. Hume leaves this unanswered. -/
