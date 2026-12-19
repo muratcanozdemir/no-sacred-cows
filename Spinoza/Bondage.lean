@@ -41,10 +41,91 @@ theorem p3_needs_unbounded :
   simp only [Nat.mul_add, Nat.add_mul]
   omega
 
-/-- P4, by a shortcut from the axiom: man undergoes changes he is not the
-adequate cause of, provided something stronger does act on him. Spinoza's own
-argument is a reductio through God's power, which is not formalised here. -/
-theorem p4 {T Change : Type} (stronger : T → T → Prop) (actsOn : T → T → Prop)
+/-! #### P4: the reductio
+
+Suppose a person could undergo only changes of which they are the adequate cause.
+They could then not die (III, P4). What keeps them alive is their own finite
+power or the infinite power of Nature. Not their own (P3). So their survival
+follows from God's nature, "in so far as it is regarded as affected by the idea"
+of that person, and so (I, P21) they are infinite, which a part of God's power is
+not. -/
+
+section Reductio
+variable {World Change : Type} (undergoes : World → Change → Prop)
+  (adequate destroys : Change → Prop)
+
+/-- The supposition: in every possible history, only self-caused changes. -/
+def OnlyOwn : Prop := ∀ w c, undergoes w c → adequate c
+
+/-- "He would not be able to die": in no possible history a destroying change. -/
+def Undying : Prop := ∀ w c, undergoes w c → ¬ destroys c
+
+/-- First step: nothing destroys itself (III, P4), so the supposition makes the
+person undying. -/
+theorem p4_undying (iii4 : ∀ c, destroys c → ¬ adequate c)
+    (h : OnlyOwn undergoes adequate) : Undying undergoes destroys :=
+  fun w c u d => iii4 c d (h w c u)
+
+/-- P4. `fromGodAsMan`: the survival follows from God as affected by the idea of
+this person. `fromAbsolute`: it follows from the absolute nature of an attribute,
+which is what I, P21 is about. `bridge` takes one to the other; the
+demonstration does not supply it. -/
+theorem p4 {T : Type} (stronger : T → T → Prop) (person : T)
+    (ownPowerSecures fromGodAsMan fromAbsolute infinite : Prop)
+    (iii4 : ∀ c, destroys c → ¬ adequate c)
+    (either : Undying undergoes destroys → ownPowerSecures ∨ fromGodAsMan)
+    (p3 : ownPowerSecures → ∀ y, ¬ stronger y person)
+    (ax : ∃ y, stronger y person)
+    (bridge : fromGodAsMan → fromAbsolute)
+    (i21 : fromAbsolute → infinite)
+    (part : ¬ infinite) : ¬ OnlyOwn undergoes adequate :=
+  fun h =>
+    (either (p4_undying undergoes adequate destroys iii4 h)).elim
+      (fun own => let ⟨y, s⟩ := ax; p3 own y s)
+      (fun god => part (i21 (bridge god)))
+
+end Reductio
+
+/-- Without the bridge the supposition is consistent with every other premise. -/
+theorem p4_needs_bridge :
+    ∃ (undergoes : Unit → Unit → Prop) (adequate destroys : Unit → Prop)
+      (stronger : Nat → Nat → Prop)
+      (ownPowerSecures fromGodAsMan fromAbsolute infinite : Prop),
+      (∀ c, destroys c → ¬ adequate c) ∧
+      (Undying undergoes destroys → ownPowerSecures ∨ fromGodAsMan) ∧
+      (ownPowerSecures → ∀ y, ¬ stronger y 0) ∧ (∃ y, stronger y 0) ∧
+      (fromAbsolute → infinite) ∧ ¬ infinite ∧ OnlyOwn undergoes adequate :=
+  ⟨fun _ _ => True, fun _ => True, fun _ => False, fun y x => x < y,
+   False, True, False, False,
+   fun _ h => h.elim, fun _ => Or.inr trivial, False.elim, ⟨1, Nat.one_pos⟩,
+   id, id, fun _ _ _ => trivial⟩
+
+/-- The bridge cannot be a general rule. If whatever follows from God as modified
+by some finite thing followed from an attribute absolutely, I, P21 would leave no
+finite things, against I, P28. -/
+theorem p4_bridge_too_general {T : Type}
+    (fromGodAsModified fromAbsolute infinite : T → Prop)
+    (bridge : ∀ x, fromGodAsModified x → fromAbsolute x)
+    (i21 : ∀ x, fromAbsolute x → infinite x)
+    (i28 : ∃ x, fromGodAsModified x ∧ ¬ infinite x) : False :=
+  let ⟨x, m, f⟩ := i28
+  f (i21 x (bridge x m))
+
+/-- Why the axiom alone will not do, and why God comes in: everything can have
+something stronger, and all of it be held off by something stronger again, so
+that none ever reaches the person. -/
+theorem p4_shielded :
+    ∃ (stronger : Nat → Nat → Prop) (reaches : Nat → Prop),
+      (∀ x, ∃ y, stronger y x) ∧
+      (∀ y, stronger y 0 → ∃ guard, stronger guard y) ∧
+      ∀ y, stronger y 0 → ¬ reaches y :=
+  ⟨fun y x => x < y, fun _ => False, fun x => ⟨x + 1, Nat.lt_succ_self x⟩,
+   fun y _ => ⟨y + 1, Nat.lt_succ_self y⟩, fun _ _ h => h⟩
+
+/-- A shorter route than Spinoza's: if something stronger does act on the person,
+they undergo a change they are not the adequate cause of. The axiom gives only
+that something can. -/
+theorem p4_shortcut {T Change : Type} (stronger : T → T → Prop) (actsOn : T → T → Prop)
     (causes : T → Change → Prop) (man : T) (ax : ∃ y, stronger y man)
     (acts : ∀ y, stronger y man → actsOn y man)
     (effect : ∀ y, actsOn y man → ∃ c, causes y c) :
@@ -53,7 +134,7 @@ theorem p4 {T Change : Type} (stronger : T → T → Prop) (actsOn : T → T →
   let ⟨c, hc⟩ := effect y (acts y h)
   ⟨y, c, h, hc⟩
 
-/-- The axiom says only that something *can* destroy him. -/
+/-- The axiom says only that something *can* destroy a person. -/
 theorem p4_needs_action :
     ∃ (can does_ : Unit → Prop), (∃ y, can y) ∧ ¬ ∃ y, does_ y :=
   ⟨fun _ => True, fun _ => False, ⟨(), trivial⟩, fun ⟨_, h⟩ => h⟩

@@ -167,6 +167,7 @@ last survey in `Spinoza/literature.md`.
 | Result | Theorem |
 |---|---|
 | Something stronger than everything does not mean man is infinitely surpassed (IV, P3) | `E4.p3_needs_unbounded` |
+| The reductio for IV, P4 applies I, P21 to what does not follow from an attribute absolutely | `E4.p4`, `E4.p4_needs_bridge` |
 | "Good for human nature" is not "good for each" when a good cannot be shared (IV, P35) | `E4.p35_needs_common_good` |
 | "Break faith only to escape death" can be universal without ending common laws (IV, P72) | `E4.p72_narrow_rule` |
 | A clear conception of something in a state is not one of the state (V, P4) | `E5.p4_not_of_the_whole` |

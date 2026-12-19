@@ -327,7 +327,7 @@ imitation of affects.
 | III, P47 covers only things like us | True of the first demonstration only. The note gives a second that does not use likeness |
 | IV, P18 cannot hold with III, P37 | Only if P37 makes joy and pain yield equal desires. It says each desire grows with its affect, which is compatible (`E4.p18_with_monotone_p37`) |
 | III, P28 needs a step from imagining to acting | The demonstration supplies it from the equality of mind's and body's endeavour |
-| IV, P4: the axiom only says something *can* destroy him | Spinoza does not argue from the axiom alone; his reductio is not formalised |
+| IV, P4: the axiom only says something *can* destroy him | Spinoza does not argue from the axiom alone; see the tenth survey |
 | IV, P31 needs that agreement is not indifferent | The demonstration argues this from III, P6 |
 | V, P4 gives a conception of something in a state, not of it | Spinoza's note says as much: "if not absolutely, at any rate in part" |
 | III, P17 clashes with P5 | Answered by the note (different parts of the body) and IV, D5; Shapiro reads it through parts |
@@ -402,3 +402,20 @@ the praise is given. See the next survey.
   read rules that out. `E4.p58_needs_belief` shows only that the two cited texts
   do not by themselves make honour occur, which the proposition does not claim.
   It was briefly listed as a result and has been removed.
+
+## Tenth survey: IV, P4 (19 December 2026)
+
+| Source | What was read |
+|---|---|
+| Elwes translation | IV, axiom, P3, P4 with demonstration and corollary; I, P16, P21 (opening), P36 |
+| J. Bennett, ["Glimpses of Spinoza"](https://www.earlymoderntexts.com/assets/jfb/glimpses.html), *Syracuse Scholar* 4 (1983) | read through a fetching tool: **does not discuss IV, P4** |
+| J. Bennett, *A Study of Spinoza's Ethics* (1984) | **not read**; its objection to P4 as recorded in the earlier survey |
+| Searches for commentary on the demonstration | **search summaries only**; none found discussing the use of I, P21 |
+
+- **Readings.** Bennett (second hand): the demonstration runs together what a
+  nature makes logically necessary with what a state causes later. That is not
+  the difficulty recorded here.
+- **No precedent found** for the objection that I, P21 does not apply to what
+  follows from God as affected by a particular idea. This is weak evidence: the
+  searches were short, and neither Bennett's book nor a commentary on Part IV was
+  read. Spinoza's own I, P28 draws the distinction the objection uses.
