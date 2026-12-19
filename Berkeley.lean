@@ -1,4 +1,9 @@
+import Berkeley.Objects
+import Berkeley.Qualities
 import Berkeley.Master
 import Berkeley.Likeness
 import Berkeley.Causes
 import Berkeley.Persistence
+import Berkeley.Objections
+import Berkeley.Nature
+import Berkeley.Spirits

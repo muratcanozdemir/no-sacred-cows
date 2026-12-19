@@ -5,7 +5,7 @@ namespace Berkeley
 /-- Whatever pattern the ideas stand in, things of any other kind can stand in
 exactly it, provided they can be matched one to one. If likeness is sameness of
 structure, what is not an idea can be like one. -/
-theorem structural_copy {I M : Type} (R : I → I → Prop)
+theorem likeness_needs_more_than_structure {I M : Type} (R : I → I → Prop)
     (f : I → M) (g : M → I) (gf : ∀ i, g (f i) = i) :
     ∃ S : M → M → Prop, ∀ i j, S (f i) (f j) ↔ R i j :=
   ⟨fun a b => R (g a) (g b), fun i j => by simp only [gf]⟩
