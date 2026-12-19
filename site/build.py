@@ -26,8 +26,7 @@ STATUSES = [
     ("unfound", "No precedent found", "Weak evidence: the searches were short and the main commentaries were not read."),
     ("unsearched", "Not searched", "The literature has not been looked at for these."),
     ("known", "Already known", "Others made these points first."),
-    ("withdrawn", "Withdrawn", "Claimed here, then found to be wrong or answered by Spinoza."),
-]
+]  # "withdrawn" findings stay in findings.json and are not published
 OUTCOMES = {"resolved": "Resolved by a charitable reading", "costly": "Resolved at a cost", "unresolved": "Not resolved"}
 REVIEW = ("The verdicts are one reading of the Lean theorems by an AI model (Claude), "
           "not reviewed by a Spinoza scholar.")
