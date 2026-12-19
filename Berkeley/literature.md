@@ -140,7 +140,10 @@ Gallois, Szabó, McGlynn, Lennon, Cummins, McCracken, Rickless.
 thesis on likeness (the sites refused automated access); Gallois (1974);
 Peacocke (1985); Winkler (1989); Rickless (2013).
 
-## Planned results, none yet proved
+## Planned results
+
+First models for §8, §22 to §30, §48 and §124 are in the Lean files here. §4,
+§10, §15, §135 to §142 and the argument-by-argument pass are not done.
 
 Failures are to come from models, not from two predicates chosen to differ.
 
