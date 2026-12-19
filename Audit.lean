@@ -2,6 +2,7 @@ import Spinoza
 import Hume
 import Kant
 import Descartes
+import Leibniz
 import Lean
 open Lean Meta
 
@@ -70,3 +71,4 @@ def audit (root : Name) : MetaM Unit := do
 
 #eval audit `Kant
 #eval audit `Descartes
+#eval audit `Leibniz
