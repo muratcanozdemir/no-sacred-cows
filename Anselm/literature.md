@@ -1,0 +1,54 @@
+# Literature survey: Anselm, *Proslogion* II to IV (20 December 2026)
+
+Not systematic: a few web searches and the sources below, nothing borrowed or
+paid for. “Full” means the text was read, “part” the relevant sections,
+“summary” an abstract or search summary, “second hand” that it is known only
+from another source named here or from general knowledge.
+
+## Text
+
+S. N. Deane's translation (1903), from a scan at
+[archive.org](https://archive.org/details/cu31924014583540). Read: *Proslogion*
+II to IV, Gaunilo's reply on behalf of the fool, and Anselm's answer, chapters I
+to V. The rest of the *Proslogion*, which derives the attributes, is not
+formalised.
+
+## Readings of the contested points
+
+- **What II's premise about greatness says.** That existing in reality is
+  greater than existing only in the understanding. Oppenheimer and Zalta (1991,
+  full in part) read it as: if the thing described does not exist, something
+  greater can be conceived, and in 2011 (part) find this one premise enough.
+  Millican (2004, summary) argues against that line. Kant denies that existence
+  adds to a concept (second hand).
+- **Modal or not.** Barnes (1972) and Oppenheimer and Zalta: II is not modal.
+  Lewis (1970, second hand) reads “can be conceived” with worlds and finds an
+  invalid reading with good premises or a valid one with question-begging ones.
+  Eder and Ramharter (2015, summary) use an operator for “it is conceivable
+  that”. Malcolm and Hartshorne locate a second, modal argument in III and the
+  reply (second hand).
+- **The island.** That Gaunilo's island can be resisted, because greatness in
+  islands has no highest degree, is Plantinga's (1974, second hand). The
+  Stanford Encyclopedia's section on parodies was read.
+
+## Earlier formalisations
+
+- Oppenheimer and Zalta, “On the logic of the ontological argument” (1991) and
+  “A computationally-discovered simplification” (2011), the latter with Prover9.
+- Rushby, a PVS verification of their reading (summary).
+- A title, *Anselm's God in Isabelle/HOL*, seen only in a bibliography.
+
+No Lean formalisation turned up in one search.
+
+## What is already known
+
+Validity of II from two premises; that the premises carry the conclusion; that
+the argument needs connectedness for “the” being. The countermodels here are
+elementary and are not offered as new.
+
+## Sources
+
+- [Oppenheimer and Zalta 1991](https://mally.stanford.edu/Papers/ontological.pdf)
+- [Oppenheimer and Zalta 2011](https://mally.stanford.edu/Papers/ontological-computational.pdf)
+- [Stanford Encyclopedia: Ontological Arguments](https://plato.stanford.edu/entries/ontological-arguments/) (part)
+- [Eder and Ramharter 2015](https://link.springer.com/article/10.1007/s11229-015-0682-8) (summary)
