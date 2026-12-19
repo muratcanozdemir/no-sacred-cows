@@ -117,6 +117,17 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | Identity of mind and body, plus no cross-causation, removes all causation | `barrier_collapses` |
 | With causation relative to attributes, identity does not give parallelism | `identity_not_enough` |
 
+## Mind (II, P1 to P13)
+
+| Result | Theorem |
+|---|---|
+| No causation across attributes, if a mode involves only its own (P6) | `p6`, `p6_needs_only_own` |
+| Ideas of one attribute's modes are not all the ideas there are | `thought_exceeds` |
+| Substance is not of the essence of man (P10) | `p10` |
+| On a modal reading, II, A1 clashes with I, P33 | `a1_clash` |
+| P13 needs each affection to occur in one thing only | `p13`, `p13_needs_one_subject` |
+
 Full account of Part I: `Spinoza/of-god.md`.
+Part II so far: `Spinoza/of-mind.md`.
 Summary for readers: `Spinoza/writeup.md`.
 Prior work: `Spinoza/literature.md`.

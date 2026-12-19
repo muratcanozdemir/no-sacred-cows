@@ -141,3 +141,41 @@ Done before the Lean in `Infinity.lean`, `Essence.lean` and `Effects.lean`.
   distinct substances (search summary only). The note to P10 answers the worry.
 - P33's note 1 separates necessity from a thing's essence and necessity from its
   cause. P24 needs that distinction.
+
+## Third survey: Part II, P1-P13 (19 December 2026)
+
+Done before the Lean in `Mind.lean`.
+
+| Source | Read |
+|---|---|
+| Elwes translation | II, definitions, axioms, P1-P13 with demonstrations and notes, the postulates |
+| [SEP, "Spinoza's Epistemology and Philosophy of Mind"](https://plato.stanford.edu/entries/spinoza-epistemology-mind/) | about five sixths, through a fetching tool |
+| [SEP, N. Shein, "Spinoza's Theory of Attributes"](https://plato.stanford.edu/entries/spinoza-attributes/) | all, through a fetching tool |
+| K. Hübner, [chapter on the parallelism doctrine](https://phil971-2022.colinmclear.net/materials/readings/hubner-parallelism.pdf) | pp. 146-159 |
+| [skbaek/Ethics, `Ethics.v`](https://github.com/skbaek/Ethics/blob/master/Ethics.v) (Coq) | outline of declarations only: it reaches Part I, P11, with added axioms; no Part II in this file |
+| R. Noorloos, thesis on mind-body parallelism | **not read** (no PDF served) |
+
+### Readings
+
+- **II, P7.** Sometimes read as one doctrine of isomorphism (Melamed). Others
+  separate a parallelism of representation from one of identity (Deleuze, Della
+  Rocca, Donagan, Nadler, as listed by Hübner). Hübner argues the relations are
+  identity and unity and avoids the word "parallelism".
+- **Axiom 4**, on which P7 rests: Bennett and Gueroult restrict it to adequate
+  knowledge; Wilson rejects the restriction.
+- **Mind and body.** Della Rocca treats "is extended" and "is thinking" as
+  referentially opaque; Bennett reads the identity as one of properties (SEP).
+- **Thought and the other attributes.** Curley and Melamed hold that Thought is
+  special, so P7 is not a biconditional (SEP). Tschirnhaus raised the problem
+  (Letters 65-66).
+- **Every thing has a mind** (note to P13): Wilson presses the objection that
+  our mind would be another subject's idea (SEP).
+
+### What was already known
+
+- That ideas of the modes of all attributes make Thought larger than the others
+  is Tschirnhaus's problem and widely discussed. `thought_exceeds` is a small
+  version of it.
+- The formalisations we found (Nakamura; Sierra Márquez; skbaek's Coq file) do
+  not treat Part II. A Prover9 study may treat some of it (search summary only).
+  The search was short.
