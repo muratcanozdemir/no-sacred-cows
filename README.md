@@ -190,6 +190,9 @@ last survey in `Spinoza/literature.md`.
 | God's intellectual love clashes with V, P17 if it is love as III defines it (V, P35) | `E5.p35_against_p17` |
 | Eternity of a cause does not pass to its effect by I, A3 alone (V, P33) | `E5.p33_needs_inheritance` |
 
+Each account ends with a table of the premises added, the repairs tried and
+their sources, generated from `site/premises.json` and `site/repairs.json`.
+
 Full account of Part I: `Spinoza/of-god.md`.
 Account of Part II: `Spinoza/of-mind.md`. Much of it is not formalised.
 Account of Part III: `Spinoza/of-affects.md`.

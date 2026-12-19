@@ -3,54 +3,63 @@
   "prop": "1p5",
   "outcome": "unresolved",
   "text": "Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes. Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other. With I, D2 that premise is P5 in other words, and the treatise supports it from God's goodness, which the Ethics does not use.",
-  "thm": "p5_of_god"
+  "thm": "p5_of_god",
+  "source": "Descartes, Principia I.53; Spinoza, Short Treatise I.2"
  },
  {
   "prop": "1p30",
   "outcome": "resolved",
   "text": "Read \"must comprehend the attributes and modifications, and nothing else\" as limiting what intellect comprehends, not as saying it comprehends all of them.",
-  "thm": "p30_nothing_else"
+  "thm": "p30_nothing_else",
+  "source": "none needed"
  },
  {
   "prop": "1p36",
   "outcome": "costly",
   "text": "Keep the demonstration's citations, that each thing expresses God's power, and add that no power is idle.",
-  "thm": "E1.p36_by_power"
+  "thm": "E1.p36_by_power",
+  "source": "none found for the added premise"
  },
  {
   "prop": "2p7",
   "outcome": "costly",
   "text": "Read Axiom 4 both ways, as Emendation section 92 suggests. This orders ideas as things; it does not make ideas of one attribute's modes all the ideas there are.",
-  "thm": "parallel_from_converse"
+  "thm": "parallel_from_converse",
+  "source": "Emendation 92"
  },
  {
   "prop": "3p4",
   "outcome": "costly",
   "text": "Read the definition as holding throughout, or keep the law to simple things, as Spinoza does when expounding Descartes (Principles of Descartes' Philosophy II, P14: \"so far as it is simple and individual considered in itself alone\"). The second leaves out people, who are composite.",
-  "thm": "p4_of_invariant"
+  "thm": "p4_of_invariant",
+  "source": "Spinoza, Principles of Descartes II, P14"
  },
  {
   "prop": "3p6",
   "outcome": "costly",
   "text": "Read \"endeavour\" as inertia: \"unaquaeque res, quantum in se est, semper in eodem statu perseveret\" (Descartes, Principia II.37), whose \"quantum in se est\" P6 repeats. P12 and P13 then no longer follow. Aquinas, Summa II-II q.64 a.5, had already said everything \"naturally keeps itself in being, and resists corruptions so far as it can\".",
-  "thm": "E3.p8"
+  "thm": "E3.p8",
+  "source": "Descartes, Principia II.37; Aquinas, Summa II-II q.64 a.5"
  },
  {
   "prop": "4p3",
   "outcome": "resolved",
   "text": "Let the external causes act together, their powers adding. They then exceed every multiple of a person's power, which is infinity in the sense of Letter 12.",
-  "thm": "E4.p3_joint"
+  "thm": "E4.p3_joint",
+  "source": "Spinoza, Letter 12"
  },
  {
   "prop": "4p35",
   "outcome": "resolved",
   "text": "Restrict what reason seeks to understanding and use P36, which does not rest on P35.",
-  "thm": "E4.p35_by_p36"
+  "thm": "E4.p35_by_p36",
+  "source": "Aristotle, Ethics IX.8"
  },
  {
   "prop": "4p72",
   "outcome": "unresolved",
   "text": "It goes through if reason's recommendations cannot depend on circumstances, which is close to the conclusion. The rule itself is older: Aquinas, Summa II-II q.110 a.3, \"it is not lawful to tell a lie in order to deliver another from any danger whatever\", while allowing one to keep the truth back.",
-  "thm": "E4.p72_if_circumstance_free"
+  "thm": "E4.p72_if_circumstance_free",
+  "source": "Aquinas, Summa II-II q.110 a.3"
  }
 ]
