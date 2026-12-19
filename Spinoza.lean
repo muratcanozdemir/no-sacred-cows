@@ -21,3 +21,4 @@ import Spinoza.Reason
 import Spinoza.Affects
 import Spinoza.Emotions
 import Spinoza.Bondage
+import Spinoza.Freedom
