@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What induction has to assume</title>
+<meta name="description" content="Hume's Enquiry in Lean 4, with an interactive explorer of the sceptical argument about induction.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="wrap top"><a href="../"><strong>No sacred cows</strong></a><a href="https://github.com/muratcanozdemir/no-sacred-cows">Source on GitHub</a></header>
+<main class="wrap">
+
+<div class="hero">
+<div>
+<h1>What induction has to assume</h1>
+<p>Eat some bread, note what happened, and see what you may expect of the next loaf.</p>
+<p><a href="#why">Read the write-up</a> · <a href="../enquiry/">The whole <cite>Enquiry</cite></a></p>
+</div>
+<section class="sheet" aria-labelledby="lab-h">
+<h2 id="lab-h">Before experience, what is indifferent?</h2>
+<noscript><p>The explorer needs JavaScript. The write-up below does not.</p></noscript>
+<div id="priors"></div>
+<div class="row"><button type="button" id="yes">It nourished</button><button type="button" id="no">It did not</button><button type="button" id="clear">Start again</button></div>
+<p id="past"></p>
+<p class="verdict" id="verdict" role="status"></p>
+</section>
+</div>
+
+<div class="prose">
+<h2 id="why">The question</h2>
+<p>Hume asks what entitles us to expect the next loaf to nourish because the last ones did. His answer is that no reasoning does. I wrote the arguments of the <cite>Enquiry</cite> in <a href="https://lean-lang.org">Lean</a>, where a machine checks each proof. This does not show whether Hume is right. It shows what must be assumed for a conclusion to follow, in one translation of his words into logic.</p>
+
+<h2>The two horns</h2>
+<p>No demonstration can show that nature will go on as before: any past can be continued either way (<a href="../enquiry/4a7.html">§4.7</a>). No argument from experience can either, if every such argument already assumes that it will (<a href="../enquiry/4a8.html">§4.8</a>).</p>
+<p>That leaves probability reckoned before any experience. Peter Millican has pointed out that Hume does not rule it out. The explorer shows why that is not the end of the matter. If every run of outcomes is as likely as any other, the past teaches nothing, and Hume is right. If every proportion of successes is as likely as any other, one good loaf raises the chance of the next to two in three. Both are ways of assuming nothing. They disagree.</p>
+
+<h2>One thing that does not hold</h2>
+<p>Hume says that if reason drew the conclusion, it would be as good after one instance as after many (<a href="../enquiry/4a9.html">§4.9</a>). Probability of the second kind grows with the instances. The claim holds if “reason” means demonstration.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>Outcomes here are only yes or no.</li>
+<li>Neither prior is argued for. The third, that nature is uniform, is the conclusion wanted, put in at the start.</li>
+<li>The division of the <cite>Enquiry</cite> into arguments is mine, and no Hume scholar has reviewed the translation into Lean.</li>
+</ul>
+
+<h2>Check it yourself</h2>
+<p>With Lean 4.37.1, run <code>lake build</code>. The proofs declare no axioms of their own and leave nothing unfinished. See <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Hume/writeup.md">the summary</a> and <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Hume/literature.md">what was read</a>.</p>
+</div>
+</main>
+<footer class="wrap foot"><span>Text: Hume’s <cite>Enquiry</cite>, Project Gutenberg 9662</span><a href="https://github.com/muratcanozdemir/no-sacred-cows/tree/main/Hume">Lean sources</a></footer>
+<script src="lab.js"></script>
+</body>
+</html>

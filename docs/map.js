@@ -23,7 +23,7 @@ if (typeof document !== "undefined") {
     document.querySelector(".map").classList.add("dim");
     const title = document.createElement("strong");
     title.textContent = label;
-    const text = document.createTextNode(`: ${all.size} propositions rest on it (filled), ${direct.length} directly. It cites ${cites.length} (outlined). `);
+    const text = document.createTextNode(`: ${all.size} ${panel.dataset.noun || "propositions"} rest on it (filled), ${direct.length} directly. It cites ${cites.length} (outlined). `);
     panel.replaceChildren(title, text);
     if (href) { const a = document.createElement("a"); a.href = href; a.textContent = "Open " + label; panel.append(a); }
   };

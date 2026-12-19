@@ -1,0 +1,72 @@
+[
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "The second horn needs more than circularity",
+  "thm": "H4.a8_needs_no_apriori",
+  "note": "Millican; Laplace's rule and Carnap's measures are the standard examples."
+ },
+ {
+  "prop": "4a9",
+  "status": "unsearched",
+  "title": "¶31 claims reason cannot tell one instance from many",
+  "thm": "H4.a9_refutes_invariance",
+  "note": "Follows from 4a8's gap; no separate search was made."
+ },
+ {
+  "prop": "7a8",
+  "status": "known",
+  "title": "The two definitions come apart",
+  "thm": "H7.a8_refutes_equivalence",
+  "note": "Standard; Garrett's reply is noted above."
+ },
+ {
+  "prop": "8a3",
+  "status": "known",
+  "title": "Doing as one chooses is not being able to choose",
+  "thm": "H8.a3_needs_only_this_liberty",
+  "note": "The usual reply to conditional analyses."
+ },
+ {
+  "prop": "10a5",
+  "status": "known",
+  "title": "The maxim is trivial of one report and false of a lottery",
+  "thm": "H10.a5_refutes_maxim",
+  "note": "Earman; Millican, after Butler, Campbell and Price."
+ },
+ {
+  "prop": "10a9",
+  "status": "known",
+  "title": "Independent witnesses pass any odds",
+  "thm": "H10.a9_refutes_never",
+  "note": "Babbage, 1837."
+ },
+ {
+  "prop": "10a2",
+  "status": "unsearched",
+  "title": "Subtracting numbers of experiments does not measure their force",
+  "thm": "H10.a2_refutes_subtraction",
+  "note": ""
+ },
+ {
+  "prop": "6a1",
+  "status": "unsearched",
+  "title": "The account of chance assigns probabilities before experience, which the second horn needs not to help",
+  "thm": "H4.a8_needs_no_apriori",
+  "note": "Related to Millican's gap."
+ },
+ {
+  "prop": "9a2",
+  "status": "unsearched",
+  "title": "One experiment suffices in a note, and cannot in ¶31",
+  "thm": "H9.a2",
+  "note": "The note's general habit is a second-level uniformity principle."
+ },
+ {
+  "prop": "12a10",
+  "status": "known",
+  "title": "The closing rule may condemn itself",
+  "thm": "H12.a10",
+  "note": "The objection made to verificationism."
+ }
+]

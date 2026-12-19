@@ -1,0 +1,871 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   5,
+   6,
+   7
+  ],
+  "claim": "Past failures are no reason to give up enquiry: later attempts may succeed.",
+  "quote": "there is still room to hope",
+  "uses": []
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   8,
+   9
+  ],
+  "claim": "There is truth and falsehood about the powers of the mind, within reach of the understanding.",
+  "quote": "what is really distinct to the immediate perception may be distinguished by reflexion",
+  "uses": []
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   10
+  ],
+  "claim": "Abstractness is no presumption of falsehood.",
+  "quote": "it seems impossible, that what has hitherto escaped so many wise and profound philosophers can be very obvious and easy",
+  "uses": []
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   11,
+   12
+  ],
+  "claim": "Impressions and ideas are told apart by force and vivacity.",
+  "quote": "The most lively thought is still inferior to the dullest sensation",
+  "uses": []
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   13
+  ],
+  "claim": "Thought only compounds, transposes, augments or diminishes the materials of sense.",
+  "quote": "all this creative power of the mind amounts to no more than the faculty of compounding",
+  "uses": []
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   14
+  ],
+  "claim": "First proof of the Copy Principle: every idea examined resolves into copies.",
+  "quote": "we shall always find, that every idea which we examine is copied from a similar impression",
+  "uses": [
+   "uniformity"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   15
+  ],
+  "claim": "Second proof: lacking a sense, one lacks its ideas.",
+  "quote": "A blind man can form no notion of colours; a deaf man of sounds",
+  "uses": []
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   16
+  ],
+  "claim": "The missing shade of blue can be imagined, and the maxim kept.",
+  "quote": "does not merit that for it alone we should alter our general maxim",
+  "uses": [
+   "copy"
+  ]
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   17
+  ],
+  "claim": "A term with no impression behind it has no idea.",
+  "quote": "we need but enquire, from what impression is that supposed idea derived",
+  "uses": [
+   "copy",
+   "2a5"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   18,
+   19
+  ],
+  "claim": "There are only three principles of association: resemblance, contiguity, cause and effect.",
+  "quote": "there appear to be only three principles of connexion among ideas",
+  "uses": []
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   20,
+   21
+  ],
+  "claim": "Every object of enquiry is a relation of ideas or a matter of fact; the contrary of a fact can be conceived.",
+  "quote": "The contrary of every matter of fact is still possible; because it can never imply a contradiction",
+  "uses": [
+   "conceivable"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   22
+  ],
+  "claim": "All reasoning about unobserved fact rests on cause and effect.",
+  "quote": "All reasonings concerning matter of fact seem to be founded on the relation of Cause and Effect",
+  "uses": [
+   "fork"
+  ]
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   23,
+   24,
+   25
+  ],
+  "claim": "Causes and effects cannot be discovered a priori.",
+  "quote": "every effect is a distinct event from its cause",
+  "uses": [
+   "conceivable",
+   "fork"
+  ]
+ },
+ {
+  "id": "4a4",
+  "paras": [
+   26,
+   27
+  ],
+  "claim": "Reason cannot reach ultimate causes; geometry applies laws but cannot find them.",
+  "quote": "all the abstract reasonings in the world could never lead us one step towards the knowledge of it",
+  "uses": [
+   "4a3"
+  ]
+ },
+ {
+  "id": "4a5",
+  "paras": [
+   28
+  ],
+  "claim": "Facts rest on causation, causation on experience: what does experience rest on?",
+  "quote": "What is the foundation of all conclusions from experience?",
+  "uses": [
+   "4a2",
+   "4a3"
+  ]
+ },
+ {
+  "id": "4a6",
+  "paras": [
+   29
+  ],
+  "claim": "Experience informs us only of the objects and times observed.",
+  "quote": "why this experience should be extended to future times, and to other objects",
+  "uses": []
+ },
+ {
+  "id": "4a7",
+  "paras": [
+   30
+  ],
+  "claim": "No demonstrative argument shows that nature will stay the same.",
+  "quote": "it implies no contradiction that the course of nature may change",
+  "uses": [
+   "fork",
+   "4a6"
+  ]
+ },
+ {
+  "id": "4a8",
+  "paras": [
+   30,
+   32
+  ],
+  "claim": "No probable argument shows it either: that would be going in a circle.",
+  "quote": "must be evidently going in a circle, and taking that for granted, which is the very point in question",
+  "uses": [
+   "4a5",
+   "4a7",
+   "uniformity"
+  ]
+ },
+ {
+  "id": "4a9",
+  "paras": [
+   31
+  ],
+  "claim": "If reason drew the conclusion, one instance would serve as well as many.",
+  "quote": "it would be as perfect at first, and upon one instance, as after ever so long a course of experience",
+  "uses": []
+ },
+ {
+  "id": "4a10",
+  "paras": [
+   32
+  ],
+  "claim": "Appeal to secret powers only moves the difficulty.",
+  "quote": "Their secret nature, and consequently all their effects and influence, may change, without any change in their sensible qualities",
+  "uses": [
+   "4a6"
+  ]
+ },
+ {
+  "id": "4a11",
+  "paras": [
+   33
+  ],
+  "claim": "Infants and beasts learn from experience, so it is not argument that teaches us.",
+  "quote": "it is not reasoning which engages us to suppose the past resembling the future",
+  "uses": [
+   "4a8"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   34,
+   38
+  ],
+  "claim": "Finding no argument will not stop us inferring.",
+  "quote": "there is no danger that these reasonings, on which almost all knowledge depends, will ever be affected by such a discovery",
+  "uses": [
+   "4a8"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   35,
+   36
+  ],
+  "claim": "So the principle of the inference is custom.",
+  "quote": "This principle is Custom or Habit",
+  "uses": [
+   "4a8"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   36
+  ],
+  "claim": "Custom alone explains why a thousand instances teach what one cannot.",
+  "quote": "This hypothesis seems even the only one which explains the difficulty",
+  "uses": [
+   "4a9"
+  ]
+ },
+ {
+  "id": "5a4",
+  "paras": [
+   37
+  ],
+  "claim": "Every chain of inference must end in something remembered or seen.",
+  "quote": "as you cannot proceed after this manner, in infinitum",
+  "uses": []
+ },
+ {
+  "id": "5a5",
+  "paras": [
+   39
+  ],
+  "claim": "Belief is not an extra idea, or we could believe what we pleased.",
+  "quote": "it could voluntarily annex this particular idea to any fiction",
+  "uses": []
+ },
+ {
+  "id": "5a6",
+  "paras": [
+   40
+  ],
+  "claim": "Belief is a more vivid, steady conception.",
+  "quote": "belief is nothing but a more vivid, lively, forcible, firm, steady conception",
+  "uses": [
+   "2a1"
+  ]
+ },
+ {
+  "id": "5a7",
+  "paras": [
+   41,
+   42,
+   43,
+   44
+  ],
+  "claim": "Resemblance and contiguity enliven ideas, so cause and effect does.",
+  "quote": "if the case be the same with the other relations or principles of associations",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "5a8",
+  "paras": [
+   45
+  ],
+  "claim": "Nature would not trust so needful an act to fallible reason.",
+  "quote": "it is not probable, that it could be trusted to the fallacious deductions of our reason",
+  "uses": [
+   "5a2"
+  ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   46
+  ],
+  "claim": "Where chances are unequal, belief goes to the more numerous side.",
+  "quote": "it considers the turning up of each particular side as alike probable",
+  "uses": []
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   47
+  ],
+  "claim": "With irregular causes, past frequencies are carried to the future.",
+  "quote": "we transfer all the different events, in the same proportion as they have appeared in the past",
+  "uses": [
+   "uniformity",
+   "5a2"
+  ]
+ },
+ {
+  "id": "9a1",
+  "paras": [
+   82,
+   83,
+   84,
+   85
+  ],
+  "claim": "Animals infer by custom, not argument, which confirms the account for us.",
+  "quote": "It is custom alone, which engages animals",
+  "uses": [
+   "5a2",
+   "4a11"
+  ]
+ },
+ {
+  "id": "9a2",
+  "paras": [
+   84
+  ],
+  "claim": "A single experiment can ground an inference, through a general habit.",
+  "quote": "we regard even one experiment as the foundation of reasoning",
+  "uses": [
+   "uniformity",
+   "4a9"
+  ]
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   49
+  ],
+  "claim": "To fix the idea of power, find the impression it copies.",
+  "quote": "Produce the impressions or original sentiments, from which the ideas are copied",
+  "uses": [
+   "copy"
+  ]
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   50
+  ],
+  "claim": "No single instance of bodies shows a power.",
+  "quote": "were the power or energy of any cause discoverable by the mind, we could foresee the effect, even without experience",
+  "uses": [
+   "4a3"
+  ]
+ },
+ {
+  "id": "7a3",
+  "paras": [
+   51,
+   52
+  ],
+  "claim": "Consciousness of the will moving the body shows no power.",
+  "quote": "if by consciousness we perceived any power or energy in the will, we must know this power",
+  "uses": [
+   "7a1"
+  ]
+ },
+ {
+  "id": "7a4",
+  "paras": [
+   53
+  ],
+  "claim": "Nor does the will's command over its own ideas.",
+  "quote": "when we know a power, we know that very circumstance in the cause, by which it is enabled to produce the effect",
+  "uses": [
+   "7a3"
+  ]
+ },
+ {
+  "id": "7a5",
+  "paras": [
+   54,
+   55,
+   56,
+   57
+  ],
+  "claim": "The theory that God alone acts gains nothing from our ignorance.",
+  "quote": "Were our ignorance, therefore, a good reason for rejecting any thing, we should be led into that principle of denying all energy in the Supreme Being",
+  "uses": [
+   "7a2",
+   "7a3"
+  ]
+ },
+ {
+  "id": "7a6",
+  "paras": [
+   58
+  ],
+  "claim": "So far no source of the idea of connexion has been found.",
+  "quote": "we have no idea of connexion or power at all",
+  "uses": [
+   "7a1",
+   "7a2",
+   "7a3",
+   "7a4"
+  ]
+ },
+ {
+  "id": "7a7",
+  "paras": [
+   59,
+   61
+  ],
+  "claim": "The idea of necessary connexion copies a transition felt after repetition.",
+  "quote": "there is nothing in a number of instances, different from every single instance",
+  "uses": [
+   "7a6",
+   "copy"
+  ]
+ },
+ {
+  "id": "7a8",
+  "paras": [
+   60
+  ],
+  "claim": "Cause may be defined by constant conjunction or by the mind's transition.",
+  "quote": "We may, therefore, suitably to this experience, form another definition of cause",
+  "uses": [
+   "7a7"
+  ]
+ },
+ {
+  "id": "7a9",
+  "paras": [
+   60
+  ],
+  "claim": "'Or in other words', had the first not been, the second never had existed.",
+  "quote": "if the first object had not been, the second never had existed",
+  "uses": [
+   "7a8"
+  ]
+ },
+ {
+  "id": "8a1",
+  "paras": [
+   63,
+   64
+  ],
+  "claim": "Necessity is constant conjunction and the inference it breeds, nothing more.",
+  "quote": "Beyond the constant conjunction of similar objects, and the consequent inference from one to the other, we have no notion of any necessity",
+  "uses": [
+   "7a7",
+   "cause"
+  ]
+ },
+ {
+  "id": "8a2",
+  "paras": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72
+  ],
+  "claim": "Human actions are as regular as bodies; apparent exceptions have hidden causes.",
+  "quote": "a contrariety of effects always betrays a contrariety of causes",
+  "uses": [
+   "8a1",
+   "uniformity"
+  ]
+ },
+ {
+  "id": "8a3",
+  "paras": [
+   73
+  ],
+  "claim": "Everyone agrees liberty is a power of acting according to the will, so the dispute is verbal.",
+  "quote": "all mankind have ever agreed in the doctrine of liberty",
+  "uses": [
+   "liberty"
+  ]
+ },
+ {
+  "id": "8a4",
+  "paras": [
+   74
+  ],
+  "claim": "Liberty opposed to necessity is chance, which does not exist.",
+  "quote": "liberty, when opposed to necessity, not to constraint, is the same thing with chance",
+  "uses": [
+   "cause",
+   "7a8"
+  ]
+ },
+ {
+  "id": "8a5",
+  "paras": [
+   75,
+   76,
+   77
+  ],
+  "claim": "Without necessity no one could be blamed: the act would not come from the character.",
+  "quote": "According to the principle, therefore, which denies necessity, and consequently causes, a man is as pure and untainted",
+  "uses": [
+   "8a4"
+  ]
+ },
+ {
+  "id": "8a6",
+  "paras": [
+   78,
+   79,
+   80
+  ],
+  "claim": "That all is for the best cannot remove blame: the sentiments answer to what is near.",
+  "quote": "these sentiments are not to be controuled or altered by any philosophical theory or speculation whatsoever",
+  "uses": []
+ },
+ {
+  "id": "8a7",
+  "paras": [
+   78,
+   81
+  ],
+  "claim": "Necessary chains make the first cause author of guilt; this Hume cannot answer.",
+  "quote": "nor is it possible to explain distinctly, how the Deity can be the mediate cause of all the actions of men",
+  "uses": [
+   "8a4"
+  ]
+ },
+ {
+  "id": "10a1",
+  "paras": [
+   86
+  ],
+  "claim": "A weaker evidence can never destroy a stronger, so testimony cannot overturn sense.",
+  "quote": "a weaker evidence can never destroy a stronger",
+  "uses": [
+   "proportion"
+  ]
+ },
+ {
+  "id": "10a2",
+  "paras": [
+   87
+  ],
+  "claim": "The wise proportion belief to evidence, deducting the smaller number from the greater.",
+  "quote": "deduct the smaller number from the greater, in order to know the exact force of the superior evidence",
+  "uses": [
+   "proportion"
+  ]
+ },
+ {
+  "id": "10a3",
+  "paras": [
+   88,
+   89
+  ],
+  "claim": "Testimony has no authority but what experience of witnesses gives it.",
+  "quote": "derived from no other principle than our observation of the veracity of human testimony",
+  "uses": [
+   "proportion",
+   "4a2"
+  ]
+ },
+ {
+  "id": "10a4",
+  "paras": [
+   90
+  ],
+  "claim": "Uniform experience stands as a proof against any miracle.",
+  "quote": "There must, therefore, be a uniform experience against every miraculous event",
+  "uses": [
+   "miracle",
+   "proportion"
+  ]
+ },
+ {
+  "id": "10a5",
+  "paras": [
+   91
+  ],
+  "claim": "No testimony establishes a miracle unless its falsehood would be more miraculous.",
+  "quote": "That no testimony is sufficient to establish a miracle, unless the testimony be of such a kind, that its falsehood would be more miraculous",
+  "uses": [
+   "10a4",
+   "proportion"
+  ]
+ },
+ {
+  "id": "10a6",
+  "paras": [
+   92,
+   96,
+   97
+  ],
+  "claim": "No miracle in history is attested well enough.",
+  "quote": "there is not to be found, in all history, any miracle attested by a sufficient number of men",
+  "uses": [
+   "10a5"
+  ]
+ },
+ {
+  "id": "10a7",
+  "paras": [
+   93,
+   94,
+   97
+  ],
+  "claim": "Wonder, zeal and ignorance breed false reports, so such reports are discounted.",
+  "quote": "The passion of surprise and wonder, arising from miracles, being an agreeable emotion",
+  "uses": [
+   "10a5"
+  ]
+ },
+ {
+  "id": "10a8",
+  "paras": [
+   95
+  ],
+  "claim": "Miracles of rival religions destroy one another's credit.",
+  "quote": "in matters of religion, whatever is different is contrary",
+  "uses": []
+ },
+ {
+  "id": "10a9",
+  "paras": [
+   98
+  ],
+  "claim": "No human testimony can have force to prove a miracle for a system of religion.",
+  "quote": "no human testimony can have such force as to prove a miracle",
+  "uses": [
+   "10a5",
+   "10a7"
+  ]
+ },
+ {
+  "id": "10a10",
+  "paras": [
+   99,
+   100,
+   101
+  ],
+  "claim": "Testimony might establish eight days of darkness, but not a queen's return from death.",
+  "quote": "there may possibly be miracles, or violations of the usual course of nature, of such a kind as to admit of proof from human testimony",
+  "uses": [
+   "10a5"
+  ]
+ },
+ {
+  "id": "11a1",
+  "paras": [
+   104,
+   105
+  ],
+  "claim": "A cause known from an effect may be given only what produces that effect.",
+  "quote": "we must proportion the one to the other, and can never be allowed to ascribe to the cause any qualities, but what are exactly sufficient",
+  "uses": []
+ },
+ {
+  "id": "11a2",
+  "paras": [
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "claim": "So nothing new can be inferred from the cause back to the world or a future state.",
+  "quote": "We can never be allowed to mount up from the universe, the effect, to Jupiter, the cause; and then descend downwards",
+  "uses": [
+   "11a1"
+  ]
+ },
+ {
+  "id": "11a3",
+  "paras": [
+   111,
+   112
+  ],
+  "claim": "From half a building or one footprint we infer more, because we know the kind.",
+  "quote": "we are otherwise acquainted with the nature of the animal",
+  "uses": [
+   "uniformity"
+  ]
+ },
+ {
+  "id": "11a4",
+  "paras": [
+   113
+  ],
+  "claim": "The Deity is one of a kind, so no analogy reaches further attributes.",
+  "quote": "is a single being in the universe, not comprehended under any species or genus",
+  "uses": [
+   "11a3"
+  ]
+ },
+ {
+  "id": "11a5",
+  "paras": [
+   114
+  ],
+  "claim": "Even unwarranted, belief in providence moves people to behave.",
+  "quote": "Its influence on their life and conduct must still be the same",
+  "uses": []
+ },
+ {
+  "id": "11a6",
+  "paras": [
+   115
+  ],
+  "claim": "Can a cause be known only by its effect at all?",
+  "quote": "I much doubt whether it be possible for a cause to be known only by its effect",
+  "uses": [
+   "cause",
+   "11a1"
+  ]
+ },
+ {
+  "id": "12a1",
+  "paras": [
+   116
+  ],
+  "claim": "Cartesian doubt of our faculties could never be cured.",
+  "quote": "could we advance a step beyond it, but by the use of those very faculties",
+  "uses": []
+ },
+ {
+  "id": "12a2",
+  "paras": [
+   117,
+   118,
+   119,
+   121,
+   123
+  ],
+  "claim": "No argument from experience shows that perceptions come from external objects.",
+  "quote": "The mind has never anything present to it but the perceptions",
+  "uses": [
+   "4a2",
+   "fork"
+  ]
+ },
+ {
+  "id": "12a3",
+  "paras": [
+   120
+  ],
+  "claim": "God's veracity cannot vouch for the senses, or they would never err.",
+  "quote": "If his veracity were at all concerned in this matter, our senses would be entirely infallible",
+  "uses": []
+ },
+ {
+  "id": "12a4",
+  "paras": [
+   122,
+   123
+  ],
+  "claim": "If secondary qualities are only in the mind, so are extension and solidity.",
+  "quote": "If this be allowed, with regard to secondary qualities, it must also follow, with regard to the supposed primary qualities",
+  "uses": [
+   "conceivable"
+  ]
+ },
+ {
+  "id": "12a5",
+  "paras": [
+   124,
+   125
+  ],
+  "claim": "Infinite divisibility leads to absurdities that reason itself cannot escape.",
+  "quote": "A real quantity, infinitely less than any finite quantity, containing quantities infinitely less than itself",
+  "uses": []
+ },
+ {
+  "id": "12a6",
+  "paras": [
+   126,
+   127,
+   128,
+   129
+  ],
+  "claim": "Total scepticism, if it prevailed, would end action and so can do no good.",
+  "quote": "all human life must perish, were his principles universally and steadily to prevail",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "12a7",
+  "paras": [
+   130
+  ],
+  "claim": "Those who cannot say why a stone falls should not pronounce on the origin of worlds.",
+  "quote": "can we ever satisfy ourselves concerning any determination, which we may form, with regard to the origin of worlds",
+  "uses": [
+   "4a8"
+  ]
+ },
+ {
+  "id": "12a8",
+  "paras": [
+   131
+  ],
+  "claim": "Only quantity and number admit of demonstration.",
+  "quote": "the only objects of the abstract science or of demonstration are quantity and number",
+  "uses": [
+   "fork"
+  ]
+ },
+ {
+  "id": "12a9",
+  "paras": [
+   132
+  ],
+  "claim": "No being's existence can be demonstrated.",
+  "quote": "Whatever is may not be",
+  "uses": [
+   "conceivable",
+   "fork"
+  ]
+ },
+ {
+  "id": "12a10",
+  "paras": [
+   132
+  ],
+  "claim": "Volumes with neither reasoning about quantity nor about fact should be burned.",
+  "quote": "Commit it then to the flames: for it can contain nothing but sophistry and illusion",
+  "uses": [
+   "fork"
+  ]
+ }
+]
