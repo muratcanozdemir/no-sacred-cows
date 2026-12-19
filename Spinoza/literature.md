@@ -199,3 +199,21 @@ Done before the Lean in `Knowledge.lean`.
 - **P13 again.** A further search found nothing stating the part-and-whole
   difficulty of `p13_needs_one_subject`. Garrett on individuation was not found
   or read, so this is no evidence that it is new.
+
+## Fifth survey: Part II, P32-P49 (19 December 2026)
+
+Done before the Lean in `Reason.lean`.
+
+| Source | Read |
+|---|---|
+| Elwes translation | II, P32-P49 with demonstrations; long notes in part |
+| SEP, "Spinoza's Epistemology and Philosophy of Mind" | as above |
+| Commentary on P38, P43, P49 | **search summary only** |
+
+- **Common notions.** LeBuffe, G. Marshall and J. Steinberg are reported (SEP)
+  to hold that adequate ideas are innate. `p38_not_from_particulars` pushes the
+  same way, given the causal reading of adequacy.
+- **P43.** Readers disagree on whether certainty comes with the true idea itself
+  or with a further idea of it (search summary).
+- **P48, P49.** Usually read as rejecting Descartes's separate faculty of will.
+- We found no earlier formalisation of these. The search was short.

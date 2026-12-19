@@ -117,7 +117,7 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | Identity of mind and body, plus no cross-causation, removes all causation | `barrier_collapses` |
 | With causation relative to attributes, identity does not give parallelism | `identity_not_enough` |
 
-## Mind (II, P1 to P31)
+## Mind (II)
 
 | Result | Theorem |
 |---|---|
@@ -128,8 +128,10 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | P13 needs each affection to occur in one thing only | `p13`, `p13_needs_one_subject` |
 | A finite mind has no adequate idea of a particular thing | `no_adequate` |
 | A finite mind cannot have an endless series of distinct ideas of ideas | `reflection_repeats` |
+| A common notion caused by ideas of particulars would not be adequate (P38) | `p38_not_from_particulars` |
+| What follows from adequate ideas is adequate (P40) | `p40` |
 
 Full account of Part I: `Spinoza/of-god.md`.
-Part II so far: `Spinoza/of-mind.md`.
+Account of Part II: `Spinoza/of-mind.md`. Much of it is not formalised.
 Summary for readers: `Spinoza/writeup.md`.
 Prior work: `Spinoza/literature.md`.

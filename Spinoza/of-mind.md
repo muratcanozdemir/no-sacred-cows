@@ -52,3 +52,25 @@ says only "a great number".
 **Ideas of ideas.** The note to P21 goes on to infinity, and also says the idea
 of an idea is just the idea considered without its object. Only the second fits
 a finite mind.
+
+## Propositions 32 to 49
+
+| P | Status | Note or theorem |
+|---|---|---|
+| 32-36, 41, 42 | not formalised | turn on truth as agreement and falsity as privation |
+| 37 | not formalised | needs essence |
+| 38, 39 | hold for an idea that depends on nothing; fail for one caused by ideas of particulars | `p38`, `p38_not_from_particulars` |
+| 40 | follows | `p40` |
+| 43 | in a finite mind the ideas of ideas must repeat | `p43_repeats` |
+| 44 | instance of I, P29 for true ideas | no theorem |
+| 45, 46 | not formalised | need "involves God's essence" |
+| 47 | instance of P38, given that the idea depends on nothing | `p38` |
+| 48 | instance of P9 for volitions | no theorem |
+| 49 | not formalised | the demonstration asserts that the idea cannot be without the affirmation |
+
+**Common notions.** The demonstration of P38 says the idea is adequate in God
+insofar as he has the ideas of the body's affections. Those are ideas of
+particulars. If the common notion is *caused* by them, it is not adequate in a
+finite mind (`p38_not_from_particulars`). So it must be had without being caused
+by them, which is how those who call adequate ideas innate read it. This depends
+on reading adequacy causally.
