@@ -1,0 +1,573 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "A belief with a second support survives. It needs that every support of each belief runs through the principles doubted.",
+  "thm": [
+   "D1.a1",
+   "D1.a1_needs_only_support"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "A sense that errs only where one can tell it may is sound elsewhere. It needs that the bad cases look like the good ones, which ¶4 goes on to deny for near things.",
+  "thm": [
+   "D1.a2",
+   "D1.a2_refutes_once"
+  ]
+ },
+ "1a3": {
+  "v": "follows",
+  "note": "Given that a handless dream could be just like this.",
+  "thm": [
+   "D1.a3"
+  ]
+ },
+ "1a4": {
+  "v": "premise",
+  "note": "Composition from parts does not show the parts were copied. It needs a copy principle.",
+  "thm": [
+   "D1.a4",
+   "D1.a4_needs_copying"
+  ]
+ },
+ "1a5": {
+  "v": "follows",
+  "note": "What holds in every situation is not touched by not knowing which I am in.",
+  "thm": [
+   "D1.a5"
+  ]
+ },
+ "1a6": {
+  "v": "follows",
+  "note": "The doubt is of my make, not of another world. A conviction I could have while wrong does not certify itself.",
+  "thm": [
+   "D1.a6"
+  ]
+ },
+ "1a7": {
+  "v": "fails",
+  "note": "A standard can forbid the one and allow the other, which is what the fourth Meditation then argues.",
+  "thm": [
+   "D1.a7_refutes_parity"
+  ]
+ },
+ "1a8": {
+  "v": "fails",
+  "note": "A weaker maker may be unable to make anything but a simple sound design. It holds only where soundness takes skill.",
+  "thm": [
+   "D1.a8_refutes_monotone",
+   "D1.a8"
+  ]
+ },
+ "1a9": {
+  "v": "restates",
+  "note": "Assenting only to the certain cannot lead to falsehood, by what certain means.",
+  "thm": [
+   "D1.a9"
+  ]
+ },
+ "2a1": {
+  "v": "fails",
+  "note": "The second cannot be had: whoever knows it knows something.",
+  "thm": [
+   "D2.a1_refutes_second"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "Needs that whatever thinks exists. Logic with names that may be empty does not give it.",
+  "thm": [
+   "D2.a2",
+   "D2.a2_needs_presupposition"
+  ]
+ },
+ "2a3": {
+  "v": "premise",
+  "note": "The same premise: to be deceived is to believe, and it must be that believers are.",
+  "thm": [
+   "D2.a3",
+   "D2.a3_needs_presupposition"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "True wherever it is thought. It is not thereby true everywhere: I am not a necessary being.",
+  "thm": [
+   "D2.a4",
+   "D2.a4_refutes_necessary"
+  ]
+ },
+ "2a5": {
+  "v": "fails",
+  "note": "As a claim about what I know it holds. As a claim about what I am it does not follow, as ¶19, the Preface and the Second Replies allow.",
+  "thm": [
+   "D2.a5_refutes_only",
+   "D2.a5"
+  ]
+ },
+ "2a6": {
+  "v": "follows",
+  "note": "What stays certain while a thing is supposed away does not rest on it.",
+  "thm": [
+   "D2.a6"
+  ]
+ },
+ "2a7": {
+  "v": "premise",
+  "note": "Nothing read off the thoughts says whether one has them all. That one does is an added premise. A relay of subjects handing on one memory says exactly what one lasting subject says.",
+  "thm": [
+   "D2.a7",
+   "D2.a7_not_recoverable",
+   "Minds.relay_says_the_same"
+  ]
+ },
+ "2a8": {
+  "v": "follows",
+  "note": "Given that to judge that I seem is to seem.",
+  "thm": [
+   "D2.a8"
+  ]
+ },
+ "2a9": {
+  "v": "fails",
+  "note": "No lasting quality is needed to follow a thing: qualities may overlap step by step.",
+  "thm": [
+   "D2.a9_refutes_no_sensory",
+   "D2.a9"
+  ]
+ },
+ "2a10": {
+  "v": "premise",
+  "note": "Needs that imagination holds a stock of pictures. A rule for picturing would reach each shape.",
+  "thm": [
+   "D2.a10",
+   "D2.a10_needs_stock"
+  ]
+ },
+ "2a11": {
+  "v": "follows",
+  "note": "What the same appearance leaves open is not given by the appearance.",
+  "thm": [
+   "D2.a11"
+  ]
+ },
+ "2a12": {
+  "v": "premise",
+  "note": "The same premise as the first certainty.",
+  "thm": [
+   "D2.a12",
+   "D2.a12_needs_presupposition"
+  ]
+ },
+ "2a13": {
+  "v": "premise",
+  "note": "Ever more grounds that there is a mind need not tell what it is. It follows with Descartes's own measure, given in his Replies: to know more of a thing's attributes is to know it better.",
+  "thm": [
+   "D2.a13_by_attributes",
+   "D2.a13_refutes_better_known"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "Valid if clarity is the only ground of that certainty. The first truth has another: it is true wherever it is thought.",
+  "thm": [
+   "D3.a1",
+   "D3.a1_needs_only_ground"
+  ]
+ },
+ "3a2": {
+  "v": "follows",
+  "note": "What two like appearances disagree about was not perceived.",
+  "thm": [
+   "D3.a2"
+  ]
+ },
+ "3a3": {
+  "v": "follows",
+  "note": "Each attended truth may be beyond doubt while the general rule is not.",
+  "thm": [
+   "D3.a3"
+  ]
+ },
+ "3a4": {
+  "v": "follows",
+  "note": "That I picture something is true whether or not there is such a thing.",
+  "thm": [
+   "D3.a4"
+  ]
+ },
+ "3a5": {
+  "v": "follows",
+  "note": "A source I do not command need not be outside me.",
+  "thm": [
+   "D3.a5"
+  ]
+ },
+ "3a6": {
+  "v": "follows",
+  "note": "Two different sizes cannot both be its size.",
+  "thm": [
+   "D3.a6"
+  ]
+ },
+ "3a7": {
+  "v": "premise",
+  "note": "Nothing from nothing gives a cause. That the cause has what the effect has is a further premise. Two causes together can be in more states than both have between them.",
+  "thm": [
+   "D3.a7",
+   "D3.a7_needs_transmission",
+   "Minds.jointly_more"
+  ]
+ },
+ "3a8": {
+  "v": "premise",
+  "note": "Follows from the principle applied to what ideas show. A short description can represent what has no bound, so it needs the principle. Descartes answers that what merely has no limit we can find is indefinite, and that only the infinite is in question (First Replies).",
+  "thm": [
+   "D3.a8",
+   "D3.a8_refutes_from_description"
+  ]
+ },
+ "3a9": {
+  "v": "premise",
+  "note": "Needs that chains of ideas end.",
+  "thm": [
+   "D3.a9",
+   "D3.a9_needs_end"
+  ]
+ },
+ "3a10": {
+  "v": "restates",
+  "note": "Given the ranks, a substance outranks a mode.",
+  "thm": [
+   "D3.a10"
+  ]
+ },
+ "3a11": {
+  "v": "restates",
+  "note": "No reality shown, none required.",
+  "thm": [
+   "D3.a11"
+  ]
+ },
+ "3a12": {
+  "v": "follows",
+  "note": "Given the principle for ideas, the step is valid. Everything rests on that principle.",
+  "thm": [
+   "D3.a12"
+  ]
+ },
+ "3a13": {
+  "v": "fails",
+  "note": "To know a lack it is enough that something is greater. Nothing greatest is needed. Descartes replies that the power to conceive something greater comes from the idea of God (Fifth Replies).",
+  "thm": [
+   "D3.a13_refutes_needs_perfect"
+  ]
+ },
+ "3a14": {
+  "v": "restates",
+  "note": "This applies the rule of truth to the idea.",
+  "thm": [
+   "D3.a14"
+  ]
+ },
+ "3a15": {
+  "v": "follows",
+  "note": "At every stage there is more to get.",
+  "thm": [
+   "D3.a15"
+  ]
+ },
+ "3a16": {
+  "v": "premise",
+  "note": "Needs that the power to make a thinking thing includes the power and the will to perfect it.",
+  "thm": [
+   "D3.a16",
+   "D3.a16_needs_one_power"
+  ]
+ },
+ "3a17": {
+  "v": "premise",
+  "note": "Independence leaves every history open, uncaused persistence too. It needs that whatever exists has then a cause.",
+  "thm": [
+   "D3.a17",
+   "D3.a17_needs_reason"
+  ]
+ },
+ "3a18": {
+  "v": "premise",
+  "note": "Needs that a power to conserve myself could not work unknown to me. Descartes holds that we are aware of acts, and of a power when we set ourselves to use it (Fourth Replies), which does not reach a power that works unwilled. Nor could it: however thoughts get their contents, some power of the mind is the content of none.",
+  "thm": [
+   "D3.a18",
+   "D3.a18_needs_transparency",
+   "D3.a18_refutes_transparency",
+   "Minds.some_power_unthought"
+  ]
+ },
+ "3a19": {
+  "v": "premise",
+  "note": "Needs that chains of conserving causes end.",
+  "thm": [
+   "D3.a19",
+   "D3.a19_needs_end"
+  ]
+ },
+ "3a20": {
+  "v": "follows",
+  "note": "Given that unity is shown and causes have what is shown.",
+  "thm": [
+   "D3.a20"
+  ]
+ },
+ "3a21": {
+  "v": "premise",
+  "note": "Needs that what I make I can alter. What is built by rule may admit no change.",
+  "thm": [
+   "D3.a21",
+   "D3.a21_needs_alterable"
+  ]
+ },
+ "3a22": {
+  "v": "premise",
+  "note": "Valid given that premise, which a physician's kind lie questions, as the Second Objections did. Descartes allows God such words, and denies him only the corrupting of our faculty of judging.",
+  "thm": [
+   "D3.a22",
+   "D3.a22_needs_defect"
+  ]
+ },
+ "4a1": {
+  "v": "restates",
+  "note": "Given that giving such a faculty would be deceiving.",
+  "thm": [
+   "D4.a1"
+  ]
+ },
+ "4a2": {
+  "v": "fails",
+  "note": "A finite mind that judges only what it knows never errs. ¶72 is not satisfied either.",
+  "thm": [
+   "D4.a2_refutes_finitude"
+  ]
+ },
+ "4a3": {
+  "v": "follows",
+  "note": "Not seeing a reason is not seeing that there is none.",
+  "thm": [
+   "D4.a3"
+  ]
+ },
+ "4a4": {
+  "v": "premise",
+  "note": "It can, if the worth of the whole is not the sum of the parts'. Where worth adds, mending a part never lowers it.",
+  "thm": [
+   "D4.a4",
+   "D4.a4_needs_nonadditive"
+  ]
+ },
+ "4a5": {
+  "v": "premise",
+  "note": "Needs that what is clear is true, which is what ¶84 is still to prove.",
+  "thm": [
+   "D4.a5",
+   "D4.a5_needs_rule"
+  ]
+ },
+ "4a6": {
+  "v": "follows",
+  "note": "Given that wrong is the withholding of what is owed.",
+  "thm": [
+   "D4.a6"
+  ]
+ },
+ "4a7": {
+  "v": "premise",
+  "note": "God is also author of sensations that mislead. It needs that God authors nothing false that compels assent.",
+  "thm": [
+   "D4.a7",
+   "D4.a7_needs_veracity"
+  ]
+ },
+ "5a1": {
+  "v": "fails",
+  "note": "A rule of my own making also has consequences I did not think of.",
+  "thm": [
+   "D5.a1_refutes_discovery",
+   "D5.a1"
+  ]
+ },
+ "5a2": {
+  "v": "fails",
+  "note": "What belongs to a nature belongs to whatever has it. That something has it is not thereby shown.",
+  "thm": [
+   "D5.a2_refutes_existence",
+   "D5.a2"
+  ]
+ },
+ "5a3": {
+  "v": "fails",
+  "note": "Inseparability rules out a god who does not exist. It does not supply one who does.",
+  "thm": [
+   "D5.a3_refutes_really",
+   "D5.a3"
+  ]
+ },
+ "5a4": {
+  "v": "premise",
+  "note": "Needs that such natures, where they include necessary existence, are had. For all natures the rule gives a contradiction.",
+  "thm": [
+   "D5.a4",
+   "D5.a4_needs_restriction"
+  ]
+ },
+ "5a5": {
+  "v": "premise",
+  "note": "Needs that one of the perfections excludes an equal.",
+  "thm": [
+   "D5.a5",
+   "D5.a5_needs_exclusion",
+   "Minds.pairwise_not_jointly"
+  ]
+ },
+ "5a6": {
+  "v": "premise",
+  "note": "The rule covers what was perceived. That my memory of perceiving it is sound is a further premise.",
+  "thm": [
+   "D5.a6",
+   "D5.a6_needs_memory",
+   "Circle.remembered_needs_memory"
+  ]
+ },
+ "5a7": {
+  "v": "restates",
+  "note": "Given that perfect knowledge admits no doubt and the atheist has one.",
+  "thm": [
+   "D5.a7"
+  ]
+ },
+ "5a8": {
+  "v": "premise",
+  "note": "The circle yields nothing unless one member is certain on its own; one suffices.",
+  "thm": [
+   "Circle.any_one",
+   "Circle.needs_a_start",
+   "Circle.inside_cannot_exclude"
+  ]
+ },
+ "6a1": {
+  "v": "restates",
+  "note": "Given that God can make whatever is consistent.",
+  "thm": [
+   "D6.a1"
+  ]
+ },
+ "6a2": {
+  "v": "follows",
+  "note": "Where conceptions differ and pictures do not, they are not one power.",
+  "thm": [
+   "D6.a2"
+  ]
+ },
+ "6a3": {
+  "v": "follows",
+  "note": "What a body would explain may be explained otherwise.",
+  "thm": [
+   "D6.a3"
+  ]
+ },
+ "6a5": {
+  "v": "premise",
+  "note": "Valid with identity not a matter of circumstance. The weight is on what is conceived apart being able to be apart. Arnauld's right triangle presses it, and Descartes answers that each must be understood as a complete thing (Fourth Replies). Two ideas with different appearances can be conceived apart whether or not they are of one thing.",
+  "thm": [
+   "D6.a5",
+   "D6.a5_needs_rigid",
+   "D6.a5_refutes_conceive",
+   "Minds.conceivable_both_ways"
+  ]
+ },
+ "6a6": {
+  "v": "fails",
+  "note": "What I observe may be part of what there is.",
+  "thm": [
+   "D6.a6_refutes_noticed"
+  ]
+ },
+ "6a7": {
+  "v": "premise",
+  "note": "A child cannot be conceived without a parent. Conceptual need must be taken to show inherence.",
+  "thm": [
+   "D6.a7",
+   "D6.a7_needs_inherence"
+  ]
+ },
+ "6a8": {
+  "v": "premise",
+  "note": "Needs that every power in me presupposes thought, against the unknown faculty of ¶38.",
+  "thm": [
+   "D6.a8",
+   "D6.a8_needs_mental"
+  ]
+ },
+ "6a9": {
+  "v": "premise",
+  "note": "Needs that leaving such an inclination uncorrected would be deceiving.",
+  "thm": [
+   "D6.a9",
+   "D6.a9_needs_correction"
+  ]
+ },
+ "6a10": {
+  "v": "premise",
+  "note": "Needs that God orders nothing wholly false.",
+  "thm": [
+   "D6.a10",
+   "D6.a10_needs_ordering"
+  ]
+ },
+ "6a11": {
+  "v": "follows",
+  "note": "Given that a mind merely lodged would only understand damage.",
+  "thm": [
+   "D6.a11"
+  ]
+ },
+ "6a12": {
+  "v": "premise",
+  "note": "Needs that the perceiver is in the same state.",
+  "thm": [
+   "D6.a12",
+   "D6.a12_needs_same_perceiver"
+  ]
+ },
+ "6a14": {
+  "v": "premise",
+  "note": "Valid given both. That I discern no parts in myself is not that there are none.",
+  "thm": [
+   "D6.a14",
+   "D6.a14_needs_insight"
+  ]
+ },
+ "6a15": {
+  "v": "follows",
+  "note": "A real theorem: with one signal for two causes no choice is right for both, and the usual cause is the best choice.",
+  "thm": [
+   "D6.a15",
+   "D6.a15_best"
+  ]
+ },
+ "6a16": {
+  "v": "premise",
+  "note": "The comparison holds. That the signals had to be shared is a further premise.",
+  "thm": [
+   "D6.a16",
+   "D6.a16_needs_one_channel"
+  ]
+ },
+ "6a17": {
+  "v": "premise",
+  "note": "Needs that no dream coheres so. ¶123 has just allowed God to let some errors stand. A dreamer with no world can have any waking life's experiences, so no test of coherence on them alone tells the two apart.",
+  "thm": [
+   "D6.a17",
+   "D6.a17_needs_no_coherent_dream",
+   "Minds.dream_passes"
+  ]
+ }
+}

@@ -1,0 +1,271 @@
+[
+ {
+  "title": "To think is to be",
+  "premise": "Whatever thinks exists.",
+  "props": [
+   "2a2",
+   "2a3",
+   "2a12"
+  ],
+  "source": "Principles I.10 and Discourse IV say that one must know that to think one must be, and I.49 counts it an eternal truth; the Second Replies deny that 'I exist' is drawn from it as from a major premise.",
+  "cost": "Hintikka: it is then settled that I exist once 'I think' is read as a predication of me, so the premise carries the conclusion.",
+  "thm": "D2.a2_needs_presupposition"
+ },
+ {
+  "title": "One thinker for the thoughts",
+  "premise": "Whoever has one of these thoughts has them all.",
+  "props": [
+   "2a7"
+  ],
+  "source": "Related: Kant's unity of apperception, later. The Third Replies and Principles I.11 give thoughts a subject, not one subject. Lichtenberg and Russell deny that the 'I' is given (at second hand).",
+  "cost": "It is the step from 'there is thinking' to a single self.",
+  "thm": "D2.a7_not_recoverable"
+ },
+ {
+  "title": "Every support runs through the foundation",
+  "premise": "No belief under review is held up by anything that does not rest on the principles doubted.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Seventh Replies, the basket of apples.",
+  "cost": "A foundationalist picture, which the method is meant to test, not to assume.",
+  "thm": "D1.a1_needs_only_support"
+ },
+ {
+  "title": "Error cannot be told from within",
+  "premise": "The cases where a source errs look like those where it does not.",
+  "props": [
+   "1a2"
+  ],
+  "source": "¶5, for dreams.",
+  "cost": "¶4 first denies it for near and large things.",
+  "thm": "D1.a2_refutes_once"
+ },
+ {
+  "title": "A copy principle",
+  "premise": "Every part of an image is copied from something real.",
+  "props": [
+   "1a4"
+  ],
+  "source": "none found in what was read",
+  "cost": "The next doubt (¶9) removes it.",
+  "thm": "D1.a4_needs_copying"
+ },
+ {
+  "title": "Imagination only stores pictures",
+  "premise": "What is grasped by imagination is grasped one picture at a time, from a finite stock.",
+  "props": [
+   "2a10"
+  ],
+  "source": "¶87 and ¶102 treat imagining as picturing.",
+  "cost": "A rule for making pictures would reach each shape.",
+  "thm": "D2.a10_needs_stock"
+ },
+ {
+  "title": "Clarity is the whole ground",
+  "premise": "The first certainty is certain only because it is clearly and distinctly perceived, and what is clear is true.",
+  "props": [
+   "3a1",
+   "4a5"
+  ],
+  "source": "¶30 and ¶84. Discourse IV: nothing assures me of 'I think, therefore I am' but that I see clearly that to think one must be.",
+  "cost": "The first certainty is also self-verifying, which other clear things are not.",
+  "thm": "D3.a1_needs_only_ground"
+ },
+ {
+  "title": "Causes give only what they have",
+  "premise": "Whatever is in an effect, or represented by an idea, was formally or eminently in its cause.",
+  "props": [
+   "3a7",
+   "3a8"
+  ],
+  "source": "¶42, as known by the natural light; Axiom IV of the geometrical exposition (Second Replies).",
+  "cost": "Ciccarelli: it must survive the deceiver, unargued, while sums do not.",
+  "thm": "D3.a7_needs_transmission"
+ },
+ {
+  "title": "No endless chains",
+  "premise": "Every chain of causes, of ideas or of conservers, ends.",
+  "props": [
+   "3a9",
+   "3a19"
+  ],
+  "source": "¶43 and ¶62; Fifth Replies, on causes that keep a thing in being.",
+  "cost": "¶62 argues it only for conservation, from simultaneity, and the First Replies decline to rest the proof on an infinite series being impossible.",
+  "thm": "D3.a9_needs_end"
+ },
+ {
+  "title": "Better known is more attributes known",
+  "premise": "The more attributes of a thing I know, the better I know it, and knowing that I perceive a quality is knowing an attribute of mine.",
+  "props": [
+   "2a13"
+  ],
+  "source": "Second Replies; Principles I.11; Fifth Replies.",
+  "cost": "Gassendi objected that these show that I am, not what I am.",
+  "thm": "D2.a13_refutes_better_known"
+ },
+ {
+  "title": "A maker perfects",
+  "premise": "Whoever can make a thinking substance can and will give it every perfection it lacks and wants.",
+  "props": [
+   "3a16"
+  ],
+  "source": "¶58; Axioms VII to IX of the geometrical exposition.",
+  "cost": "Separates no power from another.",
+  "thm": "D3.a16_needs_one_power"
+ },
+ {
+  "title": "Every existence has a present cause",
+  "premise": "Whatever exists at a moment has then a cause of its existing.",
+  "props": [
+   "3a17"
+  ],
+  "source": "¶59; Axioms I and II of the geometrical exposition.",
+  "cost": "It is stronger than the independence of the parts of time, from which it is said to follow.",
+  "thm": "D3.a17_needs_reason"
+ },
+ {
+  "title": "Nothing in me is unknown to me",
+  "premise": "Every power of a thinking thing presupposes thought and is one I am aware of.",
+  "props": [
+   "3a18",
+   "6a8"
+  ],
+  "source": "¶60; First Replies. Arnauld objected, and Descartes limited it: acts always, powers when we set ourselves to use them (Fourth Replies).",
+  "cost": "So limited, it does not reach a power that works without my will, such as the unknown faculty of ¶38 and ¶107, which ¶110 has to exclude.",
+  "thm": "D3.a18_refutes_transparency"
+ },
+ {
+  "title": "What I make I can change",
+  "premise": "An idea I cannot add to or take from was not made by me.",
+  "props": [
+   "3a21"
+  ],
+  "source": "none found in what was read",
+  "cost": "What is built by a rule may be unalterable.",
+  "thm": "D3.a21_needs_alterable"
+ },
+ {
+  "title": "Deceit is a defect",
+  "premise": "Every deceiver has some defect.",
+  "props": [
+   "3a22"
+  ],
+  "source": "¶66; Sixth Replies: the form of deception is non-being.",
+  "cost": "Kind deceit is the old counter-example, put in the Second Objections.",
+  "thm": "D3.a22_needs_defect"
+ },
+ {
+  "title": "The worth of the whole is not a sum",
+  "premise": "A whole with a flawed part can be better than the same whole with the part mended.",
+  "props": [
+   "4a4"
+  ],
+  "source": "none found in what was read",
+  "cost": "Without it the appeal to the universe excuses nothing.",
+  "thm": "D4.a4_needs_nonadditive"
+ },
+ {
+  "title": "God leaves no compelled error",
+  "premise": "God neither authors nor leaves standing a falsehood that I cannot but accept and cannot correct.",
+  "props": [
+   "4a7",
+   "6a9",
+   "6a10",
+   "6a17"
+  ],
+  "source": "¶110 and ¶124; Second Replies: a clear judgment that no other faculty can correct cannot be false; Principles I.30.",
+  "cost": "¶123 grants errors of sense that God does let stand, so the premise has to say which.",
+  "thm": "D4.a7_needs_veracity"
+ },
+ {
+  "title": "A nature that is had",
+  "premise": "The idea of God presents a true and immutable nature, and such a nature containing necessary existence is had by something.",
+  "props": [
+   "5a4"
+  ],
+  "source": "First Replies.",
+  "cost": "It is the conclusion, one step removed. Descartes's test, that the mind cannot take a true nature apart by a clear operation, sorts the natures; it does not show that one of them is had. For that he turns to God's power.",
+  "thm": "D5.a4_needs_restriction"
+ },
+ {
+  "title": "A perfection that excludes equals",
+  "premise": "Among the perfections is one that no two can both have.",
+  "props": [
+   "5a5"
+  ],
+  "source": "none found in what was read",
+  "cost": "The Second Objections, and later Leibniz (at second hand), asked that the perfections be shown jointly possible; each two being compatible does not show it (Minds.pairwise_not_jointly).",
+  "thm": "D5.a5_needs_exclusion"
+ },
+ {
+  "title": "Memory is sound",
+  "premise": "What I remember having clearly perceived I did clearly perceive.",
+  "props": [
+   "5a6"
+  ],
+  "source": "Second and Fourth Replies: God is needed for conclusions recalled without their proofs.",
+  "cost": "Nothing in ¶99 secures it beyond God's veracity.",
+  "thm": "D5.a6_needs_memory"
+ },
+ {
+  "title": "A start for the circle",
+  "premise": "At least one of the premises of the proofs, God's existence, or the rule, is certain without the others.",
+  "props": [
+   "5a8"
+  ],
+  "source": "Second Replies: there are truths we cannot think of without believing. Van Cleve (the premises, while attended to); Newman and Nelson (God, self-evident); at second hand through Newman and DeRose.",
+  "cost": "Newman: each choice has texts against it.",
+  "thm": "Circle.needs_a_start"
+ },
+ {
+  "title": "Conceivable apart, so able to be apart",
+  "premise": "What is clearly and distinctly conceived apart, each as a complete thing, can exist apart.",
+  "props": [
+   "6a5"
+  ],
+  "source": "¶109, by God's power; Fourth Replies, against Arnauld; Principles I.60.",
+  "cost": "Descartes adds that substances by nature exclude one another, which is near what was to be shown. Rozemond reads the distinctness as not resting on separability (at second hand).",
+  "thm": "D6.a5_refutes_conceive"
+ },
+ {
+  "title": "Conceptual need shows inherence",
+  "premise": "What cannot be conceived without a thing is a mode of it.",
+  "props": [
+   "6a7"
+  ],
+  "source": "none found in what was read",
+  "cost": "Dependence of concepts and inherence are two relations.",
+  "thm": "D6.a7_needs_inherence"
+ },
+ {
+  "title": "The same perceiver",
+  "premise": "The perceiver's state does not vary while the sensations are compared.",
+  "props": [
+   "6a12"
+  ],
+  "source": "¶120 supposes the same brain motion gives the same sensation.",
+  "cost": "Variation in the perceiver is an old sceptical theme.",
+  "thm": "D6.a12_needs_same_perceiver"
+ },
+ {
+  "title": "My insight into my parts is complete",
+  "premise": "If I can distinguish no parts in myself I have none.",
+  "props": [
+   "6a14"
+  ],
+  "source": "¶119.",
+  "cost": "The same transparency of the mind as elsewhere, applied to its make.",
+  "thm": "D6.a14_needs_insight"
+ },
+ {
+  "title": "The nerves could not be otherwise",
+  "premise": "The body cannot be made with a distinct signal for each cause.",
+  "props": [
+   "6a16"
+  ],
+  "source": "¶121: the nature of body is that the parts of a nerve move together.",
+  "cost": "It limits what God can make, against ¶109.",
+  "thm": "D6.a16_needs_one_channel"
+ }
+]

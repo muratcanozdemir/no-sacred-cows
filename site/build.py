@@ -336,6 +336,8 @@ def home():
 <p><cite>An Enquiry concerning Human Understanding</cite>, the arguments of all twelve sections.</p>
 <h2><a href="kant/">Kant</a></h2>
 <p><cite>Groundwork of the Metaphysics of Morals</cite>, the arguments of all three sections.</p>
+<h2><a href="descartes/">Descartes</a></h2>
+<p><cite>Meditations on the First Philosophy</cite>, the arguments of all six Meditations.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

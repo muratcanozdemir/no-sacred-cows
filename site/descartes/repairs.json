@@ -1,0 +1,79 @@
+[
+ {
+  "prop": "1a7",
+  "outcome": "resolved",
+  "text": "Read it as: goodness alone does not tell how much error it allows. That is all the doubt needs.",
+  "thm": "D1.a7_refutes_parity",
+  "source": "the fourth Meditation draws the line itself"
+ },
+ {
+  "prop": "1a8",
+  "outcome": "resolved",
+  "text": "Read it as: an imperfect cause gives no assurance of a sound mind.",
+  "thm": "D1.a8",
+  "source": "Newman (SEP) reads the doubt as ignorance of my make, whatever its origin"
+ },
+ {
+  "prop": "2a1",
+  "outcome": "resolved",
+  "text": "Drop the second branch: seek one certain thing, and if none is found, suspend.",
+  "thm": "D2.a1_refutes_second",
+  "source": "none needed"
+ },
+ {
+  "prop": "2a5",
+  "outcome": "resolved",
+  "text": "Read 'only' as about what I yet know to belong to me.",
+  "thm": "D2.a5",
+  "source": "Descartes's Preface: the order of perception, not of the truth of the matter"
+ },
+ {
+  "prop": "2a9",
+  "outcome": "costly",
+  "text": "Say that the judgment, not any sense, ties the overlapping appearances into one thing. The argument from lost qualities then no longer shows it; it has to be argued that tracking overlap is not sensing.",
+  "thm": "D2.a9_refutes_no_sensory",
+  "source": "¶25 puts the identity in a judgment"
+ },
+ {
+  "prop": "3a13",
+  "outcome": "costly",
+  "text": "Say the idea of the lack is of falling short of a greatest, not of something greater. Then the innate idea of the infinite is assumed, not shown.",
+  "thm": "D3.a13_refutes_needs_perfect",
+  "source": "First Replies and Principles I.27, on the infinite positively conceived"
+ },
+ {
+  "prop": "4a2",
+  "outcome": "resolved",
+  "text": "Take ¶75 to ¶79 as the explanation: error is the will's assent beyond the understanding.",
+  "thm": "D4.a5",
+  "source": "¶72 itself rejects the first account"
+ },
+ {
+  "prop": "5a1",
+  "outcome": "resolved",
+  "text": "Claim only that what follows from a nature is not up to me once I think it. That is what the next proof uses.",
+  "thm": "D5.a1",
+  "source": "Nolan (SEP) reports conceptualist readings of Cartesian essences"
+ },
+ {
+  "prop": "5a2",
+  "outcome": "costly",
+  "text": "Add that the nature of God is had by something. For necessary existence alone this is the premise of ¶95, and it is the conclusion one step removed.",
+  "thm": "D5.a4_needs_restriction",
+  "source": "Caterus, First Objections, and the First Replies"
+ },
+ {
+  "prop": "5a3",
+  "outcome": "costly",
+  "text": "Go by way of power: God is possible, and a being that can exist by its own power does exist. The comparison with the mountain then drops out, and the possibility has to be shown.",
+  "thm": "D5.a3_by_power",
+  "source": "Descartes, First Replies, to Caterus"
+ },
+ {
+  "prop": "6a6",
+  "outcome": "costly",
+  "text": "Add that the idea of myself as thinking is complete: a substance could exist with what it shows and nothing else. That is then argued for separately.",
+  "thm": "D6.a6_refutes_noticed",
+  "source": "Fourth Replies, on complete things; Descartes there asks only that each be known to be a substance, and gets the rest from God's power"
+ }
+]
