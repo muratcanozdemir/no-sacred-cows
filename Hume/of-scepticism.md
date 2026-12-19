@@ -32,7 +32,7 @@ for burning volumes contains neither kind of reasoning (§12.10).
 | §12.2 | follows | The same perceptions fit both. | `H12.a2` |
 | §12.3 | fails | A truthful maker need not author every appearance. | `H12.a3`, `H12.a3_needs_every_appearance` |
 | §12.4 | premise | Needs that what cannot be conceived apart cannot exist apart. | `H12.a4`, `H12.a4_needs_binding` |
-| §12.5 | fails | Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction. | `H12.a5_refutes_contradiction`, `H12.a5_refutes_infinitesimal`, `H12.a5_time` |
+| §12.5 | fails | Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction. Hume's footnote proposes its own way out: no ideas of quantity are abstract. | `H12.a5_refutes_contradiction`, `H12.a5_refutes_infinitesimal`, `H12.a5_time` |
 | §12.6 | premise | Needs that there is no action without belief. | `H12.a6`, `H12.a6_needs_belief` |
 | §12.7 | premise | Needs that the cosmic question is at least as hard as the homely one. | `H12.a7`, `H12.a7_needs_ordering` |
 | §12.8 | fails | Plain logic demonstrates about colours and shapes, as Hume's own case of injustice does. | `H12.a8_refutes_only_quantity` |
@@ -50,7 +50,7 @@ What was read for each source is in `literature.md`.
 | §11.4 | An effect licenses only what every cause able to produce it has. | Related: Treatise 1.3.15, rules by which to judge of causes: "The same cause always produces the same effect". |
 | §12.3 | Resolved at a cost. Read the veracity as answering for every sensory appearance. The inference then holds, against a view few held. | Descartes, Meditation IV, lets error come from us (second hand) |
 | §12.4 | Qualities that cannot be conceived one without the other cannot exist one without the other. | Berkeley, Principles I.10: "extension, figure, and motion, abstracted from all other qualities, are inconceivable", and so are where the others are, in the mind. |
-| §12.5 | Resolved by a charitable reading. Read 'absurdity' as what ¶124 also calls it, seeming absurdity: valid geometry reaches what natural judgement rejects. The sceptical point survives; a contradiction is not shown. | Enquiry ¶124, 'these seemingly absurd opinions' |
+| §12.5 | Resolved by a charitable reading. Read 'absurdity' as what ¶124 also calls it, seeming absurdity: valid geometry reaches what natural judgement rejects. The sceptical point survives; a contradiction is not shown. | Enquiry ¶124, 'these seemingly absurd opinions', and the footnote to ¶125 |
 | §12.6 | Whoever acts believes something. | Locke, Essay IV.xiv.1: "He that will not eat till he has demonstration that it will nourish him" will "sit still and perish". |
 | §12.7 | Whatever settles the origin of worlds would settle whether a stone falls. | Related: Locke, Essay I.i.6, to be content with what our faculties are suited to. |
 | §12.8 | Resolved at a cost. Count demonstrations from definitions as 'imperfect definitions', as ¶131 does. Then quantity is privileged only by the name. | Enquiry ¶131 |

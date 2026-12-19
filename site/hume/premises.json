@@ -66,7 +66,7 @@
  },
  {
   "title": "One way of inferring in children, beasts and grown people",
-  "premise": "Like performances in different beings have like causes.",
+  "premise": "Like performances in different beings have like causes. For infants: whatever they argue is simple enough for a philosopher to state.",
   "props": [
    "4a11",
    "9a1"
@@ -221,5 +221,15 @@
   "source": "Related: Locke, Essay I.i.6, to be content with what our faculties are suited to.",
   "cost": "An ordering of questions, not a theorem.",
   "thm": "H12.a7"
+ },
+ {
+  "title": "Enlarging is compounding",
+  "premise": "To augment or diminish an idea is to compound, or take apart, ideas of the same kind already had.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Locke, Essay II.xi.6: enlarging is \"a putting several ideas together, though of the same kind\".",
+  "cost": "It covers numbers and lengths better than shades. ¶16 holds that each shade is a distinct simple idea, and grants that one never met can be raised.",
+  "thm": "H2.a2"
  }
 ]

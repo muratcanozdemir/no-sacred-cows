@@ -72,9 +72,9 @@
  {
   "prop": "10a9",
   "outcome": "costly",
-  "text": "Add that witnesses to religious miracles are never known to be independent. The conclusion then rests on that fact about them.",
-  "thm": "H10.a9_needs_independence",
-  "source": "Millican; Ahmed, as reported by the SEP"
+  "text": "Add that witnesses to religious miracles cannot be taken to be independent given the facts: a shared liability of unknown strength bounds what any number of them can show. The conclusion then rests on the chance of that liability exceeding the odds against the miracle.",
+  "thm": "H10.a9_needs_conditional_independence",
+  "source": "Ahmed, 'Hume and the Independent Witnesses' (2015); Millican"
  },
  {
   "prop": "12a3",
@@ -88,7 +88,7 @@
   "outcome": "resolved",
   "text": "Read 'absurdity' as what ¶124 also calls it, seeming absurdity: valid geometry reaches what natural judgement rejects. The sceptical point survives; a contradiction is not shown.",
   "thm": "H12.a5_refutes_contradiction",
-  "source": "Enquiry ¶124, 'these seemingly absurd opinions'"
+  "source": "Enquiry ¶124, 'these seemingly absurd opinions', and the footnote to ¶125"
  },
  {
   "prop": "12a8",

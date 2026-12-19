@@ -29,6 +29,11 @@ paragraph 30. Hume wrote in English, so there is no translator.
 | P. Millican, "Hume as Regularity Theorist" (2024) | the conclusion |
 | D. Garrett and P. Millican, *Reason, Induction and Causation* (IASH, 2011) | the opening exchange on induction |
 | R. Price, *Four Dissertations* (1767), [scan](https://archive.org/details/fourdissertation00pric) | the lottery passage, about pp. 410-12 |
+| A. Ahmed, "Hume and the Independent Witnesses" (2015), [accepted version](https://www.repository.cam.ac.uk/handle/1810/256395) | §§1-4 and the start of §5 |
+| D. O'Brien, "Humeanism and the Epistemology of Testimony" (2020) | §1 and the start of §2 |
+| J. Norton, "A Material Solution to the Problem of Induction" (2009) | the opening pages |
+| J. Butler, *Analogy of Religion* (Gutenberg 53346) | a passage of II.ii found by search |
+| G. Campbell, *Dissertation on Miracles* (1766 scan) | passages found by search |
 | Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
 | Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
 | Hume, *Treatise* (Gutenberg 4705) | passages found by search |
@@ -37,9 +42,11 @@ Millican's papers are at [davidhume.org](https://davidhume.org/scholarship/milli
 others there were not opened.
 
 **Not read:** Stove (1965, 1973); Beauchamp and Rosenberg (1981); Baier (1991);
-Garrett (1997); Owen (1999); Strawson (1989); Wright (1983); Kail (2007);
-Coady (1992); Sober; Butler; Campbell, whose *Dissertation* was fetched but only
-searched. Where one is named below it is at second hand, from the sources above.
+Garrett (1997); Owen (1999); Strawson (1989); Wright (1983); Coady (1992). The
+Internet Archive has scans of most of these for loan to account holders only; none
+was borrowed. No open copy was found, in one search each, of Kail (2007), Winkler
+(1991) or Okasha (2001). Sober was not searched for separately. Where one is
+named below it is at second hand, from the sources above.
 
 ## Earlier formalisations
 
@@ -160,6 +167,21 @@ cause always produces the same effect" (Treatise, T 173-4).
   of inference. Millican (2021) no longer reads "a priori" in Section IV as
   allowing current awareness, as he did in 2002.
 
+### Testimony, independence, induction (search for the rest)
+
+- **Ahmed (2015)** grants that witnesses may be causally independent and denies
+  that this makes their reports independent given the facts: one report should
+  raise our estimate of the next even when we know what happened. Against him
+  stands the argument of Babbage, Holder and Earman.
+- **Butler** replies to the weighing of odds that any particular common story,
+  Caesar's say, has a presumption of millions to one against it before testimony.
+- **Campbell** denies that testimony gets its authority only from experience: it
+  has "a natural and original influence on belief", greatest in children.
+- **O'Brien (2020)** reports that Hume is usually read as reducing testimony to
+  induction, and argues against that reading from the *Treatise*.
+- **Norton (2009)** holds that inductions are licensed by local facts and not by
+  any universal rule, so that the problem cannot be set up.
+
 ## What was already known
 
 | Result here | Prior work |
@@ -177,6 +199,7 @@ cause always produces the same effect" (Treatise, T 173-4).
 | The type reading fails on lotteries | Millican, Price |
 | The maxim is too strict, not too lenient | implicit in Millican 2025 |
 | Independent witnesses | Babbage 1837 |
+| Causal independence of witnesses is not enough | Ahmed 2015 |
 | Liberty as "could if he chose" is not liberty to choose | a standard reply to conditional analyses (not read here) |
 | The Fork may condemn itself | a standard objection to verificationism (not read here) |
 | Infinite divisibility implies no infinitesimals | modern mathematics |

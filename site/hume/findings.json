@@ -96,5 +96,12 @@
   "title": "The angle of contact behaves like an infinitesimal without contradiction",
   "thm": "H12.a5_refutes_contradiction",
   "note": "Known mathematics (non-Archimedean orders); no search for its use against ¶124."
+ },
+ {
+  "prop": "10a9",
+  "status": "known",
+  "title": "Witnesses who do not hear one another need not be independent",
+  "thm": "H10.a9_needs_conditional_independence",
+  "note": "Ahmed, 2015."
  }
 ]

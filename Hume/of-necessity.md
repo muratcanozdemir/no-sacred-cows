@@ -24,7 +24,7 @@ acts to depend on character, which is less (§8.5).
 |---|---|---|---|
 | §7.1 | follows | The Copy Principle applied. | `H7.a1` |
 | §7.2 | premise | Needs that to perceive a power is to be able to foresee its effect. | `H7.a2`, `H7.a2_needs_foresight` |
-| §7.3 | premise | Needs that whatever power is felt is known through and through. | `H7.a3`, `H7.a3_needs_transparency` |
+| §7.3 | premise | Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise. | `H7.a3`, `H7.a3_needs_transparency` |
 | §7.4 | premise | The same premise as for the body. | `H7.a4`, `H7.a4_needs_transparency` |
 | §7.5 | follows | The rule, applied evenly, reaches the Deity. | `H7.a5` |
 | §7.6 | follows | If the search is complete. ¶59 finds the source it missed. | `H7.a6` |
