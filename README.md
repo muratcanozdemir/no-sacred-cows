@@ -41,6 +41,9 @@ hypotheses. The text is Project Gutenberg 9662.
 | Result | Theorem |
 |---|---|
 | Any past can be continued either way (§4) | `H4.a7` |
+| Uniformity in every respect is inconsistent | `H4.a8_needs_restriction` |
+| A regress in place of the circle warrants nothing if chains end | `H4.a8_regress` |
+| Most samples match their population, but that needs a prior to reach the sample in hand | `H4.a8_most_samples_match`, `H4.a8_needs_prior` |
 | With every run equally likely, the past teaches nothing | `H4.a8_sequences` |
 | With every proportion equally likely, `n` successes make the next `n+1` to 1 | `H4.a8_needs_no_apriori` |
 | The missing shade refutes the Copy Principle as universal (§2) | `H2.a5_refutes_copy` |

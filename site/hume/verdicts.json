@@ -91,9 +91,10 @@
  },
  "4a3": {
   "v": "premise",
-  "note": "Needs that distinct events can be combined at will.",
+  "note": "Needs that distinct events can be combined at will. Millican reads Hume's premise as stronger: a priori, any pairing looks as arbitrary as any other.",
   "thm": [
-   "H4.a3"
+   "H4.a3",
+   "H4.a3_needs_free_combination"
   ]
  },
  "4a4": {
@@ -126,12 +127,19 @@
  },
  "4a8": {
   "v": "premise",
-  "note": "The circle is real if every probable argument rests on uniformity. Probability a priori is not ruled out (Millican); whether it helps depends on the prior.",
+  "note": "The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too.",
   "thm": [
    "H4.a8",
    "H4.a8_sequences",
    "H4.a8_needs_no_apriori",
-   "H4.weight_splits"
+   "H4.weight_splits",
+   "H4.a8_needs_restriction",
+   "H4.a8_regress",
+   "H4.a8_needs_one_principle",
+   "H4.a8_needs_all_authority",
+   "H4.a8_exchange_needs_more",
+   "H4.a8_most_samples_match",
+   "H4.a8_needs_prior"
   ]
  },
  "4a9": {
@@ -213,21 +221,24 @@
   "v": "premise",
   "note": "Needs that nature trusts nothing vital to what can err.",
   "thm": [
-   "H5.a8"
+   "H5.a8",
+   "H5.a8_needs_wisdom"
   ]
  },
  "6a1": {
   "v": "premise",
   "note": "Needs equal chances to be equally probable, which is an assignment made before experience.",
   "thm": [
-   "H6.a1"
+   "H6.a1",
+   "H6.a1_needs_equal_chances"
   ]
  },
  "6a2": {
   "v": "premise",
   "note": "Carrying frequencies forward is the uniformity principle again.",
   "thm": [
-   "H6.a2"
+   "H6.a2",
+   "H6.a2_needs_uniformity"
   ]
  },
  "9a1": {
@@ -242,7 +253,8 @@
   "v": "premise",
   "note": "The general habit is a uniformity principle one level up.",
   "thm": [
-   "H9.a2"
+   "H9.a2",
+   "H9.a2_needs_uniform_kind"
   ]
  },
  "7a1": {
@@ -256,7 +268,8 @@
   "v": "premise",
   "note": "Needs that to perceive a power is to be able to foresee its effect.",
   "thm": [
-   "H7.a2"
+   "H7.a2",
+   "H7.a2_needs_foresight"
   ]
  },
  "7a3": {
@@ -271,7 +284,8 @@
   "v": "premise",
   "note": "The same premise as for the body.",
   "thm": [
-   "H7.a4"
+   "H7.a4",
+   "H7.a4_needs_transparency"
   ]
  },
  "7a5": {
@@ -351,7 +365,8 @@
   "v": "premise",
   "note": "Needs that moral feeling takes no account of the whole.",
   "thm": [
-   "H8.a6"
+   "H8.a6",
+   "H8.a6_needs_nearness"
   ]
  },
  "8a7": {
@@ -380,14 +395,16 @@
   "v": "premise",
   "note": "Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses.",
   "thm": [
-   "H10.a3"
+   "H10.a3",
+   "H10.a3_needs_reduction"
   ]
  },
  "10a4": {
   "v": "premise",
   "note": "The experience is uniform only if the disputed reports are not counted in it.",
   "thm": [
-   "H10.a4"
+   "H10.a4",
+   "H10.a4_needs_exclusion"
   ]
  },
  "10a5": {
@@ -411,7 +428,8 @@
   "v": "premise",
   "note": "Needs how often such reports err; then the rest is arithmetic.",
   "thm": [
-   "H10.a7"
+   "H10.a7",
+   "H10.a7_needs_bias"
   ]
  },
  "10a8": {
@@ -456,7 +474,8 @@
   "v": "premise",
   "note": "Knowing the kind is projecting what its observed members did.",
   "thm": [
-   "H11.a3"
+   "H11.a3",
+   "H11.a3_needs_uniform_kind"
   ]
  },
  "11a4": {
@@ -507,13 +526,15 @@
   "v": "premise",
   "note": "Needs that what cannot be conceived apart cannot exist apart.",
   "thm": [
-   "H12.a4"
+   "H12.a4",
+   "H12.a4_needs_binding"
   ]
  },
  "12a5": {
   "v": "fails",
-  "note": "Division without end needs no quantity smaller than every finite one.",
+  "note": "Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction.",
   "thm": [
+   "H12.a5_refutes_contradiction",
    "H12.a5_refutes_infinitesimal",
    "H12.a5_time"
   ]
@@ -530,7 +551,8 @@
   "v": "premise",
   "note": "Needs that the cosmic question is at least as hard as the homely one.",
   "thm": [
-   "H12.a7"
+   "H12.a7",
+   "H12.a7_needs_ordering"
   ]
  },
  "12a8": {
@@ -544,7 +566,8 @@
   "v": "premise",
   "note": "Needs that the non-existence of anything, numbers included, is conceivable.",
   "thm": [
-   "H12.a9"
+   "H12.a9",
+   "H12.a9_needs_empty_world"
   ]
  },
  "12a10": {

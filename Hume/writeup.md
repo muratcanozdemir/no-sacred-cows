@@ -51,6 +51,17 @@ favours uniformity. Both priors are ways of being indifferent, and they disagree
 Hume's own account of chance (§6) assigns equal probability to the faces of a
 die before any throw, which is an assignment of this kind.
 
+Other ways out do no better without a further premise. Samples of ten from a
+population of twenty mostly match it, whatever it is like
+(`H4.a8_most_samples_match`, the idea of Williams and Stove), yet with a suitable
+prior a sample in hand is probably one that does not (`H4.a8_needs_prior`).
+Saying there is no single Uniformity Principle turns the circle into a regress
+(`H4.a8_regress`).
+
+The principle itself needs care. That whatever has held will go on holding is
+inconsistent (`H4.a8_needs_restriction`, Goodman's point). It must say in which
+respects, and Hume does not.
+
 One sentence does not survive: that reason would conclude as much from one
 instance as from a hundred. The second prior concludes more from a hundred.
 

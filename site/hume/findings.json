@@ -57,10 +57,10 @@
  },
  {
   "prop": "9a2",
-  "status": "unsearched",
+  "status": "known",
   "title": "One experiment suffices in a note, and cannot in ¶31",
   "thm": "H9.a2",
-  "note": "The note's general habit is a second-level uniformity principle."
+  "note": "Millican distinguishes the principle of the note, about consistency within experience, from the Uniformity Principle."
  },
  {
   "prop": "12a10",
@@ -68,5 +68,33 @@
   "title": "The closing rule may condemn itself",
   "thm": "H12.a10",
   "note": "The objection made to verificationism."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "Uniformity in every respect is inconsistent",
+  "thm": "H4.a8_needs_restriction",
+  "note": "Goodman's new riddle."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "Samples usually match, but that does not make this one match",
+  "thm": "H4.a8_needs_prior",
+  "note": "Hacking and Maher against Williams and Stove, as the SEP reports."
+ },
+ {
+  "prop": "4a8",
+  "status": "unsearched",
+  "title": "Ignoring the order of outcomes does not by itself make the past count",
+  "thm": "H4.a8_exchange_needs_more",
+  "note": "The SEP suggests exchangeability as a formalisation of uniformity; both priors here are exchangeable."
+ },
+ {
+  "prop": "12a5",
+  "status": "unsearched",
+  "title": "The angle of contact behaves like an infinitesimal without contradiction",
+  "thm": "H12.a5_refutes_contradiction",
+  "note": "Known mathematics (non-Archimedean orders); no search for its use against ¶124."
  }
 ]
