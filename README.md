@@ -10,7 +10,7 @@ Build: `lake build`
 
 ## Site
 
-Seven books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Seven books and six proofs of God so far. The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
 Understanding*, Kant's *Groundwork of the Metaphysics of Morals*, Descartes's
 *Meditations*, Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on
 identity in Locke's *Essay*.
@@ -19,7 +19,8 @@ identity in Locke's *Essay*.
 `repairs.json` retries every "fails as written"; the build fails if one is
 missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
 `site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`,
-Berkeley's in `site/berkeley/`, Locke's in `site/locke/`.
+Berkeley's in `site/berkeley/`, Locke's in `site/locke/`, and each proof of God's
+in `site/` under its author's name.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
@@ -185,6 +186,25 @@ being proved. The text is Project Gutenberg 10615.
 The main difficulties are known; `Locke/literature.md` says whose. Summary:
 `Locke/writeup.md`. Accounts: `of-things.md`, `of-persons.md` in `Locke/`.
 Theorems that assume their point: `Locke/assumed.md`.
+
+## Proofs of God
+
+Six arguments, each with its own pages and explorer. Each step has a theorem or
+countermodel, which is not the same as each being proved. Most of the main points
+are known; each `literature.md` says whose, and what was read.
+
+| Proof | Text | Follows | Needs a premise | Restates | Fails | Chief finding |
+|---|---|---|---|---|---|---|
+| Anselm, `Anselm/` | *Proslogion* II to IV, Gaunilo, the reply | 4 | 4 | 1 | 2 | The island follows only if what surpasses an island is an island (`parody_not_from_premises`) |
+| Avicenna, `Avicenna/` | excerpts on the Necessary Existent | 3 | 4 | 1 | 0 | The premise is one cause of the whole (`needs_one_cause`) |
+| Aquinas, `Aquinas/` | *Summa* I.2.3 | 1 | 7 | 0 | 3 | The third way shifts its quantifiers (`shift_refutes_third_way`) |
+| Clarke, `Clarke/` | *Demonstration* I to III, VII | 2 | 3 | 1 | 2 | A series of contingent things need not be contingent (`composition_refutes_whole`) |
+| Paley, `Paley/` | *Natural Theology* I to III | 1 | 4 | 1 | 0 | A contriver of nature must show no contrivance (`designer_regress`) |
+| Gödel, `Godel/` | the 1970 proof, Scott's version | 3 | 1 | 1 | 1 | The axioms collapse necessity (`modal_collapse`) |
+
+Not treated: the kalām argument, moral arguments, and the variants of Gödel's
+proof by Anderson and Fitting. Arguments for God inside Spinoza, Descartes,
+Leibniz and Berkeley are with those books.
 
 ## Spinoza: coverage
 

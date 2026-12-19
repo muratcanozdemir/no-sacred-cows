@@ -1,0 +1,47 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "Nothing forces this. It is what makes Godlikeness an essence, and any individual's properties satisfy it.",
+  "thm": [
+   "needs_half_of_a1",
+   "any_individual_can_be_god"
+  ]
+ },
+ "1a2": {
+  "v": "fails",
+  "note": "With that definition of essence the empty property is an essence of everything, and the axioms are inconsistent.",
+  "thm": [
+   "manuscript_refutes_itself"
+  ]
+ },
+ "2a1": {
+  "v": "follows",
+  "note": "From axioms 1 and 2.",
+  "thm": [
+   "positive_possible"
+  ]
+ },
+ "2a2": {
+  "v": "follows",
+  "note": "Valid from the five axioms in the modal logic KB; S5 is not needed.",
+  "thm": [
+   "necessarily_god",
+   "godlike_essence"
+  ]
+ },
+ "1a3": {
+  "v": "restates",
+  "note": "Given that nothing positive is empty and positivity passes to what is entailed, this premise holds only if something is Godlike.",
+  "thm": [
+   "godlike_positive_needs_god",
+   "short_proof"
+  ]
+ },
+ "3a1": {
+  "v": "follows",
+  "note": "Sobel's collapse, from the same axioms.",
+  "thm": [
+   "modal_collapse"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "title": "Something is unsurpassed",
+  "premise": "Among what can be conceived there is something than which nothing greater can be conceived.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Anselm, Reply 8 of the appendix: from lesser goods we ascend in thought to a greater. Related: Augustine, De libero arbitrio II, on that than which there is nothing higher. Both are read here only at second hand.",
+  "cost": "Endless ascent of greatness is consistent with every other premise.",
+  "thm": "needs_conceivable"
+ },
+ {
+  "title": "Reality is greater",
+  "premise": "What is unsurpassed and does not exist can be conceived to be surpassed.",
+  "props": [
+   "1a2"
+  ],
+  "source": "Proslogion 2; Kant denies that existence adds to a concept (A598/B626). Oppenheimer and Zalta (2011) take this as their single premise.",
+  "cost": "It is equivalent, for the unsurpassed, to the conclusion.",
+  "thm": "premise_is_the_conclusion"
+ },
+ {
+  "title": "Greatness connects",
+  "premise": "Of two different things one is greater than the other.",
+  "props": [
+   "1a4"
+  ],
+  "source": "Oppenheimer and Zalta (1991) add this for the definite description.",
+  "cost": "Rules out two incomparable unsurpassed beings by fiat.",
+  "thm": "unsurpassed_unique"
+ },
+ {
+  "title": "The unreal could begin",
+  "premise": "What can be conceived to exist and does not can be conceived to exist with a beginning; the unsurpassed cannot.",
+  "props": [
+   "4a1"
+  ],
+  "source": "Anselm, Reply 1.",
+  "cost": "A necessary non-existent, such as a round square, shows the first half needs “can be conceived to exist”.",
+  "thm": "reply_one"
+ }
+]

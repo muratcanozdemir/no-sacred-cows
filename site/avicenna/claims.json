@@ -1,0 +1,91 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "Whatever exists is necessary or possible in itself.",
+  "quote": "all existence is either necessary or possible",
+  "uses": [
+   "existence"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   2
+  ],
+  "claim": "The totality of possible things needs one thing to give it existence.",
+  "quote": "the totality needs for existence something that provides existence",
+  "uses": [
+   "cause"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   3
+  ],
+  "claim": "That cause cannot be among the possible things.",
+  "quote": "it would be a cause of its own existence, which is impossible",
+  "uses": [
+   "cause",
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   4
+  ],
+  "claim": "So a necessary being exists, whether or not the causes are infinite.",
+  "quote": "things existing possibly terminate in a cause existing necessarily",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   5
+  ],
+  "claim": "No part of an endless chain is fit to be the cause of all of it.",
+  "quote": "some of its units are not more deserving of being the cause",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   6
+  ],
+  "claim": "If every cause were only possible, nothing would exist.",
+  "quote": "there will be no existent at all",
+  "uses": [
+   "existence"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   7
+  ],
+  "claim": "What is possible in itself exists necessarily through its cause.",
+  "quote": "with respect to introducing an association with that other, it exists necessarily",
+  "uses": [
+   "cause"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   8
+  ],
+  "claim": "There is only one necessary being.",
+  "quote": "there is nothing else whose existence is necessary",
+  "uses": [
+   "1a4"
+  ]
+ }
+]

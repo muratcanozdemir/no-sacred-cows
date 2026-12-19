@@ -1,0 +1,16 @@
+[
+ {
+  "prop": "2a1",
+  "outcome": "resolved",
+  "text": "Count the other cases: several independent beings are settled by VII, and a circle is one more dependent collection, to which the premise that the whole has a ground applies.",
+  "thm": "independent_exists",
+  "source": "Clarke, II and VII"
+ },
+ {
+  "prop": "2a3",
+  "outcome": "costly",
+  "text": "Add that there might have been nothing, as the second argument does. The whole is then contingent, at the price of assuming the possibility that the atheist who holds the world necessary denies.",
+  "thm": "empty_world_blocks",
+  "source": "Clarke, II"
+ }
+]

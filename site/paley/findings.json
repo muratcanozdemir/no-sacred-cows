@@ -1,0 +1,30 @@
+[
+ {
+  "prop": "1a1",
+  "status": "known",
+  "title": "The inference is from a premise, not from likeness",
+  "thm": "analogy_needs_premise",
+  "note": "The deductive reading of Paley, as in the Stanford Encyclopedia."
+ },
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "Likelihood does not give probability",
+  "thm": "likelihood_needs_priors",
+  "note": "Sober."
+ },
+ {
+  "prop": "3a1",
+  "status": "known",
+  "title": "Selection is a third answer",
+  "thm": "selection_reaches",
+  "note": "Darwin; the model here is a toy."
+ },
+ {
+  "prop": "3a2",
+  "status": "known",
+  "title": "Many contrivers are not excluded",
+  "thm": "one_contriver_not_given",
+  "note": "Hume, Dialogues V."
+ }
+]

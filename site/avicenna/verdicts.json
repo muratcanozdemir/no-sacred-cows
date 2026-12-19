@@ -1,0 +1,64 @@
+{
+ "1a1": {
+  "v": "follows",
+  "note": "With possible read as caused, this is excluded middle.",
+  "thm": [
+   "either"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members.",
+  "thm": [
+   "needs_one_cause",
+   "circle_refutes_one_cause"
+  ]
+ },
+ "1a3": {
+  "v": "follows",
+  "note": "A cause of the whole causes each member, itself included.",
+  "thm": [
+   "no_member_causes_whole",
+   "cause_is_outside"
+  ]
+ },
+ "1a4": {
+  "v": "follows",
+  "note": "Valid from the two premises, and no premise against an infinite regress is used.",
+  "thm": [
+   "necessary_exists",
+   "finite_needs_no_totality"
+  ]
+ },
+ "2a1": {
+  "v": "premise",
+  "note": "It needs that the cause is one thing. All the units together cause all the units, and no unit is preferred to another.",
+  "thm": [
+   "plural_cause_needs_no_outside"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "It needs that a thing exists only if its series of causes is complete.",
+  "thm": [
+   "needs_realisation",
+   "possibles_terminate"
+  ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "It needs that causes necessitate. With a necessary first cause, everything it leads to is then in every world.",
+  "thm": [
+   "contingency_needs_unnecessitating",
+   "effects_in_every_world"
+  ]
+ },
+ "4a2": {
+  "v": "restates",
+  "note": "That necessity is what makes the thing the one it is says that there is one. Lack of a cause does not by itself give it.",
+  "thm": [
+   "uniqueness_needs_individuation",
+   "one_necessary_of_individuation"
+  ]
+ }
+}

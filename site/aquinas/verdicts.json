@@ -1,0 +1,88 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "Nothing moves itself if the mover must actually have what the moved only potentially has. A mover that merely can produce it is not excluded.",
+  "thm": [
+   "self_motion_not_excluded",
+   "nothing_moves_itself"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "“No first, so no other mover” holds if every movement is derived from a first. That is the premise, and an endless series lacks it.",
+  "thm": [
+   "series_needs_derivation",
+   "derived_iff_acc"
+  ]
+ },
+ "1a3": {
+  "v": "premise",
+  "note": "A first mover follows from derivation. That there is only one does not: it needs a further premise.",
+  "thm": [
+   "arrive_at_first",
+   "first_not_unique"
+  ]
+ },
+ "2a1": {
+  "v": "follows",
+  "note": "From causes being prior and nothing being prior to itself.",
+  "thm": [
+   "no_self_cause"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "As in the first way, it needs that effects are derived from a first.",
+  "thm": [
+   "series_needs_derivation",
+   "arrive_at_first"
+  ]
+ },
+ "3a1": {
+  "v": "fails",
+  "note": "That each thing is at some time absent does not give a time at which all are.",
+  "thm": [
+   "shift_refutes_third_way",
+   "finitely_many_perish"
+  ]
+ },
+ "3a2": {
+  "v": "premise",
+  "note": "It needs that moments come one after another, so that from an empty moment nothing gets started.",
+  "thm": [
+   "nothing_then_something_not_excluded",
+   "nothing_stays_nothing"
+  ]
+ },
+ "3a3": {
+  "v": "premise",
+  "note": "The same premise as the second way, which the text cites.",
+  "thm": [
+   "series_needs_derivation",
+   "arrive_at_first"
+  ]
+ },
+ "4a1": {
+  "v": "fails",
+  "note": "Comparison needs no greatest. Among finitely many there is a greatest, but only of those there are.",
+  "thm": [
+   "degrees_refutes_maximum",
+   "finite_has_greatest"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "It needs that ends come only from direction; then each such thing has a director.",
+  "thm": [
+   "some_director",
+   "directors_not_one"
+  ]
+ },
+ "5a2": {
+  "v": "fails",
+  "note": "A director for each is not a director of all.",
+  "thm": [
+   "directors_not_one"
+  ]
+ }
+}

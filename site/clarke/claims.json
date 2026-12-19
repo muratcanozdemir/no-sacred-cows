@@ -1,0 +1,91 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1
+  ],
+  "claim": "Since something is, something has always been.",
+  "quote": "something always was",
+  "uses": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   1
+  ],
+  "claim": "So something has existed from eternity.",
+  "quote": "Something has existed from all eternity",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   2
+  ],
+  "claim": "Either one independent being or an endless succession of dependent ones.",
+  "quote": "either there has always existed some one unchangeable and independent being",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   3
+  ],
+  "claim": "The endless succession has no reason of its existence, which is a contradiction.",
+  "quote": "it can have no reason within itself",
+  "uses": [
+   "reason"
+  ]
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   3
+  ],
+  "claim": "Where no part is necessary the whole cannot be.",
+  "quote": "where no part is necessary, it is manifest the whole cannot be necessary",
+  "uses": [
+   "2a2"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   4
+  ],
+  "claim": "Nothing at all was as possible as the succession.",
+  "quote": "originally equally possible, that from eternity there should never have existed any thing at all",
+  "uses": [
+   "reason"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   5
+  ],
+  "claim": "The being without external cause exists necessarily.",
+  "quote": "must be self-existent, that is, necessarily existing",
+  "uses": [
+   "reason",
+   "2a2"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   6
+  ],
+  "claim": "There can be only one self-existent being.",
+  "quote": "they may either of them be supposed to exist alone",
+  "uses": [
+   "3a1"
+  ]
+ }
+]

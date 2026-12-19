@@ -1,0 +1,61 @@
+{
+ "1a1": {
+  "v": "follows",
+  "note": "At every past moment something was, if nothing comes from nothing and moments come one after another.",
+  "thm": [
+   "something_always"
+  ]
+ },
+ "1a2": {
+  "v": "restates",
+  "note": "Read as “at every time something”, it repeats 1. Read as one thing at every time, it does not follow; Clarke leaves that to II.",
+  "thm": [
+   "something_always_needs_no_eternal_thing"
+  ]
+ },
+ "2a1": {
+  "v": "fails",
+  "note": "There may also be several independent beings, or beings that depend on one another in a circle.",
+  "thm": [
+   "one_needs_more"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "It needs that the series as a whole has a ground. Nothing in logic requires one.",
+  "thm": [
+   "series_needs_ground",
+   "independent_exists"
+  ]
+ },
+ "2a3": {
+  "v": "fails",
+  "note": "The series may be there in every world though no member is.",
+  "thm": [
+   "composition_refutes_whole"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "With the empty world granted as possible, the series is not necessary. The possibility is assumed.",
+  "thm": [
+   "empty_world_blocks"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "It needs that whatever has no external ground has one in its own necessity.",
+  "thm": [
+   "self_existence_needs_ground",
+   "independent_is_necessary"
+  ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "It needs that independent beings can exist apart. A being that exists necessarily then leaves no room for another.",
+  "thm": [
+   "uniqueness_needs_separability",
+   "only_one_necessary"
+  ]
+ }
+}
