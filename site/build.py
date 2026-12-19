@@ -334,8 +334,10 @@ def home():
 <p>The <cite>Ethics</cite>, every proposition of all five parts.</p>
 <h2><a href="hume/">Hume</a></h2>
 <p><cite>An Enquiry concerning Human Understanding</cite>, the arguments of all twelve sections.</p>
+<h2><a href="kant/">Kant</a></h2>
+<p><cite>Groundwork of the Metaphysics of Morals</cite>, the arguments of all three sections.</p>
 </div>"""
-    foot = '<span>Verdicts not reviewed by a scholar of either philosopher</span>'
+    foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")
 
 

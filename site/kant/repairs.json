@@ -1,0 +1,86 @@
+[
+ {
+  "prop": "0a2",
+  "outcome": "resolved",
+  "text": "Read 'often' as 'can': a principle other than the law may in some case require what the law forbids.",
+  "thm": "K0.a2",
+  "source": "none needed"
+ },
+ {
+  "prop": "1a13",
+  "outcome": "unresolved",
+  "text": "Fix the test by what a will can will without contradiction. The text of §I does not say which contradiction, and the readings disagree.",
+  "thm": "K1.a13",
+  "source": "Korsgaard's survey of the three readings"
+ },
+ {
+  "prop": "2a9",
+  "outcome": "unresolved",
+  "text": "Take the examples as saying which test is meant. They use both conception and will, and leave the kind of contradiction open.",
+  "thm": "K2.a9",
+  "source": "Korsgaard: language supporting all three readings is in the text"
+ },
+ {
+  "prop": "2a10",
+  "outcome": "costly",
+  "text": "Let the maxim give different people different places by one rule, as in taking the court one is assigned. Which rule is not given by the test.",
+  "thm": "Courts.roles_needs_difference",
+  "source": "none found in what was read"
+ },
+ {
+  "prop": "2a11",
+  "outcome": "resolved",
+  "text": "Take the law of nature, which the examples use, as the formula, and the permissive wording as short for it.",
+  "thm": "K2.a11_needs_all_do",
+  "source": "Wood distinguishes the two formulas"
+ },
+ {
+  "prop": "2a17",
+  "outcome": "resolved",
+  "text": "Read the claim as that the four examples illustrate the four classes of duty, not that they exhaust the duties.",
+  "thm": "K2.a16",
+  "source": "Kant's own note: the division is only to arrange the examples"
+ },
+ {
+  "prop": "2a20",
+  "outcome": "resolved",
+  "text": "Say that what is so derived cannot be shown to be a law for all.",
+  "thm": "K2.a20",
+  "source": "none found"
+ },
+ {
+  "prop": "2a23",
+  "outcome": "costly",
+  "text": "Add one case of one having reason to care for another. With universal form and each caring for themself, that gives all caring for all; it is just what the egoist denies.",
+  "thm": "Reasons.all_needs_one_other",
+  "source": "none found in what was read"
+ },
+ {
+  "prop": "2a32",
+  "outcome": "costly",
+  "text": "Require maxims to be willable together, not each alone. This is a new test beyond the one the examples use.",
+  "thm": "K2.a32_needs_joint",
+  "source": "none found in what was read"
+ },
+ {
+  "prop": "2a37",
+  "outcome": "costly",
+  "text": "Read the test as one of willing, and give a rational will the end that no one be used merely. The first formula then borrows its content from the second.",
+  "thm": "K2.a37_needs_end",
+  "source": "Korsgaard finds hatred hard for the first formula and easy for the second"
+ },
+ {
+  "prop": "2a38",
+  "outcome": "resolved",
+  "text": "Add that a good will acts on such maxims from duty.",
+  "thm": "K2.a38",
+  "source": "the Groundwork, §I"
+ },
+ {
+  "prop": "3a2",
+  "outcome": "unresolved",
+  "text": "Say that a law to itself must be one for any rational will. That is the universality to be derived.",
+  "thm": "K3.a2",
+  "source": "Kant calls the principle synthetic and looks for a third term"
+ }
+]

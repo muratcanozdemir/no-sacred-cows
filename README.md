@@ -10,23 +10,26 @@ Build: `lake build`
 
 ## Site
 
-Two books so far: Spinoza's *Ethics* and Hume's *Enquiry concerning Human
-Understanding*.
+Three books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Understanding* and Kant's *Groundwork of the Metaphysics of Morals*.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
-missing. Spinoza's are in `site/`, Hume's in `site/hume/`.
+missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
+`site/kant/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
-Lean files, the JSON files in `site/` and `site/hume/` and the two texts
-(`site/ethics.json`, `site/hume/enquiry.json`), and writes `_site/`. Each
-philosopher has a subpath (`spinoza/`, `hume/`), and the front page lists them. Each proposition has a page, and a map
+Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
+three texts (`site/ethics.json`, `site/hume/enquiry.json`,
+`site/kant/groundwork.json`), and writes `_site/`. Each philosopher has a subpath
+(`spinoza/`, `hume/`, `kant/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading, not
 reviewed by a Spinoza scholar.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
-`sorry`, custom axiom or assumed conclusion, both explorers' JavaScript agrees
-with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`), and the site builds.
+`sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
+with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
+`site/kant/Explorer.lean`), and the site builds.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
@@ -55,6 +58,32 @@ None of these is claimed as new. Summary: `Hume/writeup.md`. Accounts by
 section: `Hume/of-ideas.md`, `of-induction.md`, `of-necessity.md`,
 `of-miracles.md`, `of-scepticism.md`. Prior work: `Hume/literature.md`. Theorems
 that assume their point: `Hume/assumed.md`.
+
+## Kant, *Groundwork of the Metaphysics of Morals*
+
+The whole book, divided by us into 74 arguments. With the paragraphs listed as
+carrying none, they account for all 163. Each has a theorem or countermodel,
+which is not the same as each being proved. The text is Abbott's translation,
+Project Gutenberg 5682.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 35 | 21 | 5 | 12 | 1 |
+
+| Result | Theorem |
+|---|---|
+| "Conformity to law in general" does not single out one test (§I) | `K1.a13_refutes_unique` |
+| The universal false promise pays if those in need are few and unmarked (§II) | `Practice.universal_needs_common_need` |
+| Every one-place maxim for a crowded good is self-defeating when universal (§II) | `Courts.every_choice_fails` |
+| The suicide argument needs a teleological premise (§II) | `K2.a12_needs_office` |
+| A maxim drawn to fit only the agent passes (§II) | `K2.a13_needs_wide_maxim` |
+| Universal form and self-concern leave egoism or concern for all, and do not choose (§II) | `Reasons.egoism_or_all` |
+| Laws that can be kept in any smaller number need not form a kingdom together (§II) | `Union.parts_refutes_whole` |
+| Killing from hatred passes two readings of universal law and breaks humanity (§II) | `K2.a37_refutes_equivalence` |
+
+The main difficulties are known; `Kant/literature.md` says whose. Summary:
+`Kant/writeup.md`. Accounts: `of-the-good-will.md`, `of-the-imperative.md`,
+`of-freedom.md` in `Kant/`. Theorems that assume their point: `Kant/assumed.md`.
 
 ## Spinoza: coverage
 

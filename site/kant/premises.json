@@ -1,0 +1,176 @@
+[
+ {
+  "title": "Every other candidate has a bad case",
+  "premise": "For everything other than a good will there is a setting in which it is bad.",
+  "props": [
+   "1a1"
+  ],
+  "source": "none found in what was read",
+  "cost": "The talents listed have such cases. No list is shown complete.",
+  "thm": "K1.a1_needs_exhaustive"
+ },
+ {
+  "title": "Nature fits each power to its purpose",
+  "premise": "Nature gives no power a purpose that another serves better, and self-love's purpose is to further life.",
+  "props": [
+   "1a4",
+   "2a12"
+  ],
+  "source": "Related: Aristotle, Politics I.2 (Ellis): \"nature, as we say, does nothing in vain\".",
+  "cost": "A teleology of nature that the first Critique does not allow as knowledge. Korsgaard: without a purpose the agent must will, the suicide may will the instinct away.",
+  "thm": "K2.a12_needs_office"
+ },
+ {
+  "title": "Two purposes for reason",
+  "premise": "Happiness and a good will are the only things practical reason could be for.",
+  "props": [
+   "1a5"
+  ],
+  "source": "none found in what was read",
+  "cost": "A third candidate, such as knowledge, reopens it.",
+  "thm": "K1.a5_needs_two"
+ },
+ {
+  "title": "The means to duty",
+  "premise": "What one must have in order to keep a duty is itself a duty, and contentment is such a thing.",
+  "props": [
+   "1a8"
+  ],
+  "source": "none found in what was read",
+  "cost": "Kant says discontent might easily tempt, which is less than the premise.",
+  "thm": "K1.a8_needs_necessity"
+ },
+ {
+  "title": "Only law or inclination moves",
+  "premise": "Respect for law and inclination are the only springs of the will.",
+  "props": [
+   "1a12"
+  ],
+  "source": "none found outside the Groundwork",
+  "cost": "",
+  "thm": "K1.a12_needs_two_springs"
+ },
+ {
+  "title": "Publicity",
+  "premise": "A universal law is known, people believe only what they have reason to believe, and a lender can tell whom the law covers.",
+  "props": [
+   "1a14"
+  ],
+  "source": "Related: Kant, Critique of Practical Reason (Abbott), on the deposit: such a law \"would annihilate itself\", since there would be no deposits.",
+  "cost": "A lender often cannot see who is in need.",
+  "thm": "Practice.universal_needs_common_need"
+ },
+ {
+  "title": "No necessary means to happiness",
+  "premise": "The different things one may take to be one's happiness have no means in common that each requires.",
+  "props": [
+   "2a7"
+  ],
+  "source": "none found in what was read",
+  "cost": "Health and money look like common means; Kant's reply is that each may be a curse.",
+  "thm": "K2.a7_needs_no_shared_means"
+ },
+ {
+  "title": "The right description",
+  "premise": "The maxim is drawn with circumstances that cover a large enough share of those dealt with, or that they can see.",
+  "props": [
+   "2a13"
+  ],
+  "source": "none found in what was read",
+  "cost": "Which description is right is not given by the test (Anscombe's objection; O'Neill and Herman answer it, not read).",
+  "thm": "Practice.lends_iff"
+ },
+ {
+  "title": "Ends a rational will must have",
+  "premise": "A rational will must will the development of its powers, and the help it may need unless the maxim tested already asks for it.",
+  "props": [
+   "2a14",
+   "2a15"
+  ],
+  "source": "Kant, Metaphysical Elements of Ethics (Abbott): own perfection and the happiness of others are ends that are duties.",
+  "cost": "Taken from the later book it assumes duties that the test was to deliver.",
+  "thm": "K2.a14_needs_necessary_end"
+ },
+ {
+  "title": "Worth and ends",
+  "premise": "Something has worth, chains of conditional worth end, and only persons can end them.",
+  "props": [
+   "2a21",
+   "2a22"
+  ],
+  "source": "Aristotle, Nicomachean Ethics I.2 (Chase): if every end were chosen for a further one, \"men would go on without limit\".",
+  "cost": "Aristotle ends the chain in the chief good, not in persons. Kant calls the principle a postulate here and refers its ground to §III.",
+  "thm": "K2.a21_needs_ending_chains"
+ },
+ {
+  "title": "Sharing needs surviving",
+  "premise": "One cannot share an end that is reached only when one no longer exists.",
+  "props": [
+   "2a24"
+  ],
+  "source": "none found in what was read",
+  "cost": "It would also bar any act for ends after one's death, which Kant does not discuss here.",
+  "thm": "K2.a24_needs_survival"
+ },
+ {
+  "title": "An end is to be furthered",
+  "premise": "To treat humanity as an end is to advance it and to take up others' ends, not only to leave it unharmed.",
+  "props": [
+   "2a27",
+   "2a28"
+  ],
+  "source": "Kant, Metaphysical Elements of Ethics (Abbott): \"the happiness of other men whose (permitted) end I hereby make also mine\".",
+  "cost": "This is the content of the imperfect duties, not an argument for them.",
+  "thm": "K2.a28_needs_sharing"
+ },
+ {
+  "title": "Bound, therefore legislating",
+  "premise": "One bound by a law as an end in itself gives that law.",
+  "props": [
+   "2a29"
+  ],
+  "source": "Rousseau, Social Contract I.8 (Cole): \"obedience to a law which we prescribe to ourselves is liberty\".",
+  "cost": "Rousseau speaks of a political community.",
+  "thm": "K2.a29_needs_autonomy"
+ },
+ {
+  "title": "Dignity passes to conditions",
+  "premise": "Whatever a being with dignity cannot be without has dignity.",
+  "props": [
+   "2a36"
+  ],
+  "source": "none found in what was read",
+  "cost": "Too wide as it stands: such a being cannot be without air either.",
+  "thm": "K2.a36_needs_inheritance"
+ },
+ {
+  "title": "No lawless causes",
+  "premise": "A cause that nothing foreign determines still acts by a law.",
+  "props": [
+   "3a1"
+  ],
+  "source": "Related: Hume, Enquiry §8 ¶74: chance is \"a mere negative word\".",
+  "cost": "Hume draws the opposite moral: liberty so understood does not exist.",
+  "thm": "K3.a1_needs_law"
+ },
+ {
+  "title": "Thinking free, therefore acting free",
+  "premise": "The spontaneity reason shows in thought is also a power to act independently of sensible causes.",
+  "props": [
+   "3a7"
+  ],
+  "source": "Related: Kant's second Critique does not take this road; it starts from consciousness of the law as \"a fact of reason\" (Abbott).",
+  "cost": "Without it the third Section proves no freedom of action.",
+  "thm": "K3.a7_needs_practical"
+ },
+ {
+  "title": "The ground governs",
+  "premise": "What the intelligible world would have us do has authority over what we as sensible beings are moved to do.",
+  "props": [
+   "3a8"
+  ],
+  "source": "Related: Rousseau, Social Contract I.8 (Cole): \"the mere impulse of appetite is slavery\".",
+  "cost": "",
+  "thm": "K3.a8_needs_priority"
+ }
+]

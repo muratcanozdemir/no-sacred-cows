@@ -1,0 +1,853 @@
+[
+ {
+  "id": "0a1",
+  "paras": [
+   7
+  ],
+  "claim": "A moral law is necessary, so it cannot be grounded in anything about human nature or circumstances.",
+  "quote": "it must carry with it absolute necessity",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "0a2",
+  "paras": [
+   9
+  ],
+  "claim": "Without the pure law, a principle that is not moral may give conforming acts, but will often give contrary ones.",
+  "quote": "will also often produce actions which contradict it",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "0a3",
+  "paras": [
+   13
+  ],
+  "claim": "That a principle applies easily and seems adequate is no proof that it is sound.",
+  "quote": "give no very certain proof of its soundness",
+  "uses": []
+ },
+ {
+  "id": "1a1",
+  "paras": [
+   18
+  ],
+  "claim": "Nothing is good without qualification except a good will.",
+  "quote": "which can be called good, without qualification, except a good will",
+  "uses": []
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   19
+  ],
+  "claim": "Self-control and calm are not good without qualification, since without good principles they may be very bad.",
+  "quote": "the coolness of a villain",
+  "uses": [
+   "goodwill"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   20
+  ],
+  "claim": "A good will is good by its willing alone; success or failure adds nothing to its worth.",
+  "quote": "Its usefulness or fruitlessness can neither add nor take away anything from this value",
+  "uses": [
+   "goodwill"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   22,
+   23
+  ],
+  "claim": "Instinct would secure happiness better than reason, so happiness is not what nature gave us reason for.",
+  "quote": "no organ for any purpose will be found but what is also the fittest",
+  "uses": [
+   "teleology"
+  ]
+ },
+ {
+  "id": "1a5",
+  "paras": [
+   24
+  ],
+  "claim": "Since reason is practical and is not for happiness, it is for producing a good will.",
+  "quote": "its true destination must be to produce a will",
+  "uses": [
+   "teleology",
+   "goodwill"
+  ]
+ },
+ {
+  "id": "1a6",
+  "paras": [
+   26
+  ],
+  "claim": "That an act agrees with duty does not show it was done from duty, as with the honest dealer.",
+  "quote": "this is not enough to make us believe that the tradesman has so acted from duty",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a7",
+  "paras": [
+   27,
+   28
+  ],
+  "claim": "An act done from inclination, however right and amiable, has no true moral worth.",
+  "quote": "has nevertheless no true moral worth",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a8",
+  "paras": [
+   29
+  ],
+  "claim": "To secure one's own happiness is a duty, indirectly, since discontent tempts one to transgress.",
+  "quote": "discontent with one's condition",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a9",
+  "paras": [
+   30
+  ],
+  "claim": "Love as a feeling cannot be commanded, so the love commanded in Scripture is beneficence from duty.",
+  "quote": "love, as an affection, cannot be commanded",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a10",
+  "paras": [
+   31,
+   33
+  ],
+  "claim": "Moral worth lies in the maxim and not in any effect, since any effect could have come about without a will.",
+  "quote": "could have been also brought about by other causes",
+  "uses": [
+   "duty",
+   "goodwill"
+  ]
+ },
+ {
+  "id": "1a11",
+  "paras": [
+   31
+  ],
+  "claim": "An act done from duty is determined by the formal principle, the material one being withdrawn.",
+  "quote": "it must be determined by the formal principle of volition",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a12",
+  "paras": [
+   32
+  ],
+  "claim": "Duty is the necessity of acting from respect for the law.",
+  "quote": "Duty is the necessity of acting from respect for the law",
+  "uses": [
+   "duty"
+  ]
+ },
+ {
+  "id": "1a13",
+  "paras": [
+   34
+  ],
+  "claim": "With every object set aside, only conformity to law in general is left, that is: act only on maxims you can will to be universal law.",
+  "quote": "there remains nothing but the universal conformity of its actions to law in general",
+  "uses": [
+   "duty",
+   "law"
+  ]
+ },
+ {
+  "id": "1a14",
+  "paras": [
+   34,
+   35
+  ],
+  "claim": "A maxim of false promising would destroy itself as soon as it became a universal law.",
+  "quote": "would necessarily destroy itself",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   40
+  ],
+  "claim": "No case can be certified by experience as done from duty alone.",
+  "quote": "absolutely impossible to make out by experience",
+  "uses": [
+   "duty",
+   "purity"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   42
+  ],
+  "claim": "Experience cannot give a law that holds for all rational beings with necessity.",
+  "quote": "no experience could enable us to infer",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   43
+  ],
+  "claim": "Morality cannot be drawn from examples, since an example must first be judged by a principle.",
+  "quote": "must be first itself tested by principles of morality",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   54
+  ],
+  "claim": "No imperative holds for a holy will.",
+  "quote": "no imperatives hold for the Divine will",
+  "uses": []
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   55,
+   56
+  ],
+  "claim": "Every imperative is either hypothetical or categorical.",
+  "quote": "all imperatives command either hypothetically or categorically",
+  "uses": []
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   63
+  ],
+  "claim": "Who wills the end, so far as reason decides, wills the indispensable means; so imperatives of skill need no explanation.",
+  "quote": "Whoever wills the end, wills also",
+  "uses": [
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a7",
+  "paras": [
+   64
+  ],
+  "claim": "Happiness is so indefinite that no imperative can command what makes happy.",
+  "quote": "the notion of happiness is so indefinite",
+  "uses": [
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a8",
+  "paras": [
+   66
+  ],
+  "claim": "Only a categorical imperative is a law, since from any other we are free by giving up its purpose.",
+  "quote": "we can at any time be free from the precept if we give up the purpose",
+  "uses": [
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a9",
+  "paras": [
+   69,
+   70
+  ],
+  "claim": "The mere concept of a categorical imperative contains its formula: act only on a maxim you can will to be universal law.",
+  "quote": "when I conceive a categorical imperative, I know at once what it contains",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a10",
+  "paras": [
+   71
+  ],
+  "claim": "All imperatives of duty can be deduced from this one imperative.",
+  "quote": "can be deduced from this one imperative",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a11",
+  "paras": [
+   72
+  ],
+  "claim": "The imperative may also be expressed: act as if your maxim were to become by your will a universal law of nature.",
+  "quote": "become by thy will a universal law of nature",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a12",
+  "paras": [
+   74
+  ],
+  "claim": "Suicide from self-love cannot be a law of nature: the feeling that furthers life would destroy it.",
+  "quote": "would contradict itself and, therefore, could not exist as a system of nature",
+  "uses": [
+   "law",
+   "teleology"
+  ]
+ },
+ {
+  "id": "2a13",
+  "paras": [
+   75
+  ],
+  "claim": "A lying promise cannot be a law of nature: no one would believe it.",
+  "quote": "it could never hold as a universal law of nature",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a14",
+  "paras": [
+   76
+  ],
+  "claim": "Neglect of one's talents can be thought as a law but not willed, since a rational being wills that its powers be developed.",
+  "quote": "he necessarily wills that his faculties be developed",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a15",
+  "paras": [
+   77
+  ],
+  "claim": "Refusing all help can be thought as a law but not willed, since one may come to need it.",
+  "quote": "it is impossible to will that such a principle should have the universal validity of a law of nature",
+  "uses": [
+   "law",
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a16",
+  "paras": [
+   78
+  ],
+  "claim": "Condemned maxims fall in two classes: those that cannot be thought as law, and those that can be thought but not willed.",
+  "quote": "cannot without contradiction be even conceived",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a17",
+  "paras": [
+   78
+  ],
+  "claim": "It has thus been completely shown how all duties depend on the same principle.",
+  "quote": "it has been completely shown how all duties depend",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a18",
+  "paras": [
+   79
+  ],
+  "claim": "In transgressing we do not will our maxim as law; we will the law to stand and except ourselves.",
+  "quote": "assume the liberty of making an exception",
+  "uses": [
+   "law"
+  ]
+ },
+ {
+  "id": "2a19",
+  "paras": [
+   80
+  ],
+  "claim": "If duty means anything, it can only be expressed in categorical imperatives.",
+  "quote": "can only be expressed in categorical and not at all in hypothetical imperatives",
+  "uses": [
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a20",
+  "paras": [
+   81
+  ],
+  "claim": "What is derived from the peculiar nature of humanity cannot be a law for all rational beings.",
+  "quote": "may indeed supply us with a maxim, but not with a law",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "2a21",
+  "paras": [
+   86,
+   87
+  ],
+  "claim": "If there is a supreme practical law, something has absolute worth: were all worth conditional, there would be none.",
+  "quote": "if all worth were conditioned",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a22",
+  "paras": [
+   87
+  ],
+  "claim": "Objects of inclination, inclinations and irrational beings have only conditional worth; persons are ends in themselves.",
+  "quote": "rational beings, on the contrary, are called persons",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a23",
+  "paras": [
+   88
+  ],
+  "claim": "Each rational being regards its existence as an end on the same ground, so rational nature is an objective end for all.",
+  "quote": "every other rational being regards its existence similarly",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a24",
+  "paras": [
+   90
+  ],
+  "claim": "Suicide to escape pain uses one's own person merely as a means.",
+  "quote": "he uses a person merely as a mean",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a25",
+  "paras": [
+   91
+  ],
+  "claim": "A lying promise uses the other merely as a means, since they cannot possibly assent to it.",
+  "quote": "cannot possibly assent to my mode of acting",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a26",
+  "paras": [
+   91
+  ],
+  "claim": "'Do not do to others what you would not have done to you' cannot be the principle.",
+  "quote": "cannot be a universal law",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a27",
+  "paras": [
+   92
+  ],
+  "claim": "Neglecting one's talents may be consistent with maintaining humanity but not with advancing it, so it is wrong.",
+  "quote": "but not with the advancement of this end",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a28",
+  "paras": [
+   93
+  ],
+  "claim": "Since the ends of one who is an end ought to be mine, I ought to further the happiness of others.",
+  "quote": "ought as far as possible to be my ends also",
+  "uses": [
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a29",
+  "paras": [
+   94,
+   95
+  ],
+  "claim": "From the universality of the law and rational nature as end follows the will of every rational being as legislating it.",
+  "quote": "the idea of the will of every rational being as a universally legislative will",
+  "uses": [
+   "law",
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a30",
+  "paras": [
+   96,
+   97
+  ],
+  "claim": "A will that is supreme lawgiver depends on no interest.",
+  "quote": "cannot possibly depend on any interest",
+  "uses": [
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a31",
+  "paras": [
+   99
+  ],
+  "claim": "Earlier principles failed because a law not of one's own giving binds only through interest, and so conditionally.",
+  "quote": "they all failed",
+  "uses": [
+   "autonomy",
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a32",
+  "paras": [
+   101,
+   102
+  ],
+  "claim": "Rational beings under common laws form a systematic union, a kingdom of ends, which is possible.",
+  "quote": "we can conceive a kingdom of ends, which on the preceding principles is possible",
+  "uses": [
+   "law",
+   "humanity"
+  ]
+ },
+ {
+  "id": "2a33",
+  "paras": [
+   103,
+   104
+  ],
+  "claim": "A being with wants can be a member of the kingdom but not its sovereign.",
+  "quote": "only in case he is a completely independent being without wants",
+  "uses": [
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a34",
+  "paras": [
+   106
+  ],
+  "claim": "Duty rests not on feelings but solely on the relation of rational beings.",
+  "quote": "does not rest at all on feelings",
+  "uses": [
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a35",
+  "paras": [
+   107,
+   108
+  ],
+  "claim": "What has a price can be replaced; what has dignity is above price.",
+  "quote": "has a dignity",
+  "uses": []
+ },
+ {
+  "id": "2a36",
+  "paras": [
+   109,
+   110
+  ],
+  "claim": "Morality, and humanity as capable of it, alone has dignity.",
+  "quote": "that which alone has dignity",
+  "uses": [
+   "humanity",
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a37",
+  "paras": [
+   111,
+   114
+  ],
+  "claim": "The three formulas are at bottom the same law, and each involves the other two.",
+  "quote": "at bottom only so many formulae of the very same law",
+  "uses": [
+   "law",
+   "humanity",
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a38",
+  "paras": [
+   115
+  ],
+  "claim": "A will is absolutely good if its maxim, made universal law, can never contradict itself.",
+  "quote": "That will is absolutely good which cannot be evil",
+  "uses": [
+   "law",
+   "goodwill"
+  ]
+ },
+ {
+  "id": "2a39",
+  "paras": [
+   116
+  ],
+  "claim": "Rational nature is an end never to be acted against, so the formula of humanity is identical with that of universal law.",
+  "quote": "is accordingly essentially identical with this other",
+  "uses": [
+   "humanity",
+   "law"
+  ]
+ },
+ {
+  "id": "2a40",
+  "paras": [
+   117
+  ],
+  "claim": "A kingdom of ends would be realised only if all followed the canon, which one follower cannot count on.",
+  "quote": "cannot reckon upon all others",
+  "uses": [
+   "autonomy"
+  ]
+ },
+ {
+  "id": "2a41",
+  "paras": [
+   120,
+   127
+  ],
+  "claim": "A will that takes its law from an object yields only hypothetical imperatives.",
+  "quote": "there always results heteronomy",
+  "uses": [
+   "autonomy",
+   "hypothetical"
+  ]
+ },
+ {
+  "id": "2a42",
+  "paras": [
+   122,
+   123
+  ],
+  "claim": "Empirical principles cannot ground moral laws, whose universality and necessity would be lost.",
+  "quote": "are wholly incapable of serving as a foundation for moral laws",
+  "uses": [
+   "purity"
+  ]
+ },
+ {
+  "id": "2a43",
+  "paras": [
+   124
+  ],
+  "claim": "An account by perfection turns in a circle, presupposing the morality it is to explain.",
+  "quote": "inevitably tends to turn in a circle",
+  "uses": []
+ },
+ {
+  "id": "2a44",
+  "paras": [
+   128
+  ],
+  "claim": "The section shows only that whoever holds morality real must admit autonomy, not that it is real.",
+  "quote": "we have not here affirmed its truth",
+  "uses": [
+   "autonomy"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   129,
+   130,
+   131
+  ],
+  "claim": "A free will is independent of foreign causes yet not lawless, so it is a law to itself.",
+  "quote": "What else then can freedom of the will be but autonomy",
+  "uses": [
+   "freedom",
+   "autonomy"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   131,
+   132
+  ],
+  "claim": "A law to itself means acting only on universal maxims, so a free will and a will under moral laws are one and the same.",
+  "quote": "a free will and a will subject to moral laws are one and the same",
+  "uses": [
+   "freedom",
+   "law"
+  ]
+ },
+ {
+  "id": "3a3",
+  "paras": [
+   133
+  ],
+  "claim": "A being that cannot act except under the idea of freedom is for practical purposes free, and every rational will is such.",
+  "quote": "cannot act except under the idea of freedom",
+  "uses": [
+   "freedom"
+  ]
+ },
+ {
+  "id": "3a4",
+  "paras": [
+   136,
+   138
+  ],
+  "claim": "To get freedom from the moral law and the law from freedom would be a circle.",
+  "quote": "there is a sort of circle here",
+  "uses": [
+   "freedom",
+   "autonomy"
+  ]
+ },
+ {
+  "id": "3a5",
+  "paras": [
+   139,
+   140
+  ],
+  "claim": "Appearances show things only as they affect us, so there must be things in themselves behind them.",
+  "quote": "we must admit and assume behind the appearance something else",
+  "uses": [
+   "standpoints"
+  ]
+ },
+ {
+  "id": "3a6",
+  "paras": [
+   141,
+   142
+  ],
+  "claim": "Reason's spontaneity shows that a rational being belongs to the world of understanding.",
+  "quote": "belonging not to the world of sense, but to that of understanding",
+  "uses": [
+   "standpoints"
+  ]
+ },
+ {
+  "id": "3a7",
+  "paras": [
+   143,
+   144
+  ],
+  "claim": "The circle is removed: as members of the intelligible world we are free, and so under the law.",
+  "quote": "the suspicion is removed which we raised above",
+  "uses": [
+   "standpoints",
+   "freedom"
+  ]
+ },
+ {
+  "id": "3a8",
+  "paras": [
+   145,
+   146
+  ],
+  "claim": "The world of understanding grounds that of sense, so its law is an 'ought' for a member of both.",
+  "quote": "the world of understanding contains the foundation of the world of sense",
+  "uses": [
+   "standpoints",
+   "autonomy"
+  ]
+ },
+ {
+  "id": "3a9",
+  "paras": [
+   149,
+   151,
+   153
+  ],
+  "claim": "Freedom and natural necessity do not contradict, if the subject is taken in two relations.",
+  "quote": "there is not the smallest contradiction",
+  "uses": [
+   "standpoints",
+   "freedom"
+  ]
+ },
+ {
+  "id": "3a10",
+  "paras": [
+   155
+  ],
+  "claim": "Reason may think an intelligible world but must not borrow from it an object to move the will.",
+  "quote": "it would overstep its bounds",
+  "uses": [
+   "standpoints"
+  ]
+ },
+ {
+  "id": "3a11",
+  "paras": [
+   156,
+   157
+  ],
+  "claim": "How freedom is possible cannot be explained, since explanation needs objects of possible experience.",
+  "quote": "we can explain nothing but that which we can reduce to laws",
+  "uses": [
+   "freedom"
+  ]
+ },
+ {
+  "id": "3a12",
+  "paras": [
+   158,
+   159
+  ],
+  "claim": "Why the moral law interests us cannot be explained, and it does not bind because it interests.",
+  "quote": "quite impossible to explain how and why",
+  "uses": [
+   "freedom"
+  ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   163
+  ],
+  "claim": "Reason cannot comprehend the unconditional necessity of the moral law, since it grasps necessity only from a condition.",
+  "quote": "unless a condition is supposed",
+  "uses": [
+   "law"
+  ]
+ }
+]

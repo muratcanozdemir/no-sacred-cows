@@ -1,0 +1,580 @@
+{
+ "0a1": {
+  "v": "follows",
+  "note": "What holds only because of something contingent is not necessary, if 'grounded in' means that the law fails where the ground does.",
+  "thm": [
+   "K0.a1",
+   "K0.a1_needs_dependence"
+  ]
+ },
+ "0a2": {
+  "v": "fails",
+  "note": "It can give contrary ones. Nothing makes it often: two different principles may agree on every case that arises.",
+  "thm": [
+   "K0.a2_refutes_often",
+   "K0.a2"
+  ]
+ },
+ "0a3": {
+  "v": "follows",
+  "note": "Two principles can agree on every case tried and differ on the next.",
+  "thm": [
+   "K0.a3"
+  ]
+ },
+ "1a1": {
+  "v": "premise",
+  "note": "The talents are each shown to be bad in some setting. That nothing else is left needs a case against everything else.",
+  "thm": [
+   "K1.a1",
+   "K1.a1_needs_exhaustive"
+  ]
+ },
+ "1a2": {
+  "v": "follows",
+  "note": "One case in which a thing is bad is enough.",
+  "thm": [
+   "K1.a2"
+  ]
+ },
+ "1a3": {
+  "v": "restates",
+  "note": "The hypothesis, that the worth is fixed by the willing, is the conclusion.",
+  "thm": [
+   "K1.a3"
+  ]
+ },
+ "1a4": {
+  "v": "premise",
+  "note": "Follows from the principle that nature fits each organ to its purpose, which is assumed, not argued.",
+  "thm": [
+   "K1.a4",
+   "K1.a4_needs_fitness"
+  ]
+ },
+ "1a5": {
+  "v": "premise",
+  "note": "Needs that happiness and a good will are the only purposes it could have.",
+  "thm": [
+   "K1.a5",
+   "K1.a5_needs_two"
+  ]
+ },
+ "1a6": {
+  "v": "follows",
+  "note": "The same deed can come from either motive.",
+  "thm": [
+   "K1.a6"
+  ]
+ },
+ "1a7": {
+  "v": "follows",
+  "note": "With duty required for worth. Kant's examples take inclination away, so they do not say what an act is worth where both motives are present.",
+  "thm": [
+   "K1.a7",
+   "K1.a7_needs_reading"
+  ]
+ },
+ "1a8": {
+  "v": "premise",
+  "note": "Needs that the means to keeping a duty is a duty, and that discontent does lead to transgression, not only that it may.",
+  "thm": [
+   "K1.a8",
+   "K1.a8_needs_necessity"
+  ]
+ },
+ "1a9": {
+  "v": "follows",
+  "note": "Given that only what can be done at will can be commanded.",
+  "thm": [
+   "K1.a9"
+  ]
+ },
+ "1a10": {
+  "v": "follows",
+  "note": "Given that nothing peculiar to a good will is among the effects.",
+  "thm": [
+   "K1.a10"
+  ]
+ },
+ "1a11": {
+  "v": "follows",
+  "note": "A disjunctive syllogism, on the premise that every principle is one or the other.",
+  "thm": [
+   "K1.a11"
+  ]
+ },
+ "1a12": {
+  "v": "premise",
+  "note": "Offered as following from the two earlier propositions. It needs also that law and inclination are the only things that can move the will.",
+  "thm": [
+   "K1.a12",
+   "K1.a12_needs_two_springs"
+  ]
+ },
+ "1a13": {
+  "v": "fails",
+  "note": "A maxim that cannot be a law is ruled out. 'Could be a law' is not yet one test: two tests of form alone disagree, and the readings form a ladder with real steps.",
+  "thm": [
+   "K1.a13_refutes_unique",
+   "Willing.ladder_needs_content",
+   "K1.a13"
+  ]
+ },
+ "1a14": {
+  "v": "premise",
+  "note": "Needs that lenders learn the law and can see whom it covers. If those who lie are few among the borrowers and unmarked, lending still pays.",
+  "thm": [
+   "Practice.lends_iff",
+   "Practice.universal_needs_common_need",
+   "Practice.seen_need_fails",
+   "K1.a14",
+   "K1.a14_needs_disbelief"
+  ]
+ },
+ "2a1": {
+  "v": "follows",
+  "note": "If what can be observed leaves the motive open.",
+  "thm": [
+   "K2.a1",
+   "K2.a1_needs_hidden"
+  ]
+ },
+ "2a2": {
+  "v": "follows",
+  "note": "No finite run of cases settles the next.",
+  "thm": [
+   "K2.a2"
+  ]
+ },
+ "2a3": {
+  "v": "follows",
+  "note": "The same examples fit standards that part elsewhere.",
+  "thm": [
+   "K2.a3"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "From what an imperative is: it addresses a will that may fail to do what is good.",
+  "thm": [
+   "K2.a4"
+  ]
+ },
+ "2a5": {
+  "v": "follows",
+  "note": "Either it commands for the sake of something or it does not.",
+  "thm": [
+   "K2.a5"
+  ]
+ },
+ "2a6": {
+  "v": "follows",
+  "note": "For a will that reason guides.",
+  "thm": [
+   "K2.a6",
+   "K2.a6_needs_rational"
+  ]
+ },
+ "2a7": {
+  "v": "premise",
+  "note": "Needs that the rival ideas of one's happiness share no necessary means.",
+  "thm": [
+   "K2.a7",
+   "K2.a7_needs_no_shared_means"
+  ]
+ },
+ "2a8": {
+  "v": "follows",
+  "note": "A command that binds only those with a purpose binds no one who lacks it.",
+  "thm": [
+   "K2.a8"
+  ]
+ },
+ "2a9": {
+  "v": "fails",
+  "note": "What is left is conformity to law as such. That does not say which test of a maxim is meant, and the tests differ.",
+  "thm": [
+   "K2.a9_refutes_unique",
+   "K2.a9"
+  ]
+ },
+ "2a10": {
+  "v": "fails",
+  "note": "Read as whether the act would still work, the test forbids every single way of using what there is not room for all to use, harmless ways included.",
+  "thm": [
+   "Courts.every_choice_fails",
+   "Courts.room_needed",
+   "Courts.same_for_all_iff",
+   "Courts.roles_needs_difference",
+   "K2.a10"
+  ]
+ },
+ "2a11": {
+  "v": "fails",
+  "note": "A law permitting all and a law of nature that all do are different, and one may be willable where the other is not.",
+  "thm": [
+   "K2.a11_refutes_equivalence",
+   "K2.a11_needs_all_do"
+  ]
+ },
+ "2a12": {
+  "v": "premise",
+  "note": "Needs that self-love's office is to further life in every case. Without it the law is coherent and defeats no purpose of the one who acts.",
+  "thm": [
+   "K2.a12",
+   "K2.a12_needs_office"
+  ]
+ },
+ "2a13": {
+  "v": "premise",
+  "note": "The law Kant states covers those in need. The lie is then self-defeating only if they are a large enough share of borrowers, or the lender can see who they are.",
+  "thm": [
+   "Practice.lends_iff",
+   "Practice.universal_needs_common_need",
+   "Practice.seen_need_fails",
+   "Practice.lends_antitone",
+   "K2.a13_needs_wide_maxim",
+   "K2.a13_needs_description",
+   "K2.a13"
+  ]
+ },
+ "2a14": {
+  "v": "premise",
+  "note": "Needs an end that a rational will must have.",
+  "thm": [
+   "K2.a14",
+   "K2.a14_needs_necessary_end"
+  ]
+ },
+ "2a15": {
+  "v": "premise",
+  "note": "Needs that the agent wants help when in need: as an end no rational will gives up, or, on Kleingeld's reading, as part of the maxim. Without the want the maxim passes.",
+  "thm": [
+   "Willing.egoist",
+   "Willing.egoist_needs_the_want",
+   "K2.a15",
+   "K2.a15_needs_neediness"
+  ]
+ },
+ "2a16": {
+  "v": "follows",
+  "note": "Each test holds the law against more of what is willed, so what cannot be thought cannot be willed, and the two classes are distinct.",
+  "thm": [
+   "Willing.ladder",
+   "Willing.ladder_needs_content",
+   "K2.a16"
+  ]
+ },
+ "2a17": {
+  "v": "fails",
+  "note": "Four examples do not show it: a test can deliver all four and miss a fifth duty.",
+  "thm": [
+   "K2.a17_refutes_completeness"
+  ]
+ },
+ "2a18": {
+  "v": "follows",
+  "note": "One cannot consistently will the rule for all and one's own exception as a rule.",
+  "thm": [
+   "K2.a18"
+  ]
+ },
+ "2a19": {
+  "v": "follows",
+  "note": "What binds whatever one wants does not bind through wanting.",
+  "thm": [
+   "K2.a19"
+  ]
+ },
+ "2a20": {
+  "v": "fails",
+  "note": "Such a derivation does not show that others are bound. It does not show that they are not.",
+  "thm": [
+   "K2.a20_refutes_cannot",
+   "K2.a20"
+  ]
+ },
+ "2a21": {
+  "v": "premise",
+  "note": "Needs that something has worth and that chains of conditions end. An endless chain gives everything worth and nothing absolute worth.",
+  "thm": [
+   "K2.a21",
+   "K2.a21_needs_ending_chains"
+  ]
+ },
+ "2a22": {
+  "v": "premise",
+  "note": "Needs that these are all the candidates, and that something has absolute worth.",
+  "thm": [
+   "K2.a22",
+   "K2.a22_needs_exhaustive"
+  ]
+ },
+ "2a23": {
+  "v": "fails",
+  "note": "A reason of one form for all, which each has toward themself, leaves two options: each for themself, or each for all. Nothing said chooses the second.",
+  "thm": [
+   "Reasons.egoism_refutes_impartiality",
+   "Reasons.four_kinds",
+   "Reasons.egoism_or_all",
+   "Reasons.all_needs_one_other",
+   "K2.a23_refutes_step",
+   "K2.a23_needs_shared_reason"
+  ]
+ },
+ "2a24": {
+  "v": "premise",
+  "note": "Needs that one cannot share an end that is reached when one is gone.",
+  "thm": [
+   "K2.a24",
+   "K2.a24_needs_survival"
+  ]
+ },
+ "2a25": {
+  "v": "follows",
+  "note": "If assent needs knowledge and the plan needs ignorance.",
+  "thm": [
+   "K2.a25"
+  ]
+ },
+ "2a26": {
+  "v": "follows",
+  "note": "It asks no help of one who would gladly forgo it.",
+  "thm": [
+   "K2.a26"
+  ]
+ },
+ "2a27": {
+  "v": "premise",
+  "note": "Needs that an end in itself is to be advanced and not only left unharmed.",
+  "thm": [
+   "K2.a27",
+   "K2.a27_needs_advance"
+  ]
+ },
+ "2a28": {
+  "v": "premise",
+  "note": "Needs that respect for a person as an end means taking up their ends.",
+  "thm": [
+   "K2.a28",
+   "K2.a28_needs_sharing"
+  ]
+ },
+ "2a29": {
+  "v": "premise",
+  "note": "Needs that whoever is bound by the law as an end gives it.",
+  "thm": [
+   "K2.a29",
+   "K2.a29_needs_autonomy"
+  ]
+ },
+ "2a30": {
+  "v": "follows",
+  "note": "An interested law would need a further law above it.",
+  "thm": [
+   "K2.a30"
+  ]
+ },
+ "2a31": {
+  "v": "follows",
+  "note": "Given that such a law binds only through interest.",
+  "thm": [
+   "K2.a31"
+  ]
+ },
+ "2a32": {
+  "v": "fails",
+  "note": "Laws that can be kept in every smaller combination may still not be kept all together, however many are tried at once.",
+  "thm": [
+   "Union.parts_refutes_whole",
+   "K2.a32_refutes_union",
+   "K2.a32_needs_joint"
+  ]
+ },
+ "2a33": {
+  "v": "follows",
+  "note": "From the definition of sovereign as subject to no will.",
+  "thm": [
+   "K2.a33"
+  ]
+ },
+ "2a34": {
+  "v": "restates",
+  "note": "That duty does not vary with feeling is what is to be shown.",
+  "thm": [
+   "K2.a34"
+  ]
+ },
+ "2a35": {
+  "v": "restates",
+  "note": "A definition.",
+  "thm": [
+   "K2.a35"
+  ]
+ },
+ "2a36": {
+  "v": "premise",
+  "note": "Needs that dignity passes from an end in itself to the condition of its being one. That morality alone has it is not shown.",
+  "thm": [
+   "K2.a36",
+   "K2.a36_needs_inheritance"
+  ]
+ },
+ "2a37": {
+  "v": "fails",
+  "note": "With the first read as asking whether the act could still be done, or still work, killing from hatred passes it and breaks the second. Wood holds that Abbott's 'each involves the other two' mistranslates the German.",
+  "thm": [
+   "K2.a37_refutes_equivalence",
+   "K2.a37_needs_end"
+  ]
+ },
+ "2a38": {
+  "v": "fails",
+  "note": "A good will's maxims pass. Passing does not make a will good, on Kant's own account of duty.",
+  "thm": [
+   "K2.a38_refutes_sufficiency",
+   "K2.a38"
+  ]
+ },
+ "2a39": {
+  "v": "restates",
+  "note": "That an end limits what is permitted follows; the identity is asserted.",
+  "thm": [
+   "K2.a39"
+  ]
+ },
+ "2a40": {
+  "v": "follows",
+  "note": "One who follows does not make the others follow.",
+  "thm": [
+   "K2.a40"
+  ]
+ },
+ "2a41": {
+  "v": "follows",
+  "note": "Such a law says: do this if you want that.",
+  "thm": [
+   "K2.a41"
+  ]
+ },
+ "2a42": {
+  "v": "follows",
+  "note": "As in the Preface.",
+  "thm": [
+   "K2.a42"
+  ]
+ },
+ "2a43": {
+  "v": "follows",
+  "note": "Two accounts that define each other fix neither.",
+  "thm": [
+   "K2.a43"
+  ]
+ },
+ "2a44": {
+  "v": "follows",
+  "note": "A conditional does not give its antecedent.",
+  "thm": [
+   "K2.a44"
+  ]
+ },
+ "3a1": {
+  "v": "premise",
+  "note": "Needs, from the concept of causality, that what has no foreign cause is not left to chance.",
+  "thm": [
+   "K3.a1",
+   "K3.a1_needs_law"
+  ]
+ },
+ "3a2": {
+  "v": "fails",
+  "note": "A will can give itself a law that is not universal; and a principle universal in form may still be each for themself.",
+  "thm": [
+   "K3.a2_refutes_universality",
+   "Reasons.egoism_refutes_impartiality",
+   "K3.a2"
+  ]
+ },
+ "3a3": {
+  "v": "restates",
+  "note": "The two premises give it at once.",
+  "thm": [
+   "K3.a3",
+   "K3.a3_needs_practical_standpoint"
+  ]
+ },
+ "3a4": {
+  "v": "follows",
+  "note": "Two things that imply each other give no reason for either.",
+  "thm": [
+   "K3.a4"
+  ]
+ },
+ "3a5": {
+  "v": "open",
+  "note": "That appearances do not tell apart what appears alike is proved. That something lies behind them is not.",
+  "thm": [
+   "K3.a5"
+  ]
+ },
+ "3a6": {
+  "v": "follows",
+  "note": "Given that whatever one only of the sensible world does is prompted from without.",
+  "thm": [
+   "K3.a6"
+  ]
+ },
+ "3a7": {
+  "v": "premise",
+  "note": "The argument is valid. It needs that spontaneity in thought is freedom in action.",
+  "thm": [
+   "K3.a7",
+   "K3.a7_needs_practical"
+  ]
+ },
+ "3a8": {
+  "v": "premise",
+  "note": "Needs that what grounds has the authority to govern.",
+  "thm": [
+   "K3.a8",
+   "K3.a8_needs_priority"
+  ]
+ },
+ "3a9": {
+  "v": "follows",
+  "note": "A model has both; in one and the same relation they could not hold.",
+  "thm": [
+   "K3.a9",
+   "K3.a9_needs_two_relations"
+  ]
+ },
+ "3a10": {
+  "v": "follows",
+  "note": "If all that is known is sensible.",
+  "thm": [
+   "K3.a10"
+  ]
+ },
+ "3a11": {
+  "v": "follows",
+  "note": "From the stated account of explanation.",
+  "thm": [
+   "K3.a11"
+  ]
+ },
+ "3a12": {
+  "v": "follows",
+  "note": "A cause outside experience is not known to have its effect.",
+  "thm": [
+   "K3.a12"
+  ]
+ },
+ "4a1": {
+  "v": "follows",
+  "note": "From the two premises as Kant states them.",
+  "thm": [
+   "K4.a1"
+  ]
+ }
+}

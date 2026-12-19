@@ -24,6 +24,12 @@ BOOKS = [
          "Of miracles", "Of a particular providence and of a future state", "Of the sceptical philosophy"], 1)},
      "accounts": {"of-ideas": [1, 2, 3], "of-induction": [4, 5, 6, 9], "of-necessity": [7, 8],
                   "of-miracles": [10], "of-scepticism": [11, 12]}},
+    {"slug": "kant", "folder": "Kant", "name": "Kant", "work": "groundwork", "short": "Groundwork",
+     "title": "Groundwork of the Metaphysics of Morals", "text": "Gutenberg 5682", "translator": "tr. T. K. Abbott", "extent": "all three sections",
+     "sections": {0: ("Preface", "Preface"), 1: ("I", "From common to philosophical knowledge of morality"),
+                  2: ("II", "From popular philosophy to a metaphysic of morals"),
+                  3: ("III", "To the critique of pure practical reason"), 4: ("Conclusion", "Concluding remark")},
+     "accounts": {"of-the-good-will": [0, 1], "of-the-imperative": [2], "of-freedom": [3, 4]}},
 ]
 
 
