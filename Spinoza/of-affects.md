@@ -10,13 +10,13 @@ Every result is about these formalisations. Prior work: `literature.md`.
 | 3 | "passive only from inadequate ideas" needs one idea to each effect | `e3p3_passive`, `e3p3_needs_one_source` |
 | 4 | does not follow from the definition holding of the thing now | `candle_affirms_and_ends`, `p4_of_invariant` |
 | 5 | follows if what a part destroys, the whole destroys | `e3p5` |
-| 6 | active reading does not follow from P4; inertial reading is P4 | `p6_not_from_p4`, `Persists` |
+| 6 | active reading does not follow from P4; inertial reading is P4 | `E3.p6`, `p6_not_from_p4`, `Persists` |
 | 7 | taken as the demonstration has it | `E3.p7` |
 | 8 | under the inertial reading, the same statement as P6 | `E3.p8` |
 | 9 | from P7 and II, P23 | `E3.p9` |
 | 10 | instance of P5 | `E3.p10` |
-| 11 | the correlation must preserve order of power, not only of causes | `p11_needs_power_preserved` |
-| 12, 13 | need more than persisting | `p12_needs_more` |
+| 11 | follows from the proportion of powers stated in II, P13, note; parallel causes alone would not give it | `E3.p11`, `p11_needs_power_preserved` |
+| 12, 13 | need more than persisting | `E3.p12`, `E3.p13`, `p12_needs_more` |
 
 ## What stands out
 

@@ -359,3 +359,19 @@ read.
 - V, P6 and IV, P11. Not a clash: V, P5 uses IV, P11 and compares only with
   conceiving simply.
 - III, P3: a joint effect of adequate and inadequate ideas. Not searched.
+
+## Re-reading the notes (19 December 2026)
+
+No new secondary literature. Spinoza's notes, in the Elwes translation, against
+claims still standing after the eighth survey.
+
+| Claim | What the note does |
+|---|---|
+| III, P11: parallel causes do not give parallel power | Withdrawn as a gap in Spinoza: II, P13, note states that the mind's powers are in proportion to the body's |
+| II, P10: A1 clashes with I, P33 | The note gives a second proof, from I, P5, that does not use A1 |
+| I, P9: D4 does not link reality to attributes | The note to I, P10 states the link |
+| I, P10: identifying an attribute with its substance allows one each | The note to P10 rejects that identification itself |
+
+The notes read were those to I, P8 and P10, and II, P10 and P13, in addition to
+those listed in the eighth survey. Other notes have not been re-read against the
+claims.

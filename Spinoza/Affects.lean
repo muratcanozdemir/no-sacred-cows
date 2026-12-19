@@ -127,7 +127,8 @@ theorem p6_not_from_p4 : ∃ c : Conduct, NoSelfHarm c ∧ ¬ Resists c :=
 /-! ### P11: power of body and of thought -/
 
 /-- A one-to-one correlation preserving causes both ways says nothing about which
-states are more powerful, unless it is also required to preserve that. -/
+states are more powerful. II, P7, which the demonstration cites first, is not
+enough alone; II, P13, note states the proportion of powers (see `E3.p11`). -/
 theorem p11_needs_power_preserved :
     ∃ (causes : Bool → Bool → Prop) (body mind : Bool → Nat) (idea : Bool → Bool),
       (∀ x y, causes x y ↔ causes (idea x) (idea y)) ∧

@@ -14,7 +14,7 @@ Every result is about these formalisations. Prior work: `literature.md`.
 | 7 | Axiom 4 gives one direction; ideas of one attribute's modes do not exhaust Thought | `axiom4_not_enough`, `thought_exceeds` |
 | 8 | `E2`, steps assumed | needs formal essences and duration |
 | 9 | `E2`, steps assumed | should follow from I, P28 and a two-way P7 |
-| 10 | follows from D2 and A1, but A1 clashes with I, P33 on a modal reading | `p10`, `a1_clash`, `d2_collapses` |
+| 10 | follows from D2 and A1; A1 clashes with I, P33 on a modal reading, but the note gives a second proof from I, P5 | `p10`, `a1_clash`, `d2_collapses` |
 | 11 | `E2`, steps assumed | needs priority among modes of thinking |
 | 12 | taken as a premise of P13 | `p13` |
 | 13 | first half needs each affection to occur in one thing only | `p13`, `p13_needs_one_subject` |

@@ -39,7 +39,7 @@ translation of the text into Lean could change it.
 | 6 | proved from A4, D3 | `p3`, `no_external_cause` |
 | 7 | proved if everything has a cause | `p7` |
 | 8 | follows from P5; the countermodel to Note I omits its premise about negation | `p8`, `p8_not_from_p7` |
-| 9 | needs a premise linking reality to attributes; D4 gives none | `p9_needs_measure` (nearly immediate) |
+| 9 | D4 gives no link between reality and attributes; the note to P10 states one | `E1.p9`, `p9_needs_measure` (nearly immediate) |
 | 10 | follows if an attribute is its substance, which then allows one attribute each | `p10_by_identity`, `identified_attributes_collapse` |
 | 11 | the second proof needs that nothing prevents God; the same steps would prove rivals | `E1.p11`, `E1.p11_needs_consistency`, `void_godless` |
 | 12 | partly proved | `indivisible_short`, `no_substantial_parts` |

@@ -16,7 +16,8 @@ Spinoza's definitions and axioms. Often the theorem takes the demonstration's
 steps as hypotheses and checks only that they suffice, and in some the
 hypothesis says nearly what the conclusion says. The accounts list which premises
 had to be added and where a step fails. Prefaces, definitions and appendices are
-not formalised.
+not formalised. `Spinoza/assumed.md` lists theorems that assume their point.
+
 
 | Part | Lean | Account |
 |---|---|---|
@@ -156,7 +157,6 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | "Passive only through inadequate ideas" needs one idea to each effect (P3) | `e3p3_passive`, `e3p3_needs_one_source` |
 | A definition can hold of a thing that then ends by itself (P4) | `candle_affirms_and_ends` |
 | Not harming oneself does not give resisting threats (P6) | `p6_not_from_p4` |
-| Parallel causes do not give parallel power (P11) | `p11_needs_power_preserved` |
 | Persisting does not give seeking more power (P12) | `p12_needs_more` |
 
 ## Bondage and freedom (IV, V)

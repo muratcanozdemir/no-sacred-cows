@@ -350,3 +350,50 @@ theorem p10 {I : Type} (inMind excludesBody : I → Prop)
   p5 i h
 
 end Spinoza.E3
+
+/-! The arguments themselves for propositions that otherwise have only a
+counterexample. -/
+
+namespace Spinoza.E1
+
+/-- P9: more reality, more attributes, if reality is counted by attributes, as
+the note to P10 says it is. -/
+theorem p9 (reality attributes : Nat → Nat)
+    (note10 : ∀ a b, attributes a < attributes b ↔ reality a < reality b)
+    {a b : Nat} (h : reality a < reality b) : attributes a < attributes b :=
+  (note10 a b).mpr h
+
+end Spinoza.E1
+
+namespace Spinoza.E3
+
+/-- P6: nothing in a thing destroys it (P4), and it is opposed to what would
+(P5), so it endeavours to persist. -/
+theorem p6 {T : Type} (selfDestroys opposed endeavours : T → Prop)
+    (p4 : ∀ x, ¬ selfDestroys x) (p5 : ∀ x, ¬ selfDestroys x → opposed x)
+    (so : ∀ x, opposed x → endeavours x) (x : T) : endeavours x :=
+  so x (p5 x (p4 x))
+
+/-- P11: what raises or lowers the body's power raises or lowers the mind's, the
+mind's power being in proportion to the body's (II, P13, note). -/
+theorem p11 {S : Type} (body mind : S → Nat)
+    (ii13 : ∀ a b, body a < body b ↔ mind a < mind b) {a b : S} :
+    (body a < body b → mind a < mind b) ∧ (body b < body a → mind b < mind a) :=
+  ⟨(ii13 a b).mp, (ii13 b a).mp⟩
+
+/-- P12: imagining what helps the body raises the mind's power (P11), and the
+mind endeavours after what raises it. The second premise is where persisting
+becomes gaining (see `p12_needs_more`). -/
+theorem p12 {T : Type} (helps raises endeavoursToImagine : T → Prop)
+    (p11 : ∀ x, helps x → raises x) (p6 : ∀ x, raises x → endeavoursToImagine x) :
+    ∀ x, helps x → endeavoursToImagine x :=
+  fun x h => p6 x (p11 x h)
+
+/-- P13: imagining what hinders, the mind endeavours to recall what excludes
+it. -/
+theorem p13 {T : Type} (hinders : T → Prop) (excludes endeavoursToRecall : T → T → Prop)
+    (p12 : ∀ x y, hinders x → excludes y x → endeavoursToRecall y x)
+    {x y : T} (h : hinders x) (e : excludes y x) : endeavoursToRecall y x :=
+  p12 x y h e
+
+end Spinoza.E3
