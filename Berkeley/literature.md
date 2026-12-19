@@ -108,6 +108,32 @@ as Locke's triangle, "all and none" of the kinds at once.
   following Jesseph: an impossibility cannot be conceived, and nothing abstract
   can exist, so there is no idea of it. The handout adds that the idea is an
   image.
+- K. L. Pearce, *Language and the Structure of Berkeley's World*, ch. 2 (read in
+  the author's [dissertation](http://writings.kennypearce.net/diss.pdf)): two
+  arguments for impossibility, clearest in the draft. Abstract ideas would have,
+  and would represent, combinations that break non-contradiction, excluded middle
+  or determinacy. The abstractionist's answer, that an idea may represent a
+  colour and no particular colour, is closed to anyone for whom representation is
+  exact resemblance. Pearce rejects Doney's reading, on which the appeal to
+  introspection is a premise of the impossibility argument. Against Rickless,
+  every kind of abstraction fails for the same reasons.
+- Winkler (1989), as Pearce reports: the draft's argument from impossibility is
+  apparently Berkeley's only one (pp. 28–35), and Locke may be read as holding
+  only that one has a particular idea in a certain way, by selective attention
+  (pp. 41–46; so also Ayers). Berkeley's impossibility arguments do not touch
+  that Locke; Pearce holds that the arguments from uselessness still do.
+- Rickless, *Berkeley's Argument for Idealism* (2013), from the publisher's
+  abstract and as Pearce reports: "singling" abstraction differs from
+  "generalizing" abstraction; idealism needs only the first to be impossible,
+  and introspection is the sole ground against the second.
+- Y. Tomida, [Locke and Berkeley on abstract ideas](https://doi.org/10.1007/s11406-022-00506-y),
+  *Philosophia* 50 (2022): Locke's abstract ideas are mostly concepts, not images,
+  and Berkeley's "definition" (Intro.18) does the work of one.
+- P. West, [on abstraction and *Alciphron* VII](http://dx.doi.org/10.12775/RF.2018.036)
+  (2018): abstract ideas are posited to save the theory that every word stands for
+  an idea; the last edition of *Alciphron* attacks that theory instead.
+- [SEP supplement on meaning](https://plato.stanford.edu/entries/berkeley/meaning.html):
+  the notebooks first hold that theory, and Intro.19–20 gives it up.
 - Holden (2019), as Kearns and others report: Berkeley does not in general take
   inconceivability by us to show impossibility.
 - Frege's and later objections to psychologism, and the earlier literature on
@@ -125,6 +151,12 @@ as Locke's triangle, "all and none" of the kinds at once.
   sensory ideas, pain among them (SEP).
 - Relativity does not show that no quality is the object's own (§15 itself).
 - Berkeley allows selective attention while denying abstraction (Atherton).
+- Refuting Locke's triangle needs more than non-contradiction in the idea: that
+  it represents by exact resemblance, or has what it represents (Pearce).
+- A selective-attention account of abstraction escapes the impossibility
+  arguments (Winkler and Ayers, as Pearce reports). Pearce holds that the
+  arguments from uselessness still reach it; what is proved here is only that
+  they cannot do so by comparing what the two ideas stand for.
 - A particular idea can do a general one's work (Berkeley, Intro.12; Hume
   praises it).
 
@@ -156,19 +188,24 @@ found or specifically searched for beyond that.
 | J. Bennett, ["Berkeley and God"](https://www.earlymoderntexts.com/assets/jfb/berkgod.pdf), *Philosophy* 40 (1965) | all |
 | Dietrich, "The Bishop and Priest" | all |
 | P. West, [on the likeness principle](https://doi.org/10.1017/apa.2020.34), *JAPA* 7 (2021) | abstract only |
+| Pearce, dissertation behind the book | ch. 2, §2.2 and §2.3 |
+| Tomida (2022); West (2018) | all of the text |
+| SEP supplement on meaning | §A.1 and §A.2 |
 
 **At second hand, from the sources above:** Winkler, Pitcher, Prior, Priest,
-Gallois, Szabó, McGlynn, Lennon, Cummins, McCracken, Rickless.
+Gallois, Szabó, McGlynn, Lennon, Cummins, McCracken, Rickless, Doney, Ayers,
+Bolton, Jesseph.
 
 | *Principles*, Introduction | all 25 sections |
 | [IEP, "George Berkeley"](https://iep.utm.edu/george-berkeley-british-empiricist/) | the opening and the outline of the case against abstraction |
 | Notes on Atherton, and the course handout, above | all |
 
 **Not obtained:** Winkler (1989), whose second chapter is on abstract ideas: the
-one copy found is a restricted lending copy at the Internet Archive. Flage's
+one copy found is a restricted lending copy at the Internet Archive, and the
+1983 article is behind a paywall. Flage's
 article on §10 and book. Bartha (2022) and West's archived copy, and a Trinity College
 thesis on likeness (the sites refused automated access); Gallois (1974);
-Peacocke (1985); Rickless (2013); Pappas (2000).
+Peacocke (1985); the text of Rickless (2013); Pappas (2000).
 
 ## Results and their standing
 

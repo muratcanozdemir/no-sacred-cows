@@ -683,5 +683,16 @@
   "claim": "Attending to one's own bare ideas one cannot easily be mistaken.",
   "quote": "I cannot be deceived in thinking I have an idea which I have not",
   "uses": []
+ },
+ {
+  "id": "0a11",
+  "paras": [
+   1021
+  ],
+  "claim": "Abstract ideas are of no use for the ends they are thought necessary for.",
+  "quote": "of no use for those ends to which they are thought necessary",
+  "uses": [
+   "0a3"
+  ]
  }
 ]

@@ -40,6 +40,40 @@ theorem conceiving_apart_needs_more_than_attention :
   ⟨fun _ _ => True, fun _ q => q = true, (· = true),
     fun _ _ => trivial, fun q h => by simp [h], rfl, by decide⟩
 
+/-- What closes the gap on Pearce's reading: if an idea stands for a thing only by
+being like it in every respect, it stands for just the thing that has what the
+idea has. Nothing is left open, and no idea is general by its own nature. -/
+theorem likeness_in_every_respect_stands_for_one (has : I → Q → Prop) (i : I) (thing : Q → Prop) :
+    StandsFor has (fun _ _ => True) i thing ↔ thing = has i :=
+  ⟨fun h => funext fun q => propext (h q trivial), fun h q _ => by rw [h]⟩
+
+/-- Locke read as selective attention, beside Locke read as omission. An idea that
+says only that the respects `A` are as in `v`, and leaves the rest out, stands for
+just what some particular attended to in `A` stands for exactly when a particular
+idea agrees with `v` there. Berkeley grants the attention at Introduction §16. -/
+theorem omission_is_attention (has : I → Q → Prop) (A v : Q → Prop) :
+    (∃ i, ∀ thing : Q → Prop,
+        StandsFor has (fun _ => A) i thing ↔ ∀ q, A q → (thing q ↔ v q)) ↔
+      ∃ i, ∀ q, A q → (has i q ↔ v q) :=
+  ⟨fun ⟨i, h⟩ => ⟨i, fun q hq => ((h v).2 (fun _ _ => Iff.rfl) q hq).symm⟩,
+    fun ⟨i, hi⟩ => ⟨i, fun _ =>
+      ⟨fun s q hq => (s q hq).trans (hi q hq), fun f q hq => (f q hq).trans (hi q hq).symm⟩⟩⟩
+
+/-- Where they part: something can be as the omitting idea says though no idea one
+has is. Descartes's thousand-sided figure, understood and not imagined. -/
+theorem omission_needs_no_particular :
+    ∃ (has : Unit → Bool → Prop) (A v : Bool → Prop),
+      (∃ thing : Bool → Prop, ∀ q, A q → (thing q ↔ v q)) ∧ ¬ ∃ i, ∀ q, A q → (has i q ↔ v q) :=
+  ⟨fun _ _ => False, fun _ => True, fun _ => True, ⟨fun _ => True, fun _ _ => Iff.rfl⟩,
+    fun ⟨_, h⟩ => (h true trivial).2 trivial⟩
+
+/-- Introduction §21: whatever a word does by way of a go-between, a rule laid on
+the word does too. The go-between may be anything, Berkeley's particular idea
+with its attention included, so this alone cannot tell against Locke's. -/
+theorem any_go_between_can_be_dropped {W T : Type} (name : W → I) (apply : I → T → Prop) :
+    ∃ rule : W → T → Prop, ∀ w t, rule w t ↔ apply (name w) t :=
+  ⟨fun w => apply (name w), fun _ _ => Iff.rfl⟩
+
 /-- Introduction §11, §12, §15: one particular idea, attended to in one respect,
 stands for every thing that agrees with it there, however they differ in the
 rest. Nothing abstract is needed. -/

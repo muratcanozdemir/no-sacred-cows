@@ -14,6 +14,20 @@
   "note": "That Berkeley allows selective attention is well known (Atherton); the equivalence was not looked for."
  },
  {
+  "prop": "0a4",
+  "status": "known",
+  "title": "An idea that represents by exact likeness cannot leave anything open",
+  "thm": "likeness_in_every_respect_stands_for_one",
+  "note": "Pearce, Language and the Structure of Berkeley's World, ch. 2."
+ },
+ {
+  "prop": "0a11",
+  "status": "unsearched",
+  "title": "Omitting and attending come to the same when a particular is to hand",
+  "thm": "omission_is_attention",
+  "note": "That selective attention escapes the impossibility arguments is Winkler's and Ayers's point, as Pearce reports. The equivalence was not looked for."
+ },
+ {
   "prop": "0a7",
   "status": "unsearched",
   "title": "The particular diagram is complete only with the abstract figure",
