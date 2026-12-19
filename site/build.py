@@ -28,7 +28,7 @@ STATUSES = [
     ("known", "Already known", "Others made these points first."),
 ]  # "withdrawn" findings stay in findings.json and are not published
 OUTCOMES = {"resolved": "Resolved by a charitable reading", "costly": "Resolved at a cost", "unresolved": "Not resolved"}
-REVIEW = ("The verdicts are one reading of the Lean theorems by an AI model (Claude), "
+REVIEW = ("The verdicts are one reading of the Lean theorems, "
           "not reviewed by a Spinoza scholar.")
 
 
@@ -334,7 +334,7 @@ def home():
 <h2><a href="hume/">Hume</a></h2>
 <p><cite>An Enquiry concerning Human Understanding</cite>, the arguments of all twelve sections.</p>
 </div>"""
-    foot = '<span>Verdicts by an AI model (Claude), not reviewed by a scholar of either philosopher</span>'
+    foot = '<span>Verdicts not reviewed by a scholar of either philosopher</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")
 
 

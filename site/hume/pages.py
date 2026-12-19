@@ -15,7 +15,7 @@ SECTIONS = ["Of the different species of philosophy", "Of the origin of ideas", 
             "Of miracles", "Of a particular providence and of a future state", "Of the sceptical philosophy"]
 ACCOUNTS = {"of-ideas": [1, 2, 3], "of-induction": [4, 5, 6, 9], "of-necessity": [7, 8],
             "of-miracles": [10], "of-scepticism": [11, 12]}
-REVIEW = ("The division into arguments, the verdicts and the notes are one reading by an AI model (Claude), "
+REVIEW = ("The division into arguments, the verdicts and the notes are one reading, "
           "not reviewed by a Hume scholar.")
 COUNTERMODEL = r"refutes|needs|not_"
 
