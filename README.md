@@ -19,7 +19,8 @@ missing. Spinoza's are in `site/`, Hume's in `site/hume/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/` and `site/hume/` and the two texts
-(`site/ethics.json`, `site/hume/enquiry.json`), and writes `_site/`. Each proposition has a page, and a map
+(`site/ethics.json`, `site/hume/enquiry.json`), and writes `_site/`. Each
+philosopher has a subpath (`spinoza/`, `hume/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading by an AI model (Claude), not
 reviewed by a Spinoza scholar.
 

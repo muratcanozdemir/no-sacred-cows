@@ -3,7 +3,7 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
-const { PRIORS, odds } = createRequire(import.meta.url)("../../docs/hume/lab.js");
+const { PRIORS, odds } = createRequire(import.meta.url)("../../docs/hume/explorer/lab.js");
 
 const rows = readFileSync(process.argv[2], "utf8").trimEnd().split("\n");
 assert.strictEqual(rows.length, 127);

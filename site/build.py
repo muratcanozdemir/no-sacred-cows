@@ -84,10 +84,17 @@ def order(node):
     return int(part), "dape".index(kind), int(n)
 
 
+def section_nav(up, slug, name, work, title):
+    """The links within one philosopher's subpath; none lead to another's."""
+    base = f"{up}{slug}/"
+    return (f'<a href="{base}">{name}</a> <a href="{base}{work}/">Map of the <cite>{title}</cite></a> '
+            f'<a href="{base}premises.html">Premises</a> <a href="{base}explorer/">Explorer</a> <a href="{REPO}">Source</a>')
+
+
 def page(title, body, depth=0, script="", nav=None, foot=None):
+    """`depth` counts folders below the site root. Spinoza's nav and footer are the default."""
     up = "../" * depth
-    nav = nav or (f'<a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}premises.html">Premises</a> '
-                  f'<a href="{up}spinoza/">Explorer</a> <a href="{up}enquiry/">Hume</a> <a href="{REPO}">Source</a>')
+    nav = nav or section_nav(up, "spinoza", "Spinoza", "ethics", "Ethics")
     foot = foot or ('<span>Text: R. H. M. Elwes’s translation (public domain), Project Gutenberg 3800</span>'
                     f'<a href="{REPO}/blob/{SHA}/Spinoza/literature.md">What was read</a>')
     return f"""<!doctype html>
@@ -199,7 +206,8 @@ def main():
         target = OUT / Path(f).relative_to("docs")
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(ROOT / f, target)
-    (OUT / "ethics").mkdir(parents=True, exist_ok=True)
+    spinoza = OUT / "spinoza"
+    (spinoza / "ethics").mkdir(parents=True, exist_ok=True)
 
     def link(node, up=""):
         return f'<a href="{up}{node}.html">{label(node)}</a>' if node in props else f"<span>{label(node)}</span>"
@@ -232,15 +240,14 @@ def main():
     index = "".join(
         f'<tr><th><a href="#f{i}">{escape(f["title"])}</a></th><td>{len(f["props"])}</td><td>{escape(f["source"]) or "none found"}</td></tr>'
         for i, f in enumerate(premises))
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "premises.html").write_text(page("Premises and repairs", f"""<h1>Premises and repairs</h1>
+    (spinoza / "premises.html").write_text(page("Spinoza: premises and repairs", f"""<h1>Premises and repairs</h1>
 <div class="prose">
 <p>What had to be added, gathered into {len(premises)} premises, with the nearest source found in Spinoza’s intellectual surroundings. Each is the weakest form found that lets the Lean proof go through; that none weaker would do has not been shown. “Related” means the source says something nearby, not the premise itself.</p>
 <div class="scroll"><table><thead><tr><th>Premise</th><th>Propositions</th><th>Source</th></tr></thead><tbody>{index}</tbody></table></div>
 <h2 id="fails">Where the argument fails as written</h2>
 <ul>{fixes}</ul>
 {fams}
-</div>"""), encoding="utf-8")
+</div>""", 1), encoding="utf-8")
 
     ids = list(props)
     for i, pid in enumerate(ids):
@@ -271,7 +278,7 @@ def main():
 </div>
 {blocks}
 <p class="prose">{REVIEW}</p>"""
-        (OUT / "ethics" / f"{pid}.html").write_text(page(f"Ethics {label(pid)}", body, 1), encoding="utf-8")
+        (spinoza / "ethics" / f"{pid}.html").write_text(page(f"Ethics {label(pid)}", body, 2), encoding="utf-8")
 
     columns = []
     for k in range(1, 6):
@@ -289,8 +296,8 @@ def main():
 <p class="prose">{REVIEW}</p>
 <div id="panel" class="sheet" role="status">Nothing chosen.</div>
 <div class="map">{"".join(columns)}</div>"""
-    script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../map.js"></script>'
-    (OUT / "ethics" / "index.html").write_text(page("Map of the Ethics", body, 1, script), encoding="utf-8")
+    script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../../map.js"></script>'
+    (spinoza / "ethics" / "index.html").write_text(page("Map of the Ethics", body, 2, script), encoding="utf-8")
 
     counts = Counter((pid.split("p")[0], v["v"]) for pid, v in verdicts.items())
     total = Counter(v["v"] for v in verdicts.values())
@@ -304,18 +311,31 @@ def main():
             for f in sorted(findings, key=lambda f: order(f["prop"])) if f["status"] == status)
         if items:
             lists += f"<h2>{title}</h2><p>{meaning}</p><ul>{items}</ul>"
-    body = f"""<h1>Arguments, taken apart.</h1>
+    body = f"""<h1>Spinoza, taken apart.</h1>
 <p class="lead">Spinoza’s <cite>Ethics</cite> written in Lean, to find what its demonstrations have to assume. All {len(props)} propositions, each with a verdict.</p>
 <div class="scroll"><table><thead><tr><th>Part</th>{"".join(f"<th>{d[1]}</th>" for d in VERDICTS.values())}</tr></thead>
 <tbody>{rows}<tr><th>All</th>{"".join(f"<td>{total[v]}</td>" for v in VERDICTS)}</tr></tbody></table></div>
 {key()}
 <p class="prose">{REVIEW}</p>
-<div class="prose">{lists}</div>
-<h2>Also: Hume</h2>
-<p class="prose">The same treatment of the <cite>Enquiry concerning Human Understanding</cite>: <a href="enquiry/">map</a>, <a href="enquiry/verdicts.html">verdicts</a>, <a href="hume/">what induction has to assume</a>.</p>"""
-    (OUT / "index.html").write_text(page("No sacred cows", body), encoding="utf-8")
+<div class="prose">{lists}</div>"""
+    (spinoza / "index.html").write_text(page("Spinoza: verdicts", body, 1), encoding="utf-8")
     print(f"{len(props)} propositions, {len(thms)} theorems, {dict(total)}")
     hume.build(sys.modules[__name__], write="--accounts" in sys.argv)
+    home()
+
+
+def home():
+    """The front page only points to each philosopher's subpath."""
+    body = """<h1>Arguments, taken apart.</h1>
+<p class="lead">Philosophical arguments written in Lean, to find what they have to assume.</p>
+<div class="prose">
+<h2><a href="spinoza/">Spinoza</a></h2>
+<p>The <cite>Ethics</cite>, every proposition of all five parts.</p>
+<h2><a href="hume/">Hume</a></h2>
+<p><cite>An Enquiry concerning Human Understanding</cite>, the arguments of all twelve sections.</p>
+</div>"""
+    foot = '<span>Verdicts by an AI model (Claude), not reviewed by a scholar of either philosopher</span>'
+    (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""The Hume pages, built by site/build.py into _site/enquiry/ and _site/hume/.
+"""The Hume pages, built by site/build.py into _site/hume/.
 
 Fails if a quotation is not in the paragraph it is given for, if a paragraph is
 neither covered by an argument nor listed as carrying none, if an argument has no
@@ -74,13 +74,9 @@ def build(site, write):
     foot = ('<span>Text: Hume’s <cite>Enquiry</cite> (public domain), Project Gutenberg 9662</span>'
             f'<a href="{site.REPO}/blob/{site.SHA}/Hume/literature.md">What was read</a>')
 
-    def nav(up):
-        return (f'<a href="{up}enquiry/">Map of the <cite>Enquiry</cite></a> <a href="{up}enquiry/verdicts.html">Verdicts</a> '
-                f'<a href="{up}hume/premises.html">Premises</a> <a href="{up}hume/">Explorer</a> '
-                f'<a href="{up}ethics/">Spinoza</a> <a href="{site.REPO}">Source</a>')
-
-    def page(title, body, script=""):
-        return site.page(title, body, 1, script, nav=nav("../"), foot=foot)
+    def page(title, body, depth, script=""):
+        nav = site.section_nav("../" * depth, "hume", "Hume", "enquiry", "Enquiry")
+        return site.page(title, body, depth, script, nav=nav, foot=foot)
 
     def url(t):
         return f'{site.REPO}/blob/{site.SHA}/{thms[t]["file"]}#L{thms[t]["line"]}'
@@ -88,8 +84,8 @@ def build(site, write):
     def source(t):
         return f' <a href="{url(t)}"><code>{escape(t)}</code></a>' if t else ""
 
-    (out / "enquiry").mkdir(parents=True, exist_ok=True)
-    (out / "hume").mkdir(parents=True, exist_ok=True)
+    hume = out / "hume"
+    (hume / "enquiry").mkdir(parents=True, exist_ok=True)
 
     ids = sorted(claims, key=order)
     for i, cid in enumerate(ids):
@@ -99,7 +95,7 @@ def build(site, write):
         extra = ""
         for f in premises:
             if cid in f["props"]:
-                extra += (f'<p><b>Premise added:</b> {escape(f["premise"])} <a href="../hume/premises.html">{escape(f["title"])}</a></p>'
+                extra += (f'<p><b>Premise added:</b> {escape(f["premise"])} <a href="../premises.html">{escape(f["title"])}</a></p>'
                           f'<p><b>Source:</b> {escape(f["source"])}</p>')
         for r in repairs:
             if r["prop"] == cid:
@@ -129,7 +125,7 @@ def build(site, write):
 </div>
 {blocks}
 <div class="prose"><h2>The text</h2>{text}<p>{REVIEW}</p></div>"""
-        (out / "enquiry" / f"{cid}.html").write_text(page(f"Enquiry {label(cid)}", body), encoding="utf-8")
+        (hume / "enquiry" / f"{cid}.html").write_text(page(f"Enquiry {label(cid)}", body, 2), encoding="utf-8")
 
     pre = "".join(f'<button type="button" class="node premise" data-id="{k}" style="width:auto;padding-inline:.4rem">{escape(n)}</button>'
                   for k, (n, _) in principles.items())
@@ -149,8 +145,8 @@ def build(site, write):
 <h2>Principles</h2>
 <div class="grid">{pre}</div>
 <div class="map">{"".join(columns)}</div>"""
-    script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../map.js"></script>'
-    (out / "enquiry" / "index.html").write_text(page("Map of the Enquiry", body, script), encoding="utf-8")
+    script = f'<script type="application/json" id="graph">{json.dumps(graph)}</script>\n<script src="../../map.js"></script>'
+    (hume / "enquiry" / "index.html").write_text(page("Map of the Enquiry", body, 2, script), encoding="utf-8")
 
     counts = Counter((section(c), v["v"]) for c, v in verdicts.items())
     total = Counter(v["v"] for v in verdicts.values())
@@ -158,7 +154,7 @@ def build(site, write):
                    for k, t in enumerate(SECTIONS, 1))
     lists = ""
     for status, title, meaning in site.STATUSES:
-        items = "".join(f'<li><a href="{f["prop"]}.html">{label(f["prop"])}</a>: {escape(f["title"])}. {escape(f["note"])}</li>'
+        items = "".join(f'<li><a href="enquiry/{f["prop"]}.html">{label(f["prop"])}</a>: {escape(f["title"])}. {escape(f["note"])}</li>'
                         for f in sorted(findings, key=lambda f: order(f["prop"])) if f["status"] == status)
         if items:
             lists += f"<h2>{title}</h2><p>{meaning.replace('Spinoza', 'Hume')}</p><ul>{items}</ul>"
@@ -169,15 +165,15 @@ def build(site, write):
 {hume_key(site)}
 <p class="prose">{REVIEW}</p>
 <div class="prose">{lists}</div>"""
-    (out / "enquiry" / "verdicts.html").write_text(page("Hume: verdicts", body), encoding="utf-8")
+    (hume / "index.html").write_text(page("Hume: verdicts", body, 1), encoding="utf-8")
 
-    where = lambda f: ", ".join(f'<a href="../enquiry/{p}.html">{label(p)}</a>' for p in f["props"])
+    where = lambda f: ", ".join(f'<a href="enquiry/{p}.html">{label(p)}</a>' for p in f["props"])
     index = "".join(f'<tr><th><a href="#f{i}">{escape(f["title"])}</a></th><td>{len(f["props"])}</td><td>{escape(f["source"])}</td></tr>'
                     for i, f in enumerate(premises))
     fams = "".join(f'<h2 id="f{i}">{escape(f["title"])}</h2><p class="lead">{escape(f["premise"])}</p><p><b>Used in:</b> {where(f)}</p>'
                    f'<p><b>Source:</b> {escape(f["source"])}</p><p><b>Cost or limit:</b> {escape(f["cost"])}</p><p><b>Lean:</b>{source(f["thm"])}</p>'
                    for i, f in enumerate(premises))
-    fixes = "".join(f'<li><a href="../enquiry/{r["prop"]}.html">{label(r["prop"])}</a>, {site.OUTCOMES[r["outcome"]].lower()}: {escape(r["text"])}{source(r["thm"])}</li>'
+    fixes = "".join(f'<li><a href="enquiry/{r["prop"]}.html">{label(r["prop"])}</a>, {site.OUTCOMES[r["outcome"]].lower()}: {escape(r["text"])}{source(r["thm"])}</li>'
                     for r in repairs)
     body = f"""<h1>Premises and repairs</h1>
 <div class="prose">
@@ -187,7 +183,7 @@ def build(site, write):
 <ul>{fixes}</ul>
 {fams}
 </div>"""
-    (out / "hume" / "premises.html").write_text(page("Hume: premises and repairs", body), encoding="utf-8")
+    (hume / "premises.html").write_text(page("Hume: premises and repairs", body, 1), encoding="utf-8")
     print(f"Hume: {len(claims)} arguments, {len(thms)} theorems, {dict(total)}")
 
 

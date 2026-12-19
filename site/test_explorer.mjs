@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const { PREMISES, p5, search, theorem } = require("../docs/spinoza/lab.js");
+const { PREMISES, p5, search, theorem } = require("../docs/spinoza/explorer/lab.js");
 const { dependents } = require("../docs/map.js");
 const keys = ["D", "O", "S", "G", "N", "E"];
 assert.deepStrictEqual(Object.keys(PREMISES), keys);
