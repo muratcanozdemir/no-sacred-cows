@@ -9,7 +9,7 @@
 {"status":"known","prop":"4p35","title":"\"Good for human nature\" is not \"good for each\"","thm":"E4.p35_needs_common_good","note":"Spinoza answers in the note to P34 and P36."},
 {"status":"known","prop":"4p72","title":"A narrower rule than \"never deceive\" can be universal","thm":"E4.p72_narrow_rule","note":"A known difficulty (Garrett, Nadler). Pruss holds the narrower rule defeats itself another way, which the countermodel does not address."},
 {"status":"known","prop":"5p35","title":"God's intellectual love against V, P17","thm":"E5.p35_against_p17","note":"Melamed is reported to call it an apparent flat contradiction."},
-{"status":"unfound","prop":"4p3","title":"A stronger thing for every thing does not give \"infinitely surpassed\"","thm":"E4.p3_needs_unbounded","note":""},
+{"status":"unfound","prop":"4p3","title":"A stronger thing for every thing does not give \"infinitely surpassed\"","thm":"E4.p3_needs_unbounded","note":"It does if the external causes act together and their powers add."},
 {"status":"unfound","prop":"4p4","title":"The reductio applies I, P21 where it does not reach","thm":"E4.p4_needs_bridge","note":"Bennett objects to P4 on other grounds."},
 {"status":"unfound","prop":"5p33","title":"Eternity does not pass from cause to effect by I, Axiom 3 alone","thm":"E5.p33_needs_inheritance","note":"I, P21-P22 may supply what is needed."},
 {"status":"unsearched","prop":"3p3","title":"An effect of adequate and inadequate ideas together","thm":"e3p3_needs_one_source","note":""},

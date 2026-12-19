@@ -419,3 +419,29 @@ the praise is given. See the next survey.
   follows from God as affected by a particular idea. This is weak evidence: the
   searches were short, and neither Bennett's book nor a commentary on Part IV was
   read. Spinoza's own I, P28 draws the distinction the objection uses.
+
+## Eleventh survey: premises and repairs (19 December 2026)
+
+Sources for the premises added where a demonstration needs one, and for the
+charitable readings of propositions that fail as written. Only the passages named
+were located, by keyword; none of these works was read through.
+
+| Source | Passage read | Used for |
+|---|---|---|
+| Spinoza, *On the Improvement of the Understanding*, Elwes ([Gutenberg 1016](https://www.gutenberg.org/ebooks/1016)) | sections 34-35, 92 | idea of an idea; knowing effects through causes |
+| Descartes, Second Replies, geometrical exposition, [J. Bennett's version](https://www.earlymoderntexts.com/assets/pdfs/descartes1642_1.pdf) | axioms 1-10 | causes of everything; what a cause contains |
+| Descartes, *Principles*, Bennett's version, [Part 1](https://www.earlymoderntexts.com/assets/pdfs/descartes1644part1.pdf) and [Part 2](https://www.earlymoderntexts.com/assets/pdfs/descartes1644part2.pdf) | I.26-27, I.53, I.60-62 (in part), II.37, II.41 | indefinite; principal attribute; distinctions; persistence |
+| Hobbes, *Leviathan* ([Gutenberg 3207](https://www.gutenberg.org/ebooks/3207)) | introduction; chapter 2 | likeness of passions; inertia; decaying sense |
+| Aristotle, *Posterior Analytics*, tr. Mure ([MIT](http://classics.mit.edu/Aristotle/posterior.mb.txt)) | I.3 | infinite regress |
+| Spinoza, Letter 12, [Bennett's version](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661.pdf) | the kinds of infinite | IV, P3 |
+
+Bennett's versions are paraphrasing translations, not literal ones.
+
+**Not read:** Maimonides, Crescas, the scholastic manuals Spinoza knew (Suarez,
+Burgersdijk, Heereboord), and Spinoza's *Principles of Descartes's Philosophy*.
+Several premises marked "none found" may have sources there.
+
+**Not searched:** whether any of the repairs is already in the commentary. In
+particular the joint-power reading of IV, P3 (`E4.p3_joint`) and the use of
+IV, P36 for P35 (`E4.p35_by_p36`; Spinoza's own note to P34 and P36 points this
+way).

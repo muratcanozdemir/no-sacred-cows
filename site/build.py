@@ -28,6 +28,7 @@ STATUSES = [
     ("known", "Already known", "Others made these points first."),
     ("withdrawn", "Withdrawn", "Claimed here, then found to be wrong or answered by Spinoza."),
 ]
+OUTCOMES = {"resolved": "Resolved by a charitable reading", "costly": "Resolved at a cost", "unresolved": "Not resolved"}
 REVIEW = ("The verdicts are one reading of the Lean theorems by an AI model (Claude), "
           "not reviewed by a Spinoza scholar.")
 
@@ -97,7 +98,7 @@ def page(title, body, depth=0, script=""):
 <link rel="stylesheet" href="{up}pages.css">
 </head>
 <body>
-<header class="wrap top"><a href="{up or './'}"><strong>No sacred cows</strong></a><nav><a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}spinoza/">Explorer</a> <a href="{REPO}">Source</a></nav></header>
+<header class="wrap top"><a href="{up or './'}"><strong>No sacred cows</strong></a><nav><a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}premises.html">Premises</a> <a href="{up}spinoza/">Explorer</a> <a href="{REPO}">Source</a></nav></header>
 <main class="wrap">
 {body}
 </main>
@@ -123,6 +124,13 @@ def main():
     props = {p["id"]: p for p in load("ethics.json")}
     verdicts, findings, thms = load("verdicts.json"), load("findings.json"), theorems()
     assert set(props) == set(verdicts), set(props) ^ set(verdicts)
+    premises, repairs = load("premises.json"), load("repairs.json")
+    # the project's rule: every "needs a premise" is collected, every "fails" is retried
+    for verdict, covered in (("premise", [p for f in premises for p in f["props"]]), ("fails", [r["prop"] for r in repairs])):
+        wanted = {p for p, v in verdicts.items() if v["v"] == verdict}
+        assert set(covered) == wanted and len(covered) == len(wanted), (verdict, set(covered) ^ wanted)
+    for entry in premises + repairs:
+        assert not entry["thm"] or entry["thm"] in thms, entry["thm"]
 
     mine = {}
     for pid, v in verdicts.items():
@@ -157,6 +165,39 @@ def main():
     def link(node, up=""):
         return f'<a href="{up}{node}.html">{label(node)}</a>' if node in props else f"<span>{label(node)}</span>"
 
+    def source(name, up=""):
+        t = thms[name]
+        return f' <a href="{REPO}/blob/{SHA}/{t["file"]}#L{t["line"]}"><code>{escape(name)}</code></a>'
+
+    def extra(pid):
+        out = ""
+        for f in premises:
+            if pid in f["props"]:
+                out += f'<p><b>Premise added:</b> {escape(f["premise"])} <a href="../premises.html">{escape(f["title"])}</a></p>'
+        for r in repairs:
+            if r["prop"] == pid:
+                out += f'<p><b>{OUTCOMES[r["outcome"]]}:</b> {escape(r["text"])}{source(r["thm"])}</p>'
+        return out
+
+    fams = ""
+    for f in premises:
+        where = ", ".join(f'<a href="ethics/{p}.html">{label(p)}</a>' for p in f["props"])
+        fams += (f'<h2>{escape(f["title"])}</h2><p class="lead">{escape(f["premise"])}</p><p><b>Used in:</b> {where}</p>'
+                 f'<p><b>Source:</b> {escape(f["source"] or "none found in what was read")}</p>'
+                 + (f'<p><b>Cost or limit:</b> {escape(f["cost"])}</p>' if f["cost"] else "")
+                 + (f'<p><b>Lean:</b>{source(f["thm"])}</p>' if f["thm"] else ""))
+    fixes = "".join(
+        f'<li><a href="ethics/{r["prop"]}.html">{label(r["prop"])}</a>, {OUTCOMES[r["outcome"]].lower()}: {escape(r["text"])}{source(r["thm"])}</li>'
+        for r in repairs)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "premises.html").write_text(page("Premises and repairs", f"""<h1>Premises and repairs</h1>
+<div class="prose">
+<p>What had to be added, gathered into {len(premises)} premises, with the nearest source found in Spinoza’s intellectual surroundings. Each is the weakest form found that lets the Lean proof go through; that none weaker would do has not been shown. “Related” means the source says something nearby, not the premise itself.</p>
+<h2 id="fails">Where the argument fails as written</h2>
+<ul>{fixes}</ul>
+{fams}
+</div>"""), encoding="utf-8")
+
     ids = list(props)
     for i, pid in enumerate(ids):
         p, v = props[pid], verdicts[pid]
@@ -173,6 +214,7 @@ def main():
 <h1>{label(pid)}</h1>
 <p class="lead">{escape(p["statement"])}</p>
 <p>{badge(v["v"])} {escape(v["note"] or VERDICTS[v["v"]][2])}</p>
+{extra(pid)}
 <h2>Demonstration</h2>
 {"".join(f"<p>{escape(x)}</p>" for x in p["proof"]) or "<p>None is given.</p>"}
 <p><b>Cites:</b> {", ".join(link(c) for c in sorted(cites[pid], key=order)) or "nothing found"}</p>

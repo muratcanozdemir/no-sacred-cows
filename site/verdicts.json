@@ -384,16 +384,18 @@
 "thm": []
 },
 "2p21": {
-"v": "open",
-"note": "Not proved. A finite mind with ideas of all its ideas must have repeats.",
+"v": "restates",
+"note": "A one-step instance of the note to P21.",
 "thm": [
+"E2.p21",
 "reflection_repeats"
 ]
 },
 "2p22": {
-"v": "open",
-"note": "Not proved. See P21.",
+"v": "follows",
+"note": "Takes P20 to hold of every idea in the mind.",
 "thm": [
+"E2.p22",
 "reflection_repeats"
 ]
 },
@@ -515,9 +517,10 @@
 "thm": []
 },
 "2p43": {
-"v": "open",
-"note": "Not proved. In a finite mind the ideas of ideas must repeat.",
+"v": "follows",
+"note": "Reads the idea of an idea as the idea itself, as the note to P21 does.",
 "thm": [
+"E2.p43",
 "p43_repeats"
 ]
 },
@@ -824,9 +827,12 @@
 "thm": []
 },
 "3p51": {
-"v": "open",
-"note": "Only shown consistent: an example where two are affected differently.",
-"thm": []
+"v": "restates",
+"note": "From the axiom after II, Lemma III, for an object that brings out the difference in constitution.",
+"thm": [
+"E3.p51_from_bodies",
+"E3.p51"
+]
 },
 "3p52": {
 "v": "follows",
@@ -1029,14 +1035,20 @@
 "thm": []
 },
 "4p33": {
-"v": "open",
-"note": "Only shown consistent: an example where one man's affect differs.",
-"thm": []
+"v": "follows",
+"note": "From III, P56.",
+"thm": [
+"E4.p33_from_p56",
+"E4.p33"
+]
 },
 "4p34": {
-"v": "open",
-"note": "Only shown consistent: an example of two who hate each other.",
-"thm": []
+"v": "follows",
+"note": "From III, P32.",
+"thm": [
+"E4.p34_from_rivalry",
+"E4.p34"
+]
 },
 "4p35": {
 "v": "fails",

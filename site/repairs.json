@@ -1,0 +1,56 @@
+[
+ {
+  "prop": "1p5",
+  "outcome": "unresolved",
+  "text": "Descartes' one principal attribute to each substance (Principles I.53) gives P5 but denies God many attributes. The other repairs found are equivalent to P5 given their companions.",
+  "thm": "p5_of_god"
+ },
+ {
+  "prop": "1p30",
+  "outcome": "resolved",
+  "text": "Read \"must comprehend the attributes and modifications, and nothing else\" as limiting what intellect comprehends, not as saying it comprehends all of them.",
+  "thm": "p30_nothing_else"
+ },
+ {
+  "prop": "1p36",
+  "outcome": "costly",
+  "text": "Keep the demonstration's citations, that each thing expresses God's power, and add that no power is idle.",
+  "thm": "E1.p36_by_power"
+ },
+ {
+  "prop": "2p7",
+  "outcome": "costly",
+  "text": "Read Axiom 4 both ways, as Emendation section 92 suggests. This orders ideas as things; it does not make ideas of one attribute's modes all the ideas there are.",
+  "thm": "parallel_from_converse"
+ },
+ {
+  "prop": "3p4",
+  "outcome": "costly",
+  "text": "Read the definition as holding throughout, or keep the law to simple things, as Descartes does (Principles II.41). The second leaves out people, who are composite.",
+  "thm": "p4_of_invariant"
+ },
+ {
+  "prop": "3p6",
+  "outcome": "costly",
+  "text": "Read \"endeavour\" as inertia, in the manner of Descartes' first law and Hobbes. P12 and P13 then no longer follow.",
+  "thm": "E3.p8"
+ },
+ {
+  "prop": "4p3",
+  "outcome": "resolved",
+  "text": "Let the external causes act together, their powers adding. They then exceed every multiple of a person's power, which is infinity in the sense of Letter 12.",
+  "thm": "E4.p3_joint"
+ },
+ {
+  "prop": "4p35",
+  "outcome": "resolved",
+  "text": "Restrict what reason seeks to understanding and use P36, which does not rest on P35.",
+  "thm": "E4.p35_by_p36"
+ },
+ {
+  "prop": "4p72",
+  "outcome": "unresolved",
+  "text": "It goes through if reason's recommendations cannot depend on circumstances, which is close to the conclusion.",
+  "thm": "E4.p72_if_circumstance_free"
+ }
+]

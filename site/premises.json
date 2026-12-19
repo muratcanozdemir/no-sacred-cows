@@ -1,0 +1,339 @@
+[
+ {
+  "title": "Everything has a cause",
+  "premise": "For each thing there is something that causes it or prevents it.",
+  "props": [
+   "1p7",
+   "1p11"
+  ],
+  "source": "Descartes, Second Replies, axiom 1: nothing exists of which one cannot ask what is its cause.",
+  "cost": "In P11 it also needs that nothing prevents God.",
+  "thm": "p7"
+ },
+ {
+  "title": "Attributes are kept apart",
+  "premise": "A mode involves the concept of no attribute but its own; an attribute is not shared out among substances.",
+  "props": [
+   "1p10",
+   "2p5",
+   "2p6",
+   "3p2"
+  ],
+  "source": "Related but not the same: Descartes, Principles I.53, one principal attribute to each substance. That version allows only one attribute each.",
+  "cost": "The stronger, Cartesian form is incompatible with God having many attributes.",
+  "thm": "p6_needs_only_own"
+ },
+ {
+  "title": "Substance or mode, nothing else",
+  "premise": "Whatever is not a substance is a mode of one.",
+  "props": [
+   "1p15"
+  ],
+  "source": "Spinoza's own I, A1 with D3 and D5.",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Attributes are productive and distinct",
+  "premise": "Something follows under each attribute, and no mode falls under two.",
+  "props": [
+   "1p16"
+  ],
+  "source": "",
+  "cost": "Gives infinitely many things, not all.",
+  "thm": "shared_mode_not_infinite"
+ },
+ {
+  "title": "Nature is necessary and settles the modes",
+  "premise": "God's nature is the same however things are, and it fixes which modes exist.",
+  "props": [
+   "1p27",
+   "1p29"
+  ],
+  "source": "",
+  "cost": "Close to the necessitarianism to be shown.",
+  "thm": "series_contingent"
+ },
+ {
+  "title": "Causal chains have the right shape",
+  "premise": "Chains among infinite modes end; chains among finite things do not.",
+  "props": [
+   "1p23",
+   "1p28"
+  ],
+  "source": "Aristotle, Posterior Analytics I.3, states the choice: a series either ends in primaries or runs on without end. It does not say which holds here.",
+  "cost": "The two halves pull opposite ways and must be kept to different kinds of mode.",
+  "thm": "p23_needs_wellfounded"
+ },
+ {
+  "title": "Infinity is inherited and unlimited",
+  "premise": "What follows absolutely from the infinite is limited by nothing of its kind, and passes infinity on.",
+  "props": [
+   "1p21",
+   "1p22"
+  ],
+  "source": "Related: Descartes' axiom 4, that whatever perfection a thing has is in its cause. It runs from effect to cause, not from cause to effect.",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Essence is finer than necessity",
+  "premise": "Two necessary things can have different essences.",
+  "props": [
+   "1p20",
+   "1p24",
+   "1p34"
+  ],
+  "source": "",
+  "cost": "A hyperintensional notion of essence, which the modal reading lacks.",
+  "thm": "essence_is_any_necessary_existence"
+ },
+ {
+  "title": "Wholes are conceived through parts",
+  "premise": "A whole is conceived through its parts.",
+  "props": [
+   "1p12",
+   "1p13"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": "indivisible_short"
+ },
+ {
+  "title": "Intellect is not God himself",
+  "premise": "Intellect is something distinct from God absolutely considered.",
+  "props": [
+   "1p31"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Effects are conceived only through their causes",
+  "premise": "To conceive one thing through another is for the second to cause the first.",
+  "props": [
+   "1p25"
+  ],
+  "source": "Emendation, section 92: knowing an effect is nothing but acquiring a more perfect knowledge of its cause.",
+  "cost": "Morrison holds the converse of A4 is never stated in the Ethics and offers another premise.",
+  "thm": "p25_needs_converse"
+ },
+ {
+  "title": "Ideas and the ways of knowing",
+  "premise": "Thoughts fall under Thought, ideas are told apart by their objects, and there is one kind of way to know oneself.",
+  "props": [
+   "2p1",
+   "2p2",
+   "2p4",
+   "2p19",
+   "2p23"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Identity from inseparability",
+  "premise": "Things that cannot be or be conceived apart are one.",
+  "props": [
+   "2p49"
+  ],
+  "source": "Descartes, Principles I.60-62, distinguishes real, modal and conceptual distinctness; mutual inseparability rules out only a real one.",
+  "cost": "Spinoza needs more than Descartes's test gives.",
+  "thm": "E2.p49_needs_identity"
+ },
+ {
+  "title": "One subject to each affection",
+  "premise": "An affection of the body perceived by the mind occurs in that body alone.",
+  "props": [
+   "2p13"
+  ],
+  "source": "",
+  "cost": "Fails for a part and its whole unless excluded.",
+  "thm": "p13_needs_one_subject"
+ },
+ {
+  "title": "The mind is finite",
+  "premise": "A mind has finitely many ideas, and causes of particular ideas never loop.",
+  "props": [
+   "2p24",
+   "2p25",
+   "2p27",
+   "2p30",
+   "2p31"
+  ],
+  "source": "The Ethics, II, P15: the mind is composed of a great number of ideas. Aristotle, Posterior Analytics I.3: an infinite series cannot be traversed.",
+  "cost": "It also removes every adequate idea of a particular thing.",
+  "thm": "loop_allows_adequate"
+ },
+ {
+  "title": "Common notions depend on nothing",
+  "premise": "A common notion is not caused by ideas of particular things.",
+  "props": [
+   "2p38",
+   "2p39",
+   "2p47"
+  ],
+  "source": "Related: Descartes' common notions, the name he gives his axioms in the Second Replies.",
+  "cost": "Amounts to innateness.",
+  "thm": "p38_not_from_particulars"
+ },
+ {
+  "title": "One idea to each effect",
+  "premise": "Each effect follows from one idea.",
+  "props": [
+   "3p1",
+   "3p3"
+  ],
+  "source": "Related: Descartes' axiom 4 speaks of the first and adequate cause of a thing.",
+  "cost": "Excludes joint causes.",
+  "thm": "e3p3_needs_one_source"
+ },
+ {
+  "title": "What destroys a part destroys the whole",
+  "premise": "If two things are parts of one subject and one destroys the other, the subject destroys itself.",
+  "props": [
+   "3p5"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "To persist is to seek increase",
+  "premise": "A thing strives for whatever raises its power, not only to go on as it is.",
+  "props": [
+   "3p12",
+   "3p13"
+  ],
+  "source": "None in the inertia laws read: Descartes, Principles II.37, and Hobbes, Leviathan 2, give only persistence.",
+  "cost": "This is the step beyond inertia.",
+  "thm": "p12_needs_more"
+ },
+ {
+  "title": "Affects do not depend on tense",
+  "premise": "The body's disposition is the same whether the image is of past, present or future.",
+  "props": [
+   "3p18"
+  ],
+  "source": "Against it, Hobbes, Leviathan 2: the longer since the sense of an object, the weaker the imagination of it.",
+  "cost": "Contrary to IV, P9-P10, which make distance weaken affects.",
+  "thm": ""
+ },
+ {
+  "title": "Likeness transmits affects",
+  "premise": "To represent the affect of a body like one's own is to have a like affect.",
+  "props": [
+   "3p27"
+  ],
+  "source": "Hobbes, Leviathan, introduction: the likeness of one man's passions to another's lets each read the others by reading himself. Hobbes offers it as a way of knowing, not of catching the affect.",
+  "cost": "",
+  "thm": "E3.p27_needs_imitation"
+ },
+ {
+  "title": "Degrees pass through",
+  "premise": "The strength of one affect rises with the strength of what feeds it, and affects toward one object add.",
+  "props": [
+   "3p21",
+   "3p31"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": "E3.p31_needs_addition"
+ },
+ {
+  "title": "Hold the object fixed",
+  "premise": "Affects are compared for one object.",
+  "props": [
+   "3p57"
+  ],
+  "source": "",
+  "cost": "A repair of the statement more than a premise.",
+  "thm": "E3.p57_needs_same_object"
+ },
+ {
+  "title": "From a particular idea to an attribute",
+  "premise": "What follows from God as affected by a given person's idea follows from the attribute absolutely.",
+  "props": [
+   "4p4"
+  ],
+  "source": "",
+  "cost": "As a general rule it would leave no finite things.",
+  "thm": "E4.p4_needs_bridge"
+ },
+ {
+  "title": "Affects have a measurable intensity",
+  "premise": "Intensity is what asserts an object's existence less what excludes it.",
+  "props": [
+   "4p9",
+   "4p10",
+   "4p11",
+   "4p12",
+   "4p13"
+  ],
+  "source": "Hobbes, Leviathan 2: imagination is decaying sense, obscured by present objects.",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Nothing that agrees is indifferent",
+  "premise": "What agrees with our nature is good or bad, never neither.",
+  "props": [
+   "4p31"
+  ],
+  "source": "Argued by Spinoza from III, P6.",
+  "cost": "",
+  "thm": ""
+ },
+ {
+  "title": "Death is thought of only through fear",
+  "premise": "Whoever thinks of death fears it.",
+  "props": [
+   "4p67"
+  ],
+  "source": "",
+  "cost": "Strong: it rules out calm thought of death.",
+  "thm": ""
+ },
+ {
+  "title": "The idea of a passion is the passion",
+  "premise": "An affect and the idea of it are the same.",
+  "props": [
+   "5p3"
+  ],
+  "source": "II, P21, note; Emendation, sections 34-35, on the idea of an idea.",
+  "cost": "",
+  "thm": "E5.p3_needs_identity"
+ },
+ {
+  "title": "The eternal idea belongs to the mind",
+  "premise": "The eternal idea of the body's essence in God is part of the human mind.",
+  "props": [
+   "5p23"
+  ],
+  "source": "",
+  "cost": "",
+  "thm": "E5.p23_needs_belonging"
+ },
+ {
+  "title": "Eternity passes to effects",
+  "premise": "What an eternal thing causes is eternal.",
+  "props": [
+   "5p33"
+  ],
+  "source": "The Ethics' own I, P21-P22 give it for what follows absolutely or through infinite modes.",
+  "cost": "",
+  "thm": "E5.p33_needs_inheritance"
+ },
+ {
+  "title": "Intellectual love is not the affect",
+  "premise": "God's love involves no passage to greater perfection.",
+  "props": [
+   "5p35"
+  ],
+  "source": "The note to V, P33 says as much: it lacks the transition that defines pleasure.",
+  "cost": "It then is not love as III defines it.",
+  "thm": "E5.p35_against_p17"
+ }
+]
