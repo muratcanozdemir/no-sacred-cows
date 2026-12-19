@@ -140,21 +140,13 @@ Gallois, Szabó, McGlynn, Lennon, Cummins, McCracken, Rickless.
 thesis on likeness (the sites refused automated access); Gallois (1974);
 Peacocke (1985); Winkler (1989); Rickless (2013).
 
-## Planned results
+## Results and their standing
 
-First models for §8, §22 to §30, §48 and §124 are in the Lean files here. §4,
-§10, §15, §135 to §142 and the argument-by-argument pass are not done.
+The list is in `site/berkeley/findings.json`. "Known" is marked where a source
+above makes the point. The others were not searched for, except as follows, and
+none is claimed as new.
 
-Failures are to come from models, not from two predicates chosen to differ.
-
-| Where | Question | Standing |
-|---|---|---|
-| §4 | Exactly which premise about perceiving the argument needs | known |
-| §8 | What a likeness relation must satisfy for only ideas to be like ideas; a structure-preserving likeness as the rival | principle known to be unargued; the model not searched for |
-| §22, §23 | Narrow and wide scope, and the Fitch collapse, checked by machine | known |
-| §10, §15 | Inseparability in conception against inseparability in fact | not searched for |
-| §25 | What "only what is perceived" must cover for passivity to follow | partly known |
-| §26 to §30, §146 | Had-by and caused-by kept apart; a world where sense ideas have no cause, or several causes | ambiguity known |
-| §45 to §48 | Actual, possible and divine perception as three accounts of persistence, and where they part | known in outline |
-| §135 to §142 | Whether the argument against matter also removes spiritual substance | known objection |
-| §123 to §132 | Finitely many perceivable parts against infinite divisibility | not searched for |
+- §10: one search for the converse objection found nothing that states it. D.
+  Flage has an article on §10 ("Berkeley's *Principles*, Section 10"), not read.
+- §12: that number is relative to the unit without being mental is, from memory
+  and unchecked here, Frege's point (*Grundlagen* §22).

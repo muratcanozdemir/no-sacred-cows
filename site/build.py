@@ -340,6 +340,8 @@ def home():
 <p><cite>Meditations on the First Philosophy</cite>, the arguments of all six Meditations.</p>
 <h2><a href="leibniz/">Leibniz</a></h2>
 <p><cite>Monadology</cite>, the arguments of all ninety sections.</p>
+<h2><a href="berkeley/">Berkeley</a></h2>
+<p><cite>A Treatise Concerning the Principles of Human Knowledge</cite>, the arguments of Part I.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

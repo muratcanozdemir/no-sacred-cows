@@ -1,0 +1,37 @@
+[
+ {
+  "prop": "1a10",
+  "outcome": "resolved",
+  "text": "Read it as §99 puts it: where the extension is, there is the colour too. That is the premise the argument needs.",
+  "thm": "extended_in_mind",
+  "source": "Principles §99"
+ },
+ {
+  "prop": "1a12",
+  "outcome": "unresolved",
+  "text": "That a number is relative to a unit, and the unit picked out by a collection of ideas put together by the mind, gives at most that the choice of unit is ours.",
+  "thm": "unit_relativity_not_mental",
+  "source": "Principles §12"
+ },
+ {
+  "prop": "1a13",
+  "outcome": "resolved",
+  "text": "Read it with §15: the argument shows only that figure is no better placed than colour, and does not prove either to be nowhere outside.",
+  "thm": "sense_does_not_say_which",
+  "source": "Principles §15"
+ },
+ {
+  "prop": "2a5",
+  "outcome": "costly",
+  "text": "Add that no finite extension has infinitely many parts, as §124 does. The argument then runs only against opponents who keep endless divisibility and also hold that sharper sense enlarges without limit.",
+  "thm": "endless_parts_not_endless_extent",
+  "source": "Principles §123, §124"
+ },
+ {
+  "prop": "2a12",
+  "outcome": "costly",
+  "text": "Read it as: a word with no positive content says nothing. Then it shows that we cannot describe such a thing, not that there is none.",
+  "thm": "negations_not_nothing",
+  "source": "Principles §81"
+ }
+]

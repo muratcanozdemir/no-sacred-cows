@@ -43,6 +43,12 @@ BOOKS = [
                   3: ("III", "The two principles and God, §31–48"), 4: ("IV", "The world God chose, §49–60"),
                   5: ("V", "Bodies and living things, §61–82"), 6: ("VI", "The city of God, §83–90")},
      "accounts": {"of-substances": [1, 2], "of-god": [3], "of-the-world": [4, 5, 6]}},
+    {"slug": "berkeley", "folder": "Berkeley", "name": "Berkeley", "work": "treatise", "short": "Principles",
+     "title": "A Treatise Concerning the Principles of Human Knowledge", "text": "Project Gutenberg 4723", "translator": "", "extent": "all 156 sections of Part I",
+     "sections": {1: ("I", "The principles, §1–33"), 2: ("II", "Objections and replies, §34–84"),
+                  3: ("III", "Consequences, §85–100"), 4: ("IV", "Natural philosophy and mathematics, §101–134"),
+                  5: ("V", "Spirits and God, §135–156")},
+     "accounts": {"of-principles": [1], "of-objections": [2], "of-nature": [3, 4], "of-spirits": [5]}},
 ]
 
 

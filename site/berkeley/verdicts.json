@@ -1,0 +1,372 @@
+{
+ "1a1": {
+  "v": "premise",
+  "note": "Ideas that perceived one another would leave every idea perceived. It needs that no idea perceives.",
+  "thm": [
+   "perceiver_needs_more"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "The meaning offered covers what might be perceived as well as what is. To get actual perception it needs that whatever might be perceived is.",
+  "thm": [
+   "percipi_needs_actual",
+   "god_closes_the_gap"
+  ]
+ },
+ "1a3": {
+  "v": "premise",
+  "note": "It follows with one relation of perceiving. A representationalist has two, and needs only that what is immediately perceived is an idea.",
+  "thm": [
+   "objects_are_ideas",
+   "mediate_perception_refutes_identity"
+  ]
+ },
+ "1a4": {
+  "v": "restates",
+  "note": "That conception reaches no further than possible perception is the claim itself.",
+  "thm": [
+   "master"
+  ]
+ },
+ "1a5": {
+  "v": "follows",
+  "note": "Given that to exist is to be perceived.",
+  "thm": [
+   "unperceived_by_us"
+  ]
+ },
+ "1a6": {
+  "v": "follows",
+  "note": "If to have an idea is to perceive it.",
+  "thm": [
+   "no_unthinking_support"
+  ]
+ },
+ "1a7": {
+  "v": "premise",
+  "note": "If likeness is sameness of pattern, other things can share it. If it is sharing a quality, the principle says just that no quality of an idea belongs to anything else. That has to be added.",
+  "thm": [
+   "likeness_needs_more_than_structure",
+   "likeness_iff_no_shared_quality"
+  ]
+ },
+ "1a8": {
+  "v": "restates",
+  "note": "The second horn is the likeness principle again.",
+  "thm": [
+   "likeness_iff_no_shared_quality"
+  ]
+ },
+ "1a9": {
+  "v": "follows",
+  "note": "If extension and motion are only ideas.",
+  "thm": [
+   "no_unthinking_support"
+  ]
+ },
+ "1a10": {
+  "v": "fails",
+  "note": "The inference needs that whatever is extended has colour. As worded it says that whatever has colour is extended, which leaves colourless extension outside.",
+  "thm": [
+   "converse_refutes_mind_only",
+   "extended_in_mind"
+  ]
+ },
+ "1a11": {
+  "v": "premise",
+  "note": "A size can be settled while great and small are relative to a standard. It needs that what exists is great or small of itself, not only against a standard.",
+  "thm": [
+   "sized_but_not_great"
+  ]
+ },
+ "1a12": {
+  "v": "fails",
+  "note": "The number is fixed once the unit is, whoever counts.",
+  "thm": [
+   "unit_relativity_not_mental"
+  ]
+ },
+ "1a13": {
+  "v": "fails",
+  "note": "Two eyes can see different figures where one of them sees the true one.",
+  "thm": [
+   "relativity_refutes_mind_only"
+  ]
+ },
+ "1a14": {
+  "v": "follows",
+  "note": "The same appearances with different figures behind them cannot be read off.",
+  "thm": [
+   "sense_does_not_say_which"
+  ]
+ },
+ "1a15": {
+  "v": "open",
+  "note": "A relation of support has models. Whether that gives the word a meaning is the question.",
+  "thm": [
+   "support_has_a_model"
+  ]
+ },
+ "1a16": {
+  "v": "premise",
+  "note": "Bodies can be very probable without being entailed. It needs that reason gives knowledge only by necessary connexion.",
+  "thm": [
+   "likely_not_certain"
+  ]
+ },
+ "1a17": {
+  "v": "premise",
+  "note": "A common source would explain why minds agree without saying how it acts. It needs that only an account of the manner of production counts.",
+  "thm": [
+   "common_source_not_idle"
+  ]
+ },
+ "1a18": {
+  "v": "premise",
+  "note": "Needs that reasons depend on nothing but the ideas had.",
+  "thm": [
+   "same_reasons",
+   "outer_warrant_refutes_same_reasons"
+  ]
+ },
+ "1a19": {
+  "v": "premise",
+  "note": "It goes through if conceiving is truthful, conceiving something of a thing conceives the thing, and what is so of a thing could be so conceived. Without truthfulness, or with 'something is unconceived', it fails.",
+  "thm": [
+   "master",
+   "master_needs_truthful",
+   "master_needs_about",
+   "narrow_scope_survives",
+   "master_needs_shifted_content",
+   "about_needs_structured_contents"
+  ]
+ },
+ "1a20": {
+  "v": "premise",
+  "note": "Every quality of each idea may be perceived, none a power, and each idea still fix the next. It needs that to produce is to contain a perceived power.",
+  "thm": [
+   "passivity_needs_power_quality",
+   "rule_iff_same_successor",
+   "fresh_stream_has_rule"
+  ]
+ },
+ "1a21": {
+  "v": "premise",
+  "note": "Needs that every change among ideas has a cause.",
+  "thm": [
+   "uncaused_needs_a_premise"
+  ]
+ },
+ "1a22": {
+  "v": "follows",
+  "note": "If an idea could be like a spirit only by being active.",
+  "thm": [
+   "no_idea_of_spirit"
+  ]
+ },
+ "1a23": {
+  "v": "premise",
+  "note": "Needs that I produce nothing except by willing it knowingly, and that each idea has a cause.",
+  "thm": [
+   "unwilled_needs_all_willing",
+   "uncaused_needs_a_premise",
+   "owned_not_caused"
+  ]
+ },
+ "1a24": {
+  "v": "premise",
+  "note": "A cause for each idea is not one cause for all. It needs that order has a single author.",
+  "thm": [
+   "each_caused_not_one_cause"
+  ]
+ },
+ "1a25": {
+  "v": "follows",
+  "note": "Once reality is defined by the author, the marks are only signs of it.",
+  "thm": [
+   "marks_do_not_settle_reality"
+  ]
+ },
+ "2a1": {
+  "v": "follows",
+  "note": "The distinction can be drawn by author among ideas alone.",
+  "thm": [
+   "marks_do_not_settle_reality"
+  ]
+ },
+ "2a2": {
+  "v": "premise",
+  "note": "Needs that what holds of pain holds of the qualities of fire.",
+  "thm": [
+   "parity_needs_same_kind"
+  ]
+ },
+ "2a3": {
+  "v": "follows",
+  "note": "The same appearance with and without an outer thing decides nothing.",
+  "thm": [
+   "appearance_not_outness"
+  ]
+ },
+ "2a4": {
+  "v": "follows",
+  "note": "It claims only that this does not follow.",
+  "thm": [
+   "other_spirit_keeps"
+  ]
+ },
+ "2a5": {
+  "v": "fails",
+  "note": "Parts without end can stay within one length.",
+  "thm": [
+   "endless_parts_not_endless_extent"
+  ]
+ },
+ "2a6": {
+  "v": "premise",
+  "note": "Needs two ways of being in a mind, by attribute and by idea.",
+  "thm": [
+   "one_way_of_being_in_refutes_unextended",
+   "unextended_needs_two_ways"
+  ]
+ },
+ "2a7": {
+  "v": "follows",
+  "note": "The course of ideas is by itself one account of it, though a poor one.",
+  "thm": [
+   "phenomena_without_bodies"
+  ]
+ },
+ "2a8": {
+  "v": "premise",
+  "note": "A truth about what would be perceived is no present perception. It needs the second sense of 'exists' in §3.",
+  "thm": [
+   "percipi_needs_actual"
+  ]
+ },
+ "2a9": {
+  "v": "premise",
+  "note": "A course of visible ideas can lack any rule, and hidden states can supply one for any course whatever. It needs that the rules be of one particular kind.",
+  "thm": [
+   "visible_rule_needs_more",
+   "hidden_parts_give_any_course"
+  ]
+ },
+ "2a10": {
+  "v": "premise",
+  "note": "Needs that what neither acts, perceives, is perceived nor is anywhere is nothing.",
+  "thm": [
+   "negations_not_nothing"
+  ]
+ },
+ "2a11": {
+  "v": "premise",
+  "note": "That settles what some sense could give. It needs that there is no quality that none could.",
+  "thm": [
+   "unsensed_not_ideas"
+  ]
+ },
+ "2a12": {
+  "v": "fails",
+  "note": "A thing may lack every feature listed and still be something.",
+  "thm": [
+   "negations_not_nothing"
+  ]
+ },
+ "3a1": {
+  "v": "follows",
+  "note": "Where thing and idea are two, the same ideas allow different things; where they are one, they do not.",
+  "thm": [
+   "gap_allows_doubt",
+   "no_gap_no_doubt"
+  ]
+ },
+ "3a2": {
+  "v": "restates",
+  "note": "If time is counted in ideas, a time without ideas is ruled out by the count.",
+  "thm": [
+   "soul_always_thinks"
+  ]
+ },
+ "4a1": {
+  "v": "follows",
+  "note": "If everything in a sensible thing is perceived.",
+  "thm": [
+   "nothing_hidden"
+  ]
+ },
+ "4a2": {
+  "v": "follows",
+  "note": "Another rule agrees with everything observed and parts later.",
+  "thm": [
+   "no_demonstration_from_observation"
+  ]
+ },
+ "4a3": {
+  "v": "premise",
+  "note": "Needs that motion is nothing but change of relation between bodies.",
+  "thm": [
+   "one_body_cannot_move",
+   "lone_motion_needs_no_relation"
+  ]
+ },
+ "4a4": {
+  "v": "restates",
+  "note": "The requirement of force is put into what 'moved' means.",
+  "thm": [
+   "force_picks_the_mover"
+  ]
+ },
+ "4a5": {
+  "v": "open",
+  "note": "Its surface is not fixed by the water's motion against the pail, as he says of the other motions. It can be by motion against something else, and Berkeley gives no such account here.",
+  "thm": [
+   "bucket_not_fixed_by_pail"
+  ]
+ },
+ "4a6": {
+  "v": "premise",
+  "note": "Finitely many parts at each time allows endlessly many in all. It needs that an extension's parts are those perceived together.",
+  "thm": [
+   "finite_at_each_time_not_in_all"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "Needs that a spirit has nothing for an idea to copy but its activity.",
+  "thm": [
+   "no_idea_of_spirit",
+   "no_likeness_needs_bare_activity"
+  ]
+ },
+ "5a2": {
+  "v": "premise",
+  "note": "Needs that nature destroys only by dividing.",
+  "thm": [
+   "immortal_needs_only_dividing"
+  ]
+ },
+ "5a3": {
+  "v": "follows",
+  "note": "The same ideas allow another spirit and none, so the ideas alone are not immediate knowledge of one.",
+  "thm": [
+   "other_minds_not_entailed"
+  ]
+ },
+ "5a4": {
+  "v": "premise",
+  "note": "Needs that each has a cause, not merely an owner, and that one cause serves for all.",
+  "thm": [
+   "each_caused_not_one_cause",
+   "owned_not_caused"
+  ]
+ },
+ "5a5": {
+  "v": "premise",
+  "note": "Generality alone requires no pain. It needs that no equally good laws do without it.",
+  "thm": [
+   "general_laws_not_need_pain"
+  ]
+ }
+}

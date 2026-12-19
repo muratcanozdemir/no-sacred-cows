@@ -10,27 +10,29 @@ Build: `lake build`
 
 ## Site
 
-Five books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Six books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
 Understanding*, Kant's *Groundwork of the Metaphysics of Morals*, Descartes's
-*Meditations* and Leibniz's *Monadology*.
+*Meditations*, Leibniz's *Monadology* and Berkeley's *Principles*.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
 missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
-`site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`.
+`site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`,
+Berkeley's in `site/berkeley/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
-five texts (`site/ethics.json`, `site/hume/enquiry.json`,
-`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`), and writes `_site/`. Each philosopher has a subpath
-(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`), and the front page lists them. Each proposition has a page, and a map
+six texts (`site/ethics.json`, `site/hume/enquiry.json`,
+`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`, `site/berkeley/treatise.json`), and writes `_site/`. Each philosopher has a subpath
+(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`, `berkeley/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading, not
 reviewed by a Spinoza scholar.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
 with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
-`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`), and the site builds.
+`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`,
+`site/berkeley/Explorer.lean`), and the site builds.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
@@ -134,6 +136,31 @@ not the same as each being proved. The text is Latta's translation.
 `Leibniz/literature.md` says what was known and what was read. Summary:
 `Leibniz/writeup.md`. Accounts: `of-substances.md`, `of-god.md`, `of-the-world.md`
 in `Leibniz/`. Theorems that assume their point: `Leibniz/assumed.md`.
+
+## Berkeley, *A Treatise Concerning the Principles of Human Knowledge*
+
+All 156 sections of Part I, with 50 arguments as divided by us; the other
+sections are listed as carrying none. Each argument has a theorem or
+countermodel, which is not the same as each being proved. The Introduction is not
+formalised. The text is Project Gutenberg 4723.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 14 | 25 | 4 | 5 | 2 |
+
+| Result | Theorem |
+|---|---|
+| Three premises about conceiving leave nothing unconceived (§23, after Kearns) | `master` |
+| Contents as bare propositions make conceiving anything conceive everything | `about_needs_structured_contents` |
+| The inseparability argument states the converse of what it needs (§10) | `converse_refutes_mind_only` |
+| Likeness as shared quality is the conclusion it is brought to support (§8) | `likeness_iff_no_shared_quality` |
+| Hidden parts give a rule for any course of ideas (§60 to §66) | `hidden_parts_give_any_course` |
+| A cause for each idea is not one cause for all (§29, §30) | `each_caused_not_one_cause` |
+
+`Berkeley/literature.md` says what was known and what was read. Summary:
+`Berkeley/writeup.md`. Accounts: `of-principles.md`, `of-objections.md`,
+`of-nature.md`, `of-spirits.md` in `Berkeley/`. Theorems that assume their point:
+`Berkeley/assumed.md`.
 
 ## Spinoza: coverage
 
