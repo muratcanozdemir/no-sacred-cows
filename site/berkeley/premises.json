@@ -1,0 +1,225 @@
+[
+ {
+  "title": "No idea perceives",
+  "premise": "What perceives is not an idea.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Principles §27 and §139: spirit is active, ideas passive.",
+  "cost": "It rules out by premise the mind as a bundle of ideas.",
+  "thm": "perceiver_needs_more"
+ },
+ {
+  "title": "Possible perception is actual",
+  "premise": "Whatever a sensible thing might be perceived to be, some spirit perceives.",
+  "props": [
+   "1a2",
+   "2a8"
+  ],
+  "source": "Three Dialogues III: unperceived things exist in another mind. Related: Principles §48.",
+  "cost": "It needs God first, and the Principles argues to God later (§29).",
+  "thm": "god_closes_the_gap"
+ },
+ {
+  "title": "One way of perceiving",
+  "premise": "Whatever is perceived, mediately or not, is an idea.",
+  "props": [
+   "1a3"
+  ],
+  "source": "Related: §8, which answers the two-way account by the likeness principle.",
+  "cost": "It is what the representationalist denies.",
+  "thm": "mediate_perception_refutes_identity"
+ },
+ {
+  "title": "Likeness is shared quality, and no quality is shared",
+  "premise": "Things are alike only by having a quality in common, and no quality of an idea belongs to what is not an idea.",
+  "props": [
+   "1a7"
+  ],
+  "source": "Related: the notebooks (PC 377), that things are not alike till compared, reported in the SEP.",
+  "cost": "It is the conclusion against matter in another form.",
+  "thm": "likeness_iff_no_shared_quality"
+ },
+ {
+  "title": "Size is great or small",
+  "premise": "What exists with a size is great or small of itself.",
+  "props": [
+   "1a11"
+  ],
+  "source": "Related: the Introduction's rejection of abstract ideas, cited at §11.",
+  "cost": "Outside that rejection it has little to recommend it.",
+  "thm": "sized_but_not_great"
+ },
+ {
+  "title": "Knowledge needs necessity",
+  "premise": "Reason gives knowledge of existence only by necessary connexion.",
+  "props": [
+   "1a16"
+  ],
+  "source": "Principles §18; related: Locke's limits on knowledge of body (Essay 4.3).",
+  "cost": "It would also deny knowledge of other finite spirits, which §145 allows by effects.",
+  "thm": "likely_not_certain"
+ },
+ {
+  "title": "Explanation gives the manner",
+  "premise": "A supposition explains only if it says how the effect is produced.",
+  "props": [
+   "1a17"
+  ],
+  "source": "Principles §19, from the materialists' own confession.",
+  "cost": "§105 later counts reduction to rules as explanation, with no manner given.",
+  "thm": "common_source_not_idle"
+ },
+ {
+  "title": "Reasons are inside",
+  "premise": "What reason one has for a belief depends only on the ideas one has.",
+  "props": [
+   "1a18"
+  ],
+  "source": "Related: Descartes's dreaming argument.",
+  "cost": "A causal account of warrant denies it.",
+  "thm": "outer_warrant_refutes_same_reasons"
+ },
+ {
+  "title": "Distinct conceivability",
+  "premise": "Conception is truthful, conceiving of a thing how it is conceives it, and how a sensible thing is could be so conceived.",
+  "props": [
+   "1a19"
+  ],
+  "source": "Kearns (2021). Related: Principles §5.",
+  "cost": "It entails that everything is conceived, so whoever doubts that doubts the premise as much.",
+  "thm": "master"
+ },
+ {
+  "title": "Producing is containing power",
+  "premise": "A thing produces only if a power is among its perceived qualities.",
+  "props": [
+   "1a20"
+  ],
+  "source": "Principles §25 and §27.",
+  "cost": "It settles beforehand what causing is.",
+  "thm": "passivity_needs_power_quality"
+ },
+ {
+  "title": "Every change has a cause",
+  "premise": "Each idea that arises or changes has a cause.",
+  "props": [
+   "1a21",
+   "1a23",
+   "5a4"
+  ],
+  "source": "Principles §26. Related: the principle of sufficient reason, as in Descartes, Spinoza and Leibniz.",
+  "cost": "At §146 the support offered is that ideas cannot subsist by themselves, which shows they are had, not caused (Bennett).",
+  "thm": "uncaused_needs_a_premise"
+ },
+ {
+  "title": "Order has one author",
+  "premise": "Ideas in regular order are all produced by one spirit.",
+  "props": [
+   "1a24"
+  ],
+  "source": "Principles §146, from harmony and correspondence.",
+  "cost": "A design inference, not a demonstration.",
+  "thm": "each_caused_not_one_cause"
+ },
+ {
+  "title": "Fire is like pain",
+  "premise": "What holds of pain's being in the mind holds of the qualities that come with it.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Three Dialogues I, where heat and pain are argued to be one.",
+  "cost": "It rests on that argument, outside the Principles.",
+  "thm": "parity_needs_same_kind"
+ },
+ {
+  "title": "Two ways of being in a mind",
+  "premise": "A quality can be in a mind by way of idea without being its attribute.",
+  "props": [
+   "2a6"
+  ],
+  "source": "Principles §49.",
+  "cost": "The second way is named and not explained.",
+  "thm": "unextended_needs_two_ways"
+ },
+ {
+  "title": "God's rules run over mechanisms",
+  "premise": "The laws of nature connect the visible effect with parts that would be seen on looking.",
+  "props": [
+   "2a9"
+  ],
+  "source": "Principles §62; related: Malebranche, as the SEP reports.",
+  "cost": "It is a choice among rules that would all give regularity.",
+  "thm": "hidden_parts_give_any_course"
+ },
+ {
+  "title": "The wholly negative is nothing",
+  "premise": "What neither acts, perceives, is perceived nor is anywhere does not exist.",
+  "props": [
+   "2a10"
+  ],
+  "source": "Related: Principles §68 and §80.",
+  "cost": "It is the denial of unknown things, put generally.",
+  "thm": "negations_not_nothing"
+ },
+ {
+  "title": "No quality beyond sense",
+  "premise": "Every quality is one that some sense could show.",
+  "props": [
+   "2a11"
+  ],
+  "source": "Related: §78, 'all possible ideas whatsoever'.",
+  "cost": "It excludes by premise the unknown qualities of §77.",
+  "thm": "unsensed_not_ideas"
+ },
+ {
+  "title": "Motion is a relation",
+  "premise": "To move is only to change relation to another body.",
+  "props": [
+   "4a3"
+  ],
+  "source": "Principles §112, from the idea of motion including relation; against Newton's Scholium.",
+  "cost": "Rotation is then to be explained by other bodies (§114).",
+  "thm": "lone_motion_needs_no_relation"
+ },
+ {
+  "title": "Parts are what is perceived at once",
+  "premise": "An extension has no parts but those perceived in it together.",
+  "props": [
+   "4a6"
+  ],
+  "source": "Principles §124, with §3.",
+  "cost": "Geometry's divisible lines become signs for larger ones (§128).",
+  "thm": "finite_at_each_time_not_in_all"
+ },
+ {
+  "title": "Spirit is only activity",
+  "premise": "A spirit has no quality but its activity for anything to resemble.",
+  "props": [
+   "5a1"
+  ],
+  "source": "Principles §138.",
+  "cost": "Existence and unity, which ideas also seem to have, must not count (§142).",
+  "thm": "no_likeness_needs_bare_activity"
+ },
+ {
+  "title": "Nature destroys only by division",
+  "premise": "Whatever perishes naturally perishes by coming apart.",
+  "props": [
+   "5a2"
+  ],
+  "source": "Principles §141. Related: Leibniz, Monadology §4.",
+  "cost": "God can still annihilate, as §141 says.",
+  "thm": "immortal_needs_only_dividing"
+ },
+ {
+  "title": "No painless laws as good",
+  "premise": "No system of laws as simple and as useful does without the pains there are.",
+  "props": [
+   "5a5"
+  ],
+  "source": "Related: Malebranche's general volitions; Leibniz, Theodicy.",
+  "cost": "It is the whole of the theodicy.",
+  "thm": "general_laws_not_need_pain"
+ }
+]

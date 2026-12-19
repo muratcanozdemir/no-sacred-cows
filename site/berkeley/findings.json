@@ -1,0 +1,51 @@
+[
+ {
+  "prop": "1a10",
+  "status": "unsearched",
+  "title": "The argument from inseparability states the converse of what it needs",
+  "thm": "converse_refutes_mind_only",
+  "note": "§99 states it the needed way round. Flage has an article on §10 that was not read."
+ },
+ {
+  "prop": "1a19",
+  "status": "known",
+  "title": "The master argument collapses possible into actual conception",
+  "thm": "master",
+  "note": "Kearns (2021), after Church and Fitch."
+ },
+ {
+  "prop": "1a19",
+  "status": "unsearched",
+  "title": "With contents as bare propositions, conceiving anything conceives everything",
+  "thm": "about_needs_structured_contents",
+  "note": "A point about how to formalise it."
+ },
+ {
+  "prop": "1a7",
+  "status": "unsearched",
+  "title": "Likeness as shared quality makes the principle the conclusion",
+  "thm": "likeness_iff_no_shared_quality",
+  "note": "The proof is little more than unpacking the definition."
+ },
+ {
+  "prop": "1a3",
+  "status": "known",
+  "title": "The first argument needs one relation of perceiving",
+  "thm": "mediate_perception_refutes_identity",
+  "note": "Set out in the SEP entry on Berkeley."
+ },
+ {
+  "prop": "1a13",
+  "status": "known",
+  "title": "Relativity does not show a quality is nowhere outside",
+  "thm": "relativity_refutes_mind_only",
+  "note": "Berkeley says so himself, §15."
+ },
+ {
+  "prop": "5a4",
+  "status": "known",
+  "title": "Having an idea and causing it are run together",
+  "thm": "owned_not_caused",
+  "note": "Bennett, 'Berkeley and God' (1965)."
+ }
+]

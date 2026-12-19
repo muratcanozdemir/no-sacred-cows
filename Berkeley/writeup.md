@@ -1,0 +1,61 @@
+# Unconceived: what a proof checker asks of Berkeley
+
+## The question
+
+What has to be assumed to get from "we perceive only ideas" to a world with no
+matter in it and a God behind its order? I wrote the arguments of Part I of the
+*Principles* in Lean, a language whose proofs are checked by machine.
+
+This does not show whether Berkeley is right. It shows what has to be assumed for
+a conclusion to follow, in one translation of his words into logic. The division
+into 50 arguments is mine. With the sections listed as carrying none, it accounts
+for all 156.
+
+## How to read a result
+
+- **A proof** shows that a conclusion follows from the stated premises.
+- **A countermodel** is a small made-up situation where the premises hold and the
+  conclusion fails. It shows that the conclusion does not follow from *those*
+  premises.
+- Neither says anything about premises left out, or badly translated.
+
+Many theorems are very short. A short proof means that once the premise is
+written down there is little left to do; the content is in the premise.
+
+## Where it turns
+
+- **Conception** (`master`, `master_needs_truthful`, `master_needs_about`,
+  `master_needs_shifted_content`). Three premises leave nothing unconceived. The
+  argument is Kearns's reading, after Church and Fitch. It fails if one may
+  conceive falsely, or conceive what is so here without its being so where one
+  conceives it.
+- **Contents** (`about_needs_structured_contents`). If what is conceived is only
+  the set of situations where it is true, conceiving anything conceives
+  everything.
+- **Primary qualities** (`converse_refutes_mind_only`). "Where therefore the other
+  sensible qualities are, there must these be also" is the converse of what is
+  needed. §99 has it the needed way round.
+- **Likeness** (`likeness_iff_no_shared_quality`,
+  `likeness_needs_more_than_structure`). As shared quality the principle is the
+  conclusion; as shared pattern it is false.
+- **Number** (`unit_relativity_not_mental`). Varying with the unit is not varying
+  with the mind.
+- **Power** (`passivity_needs_power_quality`, `rule_iff_same_successor`). That no
+  power is perceived in an idea leaves ideas free to fix what follows them.
+- **Mechanism** (`hidden_parts_give_any_course`). Hidden parts supply a rule for
+  any course of ideas, so the need for rules picks out no mechanism.
+- **God** (`each_caused_not_one_cause`, `owned_not_caused`). A cause for each idea
+  is not one cause for all, and an owner is not a cause.
+
+## What was known
+
+The difficulties with the first argument, the master argument and §146 are known;
+`literature.md` says whose.
+
+## Limits
+
+The text is one transcription with its editor's notes. The Introduction, on
+abstract ideas, is not formalised, though several sections lean on it. The
+*Dialogues* were read only in passages. None of the standard monographs was
+obtained. The models are small; many only show that a premise does not follow by
+logic.

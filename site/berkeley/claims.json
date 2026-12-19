@@ -1,0 +1,578 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1,
+   2
+  ],
+  "claim": "Besides ideas there is something that perceives them.",
+  "quote": "there is likewise something which knows or perceives them",
+  "uses": []
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   3
+  ],
+  "claim": "The existence of a sensible thing is its being perceived.",
+  "quote": "Their ESSE is PERCIPI",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   4
+  ],
+  "claim": "Sensible objects cannot exist unperceived, since we perceive nothing but ideas.",
+  "quote": "what do we PERCEIVE BESIDES OUR OWN IDEAS OR SENSATIONS",
+  "uses": [
+   "1a2",
+   "percipi"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   5
+  ],
+  "claim": "A sensible object cannot even be conceived apart from being perceived.",
+  "quote": "my conceiving or imagining power does not extend beyond the possibility of real existence or perception",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "1a5",
+  "paras": [
+   6
+  ],
+  "claim": "What no created spirit perceives exists, if at all, in an eternal spirit's mind.",
+  "quote": "OR ELSE SUBSIST IN THE MIND OF SOME ETERNAL SPIRIT",
+  "uses": [
+   "1a2",
+   "percipi"
+  ]
+ },
+ {
+  "id": "1a6",
+  "paras": [
+   7
+  ],
+  "claim": "No unthinking substance can have the sensible qualities.",
+  "quote": "that therefore wherein colour, figure, and the like qualities exist must perceive them",
+  "uses": [
+   "1a1",
+   "1a3"
+  ]
+ },
+ {
+  "id": "1a7",
+  "paras": [
+   8
+  ],
+  "claim": "Nothing unperceived can resemble an idea.",
+  "quote": "an idea can be like nothing but an idea",
+  "uses": [
+   "1a3",
+   "likeness"
+  ]
+ },
+ {
+  "id": "1a8",
+  "paras": [
+   8
+  ],
+  "claim": "The originals of our ideas are perceivable, and so ideas, or else nothing like them.",
+  "quote": "whether those supposed originals or external things",
+  "uses": [
+   "1a7"
+  ]
+ },
+ {
+  "id": "1a9",
+  "paras": [
+   9
+  ],
+  "claim": "Matter, an unperceiving substance with extension and motion, is a contradiction.",
+  "quote": "the very notion of what is called MATTER or CORPOREAL SUBSTANCE, involves a contradiction",
+  "uses": [
+   "1a6",
+   "1a7"
+  ]
+ },
+ {
+  "id": "1a10",
+  "paras": [
+   10
+  ],
+  "claim": "Primary qualities cannot be conceived without secondary ones, so they too are only in the mind.",
+  "quote": "Where therefore the other sensible qualities are, there must these be also",
+  "uses": [
+   "1a4"
+  ]
+ },
+ {
+  "id": "1a11",
+  "paras": [
+   11
+  ],
+  "claim": "Extension outside the mind would be neither great nor small, and so nothing.",
+  "quote": "The extension therefore which exists without the mind is neither great nor small",
+  "uses": []
+ },
+ {
+  "id": "1a12",
+  "paras": [
+   12,
+   13
+  ],
+  "claim": "Number is the creature of the mind, since it varies with the unit.",
+  "quote": "That NUMBER is entirely THE CREATURE OF THE MIND",
+  "uses": []
+ },
+ {
+  "id": "1a13",
+  "paras": [
+   14
+  ],
+  "claim": "Figure and motion vary with the perceiver, and so are no more in matter than colour is.",
+  "quote": "cannot therefore be the images of anything SETTLED AND DETERMINATE WITHOUT THE MIND",
+  "uses": []
+ },
+ {
+  "id": "1a14",
+  "paras": [
+   15
+  ],
+  "claim": "Relativity shows only that sense does not tell us which quality is the object's.",
+  "quote": "we do not know by SENSE which is the TRUE extension or colour of the object",
+  "uses": [
+   "1a13"
+  ]
+ },
+ {
+  "id": "1a15",
+  "paras": [
+   16,
+   17
+  ],
+  "claim": "That matter supports extension has no meaning.",
+  "quote": "no distinct meaning annexed to them",
+  "uses": []
+ },
+ {
+  "id": "1a16",
+  "paras": [
+   18
+  ],
+  "claim": "Neither sense nor reason can give knowledge of external bodies.",
+  "quote": "there is ANY NECESSARY CONNEXION BETWIXT THEM AND OUR IDEAS",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "1a17",
+  "paras": [
+   19
+  ],
+  "claim": "Bodies would not explain how our ideas are produced, so there is no reason to suppose them.",
+  "quote": "the production of ideas or sensations in our minds can be no reason why we should suppose Matter",
+  "uses": [
+   "1a16"
+  ]
+ },
+ {
+  "id": "1a18",
+  "paras": [
+   20
+  ],
+  "claim": "We might have the same reasons to believe in bodies if there were none.",
+  "quote": "we might have the very same reasons to think there were that we have now",
+  "uses": [
+   "1a16"
+  ]
+ },
+ {
+  "id": "1a19",
+  "paras": [
+   22,
+   23
+  ],
+  "claim": "One cannot conceive a thing existing unconceived.",
+  "quote": "IT IS NECESSARY THAT YOU CONCEIVE THEM EXISTING UNCONCEIVED OR UNTHOUGHT OF",
+  "uses": [
+   "1a4"
+  ]
+ },
+ {
+  "id": "1a20",
+  "paras": [
+   25
+  ],
+  "claim": "Ideas are inactive: nothing of power is perceived in them, so they produce nothing.",
+  "quote": "there is nothing in them but what is perceived",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "1a21",
+  "paras": [
+   26
+  ],
+  "claim": "The cause of our ideas is an incorporeal active substance.",
+  "quote": "There is therefore some cause of these ideas",
+  "uses": [
+   "1a9",
+   "1a20"
+  ]
+ },
+ {
+  "id": "1a22",
+  "paras": [
+   27
+  ],
+  "claim": "There can be no idea of a spirit.",
+  "quote": "there can be no idea formed of a soul or spirit",
+  "uses": [
+   "1a7",
+   "1a20"
+  ]
+ },
+ {
+  "id": "1a23",
+  "paras": [
+   29
+  ],
+  "claim": "The ideas of sense are produced by some other will.",
+  "quote": "There is THEREFORE SOME OTHER WILL OR SPIRIT that PRODUCES THEM",
+  "uses": [
+   "1a21"
+  ]
+ },
+ {
+  "id": "1a24",
+  "paras": [
+   30
+  ],
+  "claim": "The order of the ideas of sense testifies to the wisdom of one Author.",
+  "quote": "a steadiness, order, and coherence",
+  "uses": [
+   "1a23"
+  ]
+ },
+ {
+  "id": "1a25",
+  "paras": [
+   33
+  ],
+  "claim": "Real things are ideas, distinguished by strength, order and coherence.",
+  "quote": "The ideas imprinted on the Senses by the Author of nature are called REAL THINGS",
+  "uses": [
+   "1a23"
+  ]
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   34,
+   35,
+   36
+  ],
+  "claim": "Nothing in nature is lost: the difference between realities and chimeras remains.",
+  "quote": "the distinction between realities and chimeras retains its full force",
+  "uses": [
+   "1a25"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   41
+  ],
+  "claim": "Real fire is no more outside the mind than real pain.",
+  "quote": "if real fire be very different from the idea of fire, so also is the real pain",
+  "uses": []
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   42,
+   43,
+   44
+  ],
+  "claim": "Seeing things at a distance does not show they are outside the mind.",
+  "quote": "in a DREAM we do oft perceive things as existing at a great distance off",
+  "uses": []
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   45,
+   46,
+   48
+  ],
+  "claim": "It does not follow that things are annihilated when we do not perceive them.",
+  "quote": "THERE MAY BE SOME OTHER SPIRIT THAT PERCEIVES THEM THOUGH WE DO NOT",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   47
+  ],
+  "claim": "On the materialists' principles bodies are infinite and shapeless.",
+  "quote": "EACH BODY THEREFORE, CONSIDERED IN ITSELF, IS INFINITELY EXTENDED",
+  "uses": []
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   49
+  ],
+  "claim": "Extension is in the mind without the mind's being extended.",
+  "quote": "it no more follows the soul or mind is extended",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "2a7",
+  "paras": [
+   50
+  ],
+  "claim": "Whatever is explained by matter can be explained without it.",
+  "quote": "there is not any one PHENOMENON explained on that supposition which may not as well be explained without it",
+  "uses": [
+   "1a17"
+  ]
+ },
+ {
+  "id": "2a8",
+  "paras": [
+   58,
+   59
+  ],
+  "claim": "That the earth moves means that we should see it move if suitably placed.",
+  "quote": "if we were placed in such and such circumstances",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "2a9",
+  "paras": [
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66
+  ],
+  "claim": "Hidden mechanisms serve as signs, needed for nature to act by rules.",
+  "quote": "it is necessary to the producing of things in a constant regular way according to the laws of nature",
+  "uses": [
+   "1a24"
+  ]
+ },
+ {
+  "id": "2a10",
+  "paras": [
+   67,
+   68,
+   69
+  ],
+  "claim": "An inert unknown substance is nowhere and supports nothing, so it is nothing.",
+  "quote": "how nearly this comes to the description of a nonentity",
+  "uses": [
+   "1a9"
+  ]
+ },
+ {
+  "id": "2a11",
+  "paras": [
+   77,
+   78
+  ],
+  "claim": "Qualities a new sense might show would also be ideas.",
+  "quote": "if we had a new sense it could only furnish us with new ideas or sensations",
+  "uses": [
+   "1a6"
+  ]
+ },
+ {
+  "id": "2a12",
+  "paras": [
+   79,
+   80,
+   81
+  ],
+  "claim": "Matter defined only by negations is a word without meaning, like 'nothing'.",
+  "quote": "use the word \"Matter\" in the same sense as other men use \"nothing,\"",
+  "uses": [
+   "2a10"
+  ]
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   86,
+   87,
+   88
+  ],
+  "claim": "Matter brings scepticism; if things are ideas, what we perceive is perfectly known.",
+  "quote": "there being nothing in them which is not perceived",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   97,
+   98
+  ],
+  "claim": "A spirit's time is the succession of its ideas, so the soul always thinks.",
+  "quote": "it is a plain consequence that the soul always thinks",
+  "uses": []
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   101,
+   102
+  ],
+  "claim": "There are no hidden essences of sensible things to be ignorant of.",
+  "quote": "there is in each object an inward essence",
+  "uses": [
+   "1a3",
+   "1a20"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   107
+  ],
+  "claim": "Laws of nature cannot be demonstrated, only relied on.",
+  "quote": "I do not say demonstrate",
+  "uses": [
+   "1a24"
+  ]
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   112
+  ],
+  "claim": "Motion is relative: a single body could not move.",
+  "quote": "if there was one only body in being it could not possibly be moved",
+  "uses": []
+ },
+ {
+  "id": "4a4",
+  "paras": [
+   113,
+   115
+  ],
+  "claim": "Of two bodies changing distance only the one that force acts on moves.",
+  "quote": "it may be that one only is moved",
+  "uses": [
+   "4a3"
+  ]
+ },
+ {
+  "id": "4a5",
+  "paras": [
+   114
+  ],
+  "claim": "The bucket experiment does not show a motion that is not relative.",
+  "quote": "has, I think, no motion at all",
+  "uses": [
+   "4a3",
+   "4a4"
+  ]
+ },
+ {
+  "id": "4a6",
+  "paras": [
+   123,
+   124,
+   125
+  ],
+  "claim": "No finite extension contains infinitely many parts.",
+  "quote": "I cannot resolve any one of my ideas into an infinite number of other ideas",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   135,
+   136,
+   137,
+   138,
+   139
+  ],
+  "claim": "Lacking an idea of spirit is no defect, and the word is not empty.",
+  "quote": "it ought not to be looked on as a defect in a human understanding",
+  "uses": [
+   "1a22"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   141
+  ],
+  "claim": "The soul is naturally immortal.",
+  "quote": "the soul of man is naturally immortal",
+  "uses": [
+   "1a20"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   145
+  ],
+  "claim": "Other finite spirits are known by their effects, not immediately.",
+  "quote": "we cannot know the existence of other spirits otherwise than by their operations",
+  "uses": [
+   "1a22"
+  ]
+ },
+ {
+  "id": "5a4",
+  "paras": [
+   146,
+   147
+  ],
+  "claim": "One eternal, wise and good Spirit causes the works of nature.",
+  "quote": "There is therefore some other Spirit that causes them",
+  "uses": [
+   "1a23",
+   "1a24"
+  ]
+ },
+ {
+  "id": "5a5",
+  "paras": [
+   151,
+   152,
+   153
+  ],
+  "claim": "Pain and defects follow from the general laws that are needed for our good.",
+  "quote": "is indispensably necessary to our well-being",
+  "uses": [
+   "4a2"
+  ]
+ }
+]
