@@ -43,3 +43,26 @@ theorem owned_not_caused :
   ⟨fun _ _ => True, fun _ _ => False, fun _ => ⟨(), trivial⟩, fun _ _ => id⟩
 
 end Berkeley
+namespace Berkeley
+
+/-- §25: every quality of each idea perceived, none of them a power, and yet
+each idea fixes the next. That ideas contain no power does not show they
+produce nothing, unless producing is a quality contained. -/
+theorem passivity_needs_power_quality :
+    ∃ (quality : Nat → Nat → Prop) (power : Nat → Prop) (next : Nat → Nat),
+      (∀ i q, quality i q → ¬ power q) ∧ (∀ i, next i ≠ i) :=
+  ⟨fun i q => q = 2 * i, fun q => q % 2 = 1, (· + 1),
+    fun i q (h : q = 2 * i) (odd : q % 2 = 1) => by omega, Nat.succ_ne_self⟩
+
+/-- §26: a succession of ideas with no cause of any of them. -/
+theorem uncaused_needs_a_premise :
+    ∃ causes : Bool → Nat → Prop, ∀ i, ¬ ∃ s, causes s i :=
+  ⟨fun _ _ => False, fun _ ⟨_, h⟩ => h⟩
+
+/-- §29: that I do not will an idea does not show that I do not produce it,
+unless all my producing is willing. -/
+theorem unwilled_needs_all_willing :
+    ∃ (wills produces : Unit → Unit → Prop), (∀ m i, ¬ wills m i) ∧ ∀ m i, produces m i :=
+  ⟨fun _ _ => False, fun _ _ => True, fun _ _ => id, fun _ _ => trivial⟩
+
+end Berkeley
