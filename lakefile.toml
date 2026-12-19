@@ -1,5 +1,5 @@
 name = "no-sacred-cows"
-defaultTargets = ["Spinoza", "Hume", "Kant"]
+defaultTargets = ["Spinoza", "Hume", "Kant", "Descartes"]
 
 [[lean_lib]]
 name = "Spinoza"
@@ -9,3 +9,6 @@ name = "Hume"
 
 [[lean_lib]]
 name = "Kant"
+
+[[lean_lib]]
+name = "Descartes"

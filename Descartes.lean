@@ -1,0 +1,9 @@
+import Descartes.Basic
+import Descartes.Doubt
+import Descartes.Cogito
+import Descartes.God
+import Descartes.Error
+import Descartes.Essence
+import Descartes.Body
+import Descartes.Circle
+import Descartes.Minds
