@@ -37,7 +37,7 @@ for burning volumes contains neither kind of reasoning (§12.10).
 | §12.7 | premise | Needs that the cosmic question is at least as hard as the homely one. | `H12.a7`, `H12.a7_needs_ordering` |
 | §12.8 | fails | Plain logic demonstrates about colours and shapes, as Hume's own case of injustice does. | `H12.a8_refutes_only_quantity` |
 | §12.9 | premise | Needs that the non-existence of anything, numbers included, is conceivable. | `H12.a9`, `H12.a9_needs_empty_world` |
-| §12.10 | open | The rule condemns itself if it is neither kind of reasoning. Whether it is a proposal or a proposition is the old question. | `H12.a10` |
+| §12.10 | open | The rule condemns itself if it is neither kind of reasoning. Millican takes Hume's Fork to be a conceptual truth; that would save the rule only if demonstration reached beyond quantity and number, which ¶131 denies. | `H12.a10`, `H12.a10_needs_narrow_abstract` |
 
 ## Premises, repairs and sources
 

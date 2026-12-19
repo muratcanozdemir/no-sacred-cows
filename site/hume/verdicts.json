@@ -409,12 +409,14 @@
  },
  "10a5": {
   "v": "fails",
-  "note": "Read of one report it is trivial (Earman). Read of a kind of witness it is true for yes-or-no reports and false for a lottery (Millican).",
+  "note": "Read of one report it is trivial (Earman). Read of a kind of witness it is enough to make a report credible, but not needed: it rightly decides yes-or-no reports and wrongly rejects a lottery (Millican).",
   "thm": [
    "H10.a5_token",
    "H10.a5_type",
    "H10.a5_refutes_maxim",
-   "H10.a5_revised"
+   "H10.a5_sufficient",
+   "H10.a5_revised",
+   "H10.a5_revised_needs_rarity"
   ]
  },
  "10a6": {
@@ -572,9 +574,10 @@
  },
  "12a10": {
   "v": "open",
-  "note": "The rule condemns itself if it is neither kind of reasoning. Whether it is a proposal or a proposition is the old question.",
+  "note": "The rule condemns itself if it is neither kind of reasoning. Millican takes Hume's Fork to be a conceptual truth; that would save the rule only if demonstration reached beyond quantity and number, which ¶131 denies.",
   "thm": [
-   "H12.a10"
+   "H12.a10",
+   "H12.a10_needs_narrow_abstract"
   ]
  }
 }
