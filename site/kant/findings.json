@@ -1,0 +1,86 @@
+[
+ {
+  "prop": "2a10",
+  "status": "known",
+  "title": "Harmless coordinating maxims are forbidden",
+  "thm": "Courts.every_choice_fails",
+  "note": "False negatives are widely discussed; Herman's examples (at second hand)."
+ },
+ {
+  "prop": "2a13",
+  "status": "unsearched",
+  "title": "A universal false promise pays if those in need are few and unmarked",
+  "thm": "Practice.universal_needs_common_need",
+  "note": "Kant says no one would believe; a lender who believes in proportion to the risk still lends."
+ },
+ {
+  "prop": "2a23",
+  "status": "unsearched",
+  "title": "Universal form leaves exactly egoism or concern for all",
+  "thm": "Reasons.egoism_or_all",
+  "note": "The egoist's objection is old; this classification was not searched for."
+ },
+ {
+  "prop": "3a7",
+  "status": "known",
+  "title": "Spontaneity in thought is not freedom of the will",
+  "thm": "K3.a7_needs_practical",
+  "note": "Tenenbaum, on Groundwork III."
+ },
+ {
+  "prop": "1a13",
+  "status": "known",
+  "title": "Conformity to law in general does not single out a test",
+  "thm": "K1.a13_refutes_unique",
+  "note": "The readings of contradiction are an old dispute (Korsgaard)."
+ },
+ {
+  "prop": "2a12",
+  "status": "known",
+  "title": "The suicide argument needs a teleological premise",
+  "thm": "K2.a12_needs_office",
+  "note": "Korsgaard."
+ },
+ {
+  "prop": "2a13",
+  "status": "known",
+  "title": "A maxim drawn narrowly enough passes",
+  "thm": "K2.a13_needs_wide_maxim",
+  "note": "The problem of relevant descriptions; Wood on false positives."
+ },
+ {
+  "prop": "2a14",
+  "status": "known",
+  "title": "The two arguments from the will need necessary ends",
+  "thm": "K2.a14_needs_necessary_end",
+  "note": "The SEP entry; Korsgaard."
+ },
+ {
+  "prop": "2a37",
+  "status": "known",
+  "title": "The formulas come apart on killing from hatred",
+  "thm": "K2.a37_refutes_equivalence",
+  "note": "Korsgaard on the practical reading. Wood calls the later formulas richer than the first."
+ },
+ {
+  "prop": "2a23",
+  "status": "unsearched",
+  "title": "Each valuing itself does not give each valuing all",
+  "thm": "K2.a23_refutes_step",
+  "note": "The regress argument has many critics; this form of the gap was not traced."
+ },
+ {
+  "prop": "2a32",
+  "status": "unsearched",
+  "title": "Laws each possible need not form a kingdom together",
+  "thm": "K2.a32_refutes_union",
+  "note": ""
+ },
+ {
+  "prop": "2a11",
+  "status": "known",
+  "title": "The law of nature is not the law of permission",
+  "thm": "K2.a11_refutes_equivalence",
+  "note": "Wood."
+ }
+]

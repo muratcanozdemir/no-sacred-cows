@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the universal law test decides</title>
+<meta name="description" content="Kant's Groundwork in Lean 4, with an interactive explorer of the universal law test.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<header class="wrap top"><a href="../../"><strong>No sacred cows</strong></a><nav><a href="../">Kant</a> <a href="../groundwork/">Map of the <cite>Groundwork</cite></a> <a href="../premises.html">Premises</a> <a href="./">Explorer</a> <a href="https://github.com/muratcanozdemir/no-sacred-cows">Source</a></nav></header>
+<main class="wrap">
+
+<div class="hero">
+<div>
+<h1>What the universal law test decides</h1>
+<p>Pick a maxim, make it a law, and ask two questions of the world that results.</p>
+<p><a href="#why">Read the write-up</a> · <a href="../groundwork/">The whole <cite>Groundwork</cite></a></p>
+</div>
+<section class="sheet" aria-labelledby="lab-h">
+<h2 id="lab-h">Which test, and of which maxim?</h2>
+<noscript><p>The explorer needs JavaScript. The write-up below does not.</p></noscript>
+<div id="maxims" class="row"></div>
+<div id="widths" class="row"></div>
+<p class="verdict" id="verdicts" role="status"></p>
+</section>
+</div>
+
+<div class="prose">
+<h2 id="why">The question</h2>
+<p>Kant says to act only on a maxim you can at the same time will to be a universal law. I wrote the arguments of the <cite>Groundwork</cite> in <a href="https://lean-lang.org">Lean</a>, where a machine checks each proof. This does not show whether Kant is right. It shows what must be assumed for a conclusion to follow, in one translation of his words into logic.</p>
+
+<h2>What the explorer shows</h2>
+<p>The lying promise is condemned both ways, as long as the law covers everyone the lender deals with. Drawn to fit only the one who asks, it passes (<a href="../groundwork/2a13.html">II.13</a>).</p>
+<p>Ending one’s life passes both. To condemn it Kant needs a purpose that nature has given self-love (<a href="../groundwork/2a12.html">II.12</a>).</p>
+<p>Killing a rival for a post and taking a tennis court while it is empty have the same form here: each pays only if others hold back. A test that looks at nothing but this form cannot tell them apart.</p>
+
+<h2>How many are in need?</h2>
+<p>A lender who cannot tell borrowers apart does not stop lending because some lie, only because too many do. A law of false promising for those in need defeats itself if they are a large enough share of borrowers, or if the lender can see who they are (<a href="../groundwork/2a13.html">II.13</a>).</p>
+
+<h2>Two more gaps</h2>
+<p>“Conformity to law in general” does not yet say which of these questions to ask (<a href="../groundwork/1a13.html">I.13</a>). And the formula of humanity condemns a killing from hatred that both questions let through (<a href="../groundwork/2a37.html">II.37</a>).</p>
+
+<h2>Limits</h2>
+<ul>
+<li>Each maxim is a few lines of logic. Real maxims carry more, and the verdict depends on how they are put.</li>
+<li>Only two readings of “contradiction” are shown. The teleological reading and the contradiction in the will need purposes that have to be supplied.</li>
+<li>The division of the <cite>Groundwork</cite> into arguments is mine, and no Kant scholar has reviewed the translation into Lean.</li>
+</ul>
+
+<h2>Check it yourself</h2>
+<p>With Lean 4.37.1, run <code>lake build</code>. The proofs declare no axioms of their own and leave nothing unfinished. See <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Kant/writeup.md">the summary</a> and <a href="https://github.com/muratcanozdemir/no-sacred-cows/blob/main/Kant/literature.md">what was read</a>.</p>
+</div>
+</main>
+<footer class="wrap foot"><span>Text: Kant’s <cite>Groundwork</cite>, tr. Abbott, Project Gutenberg 5682</span><a href="https://github.com/muratcanozdemir/no-sacred-cows/tree/main/Kant">Lean sources</a></footer>
+<script src="lab.js"></script>
+</body>
+</html>
