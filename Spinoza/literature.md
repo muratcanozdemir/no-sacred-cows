@@ -100,3 +100,44 @@ Lean this gives P33 if exactly one series is maximal (`p33_garrett`), and not if
 two tie (`maximality_needs_uniqueness`). Garrett also argues that Spinoza's
 "follows from" is not classical entailment, and suggests the whole series may
 itself be an infinite mode.
+
+## Second survey: P16 and the twelve propositions left (19 December 2026)
+
+Done before the Lean in `Infinity.lean`, `Essence.lean` and `Effects.lean`.
+
+| Source | Read |
+|---|---|
+| Elwes translation, Project Gutenberg 3800 | D1-D8, A1-A7, P9, P10, P16, P17, P19-P27, P30, P31, P34-P36 with demonstrations; P28 in part |
+| Nakamura's repository: `Definitions.lean`, `Axioms.lean`, `Propositions.lean`, `coverage.md` | in full, through a fetching tool |
+| Sierra Márquez (2017) | further passages on 1P15, P16, P19-P23, P28 |
+| SEP, "Spinoza's Modal Metaphysics", "Spinoza's Theory of Attributes", "Spinoza" | about the first 40,000 characters of each |
+| [Exponent Labs, counter-models for Nakamura's formalisation](https://lean-countermodel-vampire-spinoza.netlify.app/) | all, through a fetching tool |
+| Melamed, "The Building Blocks of Spinoza's Metaphysics"; Lin, "Spinoza on Powers and Abilities" | **not read** (access refused) |
+
+### P16
+
+- The demonstration: an intellect infers several properties from a definition,
+  more of them the more reality it expresses; God's essence has infinitely many
+  attributes; so infinitely many things follow, "that is, all things which can
+  fall within the sphere of infinite intellect".
+- SEP (modal metaphysics) reads the last clause as ontological plenitude.
+- Sierra Márquez states P16 as: there is a mode that depends on God and is
+  infinite. That is much weaker than the text.
+- A numerosity reading and a totality reading of "infinite" are distinguished in
+  a UNC dissertation (search summary only).
+- Melamed reads the modes here as God's *propria* (search summary only).
+- Tschirnhaus's objection and Spinoza's reply: Letters 82-83, above.
+- Nakamura does not state P16. We found no earlier formalisation that separates
+  "infinitely many" from "all". The search was short.
+
+### The other twelve
+
+- Nakamura defers P19-P27, P30, P31, P34 and P35, marks P9 as needing a measure
+  of reality, and gets P10 in one step from an added axiom.
+- Sierra Márquez covers P19-P23 in a dependence-graph language and stops there.
+- A description-logic paper covers P1-P15 (search summary only).
+- SEP (modal metaphysics) says P9 is claimed "without any explicit argument".
+- Lamy (1696) attacks P10: conceptually independent attributes would make
+  distinct substances (search summary only). The note to P10 answers the worry.
+- P33's note 1 separates necessity from a thing's essence and necessity from its
+  cause. P24 needs that distinction.

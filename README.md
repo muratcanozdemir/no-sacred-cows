@@ -58,7 +58,7 @@ Text used: Elwes translation, Project Gutenberg 3800.
 | God with every attribute does not fix which modes exist | `modes_not_fixed` |
 
 Monism comes from `monism_of_god` (no P5) or `p14` (with P5). Both take God's
-existence as a premise. Most of P8 to P36 is not formalised.
+existence as a premise. Many of P8 to P36 are formalised only in part.
 
 ## What follows from God (P16, P21, P28)
 
@@ -70,6 +70,28 @@ existence as a premise. Most of P8 to P36 is not formalised.
 | With unending derivations, they all do | `regress_follows_unending` |
 
 So it turns on whether "follows" requires a derivation that bottoms out.
+
+## Why anything follows (I, P16)
+
+| Result | Theorem |
+|---|---|
+| D6 alone allows that nothing follows | `definition_alone` |
+| Something under each attribute, and no shared modes, give infinitely many | `p16_infinitely` |
+| Without the second, one mode can serve every attribute | `shared_mode_not_infinite` |
+| "Infinitely many" does not give "all that can be conceived" | `infinitely_not_all` |
+
+## Reality, essence, power, intellect
+
+| Result | Theorem |
+|---|---|
+| D4 does not tie reality to number of attributes (P9) | `p9_needs_measure` |
+| Treating each attribute as its substance gives P10, and one attribute each | `p10_by_identity`, `identified_attributes_collapse` |
+| Essence as what holds in every world equals any necessary existence (P20, P34) | `essence_is_any_necessary_existence` |
+| Infinite modes come from attributes if their chains end (P23) | `p23`, `p23_needs_wellfounded` |
+| P24 needs more than D1 | `p24`, `d1_allows_caused_self_cause` |
+| A necessary cause determines in every world (P27) | `p27` |
+| P30's "nothing else" follows, its "must comprehend" does not from A6 | `p30_nothing_else`, `p30_not_all` |
+| P35, with power read as possibility, is P33 | `p35_iff_necessitarian` |
 
 ## Indivisibility (I, P12 and P13)
 

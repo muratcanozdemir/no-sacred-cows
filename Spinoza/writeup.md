@@ -115,8 +115,11 @@ The difficulty about finite things under P16, P21 and P28 is a standard one. See
 ## Open problems
 
 1. **P16.** What in the definition of God makes anything follow? Definition 6
-   says each attribute "expresses eternal and infinite essentiality". Nothing in
-   my translation captures "expresses".
+   alone is compatible with nothing following (`definition_alone`). Adding that
+   something follows under each attribute, and that no mode belongs to two,
+   gives infinitely many modes (`p16_infinitely`). It does not give "all that
+   can be conceived" (`infinitely_not_all`), which is what P16 goes on to say.
+   Both added premises are mine; "expresses" is still not captured.
 2. **Axiom 5.** I read "nothing in common" as "no shared attribute". Asked how
    God's intellect could cause ours while differing from it entirely in essence,
    Spinoza replied that effects generally differ from their causes so (Letter
@@ -126,8 +129,8 @@ The difficulty about finite things under P16, P21 and P28 is a standard one. See
 
 ## Limits
 
-- 12 of the 36 propositions of Part I are not formalised, and several others
-  only in part. The Appendix is not covered.
+- All 36 propositions of Part I are now addressed, but several only in part and
+  some only by showing what would have to be added. The Appendix is not covered.
 - Note I to P8 derives infinity from P7 together with the claim that finitude is
   a partial negation. My countermodel (`p8_not_from_p7`) leaves that second claim
   out, so it does not refute the note.

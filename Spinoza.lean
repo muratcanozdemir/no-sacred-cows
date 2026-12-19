@@ -12,3 +12,6 @@ import Spinoza.Ledger
 import Spinoza.Challenges
 import Spinoza.Morrison
 import Spinoza.Garrett
+import Spinoza.Infinity
+import Spinoza.Essence
+import Spinoza.Effects
