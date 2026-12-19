@@ -1,5 +1,36 @@
 [
  {
+  "title": "Ideas are settled images",
+  "premise": "An idea has the qualities it stands for, and is settled in every one.",
+  "props": [
+   "0a1",
+   "0a4"
+  ],
+  "source": "The UW reconstruction from Berkeley's draft: an impossibility cannot be conceived, and nothing abstract can exist. Related: Winkler and Pitcher, as Atherton's notes report.",
+  "cost": "It is the point at issue with Locke, whose idea only omits.",
+  "thm": "indeterminate_idea_needs_no_contradiction"
+ },
+ {
+  "title": "Conceiving is not attending",
+  "premise": "To consider one quality and disregard another is not to conceive them apart.",
+  "props": [
+   "0a2"
+  ],
+  "source": "Introduction §16 allows the attention; Principles §5 denies the separation.",
+  "cost": "Without it the denial of abstraction does not reach §10.",
+  "thm": "inseparable_iff_attention"
+ },
+ {
+  "title": "Ideas are transparent",
+  "premise": "Whatever is in an idea is noticed by whoever has it.",
+  "props": [
+   "0a10"
+  ],
+  "source": "Introduction §22; Principles §25, §87.",
+  "cost": "It is used again for the passivity of ideas.",
+  "thm": "transparency_needs_a_premise"
+ },
+ {
   "title": "No idea perceives",
   "premise": "What perceives is not an idea.",
   "props": [
@@ -48,7 +79,7 @@
   ],
   "source": "Related: the Introduction's rejection of abstract ideas, cited at §11.",
   "cost": "Outside that rejection it has little to recommend it.",
-  "thm": "sized_but_not_great"
+  "thm": "absolute_size_needs_more_than_comparison"
  },
  {
   "title": "Knowledge needs necessity",
@@ -120,7 +151,7 @@
   ],
   "source": "Principles §146, from harmony and correspondence.",
   "cost": "A design inference, not a demonstration.",
-  "thm": "each_caused_not_one_cause"
+  "thm": "pairwise_common_not_common"
  },
  {
   "title": "Fire is like pain",

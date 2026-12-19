@@ -44,11 +44,11 @@ BOOKS = [
                   5: ("V", "Bodies and living things, §61–82"), 6: ("VI", "The city of God, §83–90")},
      "accounts": {"of-substances": [1, 2], "of-god": [3], "of-the-world": [4, 5, 6]}},
     {"slug": "berkeley", "folder": "Berkeley", "name": "Berkeley", "work": "treatise", "short": "Principles",
-     "title": "A Treatise Concerning the Principles of Human Knowledge", "text": "Project Gutenberg 4723", "translator": "", "extent": "all 156 sections of Part I",
-     "sections": {1: ("I", "The principles, §1–33"), 2: ("II", "Objections and replies, §34–84"),
+     "title": "A Treatise Concerning the Principles of Human Knowledge", "text": "Project Gutenberg 4723", "translator": "", "extent": "the Introduction and all 156 sections of Part I",
+     "sections": {0: ("Intro", "Introduction: abstract ideas and language"), 1: ("I", "The principles, §1–33"), 2: ("II", "Objections and replies, §34–84"),
                   3: ("III", "Consequences, §85–100"), 4: ("IV", "Natural philosophy and mathematics, §101–134"),
                   5: ("V", "Spirits and God, §135–156")},
-     "accounts": {"of-principles": [1], "of-objections": [2], "of-nature": [3, 4], "of-spirits": [5]}},
+     "accounts": {"of-abstraction": [0], "of-principles": [1], "of-objections": [2], "of-nature": [3, 4], "of-spirits": [5]}},
 ]
 
 
@@ -143,7 +143,7 @@ def build(site, book, write):
                 extra += f'<p><b>{site.OUTCOMES[r["outcome"]]}:</b> {escape(r["text"])}{source(r["thm"])}</p>'
         link = lambda node: f'<a href="{node}.html">{named(node)}</a>' if node in claims else f"<span>{escape(name(node))}</span>"
         text = "".join(
-            f'<p><b>¶{n}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>{who}’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
+            f'<p><b>¶{paras[n].get("label", n)}</b> {escape(paras[n]["text"])}</p>' + "".join(f'<p><small>{who}’s note: {escape(t)}</small></p>' for t in paras[n]["notes"])
             for n in c["paras"])
         main_thm = thms[v["thm"][0]]
         hyps = "".join(f"<li><code>{escape(' '.join(h.split()))}</code></li>" for h in main_thm["hyps"])

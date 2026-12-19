@@ -16,10 +16,10 @@ bucket without an explanation.
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
 | III.1 | follows | Where thing and idea are two, the same ideas allow different things; where they are one, they do not. | `gap_allows_doubt`, `no_gap_no_doubt` |
-| III.2 | restates | If time is counted in ideas, a time without ideas is ruled out by the count. | `soul_always_thinks` |
+| III.2 | restates | A spirit's own count has no empty moment; another clock could. The count does the work. | `thoughtless_interval_needs_no_other_clock` |
 | IV.1 | follows | If everything in a sensible thing is perceived. | `nothing_hidden` |
 | IV.2 | follows | Another rule agrees with everything observed and parts later. | `no_demonstration_from_observation` |
-| IV.3 | premise | Needs that motion is nothing but change of relation between bodies. | `one_body_cannot_move`, `lone_motion_needs_no_relation` |
+| IV.3 | premise | Moving everything alike keeps every distance. It needs that motion is nothing but change of relation between bodies. | `whole_cannot_move`, `lone_motion_needs_no_relation` |
 | IV.4 | restates | The requirement of force is put into what 'moved' means. | `force_picks_the_mover` |
 | IV.5 | open | Its surface is not fixed by the water's motion against the pail, as he says of the other motions. It can be by motion against something else, and Berkeley gives no such account here. | `bucket_not_fixed_by_pail` |
 | IV.6 | premise | Finitely many parts at each time allows endlessly many in all. It needs that an extension's parts are those perceived together. | `finite_at_each_time_not_in_all` |

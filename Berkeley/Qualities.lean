@@ -19,33 +19,6 @@ theorem converse_refutes_mind_only :
   ⟨fun _ => True, (· = true), (· = true), fun _ _ => trivial, fun _ h => h,
     false, trivial, by decide⟩
 
-/-- §11: great and small relative to a standard. A thing can have a settled size
-and be, of itself, neither great nor small. -/
-theorem sized_but_not_great :
-    ∃ size : Unit → Nat, size () = 5 ∧
-      (∃ unit, unit < size ()) ∧ (∃ unit, size () < unit) :=
-  ⟨fun _ => 5, rfl, ⟨1, by decide⟩, ⟨10, by decide⟩⟩
-
-/-- §12: the number depends on the unit chosen, and is fixed once it is. No mind
-enters the count. -/
-theorem unit_relativity_not_mental :
-    ∃ count : Nat → Nat, count 36 = 1 ∧ count 12 = 3 ∧ count 1 = 36 :=
-  ⟨(36 / ·), rfl, rfl, rfl⟩
-
-/-- §14: that a thing looks different to two eyes does not show that it has no
-definite figure of its own. -/
-theorem relativity_refutes_mind_only :
-    ∃ (true_figure : Nat) (looks : Bool → Nat), looks true ≠ looks false ∧
-      looks true = true_figure :=
-  ⟨1, fun e => if e then 1 else 2, by decide, rfl⟩
-
-/-- §15: the same appearances with different figures behind them, so sense does
-not say which is the object's. -/
-theorem sense_does_not_say_which {W A : Type} (appears : W → A) (figure : W → Nat)
-    (v w : W) (same : appears v = appears w) (differ : figure v ≠ figure w) :
-    ¬ ∃ read : A → Nat, ∀ u, read (appears u) = figure u :=
-  fun ⟨read, h⟩ => differ (by rw [← h v, ← h w, same])
-
 /-- §16: the relation of support has models. That we have no picture of it does
 not make it inconsistent. -/
 theorem support_has_a_model :
@@ -77,5 +50,34 @@ theorem outer_warrant_refutes_same_reasons :
     ∃ (ideas : Bool → Unit) (warrant : Bool → Bool),
       ideas true = ideas false ∧ warrant true ≠ warrant false :=
   ⟨fun _ => (), id, rfl, by decide⟩
+
+/-- §11: if all that is observed of sizes is which exceeds which, doubling every
+size leaves every observation as it was. The absolute size cannot be read off,
+and there is one all the while. -/
+theorem absolute_size_needs_more_than_comparison {T : Type} (size : T → Nat)
+    (t : T) (positive : 0 < size t) :
+    (∀ a b, size a < size b ↔ 2 * size a < 2 * size b) ∧ 2 * size t ≠ size t :=
+  ⟨fun _ _ => by omega, by omega⟩
+
+/-- §12: how many there are depends on what is counted, and not on the order in
+which a mind takes the things up. -/
+theorem number_not_from_the_mind {T : Type} (of_kind : T → Bool) (one another : List T)
+    (same_things : one.Perm another) : one.countP of_kind = another.countP of_kind :=
+  same_things.countP_eq of_kind
+
+/-- §14, §15: eyes that can change places. If whatever can be seen with the true
+figure one way can equally be seen with it the other, no rule reads the figure
+off what the eyes report. -/
+theorem no_privileged_eye (read : Bool × Bool → Bool) :
+    ∃ figure reports, (reports = (true, false) ∨ reports = (false, true)) ∧
+      (reports.1 = figure ∨ reports.2 = figure) ∧ read reports ≠ figure := by
+  refine ⟨!read (true, false), (true, false), .inl rfl, ?_, ?_⟩
+  · cases read (true, false) <;> simp
+  · cases read (true, false) <;> simp
+
+/-- And yet in each case one of the two eyes is right: that no rule finds the
+figure does not show there is none. -/
+theorem relativity_refutes_mind_only :
+    ∀ figure : Bool, (true, false).1 = figure ∨ (true, false).2 = figure := by decide
 
 end Berkeley

@@ -9,8 +9,8 @@ borrowed or paid for. None of the standard monographs was obtained.
 Part I, §1 to §156, from
 [Project Gutenberg 4723](https://www.gutenberg.org/ebooks/4723). That text also
 prints notes recording readings of the 1710 edition; they are not part of the
-argument unless marked. The Introduction, on abstract ideas, is outside the
-scope. The *Three Dialogues* (1713,
+argument unless marked. The Introduction, on abstract ideas, §1 to §25, is
+included; its sections are cited as Intro.n for paragraphs. The *Three Dialogues* (1713,
 [Gutenberg 4724](https://www.gutenberg.org/ebooks/4724)) are used only where
 they restate or repair an argument.
 
@@ -92,6 +92,27 @@ Hylas's parity objection (*Dialogues* III): why keep spiritual substance and
 reject material? SEP reports the notebooks' "congeries" view as the road not
 taken.
 
+**Abstraction (Introduction; §5, §10, §99).** Berkeley denies that qualities
+which cannot exist apart can be conceived apart, and that there is an idea such
+as Locke's triangle, "all and none" of the kinds at once.
+
+- Atherton, as summarised in [notes on the paper](http://www.theotodman.com/AthertonBerkeleysAnti-abstractionism.pdf):
+  the attack is the foundation of §4 to §6 and §10. Berkeley allows selective
+  attention (Intro.16) and denies only thinking of extension with colour
+  annihilated.
+- Winkler and Pitcher, as the same notes report: what is impossible is
+  inconceivable. Atherton objects that this is circular for the use the
+  *Principles* makes of it.
+- From Berkeley's draft, quoted in a
+  [course handout](https://faculty.washington.edu/conormw/Teaching/Files/PhilMath/Winter_2015/Lectures/5_Handout_Berkeley_Abstract_Ideas.pdf)
+  following Jesseph: an impossibility cannot be conceived, and nothing abstract
+  can exist, so there is no idea of it. The handout adds that the idea is an
+  image.
+- Holden (2019), as Kearns and others report: Berkeley does not in general take
+  inconceivability by us to show impossibility.
+- Frege's and later objections to psychologism, and the earlier literature on
+  Locke's triangle, were not surveyed.
+
 ## Already known, and not to be claimed
 
 - The first argument needs that only ideas are perceived, and the
@@ -103,6 +124,9 @@ taken.
 - The clash of counterfactual existence with *esse est percipi*; God cannot have
   sensory ideas, pain among them (SEP).
 - Relativity does not show that no quality is the object's own (§15 itself).
+- Berkeley allows selective attention while denying abstraction (Atherton).
+- A particular idea can do a general one's work (Berkeley, Intro.12; Hume
+  praises it).
 
 ## Earlier formalisations
 
@@ -136,9 +160,15 @@ found or specifically searched for beyond that.
 **At second hand, from the sources above:** Winkler, Pitcher, Prior, Priest,
 Gallois, Szabó, McGlynn, Lennon, Cummins, McCracken, Rickless.
 
-**Not obtained:** Bartha (2022) and West's archived copy, and a Trinity College
+| *Principles*, Introduction | all 25 sections |
+| [IEP, "George Berkeley"](https://iep.utm.edu/george-berkeley-british-empiricist/) | the opening and the outline of the case against abstraction |
+| Notes on Atherton, and the course handout, above | all |
+
+**Not obtained:** Winkler (1989), whose second chapter is on abstract ideas: the
+one copy found is a restricted lending copy at the Internet Archive. Flage's
+article on §10 and book. Bartha (2022) and West's archived copy, and a Trinity College
 thesis on likeness (the sites refused automated access); Gallois (1974);
-Peacocke (1985); Winkler (1989); Rickless (2013).
+Peacocke (1985); Rickless (2013); Pappas (2000).
 
 ## Results and their standing
 
@@ -148,5 +178,8 @@ none is claimed as new.
 
 - §10: one search for the converse objection found nothing that states it. D.
   Flage has an article on §10 ("Berkeley's *Principles*, Section 10"), not read.
+- `inseparable_iff_attention` and `all_figures_iff_proved`: the ingredients,
+  selective attention and the generality of a particular diagram, are much
+  discussed; these exact statements were not searched for.
 - §12: that number is relative to the unit without being mental is, from memory
   and unchecked here, Frege's point (*Grundlagen* §22).

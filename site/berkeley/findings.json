@@ -7,6 +7,20 @@
   "note": "§99 states it the needed way round. Flage has an article on §10 that was not read."
  },
  {
+  "prop": "1a10",
+  "status": "unsearched",
+  "title": "§10 goes through just when colour cannot be disregarded",
+  "thm": "inseparable_iff_attention",
+  "note": "That Berkeley allows selective attention is well known (Atherton); the equivalence was not looked for."
+ },
+ {
+  "prop": "0a7",
+  "status": "unsearched",
+  "title": "The particular diagram is complete only with the abstract figure",
+  "thm": "all_figures_iff_proved",
+  "note": "A completeness argument for rules of the simplest kind."
+ },
+ {
   "prop": "1a19",
   "status": "known",
   "title": "The master argument collapses possible into actual conception",
