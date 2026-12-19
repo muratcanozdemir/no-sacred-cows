@@ -1,0 +1,579 @@
+[
+ {
+  "id": "1a1",
+  "paras": [
+   1,
+   2
+  ],
+  "claim": "There are simple substances, since there are compounds.",
+  "quote": "there must be simple substances, since there are compounds",
+  "uses": []
+ },
+ {
+  "id": "1a2",
+  "paras": [
+   3
+  ],
+  "claim": "What has no parts has no extension, shape or divisibility.",
+  "quote": "where there are no parts, there can be neither extension nor form",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "1a3",
+  "paras": [
+   4,
+   5
+  ],
+  "claim": "A simple substance cannot naturally perish or arise.",
+  "quote": "there is no conceivable way in which a simple substance can be destroyed by natural means",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a4",
+  "paras": [
+   6
+  ],
+  "claim": "A monad can begin or end only all at once.",
+  "quote": "a Monad can only come into being or come to an end all at once",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "1a5",
+  "paras": [
+   7
+  ],
+  "claim": "No created thing can change a monad from inside.",
+  "quote": "The Monads have no windows",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "1a6",
+  "paras": [
+   8
+  ],
+  "claim": "Monads must have qualities, or no change in things could be perceived.",
+  "quote": "no one state of things would be discernible from another",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "1a7",
+  "paras": [
+   9
+  ],
+  "claim": "No two monads are perfectly alike.",
+  "quote": "each Monad must be different from every other",
+  "uses": [
+   "1a6"
+  ]
+ },
+ {
+  "id": "1a8",
+  "paras": [
+   11
+  ],
+  "claim": "The natural changes of a monad come from a principle of its own.",
+  "quote": "the natural changes of the Monads come from an internal principle",
+  "uses": [
+   "1a5"
+  ]
+ },
+ {
+  "id": "1a9",
+  "paras": [
+   13
+  ],
+  "claim": "A monad's changes involve many things in one.",
+  "quote": "something changes and something remains unchanged",
+  "uses": [
+   "1a8"
+  ]
+ },
+ {
+  "id": "1a10",
+  "paras": [
+   16
+  ],
+  "claim": "Monads have a multiplicity in them, as we find our own soul has.",
+  "quote": "We have in ourselves experience of a multiplicity in simple substance",
+  "uses": [
+   "1a9"
+  ]
+ },
+ {
+  "id": "1a11",
+  "paras": [
+   17
+  ],
+  "claim": "Perception cannot be explained by figures and motions.",
+  "quote": "inexplicable on mechanical grounds",
+  "uses": []
+ },
+ {
+  "id": "2a1",
+  "paras": [
+   20
+  ],
+  "claim": "A soul in a swoon is more than a bare monad, since it comes out of it.",
+  "quote": "the soul is something more than a bare Monad",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a2",
+  "paras": [
+   21
+  ],
+  "claim": "A simple substance is never without perception.",
+  "quote": "it cannot continue to exist without being affected in some way",
+  "uses": [
+   "1a3"
+  ]
+ },
+ {
+  "id": "2a3",
+  "paras": [
+   22
+  ],
+  "claim": "The present state of a monad follows from the one before and is big with the next.",
+  "quote": "its present is big with its future",
+  "uses": [
+   "1a8"
+  ]
+ },
+ {
+  "id": "2a4",
+  "paras": [
+   23
+  ],
+  "claim": "We had perceptions just before we woke, though unaware of them.",
+  "quote": "one perception can in a natural way come only from another perception",
+  "uses": [
+   "2a3"
+  ]
+ },
+ {
+  "id": "2a5",
+  "paras": [
+   24
+  ],
+  "claim": "With nothing striking in our perceptions we should always be in a stupor.",
+  "quote": "we should always be in a state of stupor",
+  "uses": []
+ },
+ {
+  "id": "2a6",
+  "paras": [
+   26,
+   27,
+   28
+  ],
+  "claim": "Expecting from memory is not knowing by reason.",
+  "quote": "we expect that there will be daylight to-morrow",
+  "uses": []
+ },
+ {
+  "id": "3a1",
+  "paras": [
+   33,
+   34
+  ],
+  "claim": "Necessary truths are reached by analysis; contingent truths have opposites that are possible.",
+  "quote": "When a truth is necessary, its reason can be found by analysis",
+  "uses": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "3a2",
+  "paras": [
+   35
+  ],
+  "claim": "The opposite of a primary principle involves an express contradiction.",
+  "quote": "identical propositions, whose opposite involves an express contradiction",
+  "uses": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "3a3",
+  "paras": [
+   36,
+   37
+  ],
+  "claim": "The sufficient reason of contingent things lies outside their whole series.",
+  "quote": "the sufficient or final reason must be outside of the sequence",
+  "uses": [
+   "reason"
+  ]
+ },
+ {
+  "id": "3a4",
+  "paras": [
+   38
+  ],
+  "claim": "The final reason of things is in a necessary substance.",
+  "quote": "the final reason of things must be in a necessary substance",
+  "uses": [
+   "3a3"
+  ]
+ },
+ {
+  "id": "3a5",
+  "paras": [
+   39
+  ],
+  "claim": "There is only one God, and this God is sufficient.",
+  "quote": "there is only one God",
+  "uses": [
+   "3a4"
+  ]
+ },
+ {
+  "id": "3a6",
+  "paras": [
+   40
+  ],
+  "claim": "A substance with nothing outside it that is independent of it is without limits.",
+  "quote": "nothing outside of it being independent of it",
+  "uses": [
+   "3a5"
+  ]
+ },
+ {
+  "id": "3a7",
+  "paras": [
+   41
+  ],
+  "claim": "God is absolutely perfect.",
+  "quote": "God is absolutely perfect",
+  "uses": [
+   "3a6"
+  ]
+ },
+ {
+  "id": "3a8",
+  "paras": [
+   42
+  ],
+  "claim": "Creatures owe their perfections to God and their imperfections to their own nature.",
+  "quote": "their imperfections come from their own nature",
+  "uses": [
+   "3a7"
+  ]
+ },
+ {
+  "id": "3a9",
+  "paras": [
+   43,
+   44
+  ],
+  "claim": "Eternal truths and possibilities need an existing being to ground them.",
+  "quote": "this reality must needs be founded in something existing",
+  "uses": []
+ },
+ {
+  "id": "3a10",
+  "paras": [
+   45
+  ],
+  "claim": "The necessary being exists if it is possible.",
+  "quote": "He must necessarily exist, if He is possible",
+  "uses": [
+   "3a9"
+  ]
+ },
+ {
+  "id": "3a11",
+  "paras": [
+   45
+  ],
+  "claim": "God is possible, having no limits, no negation and so no contradiction.",
+  "quote": "nothing can interfere with the possibility of that which involves no limits",
+  "uses": [
+   "3a10"
+  ]
+ },
+ {
+  "id": "3a12",
+  "paras": [
+   45
+  ],
+  "claim": "God's existence is also proved from the existence of contingent beings.",
+  "quote": "we proved it also a posteriori",
+  "uses": [
+   "3a3"
+  ]
+ },
+ {
+  "id": "3a13",
+  "paras": [
+   46
+  ],
+  "claim": "Eternal truths do not depend on God's will.",
+  "quote": "necessary truths depend solely on His understanding",
+  "uses": []
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   51
+  ],
+  "claim": "One monad can depend on another only through God.",
+  "quote": "it is only by this means that the one can be dependent upon the other",
+  "uses": [
+   "1a5"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   52
+  ],
+  "claim": "Among creatures, activity and passivity are mutual.",
+  "quote": "activities and passivities are mutual",
+  "uses": [
+   "4a1"
+  ]
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   53
+  ],
+  "claim": "There must be a sufficient reason for God's choice of one world.",
+  "quote": "there must be a sufficient reason for the choice of God",
+  "uses": [
+   "reason"
+  ]
+ },
+ {
+  "id": "4a4",
+  "paras": [
+   54
+  ],
+  "claim": "The reason can lie only in the degrees of perfection of the worlds.",
+  "quote": "this reason can be found only in the fitness",
+  "uses": [
+   "4a3"
+  ]
+ },
+ {
+  "id": "4a5",
+  "paras": [
+   55
+  ],
+  "claim": "The best world exists because God knows, chooses and produces it.",
+  "quote": "the actual existence of the best",
+  "uses": [
+   "4a4"
+  ]
+ },
+ {
+  "id": "4a6",
+  "paras": [
+   56
+  ],
+  "claim": "Each monad is a living mirror of the whole universe.",
+  "quote": "a perpetual living mirror of the universe",
+  "uses": [
+   "1a5",
+   "5a1"
+  ]
+ },
+ {
+  "id": "4a7",
+  "paras": [
+   58
+  ],
+  "claim": "The harmony gives the greatest variety with the greatest order, and so the most perfection.",
+  "quote": "as great variety as possible, along with the greatest possible order",
+  "uses": [
+   "4a6"
+  ]
+ },
+ {
+  "id": "4a8",
+  "paras": [
+   59
+  ],
+  "claim": "The hypothesis is proved, since no one can show the universal harmony impossible.",
+  "quote": "unable to give any reason which could show the impossibility",
+  "uses": []
+ },
+ {
+  "id": "4a9",
+  "paras": [
+   60
+  ],
+  "claim": "No monad can be confined to representing only part of things.",
+  "quote": "nothing can confine it to the representing of only one part of things",
+  "uses": [
+   "4a3"
+  ]
+ },
+ {
+  "id": "4a10",
+  "paras": [
+   60
+  ],
+  "claim": "Monads are limited not in what they know but in how.",
+  "quote": "It is not as regards their object",
+  "uses": [
+   "4a9"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   61
+  ],
+  "claim": "Every body feels all that happens in the universe, so that one who sees all might read it there.",
+  "quote": "every body feels the effect of all that takes place in the universe",
+  "uses": []
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   62
+  ],
+  "claim": "The soul represents the universe in representing its body.",
+  "quote": "the soul also represents the whole universe in representing this body",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   63
+  ],
+  "claim": "The body of a living thing is always organic, since it mirrors an ordered universe.",
+  "quote": "there must be order in the body",
+  "uses": [
+   "4a6"
+  ]
+ },
+ {
+  "id": "5a4",
+  "paras": [
+   65
+  ],
+  "claim": "Matter is actually divided without end, or a portion could not express the universe.",
+  "quote": "otherwise it would be impossible for each portion of matter to express the whole universe",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "5a5",
+  "paras": [
+   66
+  ],
+  "claim": "In the smallest particle of matter there is a world of living things.",
+  "quote": "there is a world of creatures, living beings",
+  "uses": [
+   "5a4"
+  ]
+ },
+ {
+  "id": "5a6",
+  "paras": [
+   71,
+   72
+  ],
+  "claim": "No soul has a portion of matter attached to it for ever.",
+  "quote": "For all bodies are in a perpetual flux like rivers",
+  "uses": []
+ },
+ {
+  "id": "5a7",
+  "paras": [
+   76,
+   77
+  ],
+  "claim": "Not only the soul but the animal is indestructible.",
+  "quote": "but also the animal itself",
+  "uses": [
+   "1a3",
+   "5a6"
+  ]
+ },
+ {
+  "id": "5a8",
+  "paras": [
+   78,
+   79
+  ],
+  "claim": "Soul and body agree because both represent one universe.",
+  "quote": "they are all representations of one and the same universe",
+  "uses": [
+   "4a6"
+  ]
+ },
+ {
+  "id": "5a9",
+  "paras": [
+   80
+  ],
+  "claim": "Had Descartes known that total direction is conserved, he would have been led to pre-established harmony.",
+  "quote": "Had Descartes noticed this he would have come upon my system",
+  "uses": []
+ },
+ {
+  "id": "5a10",
+  "paras": [
+   81
+  ],
+  "claim": "Bodies act as if there were no souls, and souls as if there were no bodies.",
+  "quote": "bodies act as if (to suppose the impossible) there were no souls",
+  "uses": [
+   "5a8"
+  ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   84,
+   85,
+   86
+  ],
+  "claim": "All minds together make up the City of God, the most perfect state possible.",
+  "quote": "the most perfect State that is possible",
+  "uses": []
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   87,
+   88,
+   89
+  ],
+  "claim": "Sins bring their penalty and good deeds their reward through the order of nature.",
+  "quote": "sins must bear their penalty with them, through the order of nature",
+  "uses": [
+   "4a5"
+  ]
+ },
+ {
+  "id": "6a3",
+  "paras": [
+   90
+  ],
+  "claim": "The world could not be better, not only as a whole but for ourselves in particular.",
+  "quote": "not only as a whole and in general but also for ourselves in particular",
+  "uses": [
+   "4a5"
+  ]
+ }
+]

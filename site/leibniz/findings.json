@@ -1,0 +1,65 @@
+[
+ {
+  "prop": "1a1",
+  "status": "unsearched",
+  "title": "Units that no division reaches are consistent",
+  "thm": "units_without_last_part",
+  "note": "A model of what Leibniz tells De Volder. That monads are not parts is known (Rutherford)."
+ },
+ {
+  "prop": "1a7",
+  "status": "unsearched",
+  "title": "Mirroring allows twins",
+  "thm": "mirroring_allows_twins",
+  "note": "Black's two spheres, applied to §56."
+ },
+ {
+  "prop": "3a3",
+  "status": "unsearched",
+  "title": "A series explained member by member leaves open which series",
+  "thm": "series_not_fixed_by_members",
+  "note": "The point is Leibniz's own; only the model is ours."
+ },
+ {
+  "prop": "3a11",
+  "status": "known",
+  "title": "A second way to God's possibility needs the line of borrowed being to end",
+  "thm": "second_way_needs_the_line_to_end",
+  "note": "The argument is Leibniz's own (GP IV 406); only the model is ours."
+ },
+ {
+  "prop": "3a4",
+  "status": "known",
+  "title": "A necessary sufficient reason collapses contingency",
+  "thm": "necessary_reason_refutes_contingency",
+  "note": "Much discussed; see SEP on sufficient reason."
+ },
+ {
+  "prop": "3a11",
+  "status": "known",
+  "title": "Positive attributes need not be compatible",
+  "thm": "positive_need_not_be_possible",
+  "note": "Leibniz raises the difficulty himself."
+ },
+ {
+  "prop": "4a5",
+  "status": "known",
+  "title": "No best or a tie leaves no reason",
+  "thm": "no_maximum_no_reason",
+  "note": "Leibniz, Theodicy §8 and §416."
+ },
+ {
+  "prop": "5a1",
+  "status": "unsearched",
+  "title": "Feeling every effect is not reading every cause",
+  "thm": "reading_all_needs_no_cancelling",
+  "note": ""
+ },
+ {
+  "prop": "5a9",
+  "status": "unsearched",
+  "title": "The two conservation laws leave the outcome open",
+  "thm": "conservation_not_determination",
+  "note": "The mechanics is elementary; whether it has been said of §80 was not searched."
+ }
+]

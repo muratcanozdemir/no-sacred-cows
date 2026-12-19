@@ -10,27 +10,27 @@ Build: `lake build`
 
 ## Site
 
-Four books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
-Understanding*, Kant's *Groundwork of the Metaphysics of Morals* and Descartes's
-*Meditations*.
+Five books so far: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
+Understanding*, Kant's *Groundwork of the Metaphysics of Morals*, Descartes's
+*Meditations* and Leibniz's *Monadology*.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
 missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
-`site/kant/`, Descartes's in `site/descartes/`.
+`site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
 Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
-four texts (`site/ethics.json`, `site/hume/enquiry.json`,
-`site/kant/groundwork.json`, `site/descartes/meditations.json`), and writes `_site/`. Each philosopher has a subpath
-(`spinoza/`, `hume/`, `kant/`, `descartes/`), and the front page lists them. Each proposition has a page, and a map
+five texts (`site/ethics.json`, `site/hume/enquiry.json`,
+`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`), and writes `_site/`. Each philosopher has a subpath
+(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`), and the front page lists them. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading, not
 reviewed by a Spinoza scholar.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
 with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
-`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`), and the site builds.
+`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`), and the site builds.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
@@ -111,6 +111,29 @@ Objections (tr. Haldane and Ross) bear on the premises and repairs.
 The main difficulties are known; `Descartes/literature.md` says whose. Summary:
 `Descartes/writeup.md`. Accounts: `of-doubt.md`, `of-god.md`, `of-body.md` in
 `Descartes/`. Theorems that assume their point: `Descartes/assumed.md`.
+
+## Leibniz, *Monadology*
+
+All ninety sections, with 53 arguments as divided by us; the other sections are
+listed as carrying none. Each argument has a theorem or countermodel, which is
+not the same as each being proved. The text is Latta's translation.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 16 | 27 | 5 | 5 | 0 |
+
+| Result | Theorem |
+|---|---|
+| Simples need borrowed reality to end, not division (§2) | `units_without_last_part` |
+| No two are alike just when there is no symmetry (§9) | `identity_of_indiscernibles_iff` |
+| A closed monad that feels everything mirrors the whole (§56) | `Monad.mirrors` |
+| A necessary sufficient reason leaves nothing contingent (§38) | `necessary_reason_refutes_contingency` |
+| God is possible just when no positive natures exclude one another (§45) | `god_possible_iff_nothing_excludes` |
+| Conserving force and direction does not fix the outcome (§80) | `conservation_not_determination` |
+
+`Leibniz/literature.md` says what was known and what was read. Summary:
+`Leibniz/writeup.md`. Accounts: `of-substances.md`, `of-god.md`, `of-the-world.md`
+in `Leibniz/`. Theorems that assume their point: `Leibniz/assumed.md`.
 
 ## Spinoza: coverage
 
