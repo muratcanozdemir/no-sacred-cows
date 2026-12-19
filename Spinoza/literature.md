@@ -445,3 +445,31 @@ Several premises marked "none found" may have sources there.
 particular the joint-power reading of IV, P3 (`E4.p3_joint`) and the use of
 IV, P36 for P35 (`E4.p35_by_p36`; Spinoza's own note to P34 and P36 points this
 way).
+
+## Twelfth survey: primary sources (19 December 2026)
+
+Passages found by keyword and read in place; no work was read through. These
+replace or add to the sources of the eleventh survey.
+
+| Text read | Passage | Bears on |
+|---|---|---|
+| Spinoza, [*Principles of Descartes' Philosophy*](https://archive.org/details/principlesofdesc00spin), tr. Britan 1905 (scanned text) | I, axiom 11; II, P14 and corollary | causes of everything; III, P4 |
+| Spinoza, [*Short Treatise*](https://archive.org/details/spinozasshorttre00spinuoft), tr. Wolf 1910 (scanned text) | I.2 (no two like substances); I.9 (*natura naturata*) | I, P5; I, P31 |
+| Descartes, [*Principia*, Latin](https://la.wikisource.org/wiki/Principia_philosophiae) | I.26, I.39, I.49-50, I.53, II.37 | finite mind; common notions; attributes; III, P6 |
+| Descartes, *Passions of the Soul*, [J. Bennett's version](https://www.earlymoderntexts.com/assets/pdfs/descartes1649.pdf) | art. 19; the passage on intellectual joy | V, P3; V, P35 |
+| Aquinas, *Summa theologiae*, English Dominican translation ([New Advent](https://www.newadvent.org/summa/)) | I q.14 a.4; II-II q.64 a.5; II-II q.110 a.3 | I, P31; III, P6; IV, P72 |
+| Aristotle ([MIT](http://classics.mit.edu/)) | *Metaphysics* II.2, VII.10, XII.9; *Rhetoric* II.8; *Ethics* IX.8 | regress; parts; divine thought; pity; common good |
+| Hobbes, *Leviathan* | chapters 6 and 11 | III, P12 |
+| Diogenes Laertius VII.85-86, tr. Hicks ([Wikisource](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII)) | the Stoic first impulse | III, P6, P12 |
+
+**Also for IV, P35-P36:** Aristotle, *Ethics* IX.8, holds that if all strove for
+what is noble everyone would get the greatest goods, and contrasts these with
+"the goods that are objects of competition". That is the distinction
+`E4.p35_by_p36` uses.
+
+**Looked for and not obtained:** Crescas (Wolfson's edition is not openly
+downloadable); Maimonides, *Guide*, tr. Friedlander (scans searched, the
+relevant propositions not located); the scholastic manuals of Suarez,
+Burgersdijk and Heereboord; Descartes's French and the Latin of the Second
+Replies. The Short Treatise argument for I, P5 is surely discussed in the
+commentary, which was not searched.

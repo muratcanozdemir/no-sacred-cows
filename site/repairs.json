@@ -2,7 +2,7 @@
  {
   "prop": "1p5",
   "outcome": "unresolved",
-  "text": "Descartes' one principal attribute to each substance (Principles I.53) gives P5 but denies God many attributes. The other repairs found are equivalent to P5 given their companions.",
+  "text": "Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes. Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other. With I, D2 that premise is P5 in other words, and the treatise supports it from God's goodness, which the Ethics does not use.",
   "thm": "p5_of_god"
  },
  {
@@ -26,13 +26,13 @@
  {
   "prop": "3p4",
   "outcome": "costly",
-  "text": "Read the definition as holding throughout, or keep the law to simple things, as Descartes does (Principles II.41). The second leaves out people, who are composite.",
+  "text": "Read the definition as holding throughout, or keep the law to simple things, as Spinoza does when expounding Descartes (Principles of Descartes' Philosophy II, P14: \"so far as it is simple and individual considered in itself alone\"). The second leaves out people, who are composite.",
   "thm": "p4_of_invariant"
  },
  {
   "prop": "3p6",
   "outcome": "costly",
-  "text": "Read \"endeavour\" as inertia, in the manner of Descartes' first law and Hobbes. P12 and P13 then no longer follow.",
+  "text": "Read \"endeavour\" as inertia: \"unaquaeque res, quantum in se est, semper in eodem statu perseveret\" (Descartes, Principia II.37), whose \"quantum in se est\" P6 repeats. P12 and P13 then no longer follow. Aquinas, Summa II-II q.64 a.5, had already said everything \"naturally keeps itself in being, and resists corruptions so far as it can\".",
   "thm": "E3.p8"
  },
  {
@@ -50,7 +50,7 @@
  {
   "prop": "4p72",
   "outcome": "unresolved",
-  "text": "It goes through if reason's recommendations cannot depend on circumstances, which is close to the conclusion.",
+  "text": "It goes through if reason's recommendations cannot depend on circumstances, which is close to the conclusion. The rule itself is older: Aquinas, Summa II-II q.110 a.3, \"it is not lawful to tell a lie in order to deliver another from any danger whatever\", while allowing one to keep the truth back.",
   "thm": "E4.p72_if_circumstance_free"
  }
 ]
