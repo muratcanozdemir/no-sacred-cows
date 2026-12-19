@@ -18,6 +18,25 @@ teaches nothing (`H4.a8_sequences`); with every proportion equally likely, `n`
 successes make the next `n+1` to 1 (`H4.a8_needs_no_apriori`). So the argument
 needs the premise that no prior favouring uniformity is given by reason.
 
+**Replies to the second horn.**
+
+- *The principle is too vague.* Said of every respect it is inconsistent
+  (`H4.a8_needs_restriction`, Goodman). Millican reads it as no premise at all
+  but the treating of past cases as evidence about future ones.
+- *There is no one principle* (Sober, Okasha). Then there is a regress in place
+  of a circle, which warrants nothing if chains must end (`H4.a8_regress`).
+- *Samples usually match their populations* (Williams, Stove). They do
+  (`H4.a8_most_samples_match`), but getting from there to "this one does" needs
+  a prior (`H4.a8_needs_prior`, after Hacking and Maher).
+- *Order does not matter* (exchangeability). Not enough: both priors below ignore
+  order, and one of them learns nothing (`H4.a8_exchange_needs_more`).
+
+**A step in Millican's reconstruction.** From "facts rest on uniformity" and
+"uniformity does not rest on reason" to "facts do not rest on reason" needs more
+than that resting-on is transitive: it needs that facts have no other source of
+authority (`H4.a8_needs_all_authority`). Millican gives this by reading the
+relation as the passing on of all authority.
+
 **A tension.** §6 assigns equal probability to the faces of a die before any
 throw. That is an assignment of the kind the second horn needs not to help.
 
@@ -32,12 +51,12 @@ instance as from a hundred. Probability by rule does not.
 |---|---|---|---|
 | §4.1 | premise | The three-way split is logic. Sorting by what can be conceived needs conceivability to match possibility. | `H4.a1`, `H4.a1_needs_conceivability` |
 | §4.2 | premise | Needs that no other link carries an inference from one fact to another. | `H4.a2`, `H4.a2_needs_only_causal` |
-| §4.3 | premise | Needs that distinct events can be combined at will. | `H4.a3` |
+| §4.3 | premise | Needs that distinct events can be combined at will. Millican reads Hume's premise as stronger: a priori, any pairing looks as arbitrary as any other. | `H4.a3`, `H4.a3_needs_free_combination` |
 | §4.4 | follows | Any finite record fits another law that parts from it. | `H4.a4` |
 | §4.5 | follows | With Millican's reading of 'founded on' as passing authority along. | `H4.a5` |
 | §4.6 | follows | Bread that looks the same need not nourish. | `H4.a6` |
 | §4.7 | follows | Both continuations are consistent with any past. | `H4.a7` |
-| §4.8 | premise | The circle is real if every probable argument rests on uniformity. Probability a priori is not ruled out (Millican); whether it helps depends on the prior. | `H4.a8`, `H4.a8_sequences`, `H4.a8_needs_no_apriori`, `H4.weight_splits` |
+| §4.8 | premise | The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too. | `H4.a8`, `H4.a8_sequences`, `H4.a8_needs_no_apriori`, `H4.weight_splits`, `H4.a8_needs_restriction`, `H4.a8_regress`, `H4.a8_needs_one_principle`, `H4.a8_needs_all_authority`, `H4.a8_exchange_needs_more`, `H4.a8_most_samples_match`, `H4.a8_needs_prior` |
 | §4.9 | fails | Probability by Laplace's rule says more after a hundred instances than after one. | `H4.a9_refutes_invariance`, `H4.a9_demonstrative` |
 | §4.10 | follows | The look can go on without the power. | `H4.a10` |
 | §4.11 | premise | Needs that adults draw the inference the same way children do. It shows how we infer, not that the inference lacks support. | `H4.a11`, `H4.a11_needs_same_way` |
@@ -48,11 +67,11 @@ instance as from a hundred. Probability by rule does not.
 | §5.5 | follows | Given that the mind can annex any idea to any other. | `H5.a5` |
 | §5.6 | restates | The definition separates belief from fiction only by saying no fiction is as lively. | `H5.a6` |
 | §5.7 | open | An argument by experiment and analogy; no proof is to be had. | `H5.a7` |
-| §5.8 | premise | Needs that nature trusts nothing vital to what can err. | `H5.a8` |
-| §6.1 | premise | Needs equal chances to be equally probable, which is an assignment made before experience. | `H6.a1` |
-| §6.2 | premise | Carrying frequencies forward is the uniformity principle again. | `H6.a2` |
+| §5.8 | premise | Needs that nature trusts nothing vital to what can err. | `H5.a8`, `H5.a8_needs_wisdom` |
+| §6.1 | premise | Needs equal chances to be equally probable, which is an assignment made before experience. | `H6.a1`, `H6.a1_needs_equal_chances` |
+| §6.2 | premise | Carrying frequencies forward is the uniformity principle again. | `H6.a2`, `H6.a2_needs_uniformity` |
 | §9.1 | premise | Argument by analogy: needs like performances to have like causes. | `H9.a1`, `H9.a1_needs_analogy` |
-| §9.2 | premise | The general habit is a uniformity principle one level up. | `H9.a2` |
+| §9.2 | premise | The general habit is a uniformity principle one level up. | `H9.a2`, `H9.a2_needs_uniform_kind` |
 
 ## Premises, repairs and sources
 
@@ -64,7 +83,7 @@ What was read for each source is in `literature.md`.
 | §4.2 | No relation but cause and effect takes us from one fact to another unobserved. | Treatise 1.3.2: "It is only causation, which produces such a connexion". |
 | §4.3 | What the mind clearly conceives could be so, and distinct events can be combined in any way. | Treatise 1.2.2, "an established maxim in metaphysics, That whatever the mind clearly conceives, includes the idea of possible existence". |
 | §4.8 | No probability reckoned before experience makes the unobserved likely to resemble the observed. | None found. Millican names this as the gap in the argument. |
-| §4.9 | Resolved by a charitable reading. Read 'reason' as demonstrative reason: identical instances entail no more about the next than one does. The probable side is left to 4a8. | Treatise 1.3.6 separates knowledge and probability |
+| §4.9 | Resolved by a charitable reading. Read 'reason' as demonstrative reason: identical instances entail no more about the next than one does. It holds too of probability if every run is equally likely, which is what 4a8's premise allows. | Treatise 1.3.6 separates knowledge and probability |
 | §4.11 | Like performances in different beings have like causes. | Treatise 1.3.16 offers this as a touchstone for any system. |
 | §5.1 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
 | §5.2 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
@@ -72,6 +91,6 @@ What was read for each source is in `literature.md`.
 | §5.4 | A chain of inferences has a first member. | Treatise 1.3.4, quoted by Millican: without something fixed to one end the whole chain would have no support. |
 | §5.8 | Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands. | Treatise 1.4.1: "Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel". |
 | §6.1 | Each face of a die is to be thought as probable as any other. | Related: Treatise 1.3.11 divides probability into that founded on chances and on causes. |
-| §6.2 | What has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
+| §6.2 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
 | §9.1 | Like performances in different beings have like causes. | Treatise 1.3.16 offers this as a touchstone for any system. |
-| §9.2 | What has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
+| §9.2 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |

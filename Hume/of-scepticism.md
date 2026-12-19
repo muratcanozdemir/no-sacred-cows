@@ -11,7 +11,7 @@ rules out inference to the best explanation.
 In §12, the argument about the senses is a short one once perceptions are all
 that is present (§12.2). Three arguments fail as written: veracity need not
 answer for every appearance (§12.3), endless division needs no infinitely small
-quantity (§12.5), and logic demonstrates about more than quantity (§12.8).
+quantity (§12.5), where even the angle of contact, which does behave like one, is consistent, and logic demonstrates about more than quantity (§12.8).
 
 The last sentence of the book applies to itself: a volume holding only the rule
 for burning volumes contains neither kind of reasoning (§12.10).
@@ -24,19 +24,19 @@ for burning volumes contains neither kind of reasoning (§12.10).
 |---|---|---|---|
 | §11.1 | premise | Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation. | `H11.a1`, `H11.a1_needs_no_preference` |
 | §11.2 | follows | Some cause consistent with the effect does that much and no more. | `H11.a2` |
-| §11.3 | premise | Knowing the kind is projecting what its observed members did. | `H11.a3` |
+| §11.3 | premise | Knowing the kind is projecting what its observed members did. | `H11.a3`, `H11.a3_needs_uniform_kind` |
 | §11.4 | premise | Needs that analogy runs only through shared kinds. | `H11.a4`, `H11.a4_needs_kinds` |
 | §11.5 | restates | What follows from a belief does not depend on its warrant. | `H11.a5` |
 | §11.6 | open | If inference needs kinds observed together, a simple proof is at hand (H11.a6). It would also take back what ¶105-106 grant. | `H11.a6` |
 | §12.1 | follows | Every argument uses a faculty. | `H12.a1` |
 | §12.2 | follows | The same perceptions fit both. | `H12.a2` |
 | §12.3 | fails | A truthful maker need not author every appearance. | `H12.a3`, `H12.a3_needs_every_appearance` |
-| §12.4 | premise | Needs that what cannot be conceived apart cannot exist apart. | `H12.a4` |
-| §12.5 | fails | Division without end needs no quantity smaller than every finite one. | `H12.a5_refutes_infinitesimal`, `H12.a5_time` |
+| §12.4 | premise | Needs that what cannot be conceived apart cannot exist apart. | `H12.a4`, `H12.a4_needs_binding` |
+| §12.5 | fails | Division without end needs no infinitely small quantity, and the angle of contact, which does behave like one, involves no contradiction. | `H12.a5_refutes_contradiction`, `H12.a5_refutes_infinitesimal`, `H12.a5_time` |
 | §12.6 | premise | Needs that there is no action without belief. | `H12.a6`, `H12.a6_needs_belief` |
-| §12.7 | premise | Needs that the cosmic question is at least as hard as the homely one. | `H12.a7` |
+| §12.7 | premise | Needs that the cosmic question is at least as hard as the homely one. | `H12.a7`, `H12.a7_needs_ordering` |
 | §12.8 | fails | Plain logic demonstrates about colours and shapes, as Hume's own case of injustice does. | `H12.a8_refutes_only_quantity` |
-| §12.9 | premise | Needs that the non-existence of anything, numbers included, is conceivable. | `H12.a9` |
+| §12.9 | premise | Needs that the non-existence of anything, numbers included, is conceivable. | `H12.a9`, `H12.a9_needs_empty_world` |
 | §12.10 | open | The rule condemns itself if it is neither kind of reasoning. Whether it is a proposal or a proposition is the old question. | `H12.a10` |
 
 ## Premises, repairs and sources
@@ -46,11 +46,11 @@ What was read for each source is in `literature.md`.
 | § | Premise added, or repair | Source |
 |---|---|---|
 | §11.1 | An effect licenses only what every cause able to produce it has. | Related: Treatise 1.3.15, rules by which to judge of causes: "The same cause always produces the same effect". |
-| §11.3 | What has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
+| §11.3 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
 | §11.4 | An effect licenses only what every cause able to produce it has. | Related: Treatise 1.3.15, rules by which to judge of causes: "The same cause always produces the same effect". |
 | §12.3 | Resolved at a cost. Read the veracity as answering for every sensory appearance. The inference then holds, against a view few held. | Descartes, Meditation IV, lets error come from us (second hand) |
 | §12.4 | Qualities that cannot be conceived one without the other cannot exist one without the other. | Berkeley, Principles I.10: "extension, figure, and motion, abstracted from all other qualities, are inconceivable", and so are where the others are, in the mind. |
-| §12.5 | Resolved at a cost. Hume's own way out, in the note to ¶125 and ¶124: there are least parts, or no abstract ideas. It escapes the paradox by giving up the geometry that was sound. | Treatise 1.2.1-2 |
+| §12.5 | Resolved by a charitable reading. Read 'absurdity' as what ¶124 also calls it, seeming absurdity: valid geometry reaches what natural judgement rejects. The sceptical point survives; a contradiction is not shown. | Enquiry ¶124, 'these seemingly absurd opinions' |
 | §12.6 | Whoever acts believes something. | Locke, Essay IV.xiv.1: "He that will not eat till he has demonstration that it will nourish him" will "sit still and perish". |
 | §12.7 | Whatever settles the origin of worlds would settle whether a stone falls. | Related: Locke, Essay I.i.6, to be content with what our faculties are suited to. |
 | §12.8 | Resolved at a cost. Count demonstrations from definitions as 'imperfect definitions', as ¶131 does. Then quantity is privileged only by the name. | Enquiry ¶131 |

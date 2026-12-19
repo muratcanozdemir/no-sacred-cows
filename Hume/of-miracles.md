@@ -26,11 +26,11 @@ them and not about evidence in general.
 |---|---|---|---|
 | §10.1 | premise | Needs that weaker items of evidence do not add. | `H10.a1`, `H10.a1_needs_no_adding` |
 | §10.2 | fails | The remainder does not measure the proportion. | `H10.a2_refutes_subtraction` |
-| §10.3 | premise | Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses. | `H10.a3` |
-| §10.4 | premise | The experience is uniform only if the disputed reports are not counted in it. | `H10.a4` |
+| §10.3 | premise | Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses. | `H10.a3`, `H10.a3_needs_reduction` |
+| §10.4 | premise | The experience is uniform only if the disputed reports are not counted in it. | `H10.a4`, `H10.a4_needs_exclusion` |
 | §10.5 | fails | Read of one report it is trivial (Earman). Read of a kind of witness it is true for yes-or-no reports and false for a lottery (Millican). | `H10.a5_token`, `H10.a5_type`, `H10.a5_refutes_maxim`, `H10.a5_revised` |
 | §10.6 | open | A claim about the historical record. No proof could settle it. | `H10.a6` |
-| §10.7 | premise | Needs how often such reports err; then the rest is arithmetic. | `H10.a7` |
+| §10.7 | premise | Needs how often such reports err; then the rest is arithmetic. | `H10.a7`, `H10.a7_needs_bias` |
 | §10.8 | premise | Needs that each miracle would establish its religion. | `H10.a8`, `H10.a8_needs_establishing` |
 | §10.9 | fails | From 'none has' to 'none can' is the step §4 refuses; independent witnesses pass any odds. | `H10.a9_refutes_never`, `H10.a9_needs_independence` |
 | §10.10 | follows | The same witnesses can clear one threshold and not another. | `H10.a10` |

@@ -16,15 +16,18 @@ paragraph 30. Hume wrote in English, so there is no translator.
 | Hume, *Enquiry* (Gutenberg 9662) | all 132 paragraphs and their footnotes; not the index |
 | P. Millican, "The Logic of Hume's Sceptical Doubts" (2001), [PDF](https://davidhume.org/scholarship/papers/millican/2001%20Logic%20of%20Hume%27s%20Doubts.pdf) | all |
 | P. Millican, "Earman on Hume on Miracles", [PDF](https://davidhume.org/scholarship/papers/millican/2013_Millican_Earman_Miracles.pdf) | all |
-| P. Millican, "Hume's Sceptical Doubts concerning Induction" (2002), [PDF](https://davidhume.org/scholarship/papers/millican/2002_Chapter4.pdf) | §7.2 (the gap) and the start of §8 only |
+| P. Millican, "Hume's Sceptical Doubts concerning Induction" (2002), [PDF](https://davidhume.org/scholarship/papers/millican/2002_Chapter4.pdf) | §4, part of §5 to §8 (to the start of §7.1, then §7.2), §10.2 to §11 and the start of §12; §§1-3, 9 and 10.1 not read |
 | J. Earman, *Hume's Abject Failure* (2000), [PDF](https://sites.pitt.edu/~jearman/Earman2000HumeAbjectFailure.pdf) | pp. 38-42 (the maxim); the rest searched, not read |
-| [SEP, L. Henderson, "The Problem of Induction"](https://plato.stanford.edu/entries/induction-problem/) | introduction to §3.3; the rest by summary |
+| [SEP, L. Henderson, "The Problem of Induction"](https://plato.stanford.edu/entries/induction-problem/) | introduction to §4.2; §5 and §6 by summary |
 | [SEP, "David Hume"](https://plato.stanford.edu/entries/hume/) | introduction to part of §2.3 |
 | [SEP, "Hume on Religion"](https://plato.stanford.edu/entries/hume-religion/) | §§1-3 and part of §4 |
 | [SEP, "Miracles"](https://plato.stanford.edu/entries/miracles/) | §§1 to 3.1.2 |
 | Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
 | Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
 | Hume, *Treatise* (Gutenberg 4705) | passages found by search |
+
+A second pass asked for more. The NDPR review of Garrett and a Garrett-Millican
+talk refused automated access.
 
 **Not read:** Stove (1965, 1973); Beauchamp and Rosenberg (1981); Baier (1991);
 Garrett (1997); Owen (1999); Strawson (1989); Wright (1983); Kail (2007);
@@ -102,6 +105,24 @@ effect, outside any species. No reply to §11 was found in what was read. On the
 external world SEP reports readings of Hume's scepticism from deep (Winkler) to
 naturalist (Garrett); it treats the *Treatise* more than §12.
 
+### Replies to the second horn (SEP)
+
+| Reply | Held by | Objection reported |
+|---|---|---|
+| Probability from a prior over hypotheses or runs | Bayes, Laplace, Carnap | the prior is where the empirical assumption enters |
+| Most samples match, so this one probably does | Williams, Stove | the last step needs a prior (Hacking, Maher); randomness of the sample (Brown, Will, Giaquinto) |
+| No single principle, so no circle | Sober, Okasha, Norton | a regress takes its place (Schurz and Thorn) |
+| Rule-circularity is not vicious | Cleve, Papineau | counter-induction supports itself too (Salmon) |
+| Uniform credence over all futures | White, against it no-free-lunch | expected error one half (Wolpert; Schurz) |
+
+Goodman's "grue" is reported there as showing that the principle cannot be
+stated for every predicate.
+
+Millican (2002) on two points: in §4.1 Hume's premise is not mere conceivability
+of the cause without the effect (Stove's deductivist reading) but that a priori
+the pairing is arbitrary; and the Uniformity Principle differs from "the same
+cause always produces the same effect" (Treatise, T 173-4).
+
 ## What was already known
 
 | Result here | Prior work |
@@ -111,6 +132,9 @@ naturalist (Garrett); it treats the *Treatise* more than §12.
 | Laplace's rule gives (n+1)/(n+2) | Laplace 1814 |
 | The two definitions come apart | common; see above |
 | "If the first had not been" is not constant conjunction | the basis of counterfactual theories (D. Lewis 1973, not read) |
+| Uniformity in every respect is inconsistent | Goodman 1955 |
+| A regress in place of the circle | Sober; Okasha |
+| Samples match populations, and why that is not enough | Williams, Stove; Hacking, Maher |
 | The missing shade refutes the Copy Principle as universal | Hume himself |
 | The token reading of the maxim is trivial | Earman, Campbell |
 | The type reading fails on lotteries | Millican, Price |

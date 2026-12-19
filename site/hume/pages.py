@@ -2,7 +2,8 @@
 
 Fails if a quotation is not in the paragraph it is given for, if a paragraph is
 neither covered by an argument nor listed as carrying none, if an argument has no
-theorem, or if a premise or repair is missing.
+theorem, if a failure or an added premise has no countermodel, or if a premise or
+repair is missing.
 """
 import json
 from collections import Counter
@@ -55,7 +56,8 @@ def build(site, write):
         v = verdicts[cid]
         assert v["v"] in site.VERDICTS and v["thm"], cid
         assert all(t in thms for t in v["thm"]), (cid, [t for t in v["thm"] if t not in thms])
-        if v["v"] == "fails":
+        # both a failure and an added premise must be shown by a countermodel
+        if v["v"] in ("fails", "premise"):
             assert any(site.re.search(COUNTERMODEL, t) for t in v["thm"]), f"{cid}: no countermodel"
     for verdict, ids in (("premise", [p for f in premises for p in f["props"]]), ("fails", [r["prop"] for r in repairs])):
         wanted = {c for c, v in verdicts.items() if v["v"] == verdict}

@@ -23,9 +23,9 @@ acts to depend on character, which is less (§8.5).
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
 | §7.1 | follows | The Copy Principle applied. | `H7.a1` |
-| §7.2 | premise | Needs that to perceive a power is to be able to foresee its effect. | `H7.a2` |
+| §7.2 | premise | Needs that to perceive a power is to be able to foresee its effect. | `H7.a2`, `H7.a2_needs_foresight` |
 | §7.3 | premise | Needs that whatever power is felt is known through and through. | `H7.a3`, `H7.a3_needs_transparency` |
-| §7.4 | premise | The same premise as for the body. | `H7.a4` |
+| §7.4 | premise | The same premise as for the body. | `H7.a4`, `H7.a4_needs_transparency` |
 | §7.5 | follows | The rule, applied evenly, reaches the Deity. | `H7.a5` |
 | §7.6 | follows | If the search is complete. ¶59 finds the source it missed. | `H7.a6` |
 | §7.7 | follows | Exactly similar instances add no quality; what is new is in the mind. | `H7.a7` |
@@ -36,7 +36,7 @@ acts to depend on character, which is less (§8.5).
 | §8.3 | fails | The power to do as one chooses can belong to someone who could not choose otherwise. | `H8.a3_needs_only_this_liberty` |
 | §8.4 | restates | With cause defined as constant conjunction, a cause that does not necessitate is ruled out by definition. | `H8.a4`, `H8.a4_needs_definition` |
 | §8.5 | fails | An act can depend on character without being fixed by it. | `H8.a5_refutes_dilemma`, `H8.a5_dependence_suffices` |
-| §8.6 | premise | Needs that moral feeling takes no account of the whole. | `H8.a6` |
+| §8.6 | premise | Needs that moral feeling takes no account of the whole. | `H8.a6`, `H8.a6_needs_nearness` |
 | §8.7 | open | The horn follows if guilt passes back along causes. Hume leaves it. | `H8.a7` |
 
 ## Premises, repairs and sources

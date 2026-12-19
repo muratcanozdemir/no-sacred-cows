@@ -39,7 +39,7 @@ What was read for each source is in `literature.md`.
 |---|---|---|
 | §1.2 | Operations of the mind that differ are perceived to differ. | Locke, Essay II.xxvii.9: "impossible for any one to perceive without perceiving that he does perceive". |
 | §2.1 | Resolved at a cost. Restrict the mark of vivacity to a mind in health. It then describes the usual case and is no definition. | the Enquiry's own exception |
-| §2.3 | What has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
+| §2.3 | In respects picked out in advance, what has held of the observed holds of the unobserved of the same kind, at the first level or the second. | Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects "that the like changes will for the future be made". Hume states it in Treatise 1.3.6. |
 | §2.4 | Every idea has its impression, and no other source. | Related: Locke, Essay II, traces simple ideas to sensation and reflection. |
 | §2.5 | Resolved at a cost. Let ideas be copied or filled in between resembling impressions. The test for empty terms must then ask whether an idea lies between impressions. | none found for the weakened principle |
 | §2.6 | Every idea has its impression, and no other source. | Related: Locke, Essay II, traces simple ideas to sensation and reflection. |

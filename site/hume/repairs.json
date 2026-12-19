@@ -16,7 +16,7 @@
  {
   "prop": "4a9",
   "outcome": "resolved",
-  "text": "Read 'reason' as demonstrative reason: identical instances entail no more about the next than one does. The probable side is left to 4a8.",
+  "text": "Read 'reason' as demonstrative reason: identical instances entail no more about the next than one does. It holds too of probability if every run is equally likely, which is what 4a8's premise allows.",
   "thm": "H4.a9_demonstrative",
   "source": "Treatise 1.3.6 separates knowledge and probability"
  },
@@ -85,10 +85,10 @@
  },
  {
   "prop": "12a5",
-  "outcome": "costly",
-  "text": "Hume's own way out, in the note to ¶125 and ¶124: there are least parts, or no abstract ideas. It escapes the paradox by giving up the geometry that was sound.",
-  "thm": "H12.a5_refutes_infinitesimal",
-  "source": "Treatise 1.2.1-2"
+  "outcome": "resolved",
+  "text": "Read 'absurdity' as what ¶124 also calls it, seeming absurdity: valid geometry reaches what natural judgement rejects. The sceptical point survives; a contradiction is not shown.",
+  "thm": "H12.a5_refutes_contradiction",
+  "source": "Enquiry ¶124, 'these seemingly absurd opinions'"
  },
  {
   "prop": "12a8",
