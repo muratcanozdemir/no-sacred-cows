@@ -1,0 +1,557 @@
+{
+ "1a1": {
+  "v": "follows",
+  "note": "A run of failures of any length is consistent with a success next.",
+  "thm": [
+   "H1.a1"
+  ]
+ },
+ "1a2": {
+  "v": "premise",
+  "note": "Needs that reflection never shows two distinct operations alike.",
+  "thm": [
+   "H1.a2",
+   "H1.a2_needs_transparency"
+  ]
+ },
+ "1a3": {
+  "v": "restates",
+  "note": "That the obvious would have been found is the conclusion put the other way round.",
+  "thm": [
+   "H1.a3"
+  ]
+ },
+ "2a1": {
+  "v": "fails",
+  "note": "The text allows disease and madness, and one such case leaves no degree of vivacity that divides the two.",
+  "thm": [
+   "H2.a1_needs_health"
+  ]
+ },
+ "2a2": {
+  "v": "follows",
+  "note": "If compounding is the only operation, no new material appears.",
+  "thm": [
+   "H2.a2"
+  ]
+ },
+ "2a3": {
+  "v": "premise",
+  "note": "A survey supports the next case only by projection, which §4 says reason does not supply.",
+  "thm": [
+   "H2.a3_needs_projection"
+  ]
+ },
+ "2a4": {
+  "v": "premise",
+  "note": "Needs that ideas have no other source; a common cause of both would give the same pattern.",
+  "thm": [
+   "H2.a4",
+   "H2.a4_needs_direction"
+  ]
+ },
+ "2a5": {
+  "v": "fails",
+  "note": "One idea without an impression refutes a universal principle. Hume says so and keeps it.",
+  "thm": [
+   "H2.a5_refutes_copy",
+   "H2.a5_between"
+  ]
+ },
+ "2a6": {
+  "v": "premise",
+  "note": "Follows if the Copy Principle has no exceptions; with the shade of ¶16 it can condemn an idea we have.",
+  "thm": [
+   "H2.a6",
+   "H2.a6_needs_exceptionless"
+  ]
+ },
+ "3a1": {
+  "v": "open",
+  "note": "Hume says completeness may be hard to prove. No simple proof is to be expected: it is a survey of cases.",
+  "thm": [
+   "H3.a1"
+  ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "The three-way split is logic. Sorting by what can be conceived needs conceivability to match possibility.",
+  "thm": [
+   "H4.a1",
+   "H4.a1_needs_conceivability"
+  ]
+ },
+ "4a2": {
+  "v": "premise",
+  "note": "Needs that no other link carries an inference from one fact to another.",
+  "thm": [
+   "H4.a2",
+   "H4.a2_needs_only_causal"
+  ]
+ },
+ "4a3": {
+  "v": "premise",
+  "note": "Needs that distinct events can be combined at will.",
+  "thm": [
+   "H4.a3"
+  ]
+ },
+ "4a4": {
+  "v": "follows",
+  "note": "Any finite record fits another law that parts from it.",
+  "thm": [
+   "H4.a4"
+  ]
+ },
+ "4a5": {
+  "v": "follows",
+  "note": "With Millican's reading of 'founded on' as passing authority along.",
+  "thm": [
+   "H4.a5"
+  ]
+ },
+ "4a6": {
+  "v": "follows",
+  "note": "Bread that looks the same need not nourish.",
+  "thm": [
+   "H4.a6"
+  ]
+ },
+ "4a7": {
+  "v": "follows",
+  "note": "Both continuations are consistent with any past.",
+  "thm": [
+   "H4.a7"
+  ]
+ },
+ "4a8": {
+  "v": "premise",
+  "note": "The circle is real if every probable argument rests on uniformity. Probability a priori is not ruled out (Millican); whether it helps depends on the prior.",
+  "thm": [
+   "H4.a8",
+   "H4.a8_sequences",
+   "H4.a8_needs_no_apriori",
+   "H4.weight_splits"
+  ]
+ },
+ "4a9": {
+  "v": "fails",
+  "note": "Probability by Laplace's rule says more after a hundred instances than after one.",
+  "thm": [
+   "H4.a9_refutes_invariance",
+   "H4.a9_demonstrative"
+  ]
+ },
+ "4a10": {
+  "v": "follows",
+  "note": "The look can go on without the power.",
+  "thm": [
+   "H4.a10"
+  ]
+ },
+ "4a11": {
+  "v": "premise",
+  "note": "Needs that adults draw the inference the same way children do. It shows how we infer, not that the inference lacks support.",
+  "thm": [
+   "H4.a11",
+   "H4.a11_needs_same_way"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "Needs that custom is indifferent to what we find out about it.",
+  "thm": [
+   "H5.a1",
+   "H5.a1_needs_independence"
+  ]
+ },
+ "5a2": {
+  "v": "premise",
+  "note": "Elimination needs that reason and custom are the only candidates.",
+  "thm": [
+   "H5.a2",
+   "H5.a2_needs_only_two"
+  ]
+ },
+ "5a3": {
+  "v": "fails",
+  "note": "Probability by rule grows with the instances too.",
+  "thm": [
+   "H5.a3_refutes_only"
+  ]
+ },
+ "5a4": {
+  "v": "premise",
+  "note": "Needs that no chain of grounds runs for ever.",
+  "thm": [
+   "H5.a4",
+   "H5.a4_needs_finite"
+  ]
+ },
+ "5a5": {
+  "v": "follows",
+  "note": "Given that the mind can annex any idea to any other.",
+  "thm": [
+   "H5.a5"
+  ]
+ },
+ "5a6": {
+  "v": "restates",
+  "note": "The definition separates belief from fiction only by saying no fiction is as lively.",
+  "thm": [
+   "H5.a6"
+  ]
+ },
+ "5a7": {
+  "v": "open",
+  "note": "An argument by experiment and analogy; no proof is to be had.",
+  "thm": [
+   "H5.a7"
+  ]
+ },
+ "5a8": {
+  "v": "premise",
+  "note": "Needs that nature trusts nothing vital to what can err.",
+  "thm": [
+   "H5.a8"
+  ]
+ },
+ "6a1": {
+  "v": "premise",
+  "note": "Needs equal chances to be equally probable, which is an assignment made before experience.",
+  "thm": [
+   "H6.a1"
+  ]
+ },
+ "6a2": {
+  "v": "premise",
+  "note": "Carrying frequencies forward is the uniformity principle again.",
+  "thm": [
+   "H6.a2"
+  ]
+ },
+ "9a1": {
+  "v": "premise",
+  "note": "Argument by analogy: needs like performances to have like causes.",
+  "thm": [
+   "H9.a1",
+   "H9.a1_needs_analogy"
+  ]
+ },
+ "9a2": {
+  "v": "premise",
+  "note": "The general habit is a uniformity principle one level up.",
+  "thm": [
+   "H9.a2"
+  ]
+ },
+ "7a1": {
+  "v": "follows",
+  "note": "The Copy Principle applied.",
+  "thm": [
+   "H7.a1"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "Needs that to perceive a power is to be able to foresee its effect.",
+  "thm": [
+   "H7.a2"
+  ]
+ },
+ "7a3": {
+  "v": "premise",
+  "note": "Needs that whatever power is felt is known through and through.",
+  "thm": [
+   "H7.a3",
+   "H7.a3_needs_transparency"
+  ]
+ },
+ "7a4": {
+  "v": "premise",
+  "note": "The same premise as for the body.",
+  "thm": [
+   "H7.a4"
+  ]
+ },
+ "7a5": {
+  "v": "follows",
+  "note": "The rule, applied evenly, reaches the Deity.",
+  "thm": [
+   "H7.a5"
+  ]
+ },
+ "7a6": {
+  "v": "follows",
+  "note": "If the search is complete. ¶59 finds the source it missed.",
+  "thm": [
+   "H7.a6"
+  ]
+ },
+ "7a7": {
+  "v": "follows",
+  "note": "Exactly similar instances add no quality; what is new is in the mind.",
+  "thm": [
+   "H7.a7"
+  ]
+ },
+ "7a8": {
+  "v": "fails",
+  "note": "The two do not pick out the same pairs.",
+  "thm": [
+   "H7.a8_refutes_equivalence",
+   "H7.a8_ideal"
+  ]
+ },
+ "7a9": {
+  "v": "fails",
+  "note": "Constant conjunction does not give it.",
+  "thm": [
+   "H7.a9_not_counterfactual"
+  ]
+ },
+ "8a1": {
+  "v": "follows",
+  "note": "Without recurring kinds there would be nothing to conjoin.",
+  "thm": [
+   "H8.a1"
+  ]
+ },
+ "8a2": {
+  "v": "premise",
+  "note": "Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record.",
+  "thm": [
+   "H8.a2_needs_more_than_record"
+  ]
+ },
+ "8a3": {
+  "v": "fails",
+  "note": "The power to do as one chooses can belong to someone who could not choose otherwise.",
+  "thm": [
+   "H8.a3_needs_only_this_liberty"
+  ]
+ },
+ "8a4": {
+  "v": "restates",
+  "note": "With cause defined as constant conjunction, a cause that does not necessitate is ruled out by definition.",
+  "thm": [
+   "H8.a4",
+   "H8.a4_needs_definition"
+  ]
+ },
+ "8a5": {
+  "v": "fails",
+  "note": "An act can depend on character without being fixed by it.",
+  "thm": [
+   "H8.a5_refutes_dilemma",
+   "H8.a5_dependence_suffices"
+  ]
+ },
+ "8a6": {
+  "v": "premise",
+  "note": "Needs that moral feeling takes no account of the whole.",
+  "thm": [
+   "H8.a6"
+  ]
+ },
+ "8a7": {
+  "v": "open",
+  "note": "The horn follows if guilt passes back along causes. Hume leaves it.",
+  "thm": [
+   "H8.a7"
+  ]
+ },
+ "10a1": {
+  "v": "premise",
+  "note": "Needs that weaker items of evidence do not add.",
+  "thm": [
+   "H10.a1",
+   "H10.a1_needs_no_adding"
+  ]
+ },
+ "10a2": {
+  "v": "fails",
+  "note": "The remainder does not measure the proportion.",
+  "thm": [
+   "H10.a2_refutes_subtraction"
+  ]
+ },
+ "10a3": {
+  "v": "premise",
+  "note": "Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses.",
+  "thm": [
+   "H10.a3"
+  ]
+ },
+ "10a4": {
+  "v": "premise",
+  "note": "The experience is uniform only if the disputed reports are not counted in it.",
+  "thm": [
+   "H10.a4"
+  ]
+ },
+ "10a5": {
+  "v": "fails",
+  "note": "Read of one report it is trivial (Earman). Read of a kind of witness it is true for yes-or-no reports and false for a lottery (Millican).",
+  "thm": [
+   "H10.a5_token",
+   "H10.a5_type",
+   "H10.a5_refutes_maxim",
+   "H10.a5_revised"
+  ]
+ },
+ "10a6": {
+  "v": "open",
+  "note": "A claim about the historical record. No proof could settle it.",
+  "thm": [
+   "H10.a6"
+  ]
+ },
+ "10a7": {
+  "v": "premise",
+  "note": "Needs how often such reports err; then the rest is arithmetic.",
+  "thm": [
+   "H10.a7"
+  ]
+ },
+ "10a8": {
+  "v": "premise",
+  "note": "Needs that each miracle would establish its religion.",
+  "thm": [
+   "H10.a8",
+   "H10.a8_needs_establishing"
+  ]
+ },
+ "10a9": {
+  "v": "fails",
+  "note": "From 'none has' to 'none can' is the step §4 refuses; independent witnesses pass any odds.",
+  "thm": [
+   "H10.a9_refutes_never",
+   "H10.a9_needs_independence"
+  ]
+ },
+ "10a10": {
+  "v": "follows",
+  "note": "The same witnesses can clear one threshold and not another.",
+  "thm": [
+   "H10.a10"
+  ]
+ },
+ "11a1": {
+  "v": "premise",
+  "note": "Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation.",
+  "thm": [
+   "H11.a1",
+   "H11.a1_needs_no_preference"
+  ]
+ },
+ "11a2": {
+  "v": "follows",
+  "note": "Some cause consistent with the effect does that much and no more.",
+  "thm": [
+   "H11.a2"
+  ]
+ },
+ "11a3": {
+  "v": "premise",
+  "note": "Knowing the kind is projecting what its observed members did.",
+  "thm": [
+   "H11.a3"
+  ]
+ },
+ "11a4": {
+  "v": "premise",
+  "note": "Needs that analogy runs only through shared kinds.",
+  "thm": [
+   "H11.a4",
+   "H11.a4_needs_kinds"
+  ]
+ },
+ "11a5": {
+  "v": "restates",
+  "note": "What follows from a belief does not depend on its warrant.",
+  "thm": [
+   "H11.a5"
+  ]
+ },
+ "11a6": {
+  "v": "open",
+  "note": "If inference needs kinds observed together, a simple proof is at hand (H11.a6). It would also take back what ¶105-106 grant.",
+  "thm": [
+   "H11.a6"
+  ]
+ },
+ "12a1": {
+  "v": "follows",
+  "note": "Every argument uses a faculty.",
+  "thm": [
+   "H12.a1"
+  ]
+ },
+ "12a2": {
+  "v": "follows",
+  "note": "The same perceptions fit both.",
+  "thm": [
+   "H12.a2"
+  ]
+ },
+ "12a3": {
+  "v": "fails",
+  "note": "A truthful maker need not author every appearance.",
+  "thm": [
+   "H12.a3",
+   "H12.a3_needs_every_appearance"
+  ]
+ },
+ "12a4": {
+  "v": "premise",
+  "note": "Needs that what cannot be conceived apart cannot exist apart.",
+  "thm": [
+   "H12.a4"
+  ]
+ },
+ "12a5": {
+  "v": "fails",
+  "note": "Division without end needs no quantity smaller than every finite one.",
+  "thm": [
+   "H12.a5_refutes_infinitesimal",
+   "H12.a5_time"
+  ]
+ },
+ "12a6": {
+  "v": "premise",
+  "note": "Needs that there is no action without belief.",
+  "thm": [
+   "H12.a6",
+   "H12.a6_needs_belief"
+  ]
+ },
+ "12a7": {
+  "v": "premise",
+  "note": "Needs that the cosmic question is at least as hard as the homely one.",
+  "thm": [
+   "H12.a7"
+  ]
+ },
+ "12a8": {
+  "v": "fails",
+  "note": "Plain logic demonstrates about colours and shapes, as Hume's own case of injustice does.",
+  "thm": [
+   "H12.a8_refutes_only_quantity"
+  ]
+ },
+ "12a9": {
+  "v": "premise",
+  "note": "Needs that the non-existence of anything, numbers included, is conceivable.",
+  "thm": [
+   "H12.a9"
+  ]
+ },
+ "12a10": {
+  "v": "open",
+  "note": "The rule condemns itself if it is neither kind of reasoning. Whether it is a proposal or a proposition is the old question.",
+  "thm": [
+   "H12.a10"
+  ]
+ }
+}

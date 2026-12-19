@@ -1,0 +1,225 @@
+[
+ {
+  "title": "Nature is uniform",
+  "premise": "What has held of the observed holds of the unobserved of the same kind, at the first level or the second.",
+  "props": [
+   "2a3",
+   "6a2",
+   "9a2",
+   "11a3"
+  ],
+  "source": "Locke, Essay II.xxi.1: concluding from what it has constantly observed, the mind expects \"that the like changes will for the future be made\". Hume states it in Treatise 1.3.6.",
+  "cost": "Section IV argues it has no foundation in reason. As a premise it is what the sceptical argument says cannot be had.",
+  "thm": "H9.a2"
+ },
+ {
+  "title": "No prior favours uniformity",
+  "premise": "No probability reckoned before experience makes the unobserved likely to resemble the observed.",
+  "props": [
+   "4a8"
+  ],
+  "source": "None found. Millican names this as the gap in the argument.",
+  "cost": "Holds if every run of outcomes is equally likely; fails if every proportion is.",
+  "thm": "H4.a8_sequences"
+ },
+ {
+  "title": "Equal chances are equally probable",
+  "premise": "Each face of a die is to be thought as probable as any other.",
+  "props": [
+   "6a1"
+  ],
+  "source": "Related: Treatise 1.3.11 divides probability into that founded on chances and on causes.",
+  "cost": "It is a probability assigned before experience, the kind of thing 4a8 needs not to help.",
+  "thm": "H4.a8_needs_no_apriori"
+ },
+ {
+  "title": "Conceivable is possible, distinct is separable",
+  "premise": "What the mind clearly conceives could be so, and distinct events can be combined in any way.",
+  "props": [
+   "4a1",
+   "4a3",
+   "12a9"
+  ],
+  "source": "Treatise 1.2.2, \"an established maxim in metaphysics, That whatever the mind clearly conceives, includes the idea of possible existence\".",
+  "cost": "Disputed where a truth is necessary and its contrary can still be imagined.",
+  "thm": "H4.a3"
+ },
+ {
+  "title": "Inconceivable apart is inseparable",
+  "premise": "Qualities that cannot be conceived one without the other cannot exist one without the other.",
+  "props": [
+   "12a4"
+  ],
+  "source": "Berkeley, Principles I.10: \"extension, figure, and motion, abstracted from all other qualities, are inconceivable\", and so are where the others are, in the mind.",
+  "cost": "Runs from what we can imagine to what can be.",
+  "thm": "H12.a4"
+ },
+ {
+  "title": "Only causation carries an inference",
+  "premise": "No relation but cause and effect takes us from one fact to another unobserved.",
+  "props": [
+   "4a2"
+  ],
+  "source": "Treatise 1.3.2: \"It is only causation, which produces such a connexion\".",
+  "cost": "Assumed, not argued, in the Enquiry.",
+  "thm": "H4.a2"
+ },
+ {
+  "title": "One way of inferring in children, beasts and grown people",
+  "premise": "Like performances in different beings have like causes.",
+  "props": [
+   "4a11",
+   "9a1"
+  ],
+  "source": "Treatise 1.3.16 offers this as a touchstone for any system.",
+  "cost": "It is itself an analogical inference.",
+  "thm": "H9.a1"
+ },
+ {
+  "title": "Nature settles belief",
+  "premise": "Belief from custom is not moved by what we find out about it, and nature puts nothing vital in fallible hands.",
+  "props": [
+   "5a1",
+   "5a2",
+   "5a8"
+  ],
+  "source": "Treatise 1.4.1: \"Nature, by an absolute and uncontroulable necessity has determined us to judge as well as to breathe and feel\".",
+  "cost": "The second half is a claim about design.",
+  "thm": "H5.a1"
+ },
+ {
+  "title": "No endless chain of grounds",
+  "premise": "A chain of inferences has a first member.",
+  "props": [
+   "5a4"
+  ],
+  "source": "Treatise 1.3.4, quoted by Millican: without something fixed to one end the whole chain would have no support.",
+  "cost": "Infinitists deny it.",
+  "thm": "H5.a4"
+ },
+ {
+  "title": "The Copy Principle has no exceptions",
+  "premise": "Every idea has its impression, and no other source.",
+  "props": [
+   "2a4",
+   "2a6"
+  ],
+  "source": "Related: Locke, Essay II, traces simple ideas to sensation and reflection.",
+  "cost": "Contradicted by the missing shade, two paragraphs before it is used.",
+  "thm": "H2.a6"
+ },
+ {
+  "title": "Reflection is transparent",
+  "premise": "Operations of the mind that differ are perceived to differ.",
+  "props": [
+   "1a2"
+  ],
+  "source": "Locke, Essay II.xxvii.9: \"impossible for any one to perceive without perceiving that he does perceive\".",
+  "cost": "Locke's claim is about awareness, not about telling operations apart.",
+  "thm": "H1.a2"
+ },
+ {
+  "title": "A perceived power is wholly known",
+  "premise": "Whoever perceives a power in a cause can foresee its effect and its limits.",
+  "props": [
+   "7a2",
+   "7a3",
+   "7a4"
+  ],
+  "source": "None found in what was opened.",
+  "cost": "It makes the conclusion nearly immediate: any surprise shows no power was seen.",
+  "thm": "H7.a2"
+ },
+ {
+  "title": "Hidden causes are there",
+  "premise": "Where effects differ, causes differ, seen or not.",
+  "props": [
+   "8a2"
+  ],
+  "source": "Treatise 1.3.12: \"the secret opposition of contrary causes\", in the same words as the Enquiry.",
+  "cost": "No record can count against it.",
+  "thm": "H8.a2_needs_more_than_record"
+ },
+ {
+  "title": "Feeling answers to the near",
+  "premise": "Approval and blame take no account of what is good for the whole.",
+  "props": [
+   "8a6"
+  ],
+  "source": "Related: Treatise 3.1.2, virtue is distinguished by the pleasure an action gives \"by the mere view and contemplation\".",
+  "cost": "A claim about how we are made.",
+  "thm": "H8.a6"
+ },
+ {
+  "title": "Evidence comes singly",
+  "premise": "Weaker items of evidence do not add up to outweigh a stronger one.",
+  "props": [
+   "10a1"
+  ],
+  "source": "Tillotson, as Hume reports him (second hand).",
+  "cost": "False for independent witnesses.",
+  "thm": "H10.a1_needs_no_adding"
+ },
+ {
+  "title": "Testimony is weighed by an experience that does not already contain it",
+  "premise": "Observation of witnesses and of nature is had independently of the reports being judged.",
+  "props": [
+   "10a3",
+   "10a4"
+  ],
+  "source": "Related: Locke, Essay IV.xv-xvi, assent proportioned to the evidence, with the King of Siam who could not believe in ice.",
+  "cost": "Most of what anyone knows of nature is from testimony (Coady, not read).",
+  "thm": "H10.a4"
+ },
+ {
+  "title": "How often such reports err",
+  "premise": "Reports of marvels in a religious cause are false at least as often as the marvels happen.",
+  "props": [
+   "10a7"
+  ],
+  "source": "None beyond Hume's own cases.",
+  "cost": "Empirical; it cannot be had from the arithmetic.",
+  "thm": "H10.a7"
+ },
+ {
+  "title": "A miracle would prove its religion",
+  "premise": "Each miracle is evidence for one system and against the others.",
+  "props": [
+   "10a8"
+  ],
+  "source": "Related: Locke, Essay IV.xvi.13, on supernatural events \"suitable to ends aimed at\" by God, which well attested procure belief.",
+  "cost": "Without it rival miracles are compatible.",
+  "thm": "H10.a8"
+ },
+ {
+  "title": "No preference among sufficient causes",
+  "premise": "An effect licenses only what every cause able to produce it has.",
+  "props": [
+   "11a1",
+   "11a4"
+  ],
+  "source": "Related: Treatise 1.3.15, rules by which to judge of causes: \"The same cause always produces the same effect\".",
+  "cost": "It excludes inference to the best explanation, which natural philosophy uses.",
+  "thm": "H11.a1"
+ },
+ {
+  "title": "No action without belief",
+  "premise": "Whoever acts believes something.",
+  "props": [
+   "12a6"
+  ],
+  "source": "Locke, Essay IV.xiv.1: \"He that will not eat till he has demonstration that it will nourish him\" will \"sit still and perish\".",
+  "cost": "Locke's point is that probability must serve; a Pyrrhonist acts on appearances.",
+  "thm": "H12.a6"
+ },
+ {
+  "title": "The remote question is the harder",
+  "premise": "Whatever settles the origin of worlds would settle whether a stone falls.",
+  "props": [
+   "12a7"
+  ],
+  "source": "Related: Locke, Essay I.i.6, to be content with what our faculties are suited to.",
+  "cost": "An ordering of questions, not a theorem.",
+  "thm": "H12.a7"
+ }
+]

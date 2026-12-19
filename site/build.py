@@ -50,9 +50,9 @@ def binders(sig):
     return groups, ""
 
 
-def theorems():
+def theorems(folder="Spinoza"):
     found = {}
-    for path in sorted((ROOT / "Spinoza").glob("*.lean")):
+    for path in sorted((ROOT / folder).glob("*.lean")):
         lines, spaces = path.read_text(encoding="utf-8").split("\n"), []
         for i, line in enumerate(lines):
             if m := re.match(r"namespace (\S+)", line):
@@ -67,10 +67,10 @@ def theorems():
                 source = "\n".join(lines[i:end])
                 head = source.split(":=")[0]
                 groups, conclusion = binders(head[len(m[0]):])
-                name = ".".join(spaces + [m[1]]).removeprefix("Spinoza.")
+                name = ".".join(spaces + [m[1]]).removeprefix(folder + ".")
                 assert name not in found, name
                 found[name] = {"source": source, "hyps": groups, "goal": " ".join(conclusion.split()),
-                               "file": f"Spinoza/{path.name}", "line": i + 1}
+                               "file": f"{folder}/{path.name}", "line": i + 1}
     return found
 
 
@@ -85,8 +85,12 @@ def order(node):
     return int(part), "dape".index(kind), int(n)
 
 
-def page(title, body, depth=0, script=""):
+def page(title, body, depth=0, script="", nav=None, foot=None):
     up = "../" * depth
+    nav = nav or (f'<a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}premises.html">Premises</a> '
+                  f'<a href="{up}spinoza/">Explorer</a> <a href="{up}enquiry/">Hume</a> <a href="{REPO}">Source</a>')
+    foot = foot or ('<span>Text: R. H. M. Elwes’s translation (public domain), Project Gutenberg 3800</span>'
+                    f'<a href="{REPO}/blob/{SHA}/Spinoza/literature.md">What was read</a>')
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -98,11 +102,11 @@ def page(title, body, depth=0, script=""):
 <link rel="stylesheet" href="{up}pages.css">
 </head>
 <body>
-<header class="wrap top"><a href="{up or './'}"><strong>No sacred cows</strong></a><nav><a href="{up}ethics/">Map of the <cite>Ethics</cite></a> <a href="{up}premises.html">Premises</a> <a href="{up}spinoza/">Explorer</a> <a href="{REPO}">Source</a></nav></header>
+<header class="wrap top"><a href="{up or './'}"><strong>No sacred cows</strong></a><nav>{nav}</nav></header>
 <main class="wrap">
 {body}
 </main>
-<footer class="wrap foot"><span>Text: R. H. M. Elwes’s translation (public domain), Project Gutenberg 3800</span><a href="{REPO}/blob/{SHA}/Spinoza/literature.md">What was read</a></footer>
+<footer class="wrap foot">{foot}</footer>
 {script}
 </body>
 </html>
@@ -307,10 +311,15 @@ def main():
 <tbody>{rows}<tr><th>All</th>{"".join(f"<td>{total[v]}</td>" for v in VERDICTS)}</tr></tbody></table></div>
 {key()}
 <p class="prose">{REVIEW}</p>
-<div class="prose">{lists}</div>"""
+<div class="prose">{lists}</div>
+<h2>Also: Hume</h2>
+<p class="prose">The same treatment of the <cite>Enquiry concerning Human Understanding</cite>: <a href="enquiry/">map</a>, <a href="enquiry/verdicts.html">verdicts</a>, <a href="hume/">what induction has to assume</a>.</p>"""
     (OUT / "index.html").write_text(page("No sacred cows", body), encoding="utf-8")
     print(f"{len(props)} propositions, {len(thms)} theorems, {dict(total)}")
+    hume.build(sys.modules[__name__], write="--accounts" in sys.argv)
 
 
 if __name__ == "__main__":
+    sys.path.insert(0, str(ROOT / "site" / "hume"))
+    import pages as hume
     main()

@@ -10,21 +10,49 @@ Build: `lake build`
 
 ## Site
 
-`site/premises.json` gathers every "needs a premise" into premises with sources,
-and `site/repairs.json` retries every "fails as written"; the build fails if one
-is missing.
+Two books so far: Spinoza's *Ethics* and Hume's *Enquiry concerning Human
+Understanding*.
+
+`premises.json` gathers every "needs a premise" into premises with sources, and
+`repairs.json` retries every "fails as written"; the build fails if one is
+missing. Spinoza's are in `site/`, Hume's in `site/hume/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
-Lean files, `site/verdicts.json`, `site/findings.json` and the Elwes text in
-`site/ethics.json`, and writes `_site/`. Each proposition has a page, and a map
+Lean files, the JSON files in `site/` and `site/hume/` and the two texts
+(`site/ethics.json`, `site/hume/enquiry.json`), and writes `_site/`. Each proposition has a page, and a map
 shows what cites what. The verdicts are one reading by an AI model (Claude), not
 reviewed by a Spinoza scholar.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
-`sorry`, custom axiom or assumed conclusion, the explorer's JavaScript agrees
-with Lean (`site/Explorer.lean`), and the site builds.
+`sorry`, custom axiom or assumed conclusion, both explorers' JavaScript agrees
+with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`), and the site builds.
 
-## Coverage
+## Hume, *An Enquiry concerning Human Understanding*
+
+All twelve sections, divided by us into 75 arguments that account for all 132
+paragraphs. Each has a theorem or countermodel. As with Spinoza, that is not the
+same as each being proved: many theorems take the argument's steps as
+hypotheses. The text is Project Gutenberg 9662.
+
+| Follows | Needs a premise | Restates | Fails as written | Not proved |
+|---|---|---|---|---|
+| 17 | 34 | 4 | 14 | 6 |
+
+| Result | Theorem |
+|---|---|
+| Any past can be continued either way (§4) | `H4.a7` |
+| With every run equally likely, the past teaches nothing | `H4.a8_sequences` |
+| With every proportion equally likely, `n` successes make the next `n+1` to 1 | `H4.a8_needs_no_apriori` |
+| The missing shade refutes the Copy Principle as universal (§2) | `H2.a5_refutes_copy` |
+| The two definitions of cause come apart (§7) | `H7.a8_refutes_equivalence` |
+| The maxim on miracles is right for yes-or-no reports and wrong for a lottery (§10) | `H10.a5_type`, `H10.a5_refutes_maxim` |
+
+None of these is claimed as new. Summary: `Hume/writeup.md`. Accounts by
+section: `Hume/of-ideas.md`, `of-induction.md`, `of-necessity.md`,
+`of-miracles.md`, `of-scepticism.md`. Prior work: `Hume/literature.md`. Theorems
+that assume their point: `Hume/assumed.md`.
+
+## Spinoza: coverage
 
 Every proposition of the *Ethics*, Parts I to V, has a theorem or a recorded
 covering theorem. That is not the same as every proposition being proved from
