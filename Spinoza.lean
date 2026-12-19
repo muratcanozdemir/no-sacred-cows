@@ -20,3 +20,4 @@ import Spinoza.Knowledge
 import Spinoza.Reason
 import Spinoza.Affects
 import Spinoza.Emotions
+import Spinoza.Bondage
