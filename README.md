@@ -8,6 +8,24 @@ Site: https://muratcanozdemir.github.io/no-sacred-cows/
 
 Build: `lake build`
 
+## Coverage
+
+Every proposition of the *Ethics*, Parts I to V, has a theorem or a recorded
+covering theorem. That is not the same as every proposition being proved from
+Spinoza's definitions and axioms. Often the theorem takes the demonstration's
+steps as hypotheses and checks only that they suffice, and in some the
+hypothesis says nearly what the conclusion says. The accounts list which premises
+had to be added and where a step fails. Prefaces, definitions and appendices are
+not formalised.
+
+| Part | Lean | Account |
+|---|---|---|
+| I, Of God | `Spinoza/*.lean` | `Spinoza/of-god.md` |
+| II, Of mind | `Mind`, `Knowledge`, `Reason`, `Gaps` | `Spinoza/of-mind.md` |
+| III, Of the emotions | `Affects`, `Emotions`, `Gaps` | `Spinoza/of-affects.md` |
+| IV, Of human bondage | `Bondage` | `Spinoza/of-bondage.md` |
+| V, Of human freedom | `Freedom` | `Spinoza/of-freedom.md` |
+
 ## Spinoza, Ethics I, up to P5
 
 | Claim | Where | Assumes |
@@ -131,7 +149,33 @@ So it turns on whether "follows" requires a derivation that bottoms out.
 | A common notion caused by ideas of particulars would not be adequate (P38) | `p38_not_from_particulars` |
 | What follows from adequate ideas is adequate (P40) | `p40` |
 
+## The emotions (III)
+
+| Result | Theorem |
+|---|---|
+| "Passive only through inadequate ideas" needs one idea to each effect (P3) | `e3p3_passive`, `e3p3_needs_one_source` |
+| A definition can hold of a thing that then ends by itself (P4) | `candle_affirms_and_ends` |
+| Not harming oneself does not give resisting threats (P6) | `p6_not_from_p4` |
+| Parallel causes do not give parallel power (P11) | `p11_needs_power_preserved` |
+| Persisting does not give seeking more power (P12) | `p12_needs_more` |
+| Imitating another's hatred of me gives hatred of me, not of them (P40) | `E3.p40_imitation_keeps_object` |
+| Imitation covers only things like us (P47) | `E3.p47_needs_likeness` |
+
+## Bondage and freedom (IV, V)
+
+| Result | Theorem |
+|---|---|
+| Something stronger than everything does not mean man is infinitely surpassed (IV, P3) | `E4.p3_needs_unbounded` |
+| IV, P18 cannot hold with III, P37 read as desire equal to affect | `E4.p18_against_p37` |
+| "Good for human nature" is not "good for each" when a good cannot be shared (IV, P35) | `E4.p35_needs_common_good` |
+| "Break faith only to escape death" can be universal without ending common laws (IV, P72) | `E4.p72_narrow_rule` |
+| A clear conception of something in a state is not one of the state (V, P4) | `E5.p4_not_of_the_whole` |
+| God's intellectual love clashes with V, P17 if it is love as III defines it (V, P35) | `E5.p35_against_p17` |
+| Eternity of a cause does not pass to its effect by I, A3 (V, P33) | `E5.p33_needs_inheritance` |
+
 Full account of Part I: `Spinoza/of-god.md`.
 Account of Part II: `Spinoza/of-mind.md`. Much of it is not formalised.
+Account of Part III: `Spinoza/of-affects.md`.
+Parts IV and V: `Spinoza/of-bondage.md`, `Spinoza/of-freedom.md`.
 Summary for readers: `Spinoza/writeup.md`.
 Prior work: `Spinoza/literature.md`.

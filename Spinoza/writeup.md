@@ -9,8 +9,8 @@ follows.
 
 The test does not show whether Spinoza is right. It shows what has to be assumed
 for a conclusion to follow, in one particular translation of his words. I used
-the Elwes translation and worked through Part I, "Concerning God", with one
-excursion into Part II.
+the Elwes translation. Most of this summary is about Part I, "Concerning God",
+where the work went deepest. Parts II to V are summarised near the end.
 
 ## How to read a result
 
@@ -101,6 +101,31 @@ that what something inside God causes, God causes. That argument is valid
 (`p25_morrison`), though once everything is in God and everything has a cause,
 the new premise says as much as the conclusion (`d3_iff_god_causes_all`).
 
+## Parts II to V
+
+Every later proposition now has a theorem too. Read that with care. Most later
+demonstrations are short chains of earlier results, and the Lean confirms that
+the chain closes once each link is written down as a hypothesis. It does not show
+that the links are true, and a few theorems assume nearly what they conclude.
+
+What the exercise is good for is finding the places where a link is missing:
+
+- **Self-destruction** (III, P4). A definition can hold of a thing now and the
+  thing can still end by itself.
+- **Endeavour** (III, P6 and P12). Not harming yourself is not resisting harm,
+  and persisting is not seeking more power.
+- **Hatred returned** (III, P40). Imitating someone's hatred of me gives hatred
+  of me. Turning it back on them is a further step.
+- **The common good** (IV, P35). Reason's agreement needs goods that one person's
+  having does not take from another.
+- **Good faith** (IV, P72). The universal rule "break faith only to escape death"
+  does not end common laws.
+- **God's love** (V, P35). If it is the affect defined in Part III, it clashes
+  with V, P17, which gives God no joy.
+
+The first two are known objections. I have not checked the others against the
+literature and do not claim them as new.
+
 ## What is not new
 
 Spinoza's correspondents pressed him on two of the points below, about causes
@@ -136,8 +161,8 @@ The difficulty about finite things under P16, P21 and P28 is a standard one. See
   out, so it does not refute the note.
 - Results that say a premise is "equivalent to the conclusion" depend on how the
   premises were written. Some follow almost immediately.
-- The literature survey was small and came after the work. Assume other points
-  here may be known too.
+- The literature surveys were small, and for Part I came after the work. Assume
+  other points here may be known too.
 - No Spinoza specialist has reviewed the translation into Lean. That is the most
   likely place for a mistake.
 
