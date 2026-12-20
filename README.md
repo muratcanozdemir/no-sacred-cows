@@ -2,7 +2,7 @@
 
 Philosophical arguments taken apart in Lean 4.
 
-Site: https://muratcanozdemir.github.io/no-sacred-cows/
+Site: https://muratcanozdemir.github.io/no-sacred-cows/ · [more projects by Murat Can Ozdemir](https://muratcanozdemir.github.io/)
 
 **Status:** builds with Lean 4.37.1.
 
