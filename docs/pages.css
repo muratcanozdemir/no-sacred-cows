@@ -23,3 +23,5 @@ pre code { overflow-wrap: normal; }
 .node.cited { outline: 3px solid var(--color-ink); }
 .dim .node:not(.chosen, .rests, .cited) { opacity: .3; }
 #panel { position: sticky; top: 0; z-index: 10; max-height: 35vh; overflow: auto; }
+
+#choices fieldset { border: 0; padding: 0; margin: 0 0 1rem; }

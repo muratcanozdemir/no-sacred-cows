@@ -36,6 +36,13 @@ with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
 `site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`,
 `site/berkeley/Explorer.lean`, `site/locke/Explorer.lean`), and the site builds.
 
+## Comparative theology
+
+Justification, Catholic and Lutheran: the Council of Trent, the Lutheran
+confessions and the 1999 Joint Declaration. The results are in
+`Justification/writeup.md`, the texts in `Justification/literature.md`, and the
+pages under `theology/`.
+
 ## Hume, *An Enquiry concerning Human Understanding*
 
 All twelve sections, divided by us into 75 arguments that account for all 132

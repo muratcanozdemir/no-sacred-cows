@@ -18,7 +18,7 @@ jobs:
       - name: Audit (no sorry, no custom axiom, no assumed conclusion)
         run: |
           lake env lean Audit.lean
-          git diff --exit-code Spinoza/assumed.md Hume/assumed.md Kant/assumed.md Descartes/assumed.md Leibniz/assumed.md Berkeley/assumed.md Locke/assumed.md Anselm/assumed.md Avicenna/assumed.md Aquinas/assumed.md Clarke/assumed.md Paley/assumed.md Godel/assumed.md
+          git diff --exit-code Spinoza/assumed.md Hume/assumed.md Kant/assumed.md Descartes/assumed.md Leibniz/assumed.md Berkeley/assumed.md Locke/assumed.md Anselm/assumed.md Avicenna/assumed.md Aquinas/assumed.md Clarke/assumed.md Paley/assumed.md Godel/assumed.md Justification/assumed.md
       - name: Explorer agrees with Lean
         run: |
           lake env lean site/Explorer.lean > "$RUNNER_TEMP/table.txt"
@@ -39,6 +39,8 @@ jobs:
             lake env lean site/$p/Explorer.lean > "$RUNNER_TEMP/$p.txt"
             node site/$p/test_lab.mjs "$RUNNER_TEMP/$p.txt"
           done
+          lake env lean site/theology/justification/Explorer.lean > "$RUNNER_TEMP/justification.txt"
+          node site/theology/justification/test_lab.mjs "$RUNNER_TEMP/justification.txt"
       - name: Build the site
         run: python3 site/build.py
       - uses: actions/upload-pages-artifact@v3
