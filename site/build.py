@@ -103,7 +103,7 @@ def page(title, body, depth=0, script="", nav=None, foot=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<script src="https://muratcanozdemir.github.io/theme/v1/bar.js" defer></script>
 <link rel="stylesheet" href="{up}site.css">
 <link rel="stylesheet" href="{up}pages.css">
 </head>
