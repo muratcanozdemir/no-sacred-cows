@@ -11,6 +11,7 @@ import Aquinas
 import Clarke
 import Paley
 import Godel
+import Justification
 import Lean
 open Lean Meta
 
@@ -88,3 +89,4 @@ def audit (root : Name) : MetaM Unit := do
 #eval audit `Clarke
 #eval audit `Paley
 #eval audit `Godel
+#eval audit `Justification

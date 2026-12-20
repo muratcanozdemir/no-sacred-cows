@@ -1,0 +1,416 @@
+[
+ {
+  "direction": "trent",
+  "row": 0,
+  "canon": "Trent, canon 10",
+  "says": "that we are formally just by Christ’s own justice",
+  "side": "Formula",
+  "reading": "",
+  "verdict": "under",
+  "thm": "FormalCause.formula_under_canon10",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 1,
+  "canon": "Trent, canon 10",
+  "says": "that we are formally just by Christ’s own justice",
+  "side": "Declaration §§22–23",
+  "reading": "",
+  "verdict": "open",
+  "thm": "FormalCause.declaration_open_on_canon10",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 2,
+  "canon": "Trent, canon 11",
+  "says": "justification to the exclusion of inherent grace and charity",
+  "side": "Formula",
+  "reading": "renewal is excluded from what makes righteous",
+  "verdict": "under",
+  "thm": "FormalCause.formula_under_canon11_part",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 2,
+  "canon": "Trent, canon 11",
+  "says": "justification to the exclusion of inherent grace and charity",
+  "side": "Formula",
+  "reading": "renewal is not given at all",
+  "verdict": "clear",
+  "thm": "FormalCause.formula_clear_of_canon11_gift",
+  "set": {
+   "gift": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 3,
+  "canon": "Trent, canon 11",
+  "says": "justification to the exclusion of inherent grace and charity",
+  "side": "Declaration §§22–23",
+  "reading": "renewal is excluded from what makes righteous",
+  "verdict": "open",
+  "thm": "FormalCause.declaration_open_on_canon11",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 4,
+  "canon": "Trent, canon 9",
+  "says": "faith alone, nothing else being needed to cooperate",
+  "side": "Formula, Declaration §21",
+  "reading": "no movement in the will is needed",
+  "verdict": "clear",
+  "thm": "Will.clear_of_canon9_movement",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 4,
+  "canon": "Trent, canon 9",
+  "says": "faith alone, nothing else being needed to cooperate",
+  "side": "Formula, Declaration §21",
+  "reading": "the will need contribute nothing",
+  "verdict": "under",
+  "thm": "Will.under_canon9_contribution",
+  "set": {
+   "contribution": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 5,
+  "canon": "Trent, canon 4",
+  "says": "that the will does not cooperate, cannot refuse and is merely passive",
+  "side": "Formula, Declaration §21",
+  "reading": "one description, condemned whole",
+  "verdict": "clear",
+  "thm": "Will.clear_of_canon4_whole",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 5,
+  "canon": "Trent, canon 4",
+  "says": "that the will does not cooperate, cannot refuse and is merely passive",
+  "side": "Formula, Declaration §21",
+  "reading": "each clause condemned",
+  "verdict": "under",
+  "thm": "Will.under_canon4_each",
+  "set": {
+   "each": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 6,
+  "canon": "Trent, canon 24",
+  "says": "that works are not a cause of the increase of righteousness",
+  "side": "Declaration §39, Solid Declaration IV.35",
+  "reading": "righteousness is acceptance by God",
+  "verdict": "under",
+  "thm": "Works.under_canon24_acceptance",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 6,
+  "canon": "Trent, canon 24",
+  "says": "that works are not a cause of the increase of righteousness",
+  "side": "Declaration §39",
+  "reading": "righteousness is what grace effects",
+  "verdict": "open",
+  "thm": "Works.declaration_open_on_effects",
+  "set": {
+   "effects": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 6,
+  "canon": "Trent, canon 24",
+  "says": "that works are not a cause of the increase of righteousness",
+  "side": "Comment in the Declaration’s appendix",
+  "reading": "righteousness is what grace effects",
+  "verdict": "clear",
+  "thm": "Works.comment_clear_on_effects",
+  "set": {
+   "effects": true,
+   "comment": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 7,
+  "canon": "Trent, canon 32",
+  "says": "that the justified do not truly merit eternal life",
+  "side": "Apology IV",
+  "reading": "merit is a promised reward",
+  "verdict": "clear",
+  "thm": "Works.apology_clear_of_reward",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 7,
+  "canon": "Trent, canon 32",
+  "says": "that the justified do not truly merit eternal life",
+  "side": "Apology IV",
+  "reading": "merit is the worth of the work",
+  "verdict": "under",
+  "thm": "Works.apology_under_worth",
+  "set": {
+   "worth": true
+  }
+ },
+ {
+  "direction": "trent",
+  "row": 8,
+  "canon": "Trent V, canon 5",
+  "says": "that the desire left after baptism is truly sin",
+  "side": "Apology II, Declaration §§29–30",
+  "reading": "sin is whatever contradicts God",
+  "verdict": "under",
+  "thm": "Sin.under_canon5_broad",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 8,
+  "canon": "Trent V, canon 5",
+  "says": "that the desire left after baptism is truly sin",
+  "side": "Apology II, Declaration §§29–30",
+  "reading": "sin needs consent",
+  "verdict": "clear",
+  "thm": "Sin.clear_of_canon5_strict",
+  "set": {
+   "consent": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 9,
+  "canon": "Solid Declaration III.47",
+  "says": "that our formal righteousness is the inherent newness",
+  "side": "Trent",
+  "reading": "",
+  "verdict": "under",
+  "thm": "Converse.trent_under_newness",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 10,
+  "canon": "Solid Declaration III.47",
+  "says": "that our formal righteousness is the inherent newness",
+  "side": "Declaration",
+  "reading": "",
+  "verdict": "open",
+  "thm": "Converse.declaration_open_on_newness",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 11,
+  "canon": "Solid Declaration III.48",
+  "says": "two parts of righteousness, forgiveness and renewal",
+  "side": "Trent",
+  "reading": "",
+  "verdict": "clear",
+  "thm": "Converse.trent_clear_of_two_parts",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 12,
+  "canon": "Solid Declaration III.48",
+  "says": "two parts of righteousness, forgiveness and renewal",
+  "side": "Declaration",
+  "reading": "",
+  "verdict": "open",
+  "thm": "Converse.declaration_open_on_two_parts",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 13,
+  "canon": "Epitome III.15",
+  "says": "that “justify” is not “absolve” but “make righteous”",
+  "side": "Trent, Annex 2A",
+  "reading": "it means making righteous instead of absolving",
+  "verdict": "clear",
+  "thm": "Converse.both_clear_of_instead",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 13,
+  "canon": "Epitome III.15",
+  "says": "that “justify” is not “absolve” but “make righteous”",
+  "side": "Trent, Annex 2A",
+  "reading": "it means more than absolving",
+  "verdict": "under",
+  "thm": "Converse.both_under_more",
+  "set": {
+   "more": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 14,
+  "canon": "Solid Declaration III.45",
+  "says": "that love or works are a merit or cause of justification",
+  "side": "Trent",
+  "reading": "merit only",
+  "verdict": "clear",
+  "thm": "Converse.trent_clear_of_merit",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 14,
+  "canon": "Solid Declaration III.45",
+  "says": "that love or works are a merit or cause of justification",
+  "side": "Trent",
+  "reading": "merit or cause",
+  "verdict": "under",
+  "thm": "Converse.trent_under_merit_or_cause",
+  "set": {
+   "cause": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 15,
+  "canon": "Solid Declaration III.45",
+  "says": "that love or works are a merit or cause of justification",
+  "side": "Declaration §25",
+  "reading": "merit or cause",
+  "verdict": "open",
+  "thm": "Converse.declaration_open_on_merit_or_cause",
+  "set": {
+   "cause": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 16,
+  "canon": "Epitome II",
+  "says": "that man begins conversion by his own powers",
+  "side": "Trent",
+  "reading": "",
+  "verdict": "clear",
+  "thm": "Converse.trent_clear_of_begins_alone",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 17,
+  "canon": "Epitome II",
+  "says": "that grace begins and man’s natural powers then help",
+  "side": "Declaration §20",
+  "reading": "",
+  "verdict": "clear",
+  "thm": "Converse.consent_clear_of_nature",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 18,
+  "canon": "Epitome II",
+  "says": "that grace begins and man’s natural powers then help",
+  "side": "Trent",
+  "reading": "chapter 1 does not say what cooperates",
+  "verdict": "open",
+  "thm": "Converse.trent_open_on_nature",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 18,
+  "canon": "Epitome II",
+  "says": "that grace begins and man’s natural powers then help",
+  "side": "Trent",
+  "reading": "chapter 1 names the weakened free will as what cooperates",
+  "verdict": "under",
+  "thm": "Converse.weakened_under_nature",
+  "set": {
+   "weakened": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 19,
+  "canon": "Solid Declaration IV.35",
+  "says": "that good works preserve the righteousness of faith",
+  "side": "Declaration §38",
+  "reading": "§38 does not say which righteousness",
+  "verdict": "open",
+  "thm": "Converse.declaration_open_on_preserving",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 19,
+  "canon": "Solid Declaration IV.35",
+  "says": "that good works preserve the righteousness of faith",
+  "side": "Trent, canon 24",
+  "reading": "“before God” means acceptance",
+  "verdict": "under",
+  "thm": "Converse.before_god_under_preserving",
+  "set": {
+   "accepted": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 20,
+  "canon": "Epitome II",
+  "says": "that the law can be perfectly kept, and eternal life merited by it",
+  "side": "Trent",
+  "reading": "perfectly means without sin",
+  "verdict": "clear",
+  "thm": "Converse.trent_clear_if_sinless",
+  "set": {}
+ },
+ {
+  "direction": "lutheran",
+  "row": 20,
+  "canon": "Epitome II",
+  "says": "that the law can be perfectly kept, and eternal life merited by it",
+  "side": "Trent",
+  "reading": "perfectly means enough for this life",
+  "verdict": "under",
+  "thm": "Converse.trent_under_if_sufficient",
+  "set": {
+   "enough": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 21,
+  "canon": "Epitome I",
+  "says": "that depraved desire is not sin",
+  "side": "Trent, Declaration §30",
+  "reading": "sin needs consent",
+  "verdict": "under",
+  "thm": "Converse.under_notSin_strict",
+  "set": {
+   "consent": true
+  }
+ },
+ {
+  "direction": "lutheran",
+  "row": 21,
+  "canon": "Epitome I",
+  "says": "that depraved desire is not sin",
+  "side": "Trent, Declaration §30",
+  "reading": "sin is whatever contradicts God",
+  "verdict": "clear",
+  "thm": "Converse.clear_of_notSin_broad",
+  "set": {}
+ }
+]

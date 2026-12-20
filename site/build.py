@@ -322,6 +322,7 @@ def main():
     print(f"{len(props)} propositions, {len(thms)} theorems, {dict(total)}")
     for b in book.BOOKS:
         book.build(sys.modules[__name__], b, write="--accounts" in sys.argv)
+    theology.build(sys.modules[__name__])
     home()
 
 
@@ -361,6 +362,12 @@ def home():
 <h2><a href="godel/">Gödel</a></h2>
 <p>The ontological proof from positive properties.</p>
 <p>Other arguments for God are inside the books above: <a href="descartes/">Descartes</a>, <a href="spinoza/">Spinoza</a>, <a href="leibniz/">Leibniz</a> and <a href="berkeley/">Berkeley</a>.</p>
+</div>
+<h1 id="theology">Comparative theology</h1>
+<p class="lead">What Christian traditions say, and condemn in one another.</p>
+<div class="prose">
+<h2><a href="theology/justification/">Justification</a></h2>
+<p>Catholic and Lutheran: do the condemnations of the sixteenth century still apply?</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")
@@ -368,4 +375,5 @@ def home():
 
 if __name__ == "__main__":
     import book
+    import theology
     main()
