@@ -38,5 +38,15 @@
   "source": "Anselm, Reply 1.",
   "cost": "A necessary non-existent, such as a round square, shows the first half needs “can be conceived to exist”.",
   "thm": "reply_one"
+ },
+ {
+  "title": "The unreal can be thought not to be",
+  "premise": "What does not exist can be thought not to exist in the second way, as the thing it is.",
+  "props": [
+   "2a2"
+  ],
+  "source": "Proslogion IV, read in Latin (“aliter cum id ipsum quod res est intelligitur”), with Deane's translation.",
+  "cost": "For what cannot be so thought, this premise is the conclusion.",
+  "thm": "bridge_is_the_conclusion"
  }
 ]

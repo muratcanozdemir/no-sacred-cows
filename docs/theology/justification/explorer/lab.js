@@ -27,6 +27,8 @@ const apology = v => !v[0] && !v[4] && v[1] && v[2];
 const common = v => v[0] && !v[1] && !v[2];
 const sin = c => v => (c.consent ? v[0] && v[1] : v[0]);
 const both = v => v[0] && v[1];
+const formulaA = v => v[0] && v[1] && v[3] && (!v[1] || !v[2]);
+const declarationA = v => v[0] && v[1] && (!v[1] || !v[2]);
 
 // [variables, what the side says, what is condemned]; the order is the claims'
 const ROWS = [
@@ -52,6 +54,10 @@ const ROWS = [
   [2, c => v => (v[0] || v[1]) && (!c.accepted || v[0]), () => v => v[0]],
   [3, () => v => !v[0] && v[1] && v[2], c => v => v[c.enough ? 1 : 0] && v[2]],
   [3, () => common, c => v => !sin(c)(v)],
+  [5, () => formulaA, () => v => v[2]],
+  [5, () => declarationA, () => v => v[2]],
+  [5, () => formulaA, () => v => v[4]],
+  [5, () => declarationA, () => v => v[4]],
 ];
 
 // U: falls under, C: clear, O: left open, x: the side's statements clash

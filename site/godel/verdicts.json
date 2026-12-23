@@ -39,9 +39,11 @@
  },
  "3a1": {
   "v": "follows",
-  "note": "Sobel's collapse, from the same axioms.",
+  "note": "Sobel's collapse, from the same axioms. It follows from the completeness half of the first axiom. With only the other half, and Godlike defined as having necessarily just the positive properties, a necessary Godlike being still follows and nothing collapses (a reconstruction in the spirit of Anderson's emendation, which was not read).",
   "thm": [
-   "modal_collapse"
+   "modal_collapse",
+   "necessarily_god_a",
+   "no_collapse"
   ]
  }
 }

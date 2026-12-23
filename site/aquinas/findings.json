@@ -33,5 +33,12 @@
   "title": "Each thing's director need not be one director",
   "thm": "directors_not_one",
   "note": "The same shift, widely noted."
+ },
+ {
+  "prop": "4a1",
+  "status": "unsearched",
+  "title": "The participation principle needs a bearer, which the second way's premise supplies",
+  "thm": "bearer_from_derivation",
+  "note": "That the fourth way depends on the second through participation is a familiar reading; the countermodel was not looked for."
  }
 ]

@@ -52,10 +52,14 @@
  },
  "4a1": {
   "v": "premise",
-  "note": "It needs that independent beings can exist apart. A being that exists necessarily then leaves no room for another.",
+  "note": "Two arguments, each with a premise. One needs that independent beings can exist apart, which a necessary being does not allow. The other, from the uniformity of absolute necessity, becomes sound once distinct things are said to differ in place and the necessary being is everywhere (Proposition VI); that rests on the sixth proposition and on Clarke's reply to Leibniz that numerical difference needs no difference in quality.",
   "thm": [
    "uniqueness_needs_separability",
-   "only_one_necessary"
+   "only_one_necessary",
+   "one_by_place",
+   "uniqueness_needs_place",
+   "uniqueness_needs_omnipresence",
+   "place_not_quality"
   ]
  }
 }

@@ -29,5 +29,15 @@
   "source": "Najāt, that the possible must become necessary through its cause. al-Ghazali rejects necessary connection (Tahafut, discussion 17), at second hand.",
   "cost": "With a necessary cause nothing that follows from it could fail to exist.",
   "thm": "effects_in_every_world"
+ },
+ {
+  "title": "Possible is caused, necessary is uncaused",
+  "premise": "What might not have been, in itself, receives existence from something else; and what is necessary in itself has no cause.",
+  "props": [
+   "1a1"
+  ],
+  "source": "Ilāhiyyāt I.7 (as cited by the Stanford Encyclopedia article on Ibn Sina's metaphysics): the possible “in itself does not exist and therefore always receives existence from something else”, and independence and dependence correspond to necessity and non-necessity. The Arabic was not seen.",
+  "cost": "Each half has a countermodel: a brute contingent that has no cause, and a thing necessary by its essence that has one.",
+  "thm": "needs_possible_caused"
  }
 ]

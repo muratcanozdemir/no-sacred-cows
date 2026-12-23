@@ -26,5 +26,12 @@
   "title": "Necessitation leaves nothing that could have been otherwise",
   "thm": "effects_in_every_world",
   "note": "The long-standing charge of necessitarianism, which Avicennans in part accept."
+ },
+ {
+  "prop": "1a1",
+  "status": "unsearched",
+  "title": "The division by modality and the division by cause are two",
+  "thm": "uncaused_iff_necessary_in_itself",
+  "note": "That Avicenna's possible is first a modality of the essence is standard (Ibn Sina scholarship); that the Najāt version reads it causally and needs two bridge premises was not looked for."
  }
 ]

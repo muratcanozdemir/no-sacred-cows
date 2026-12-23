@@ -19,5 +19,12 @@
   "title": "A necessitating reason carries necessity to what it explains",
   "thm": "freedom_needs_unnecessitating_reason",
   "note": "The dilemma for the principle of sufficient reason (van Inwagen, Bennett), at second hand."
+ },
+ {
+  "prop": "4a1",
+  "status": "unsearched",
+  "title": "The uniformity argument for one necessary being rests on omnipresence",
+  "thm": "one_by_place",
+  "note": "Clarke's own reply to Leibniz makes place the individuator; that the seventh proposition then depends on the sixth was not looked for."
  }
 ]
