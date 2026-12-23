@@ -26,9 +26,31 @@ theorem a3 (conscious knowsLimits : Prop) (power_shows : conscious → knowsLimi
     (byTrial : ¬ knowsLimits) : ¬ conscious :=
   fun h => byTrial (power_shows h)
 
-/-- One could be conscious of exerting a power without knowing its reach. -/
-theorem a3_needs_transparency : ∃ conscious knowsLimits : Prop, conscious ∧ ¬ knowsLimits :=
-  ⟨True, False, trivial, id⟩
+/-- A state of a man: whether the limb is sound, and whether he wills to move it. He
+is aware of the willing, and the limb moves only if both hold. -/
+structure Arm where
+  sound : Bool
+  willed : Bool
+
+/-- What he is aware of from within. -/
+def Arm.within (a : Arm) : Bool := a.willed
+
+/-- Whether the limb moves. -/
+def Arm.moves (a : Arm) : Bool := a.sound && a.willed
+
+/-- ¶52, the man "suddenly struck with a palsy in the leg or arm": from within the
+two states are the same, and the limb moves in one and not in the other. So being
+conscious of willing does not tell how far the will reaches. -/
+theorem a3_needs_transparency :
+    ∃ x y : Arm, x.within = y.within ∧ x.moves ≠ y.moves :=
+  ⟨⟨true, true⟩, ⟨false, true⟩, rfl, by decide⟩
+
+/-- Nor does any amount of such awareness: whatever he has willed in the past, a
+sound limb and a palsied one look the same from within. -/
+theorem a3_awareness_never_enough (n : Nat) :
+    ∃ x y : Arm, (List.replicate n x).map Arm.within = (List.replicate n y).map Arm.within ∧
+      x.moves ≠ y.moves :=
+  ⟨⟨true, true⟩, ⟨false, true⟩, by simp [Arm.within], by decide⟩
 
 /-- §7 ¶53. The same argument for the will's command of its own ideas. -/
 theorem a4 {Faculty : Type} (conscious knows : Faculty → Prop)
@@ -36,9 +58,22 @@ theorem a4 {Faculty : Type} (conscious knows : Faculty → Prop)
     (ignorant : ¬ knows overIdeas) : ¬ conscious overIdeas :=
   fun h => ignorant (power_shows _ h)
 
+/-- A mind: how much it can hold before ideas disperse, and how many it tries to
+call up. In health the first is large, in a disorder small. -/
+structure Mind where
+  capacity : Nat
+  tries : Nat
+
+/-- What it is aware of from within, and how many ideas it has before it. -/
+def Mind.within (m : Mind) : Nat := m.tries
+def Mind.has (m : Mind) : Nat := min m.tries m.capacity
+
+/-- ¶53: "the empire of the will over our mind is more intelligible"? No: its extent
+is learned by trial, "much greater in health than in sickness". Same effort, same
+awareness, different result. -/
 theorem a4_needs_transparency :
-    ∃ conscious knows : Unit → Prop, conscious () ∧ ¬ knows () :=
-  ⟨fun _ => True, fun _ => False, trivial, id⟩
+    ∃ x y : Mind, x.within = y.within ∧ x.has ≠ y.has :=
+  ⟨⟨5, 5⟩, ⟨2, 5⟩, rfl, by decide⟩
 
 /-- §7 ¶57. The theory holds that the Deity has power, and we no more know how.
 So the rule "not knowing how, deny the power" cannot be one it relies on. -/

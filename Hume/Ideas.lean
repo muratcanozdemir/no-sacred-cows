@@ -16,9 +16,17 @@ theorem a2 {Op Look : Type} (reflect : Op → Look)
   fun h => hne (transparent x y h)
 
 /-- Without that premise, two distinct operations can look the same. -/
+inductive Op | remembering | imagining
+  deriving DecidableEq
+
+/-- What reflection reports of an operation: how lively it is. -/
+def feel : Op × Nat → Nat := Prod.snd
+
+/-- Without that premise, two distinct operations can look the same: a faint
+memory and a lively imagining, both at liveliness 3. -/
 theorem a2_needs_transparency :
-    ∃ reflect : Bool → Unit, false ≠ true ∧ reflect false = reflect true :=
-  ⟨fun _ => (), Bool.false_ne_true, rfl⟩
+    ∃ x y : Op × Nat, x ≠ y ∧ feel x = feel y :=
+  ⟨(.remembering, 3), (.imagining, 3), by decide, rfl⟩
 
 /-- §1 ¶10. If anything very obvious would have been found, what was not found
 was not very obvious. -/
@@ -74,7 +82,7 @@ unless a higher degree of a quality met counts as the same material. ¶16's shad
 is such a case. -/
 theorem a2_needs_no_new_degree :
     ∃ (met_ : Nat → Prop) (degree : Nat), met_ degree ∧ ¬ met_ (degree + 1) :=
-  ⟨fun d => d = 0, 0, rfl, by decide⟩
+  ⟨fun d => d ≠ 5, 4, by decide, by decide⟩
 
 /-- §2 ¶14. Every idea surveyed so far was copied, and the next one need not be. -/
 theorem a3_needs_projection (n : Nat) :
@@ -89,11 +97,19 @@ theorem a4 {S : Type} (organ impression idea : S → Prop)
 
 /-- The observed pattern alone does not give it: an organ could produce ideas and
 impressions side by side, neither copied from the other. -/
+structure Case where
+  organ : Bool
+  stimulated : Bool
+
+/-- An organ that produces ideas without being stimulated: the phantom limb, the
+dream. There is an idea and no impression it copies. -/
 theorem a4_needs_direction :
-    ∃ organ impression idea : Bool → Prop,
-      (∀ s, ¬ organ s → ¬ impression s ∧ ¬ idea s) ∧ ¬ Copy idea impression := by
-  refine ⟨fun _ => True, fun _ => False, fun _ => True, fun _ h => absurd trivial h, ?_⟩
-  exact fun h => h true trivial
+    ∃ (c : Case) (organ impression idea : Case → Prop),
+      (∀ s, ¬ organ s → ¬ impression s ∧ ¬ idea s) ∧ ¬ Copy idea impression ∧ idea c ∧ ¬ impression c := by
+  refine ⟨⟨true, false⟩, fun s => s.organ = true, fun s => s.organ = true ∧ s.stimulated = true,
+    fun s => s.organ = true, fun s h => ⟨fun h' => h h'.1, fun h' => h h'⟩, ?_, rfl, ?_⟩
+  · exact fun h => by simpa using h ⟨true, false⟩ rfl
+  · simp
 
 /-- §2 ¶16. The shades of one colour in order, all met but one. -/
 def met (shade : Nat) : Prop := shade ≠ 5
