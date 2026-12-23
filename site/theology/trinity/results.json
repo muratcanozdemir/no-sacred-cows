@@ -1,0 +1,140 @@
+[
+ {
+  "section": "origin",
+  "premises": "Three distinct persons, distinct persons told apart only by opposed relations of origin, and the Son not from the Spirit",
+  "result": "The Spirit is from the Son (Aquinas, <i>Summa</i> I q.36 a.2)",
+  "verdict": "Follows",
+  "thms": [
+   "Origin.filioque_follows"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The same, with what is said of the Father (from no one; the source of Son and Spirit) added",
+  "result": "Nothing is added: the argument does not use it",
+  "verdict": "Idle",
+  "thms": [
+   "Origin.filioque_without_father_premises"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The same, without the denial that the Son is from the Spirit",
+  "result": "Only that one is from the other",
+  "verdict": "Does not follow",
+  "thms": [
+   "Origin.either_way"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The strong monarchy (whatever is from anyone is immediately from the Father) with the opposition premise",
+  "result": "Cannot both hold of three distinct persons",
+  "verdict": "Exclusive",
+  "thms": [
+   "Origin.monarchy_excludes_opposition"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The strong monarchy, three distinct persons",
+  "result": "The Spirit is not from the Son",
+  "verdict": "Follows",
+  "thms": [
+   "Origin.strong_monarchy_denies_filioque"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The Greek reading: persons told apart by mode of origin, strong monarchy",
+  "result": "Consistent, and the Spirit is not from the Son; the opposition premise fails in it",
+  "verdict": "Consistent",
+  "thms": [
+   "Origin.greek_consistent",
+   "Origin.greek_not_opposed"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The Latin reading",
+  "result": "Consistent, and the Spirit is from the Son",
+  "verdict": "Consistent",
+  "thms": [
+   "Origin.latin_consistent"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The weak monarchy (every other person is from the Father, directly or through another)",
+  "result": "Holds in the Latin model; the strong monarchy does not",
+  "verdict": "Compatible",
+  "thms": [
+   "Origin.latin_weak_monarchy",
+   "Origin.latin_not_strong"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "Everything but the monarchy and the opposition premise",
+  "result": "Satisfied by a model with the filioque and one without",
+  "verdict": "Left open",
+  "thms": [
+   "Origin.without_monarchy_open"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "Each person is the one reality, and “is” is identity",
+  "result": "The persons are the same: inconsistent",
+  "verdict": "Inconsistent",
+  "thms": [
+   "Identity.lombard_identity_inconsistent"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "Each person is the one reality, and no person is another",
+  "result": "“Is” is not both symmetric and transitive",
+  "verdict": "Follows",
+  "thms": [
+   "Identity.creedal_is_not_equivalence"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "Relative identity (Geach, as stated by Molto)",
+  "result": "The relation “the same divinity” does not obey Leibniz’s law; the reading is consistent",
+  "verdict": "Follows",
+  "thms": [
+   "Identity.same_divinity_not_leibnizian",
+   "Identity.relative_consistent"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "The Lombard’s doctrine (Lateran IV) against the sentence condemned in Joachim: there is no reality which is each of the three",
+  "result": "Clear of it",
+  "verdict": "Clear",
+  "thms": [
+   "Identity.lombard_clear"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "The social reading with “is” as identity against the same sentence",
+  "result": "Falls under it",
+  "verdict": "Falls under",
+  "thms": [
+   "Identity.collective_identity_falls_under"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "The social reading alone against the same sentence",
+  "result": "Left open: it turns on whether “is” is identity",
+  "verdict": "Left open",
+  "thms": [
+   "Identity.collective_alone_open"
+  ]
+ }
+]

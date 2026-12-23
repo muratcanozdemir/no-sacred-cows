@@ -11,6 +11,66 @@ DIRECTIONS = [("trent", "Trent’s canons against Lutheran teaching"),
 
 
 def build(site):
+    build_justification(site)
+    build_trinity(site)
+
+
+def build_trinity(site):
+    here = site.ROOT / "site" / "theology" / "trinity"
+    rows = json.loads((here / "results.json").read_text(encoding="utf-8"))
+    thms = site.theorems("Trinity")
+    for r in rows:
+        for t in r["thms"]:
+            assert t in thms, t
+    out = site.OUT / "theology" / "trinity"
+    out.mkdir(parents=True, exist_ok=True)
+    nav = (f'<a href="../../theology/">Theology</a> <a href="./">The Trinity</a> '
+           f'<a href="{site.REPO}">Source</a>')
+    foot = ('<span>English texts, listed with what was read. Not reviewed by a theologian.</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/Trinity/literature.md">What was read</a>')
+    tables = ""
+    for key, title in (("origin", "Does the Spirit proceed from the Son?"), ("identity", "Can three persons each be the one God?")):
+        lines = ""
+        for r in (r for r in rows if r["section"] == key):
+            links = ""
+            for t in r["thms"]:
+                x = thms[t]
+                url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+                links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                          f'<a href="{url}">{escape(t)}</a></details>')
+            lines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                      f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+        tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
+                   f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
+    body = f"""<h1>Three persons, one God.</h1>
+<p class="lead">Two questions about the Trinity, tried in Lean on the texts of the councils and confessions: why the Latin church says the Spirit is from the Son, and what “is” must mean if each person is the one God.</p>
+<div class="prose">
+<h2>What it comes to</h2>
+<ul>
+<li><strong>The Latin argument is short and rests on one premise.</strong> Aquinas’s <cite>Summa</cite> I q.36 a.2 needs three distinct persons, that distinct persons differ only by opposed relations, and that the Son is not from the Spirit. Nothing said of the Father is used.</li>
+<li><strong>The Greek position, as the 1995 Vatican document reports it, denies that premise, and the strong monarchy of the Father contradicts it.</strong> The two cannot both be held of three distinct persons. A weaker monarchy, the Father as ultimate source, fits the Latin model.</li>
+<li><strong>If “is” is identity, “each person is the one reality” makes the persons one.</strong> The creedal “is” is therefore not an equivalence relation. The ways out each give up something different: relative identity gives up Leibniz’s law for the relation, and the social reading gives up that each person is the reality.</li>
+<li><strong>Lateran IV condemns the social reading only given that “is” is identity.</strong> Without that premise the condemnation is left open.</li>
+</ul>
+</div>
+{tables}
+<div class="prose">
+<h2>Texts</h2>
+<p>Lateran IV (Tanner), Florence’s <cite>Cantate Domino</cite>, Aquinas (the English Dominican Fathers), Augustine, the <cite>Augsburg Confession</cite> I, the <cite>Belgic Confession</cite> 8 and 9, and the 1995 Vatican document on the procession of the Spirit, all in English. The <cite>Augsburg Confession</cite> and the <cite>Belgic Confession</cite> state three distinct persons of one essence; the <cite>Belgic Confession</cite> adds that the Spirit proceeds from the Father and the Son, and the <cite>Augsburg Confession</cite> says nothing of the procession. The paraphrases on this page are ours.</p>
+<h2>Known before</h2>
+<p>That the Latin argument rests on the opposition of relations, and that the creedal “is” cannot be plain identity, are old. The relative-identity solution is Geach’s, and the statement used here is Molto’s. What is added here is that each step is checked.</p>
+<h2>Limits</h2>
+<ul>
+<li>The Greek position is taken from the 1995 Catholic document. No Orthodox text was read, so what Orthodoxy holds is the Catholic account of it.</li>
+<li>The Nicene-Constantinopolitan and Athanasian Creeds, the Cappadocian Fathers and the <cite>Formula of Concord</cite> were not read, and no Reformed text beyond the <cite>Belgic Confession</cite>.</li>
+<li>The models are of three persons and one reality. They say nothing of the incarnation, or of how the persons act.</li>
+<li>Nothing here says whether any of these teachings is true.</li>
+</ul>
+</div>"""
+    (out / "index.html").write_text(site.page("The Trinity", body, 2, "", nav, foot), encoding="utf-8")
+
+
+def build_justification(site):
     here = site.ROOT / "site" / "theology" / "justification"
     claims = json.loads((here / "claims.json").read_text(encoding="utf-8"))
     thms = site.theorems("Justification")
@@ -36,7 +96,9 @@ def build(site):
     write(top / "index.html", "Comparative theology", """<h1>Doctrines, compared.</h1>
 <p class="lead">What Christian traditions say, and condemn in one another, written in Lean.</p>
 <div class="prose"><h2><a href="justification/">Justification</a></h2>
-<p>Catholic and Lutheran: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999.</p></div>""", 1)
+<p>Catholic and Lutheran: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999.</p>
+<h2><a href="trinity/">The Trinity</a></h2>
+<p>Catholic, Lutheran and Reformed: the filioque, and what “is” means in “each person is God”.</p></div>""", 1)
 
     tables = ""
     for direction, title in DIRECTIONS:

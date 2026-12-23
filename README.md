@@ -10,12 +10,12 @@ Build: `lake build`
 
 ## Site
 
-Seven books, six proofs of God and one doctrine in comparative theology so far.
+Seven books, six proofs of God and two doctrines in comparative theology so far.
 The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
 Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
-The doctrine: justification, Catholic and Lutheran.
+The doctrines: justification, Catholic and Lutheran; and the Trinity.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
@@ -43,6 +43,14 @@ Justification, Catholic and Lutheran: the Council of Trent, the Lutheran
 confessions and the 1999 Joint Declaration. The results are in
 `Justification/writeup.md`, the texts in `Justification/literature.md`, and the
 pages under `theology/`.
+
+## The Trinity
+
+Why the Latin church says the Spirit is from the Son (Aquinas, *Summa* I q.36
+a.2), and what "is" must mean if each person is the one God (Lateran IV).
+Results: `Trinity/writeup.md`; texts and what was read: `Trinity/literature.md`;
+page: `theology/trinity/`. The Greek position is taken from the 1995 Vatican
+document only; no Orthodox text was read.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
