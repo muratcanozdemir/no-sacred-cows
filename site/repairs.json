@@ -1,10 +1,10 @@
 [
  {
   "prop": "1p5",
-  "outcome": "unresolved",
-  "text": "Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes. Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other. With I, D2 that premise is P5 in other words, and the treatise supports it from God's goodness, which the Ethics does not use.",
-  "thm": "p5_of_god",
-  "source": "Descartes, Principia I.53; Spinoza, Short Treatise I.2"
+  "outcome": "costly",
+  "text": "Two routes. (1) Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes; Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other, which with I, D2 is P5 in other words and rests on God's goodness, which the Ethics does not use. (2) Through the modes, in the spirit of the reply Nakamura reports from Garrett: each mode is in exactly one substance, modes of one nature are one mode, and each substance has in each attribute the mode that follows from it absolutely (I, P21). Then substances sharing an attribute share that mode, so are one. All three are needed (a countermodel for each), P21 is stated of God's attributes only, and the second is the Leibnizian principle applied to modes.",
+  "thm": "p5_by_modes",
+  "source": "Descartes, Principia I.53; Spinoza, Short Treatise I.2; Nakamura (arXiv:2605.02331) section 2.3, on Garrett (1990, 2018), second hand"
  },
  {
   "prop": "1p30",

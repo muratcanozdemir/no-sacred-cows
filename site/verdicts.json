@@ -27,13 +27,17 @@
 },
 "1p5": {
 "v": "fails",
-"note": "One substance with attributes A and B and another with B and C differ and share B (Leibniz). It follows with an added premise.",
+"note": "One substance with attributes A and B and another with B and C differ and share B (Leibniz). It follows with added premises: that the substances differ in attributes, or, by the modes, that each mode is in one substance only, that modes of one nature are one, and that each attribute has its immediate mode.",
 "thm": [
 "leibniz_refutes_p5",
 "p5",
 "shareAll_iff_p5",
 "p5_of_god",
-"twins_refutes_p5"
+"twins_refutes_p5",
+"p5_by_modes",
+"twins_not_pii",
+"shared_not_home",
+"bare_twins_not_immediate"
 ]
 },
 "1p6": {
@@ -233,12 +237,14 @@
 ]
 },
 "1p33": {
-"v": "restates",
-"note": "Given a necessary nature, the conclusion is equivalent to the premise.",
+"v": "premise",
+"note": "Given a necessary nature, the conclusion is equivalent to the premise. The demonstration gets the necessary nature from P11 and P14, which needs P11 read across worlds: a God that could exist does exist.",
 "thm": [
 "determines_iff_necessitarian",
 "p33",
-"p33_garrett"
+"p33_garrett",
+"nature_necessary_from_p11_p14",
+"p33_demonstration_needs_cross_world_p11"
 ]
 },
 "1p34": {
@@ -1345,12 +1351,12 @@
 "5p22": {
 "v": "follows",
 "note": "",
-"thm": []
+"thm": ["E5.p22"]
 },
 "5p23": {
 "v": "premise",
-"note": "The eternal idea in God must belong to the mind.",
-"thm": []
+"note": "Needs that the idea of the body in act involves the idea of its essence. II, P13 says the mind is the idea of the body in act \"and nothing else\", and by II, D2 an idea given at every time does not belong to the essence of a mind that lasts only while the body does.",
+"thm": ["E5.p23", "E5.p23_needs_involvement", "E5.essence_never_constitutes", "E5.essence_idea_not_essential_by_d2", "E5.p23_by_involvement"]
 },
 "5p24": {
 "v": "restates",
@@ -1399,8 +1405,8 @@
 },
 "5p33": {
 "v": "premise",
-"note": "Eternity must pass from cause to effect, which I, Axiom 3 alone does not give.",
-"thm": []
+"note": "Needs the cause to be a complete one. A3 gives the effect from a determinate cause; with two causes that together determine it, one eternal and one bounded, the effect is bounded. P31 calls the mind an adequate cause.",
+"thm": ["E5.p33", "E5.p33_by_adequate_cause", "E5.p33_needs_adequacy"]
 },
 "5p34": {
 "v": "follows",
@@ -1423,9 +1429,9 @@
 "thm": []
 },
 "5p38": {
-"v": "follows",
-"note": "",
-"thm": []
+"v": "premise",
+"note": "The part that remains grows with what is understood only if each thing understood adds an eternal idea; a common notion covers many things in one.",
+"thm": ["E5.p38", "E5.p38_one_thing_each", "E5.p38_needs_a_measure"]
 },
 "5p39": {
 "v": "follows",

@@ -7,7 +7,9 @@ translation of the text into Lean could change it.
 ## Main findings
 
 1. **P5 needs more than its demonstration gives** (Leibniz's objection,
-   `leibniz_refutes_p5`).
+   `leibniz_refutes_p5`). By way of the modes it follows from three premises, each
+   needed (`p5_by_modes`, `twins_not_pii`, `shared_not_home`,
+   `bare_twins_not_immediate`).
 2. **Existence is put in by hand.** The universal premises hold in an empty world
    (`void_godless`).
 3. **P25 needs more than A4 read one way.** Either its converse or another
@@ -81,7 +83,7 @@ What was read for each source is in `literature.md`.
 
 | P | Verdict | Premise added, or repair | Source |
 |---|---|---|---|
-| 5 | fails as written | Not resolved. Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes. Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other. With I, D2 that premise is P5 in other words, and the treatise supports it from God's goodness, which the Ethics does not use. | Descartes, Principia I.53; Spinoza, Short Treatise I.2 |
+| 5 | fails as written | Resolved at a cost. Two routes. (1) Descartes' one principal attribute to each substance (Principia I.53) gives P5 but denies God many attributes; Spinoza's own Short Treatise (I.2) argues that there are not two like substances because each is perfect in its kind and two alike would limit each other, which with I, D2 is P5 in other words and rests on God's goodness, which the Ethics does not use. (2) Through the modes, in the spirit of the reply Nakamura reports from Garrett: each mode is in exactly one substance, modes of one nature are one mode, and each substance has in each attribute the mode that follows from it absolutely (I, P21). Then substances sharing an attribute share that mode, so are one. All three are needed (a countermodel for each), P21 is stated of God's attributes only, and the second is the Leibnizian principle applied to modes. | Descartes, Principia I.53; Spinoza, Short Treatise I.2; Nakamura (arXiv:2605.02331) section 2.3, on Garrett (1990, 2018), second hand |
 | 7 | needs a premise | For each thing there is something that causes it or prevents it. | Spinoza, Principles of Descartes' Philosophy I, axiom 11: "Nothing exists of which we may not ask, what is the cause (or reason) of its existence", the cause being external or in the thing's own nature. It repeats Descartes, Second Replies, axiom 1. |
 | 10 | needs a premise | A mode involves the concept of no attribute but its own; an attribute is not shared out among substances. | Related but not the same: Descartes, Principia I.53, "cuiusque substantiae unum esse praecipuum attributum" (each substance has one principal attribute). That allows only one each. |
 | 11 | needs a premise | For each thing there is something that causes it or prevents it. | Spinoza, Principles of Descartes' Philosophy I, axiom 11: "Nothing exists of which we may not ask, what is the cause (or reason) of its existence", the cause being external or in the thing's own nature. It repeats Descartes, Second Replies, axiom 1. |
@@ -100,5 +102,6 @@ What was read for each source is in `literature.md`.
 | 29 | needs a premise | God's nature is the same however things are, and it fixes which modes exist. | none found in what was read |
 | 30 | fails as written | Resolved by a charitable reading. Read "must comprehend the attributes and modifications, and nothing else" as limiting what intellect comprehends, not as saying it comprehends all of them. | none needed |
 | 31 | needs a premise | Intellect is something distinct from God absolutely considered. | Spinoza, Short Treatise I.9, places intellect in natura naturata, among the modes that depend on God. The contrary tradition: Aristotle, Metaphysics XII.9 (divine thought thinks itself), and Aquinas, Summa I q.14 a.4 (in God intellect and what is understood are one). |
+| 33 | needs a premise | A divine nature instantiated in one world is instantiated in every world: P11 read across worlds, so that the God of another possible order would also exist here. | I, P7 (existence belongs to the nature of substance); the demonstration of P33 uses it in the words "illa etiam deberet existere". Read within one world only, P11 leaves each world its own one God. |
 | 34 | needs a premise | Two necessary things can have different essences. | none found in what was read |
 | 36 | fails as written | Resolved at a cost. Keep the demonstration's citations, that each thing expresses God's power, and add that no power is idle. | none found for the added premise |

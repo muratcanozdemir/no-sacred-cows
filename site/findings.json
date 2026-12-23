@@ -86,9 +86,9 @@
  {
   "status": "unfound",
   "prop": "5p33",
-  "title": "Eternity does not pass from cause to effect by I, Axiom 3 alone",
-  "thm": "E5.p33_needs_inheritance",
-  "note": "I, P21-P22 may supply what is needed."
+  "title": "Eternity passes from cause to effect only for a complete cause",
+  "thm": "E5.p33_needs_adequacy",
+  "note": "III, D1 and V, P31 (the mind is an adequate cause) supply what is needed; I, A3 as worded does not say the cause must be complete."
  },
  {
   "status": "unsearched",
@@ -180,5 +180,19 @@
   "title": "Only something in a state is clearly conceived",
   "thm": "E5.p4_not_of_the_whole",
   "note": "Spinoza's note says as much."
+ },
+ {
+  "status": "unsearched",
+  "prop": "5p23",
+  "title": "The idea of the body's essence is not among the ideas II, P13 and II, D2 count as the mind",
+  "thm": "E5.essence_never_constitutes",
+  "note": "The literature on V, P21-P23 is large and not read here. Spinoza's own gloss, that the mind involves both the body's existence and its essence, is the repair."
+ },
+ {
+  "status": "unfound",
+  "prop": "1p5",
+  "title": "P5 by the modes needs three premises, each independent",
+  "thm": "p5_by_modes",
+  "note": "Nakamura (2026, section 8.5) leaves the route through Garrett's reading of \"in and conceived through\" as open work. Garrett's own papers were not read, so this is a reconstruction in that spirit. A short search found no earlier formalisation."
  }
 ]
