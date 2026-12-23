@@ -30,6 +30,21 @@ work is in seeing which premise each one needs.
 |---|---|---|---|---|
 | 15 | 35 | 4 | 14 | 7 |
 
+## The *Treatise* and the *Dialogues*
+
+Two texts beside the *Enquiry* sharpen three of its arguments. The *Treatise*
+(1.3.6) states the circle in one sentence and adds a regress of powers; both are
+modelled. From experience alone the principle of uniformity is never reached, a
+prior helps only with a rule from prior to principle, and a regress with no
+stopping level grounds nothing. The *Treatise* (1.3.14) argues necessity into
+the mind from the independence of instances: repetition adds nothing to the
+objects and everything to the mind's determination, if the instances are
+independent. In the *Dialogues* (Part II) Philo grades analogy by likeness. How
+much likeness licenses an inference is a demand that the cases do not fix, and
+the universe has no record of worlds formed.
+
+Further models from the same texts: the causal maxim has no demonstration, and the three offered each assume that a thing has some source; belief is no function of what is conceived, and needs both a present impression and a formed custom; the doubts about doubts that would reduce belief to nothing do so only if they do not shrink; evidence fades along a chain of testimony unless the links are alike; a habit, which is made of perceptions, cannot carry us to what was never perceived; the argument from design is a likelihood: a voice from the clouds favours a mind, but an ordered world moves nothing where mind and matter explain it equally; the secondary qualities vary with the observer, and with colour removed the primary qualities form a circle with no base; memory discovers personal identity but cannot constitute it, since memory is not transitive and cause is; the maxim against refined reasoning is built on refined reasoning; a deductivist Hume would need only the short argument from conceivability, and Stove's probabilistic reading of the conclusion fails on any prior that makes the conjunction possible and the first case uncertain; and a benevolent maker, though compatible with a world of mixed good and evil, is made less likely by it than an indifferent one.
+
 ## Induction
 
 The first horn is safe: any past can be continued either way (`H4.a7`), so no
@@ -65,6 +80,24 @@ respects, and Hume does not.
 One sentence does not survive: that reason would conclude as much from one
 instance as from a hundred. The second prior concludes more from a hundred.
 
+The replies that stay inside probability do no better (Millican's thesis). A
+vindication by long-run frequency cannot pick the straight rule out from rivals that
+agree with it in the long run and differ in the short run
+(`Vn.no_finite_stage_discriminates`). Exchangeability lets the past count only if
+the prior says so: one exchangeable prior learns, one ignores the past, one learns
+the opposite (`Ex.exchangeable_priors_can_learn`, `Ex.exchangeable_priors_can_unlearn`).
+Giving every duration of a regularity some chance does not make a long one likely
+to last (`Un.tolerance_does_not_decide`). Harrod's ten-in-eleven rate holds in every
+continuity, so it cannot bear on the case in hand (`Ha.same_rate_different_outcome`).
+What remains is a scale-invariant prior over duration, which is improper.
+
+That induction is not founded on reason does not say it is not reasoning. Custom
+causes the inference and does not found it; induction is an operation of reason
+resting on a step that is not cognitive (`Re.induction_is_reason_but_not_founded`).
+If whatever is reasoning had to be cognitive all the way down, Humean induction
+would fail the test and Locke's perceived connexion would pass
+(`Re.regress_premise_condemns_humean_induction`).
+
 ## Ideas
 
 The Copy Principle, that every idea copies an impression, has a counterexample
@@ -80,6 +113,12 @@ ideas of one kind, fits numbers better than shades.
 
 ## Cause, liberty
 
+That a change in the course of nature is conceivable shows it possible only if
+what is conceivable is possible. The one clause about adequate ideas in the
+*Treatise* states the converse (`Mod.t29_does_not_give_cp`), so it does not weaken
+that principle. If the principle were restricted to adequate ideas, an a priori
+power would escape the argument (`Mod.kail_restriction_leaves_room`).
+
 That no power is seen in any single instance follows at once if seeing a power
 means being able to foresee its effect. The two definitions of cause, by
 constant conjunction and by the mind's expectation, pick out different pairs:
@@ -89,6 +128,11 @@ That liberty is the power to do as one chooses can be true of someone who could
 not have chosen otherwise, so the old dispute is not shown to be verbal. The
 argument that blame needs necessity shows only that it needs acts to depend on
 character.
+
+The argument for necessity in the human sphere needs the meaning of "necessity"
+closed to the two definitions. If a thicker necessity can be referred to, even
+without content, matter may have it and minds lack it
+(`Dt.epistemic_reading_leaves_gap`).
 
 ## Miracles
 
@@ -100,6 +144,20 @@ report credible (`H10.a5_sufficient`) but not needed. A lottery shows it: a pape
 one time in ten is still to be believed when it names number 79 out of a
 thousand (`H10.a5_refutes_maxim`). The point is Millican's and, before him,
 Price's.
+
+## Where Hume stands
+
+Hume's side holds on four points. The first horn is safe: a change in the course of
+nature is conceivable, and the clause about adequate ideas does not restrict that
+step. The probabilistic replies do not remove the second horn: each needs a prior
+that favours the past, and tolerance, exchangeability and a scale argument do not
+supply one without it. The conclusion is not that induction is no reasoning: it is
+reasoning that custom causes and cannot found. And the argument against the
+libertarian stands if necessity means no more than the two definitions.
+
+He gives way on three. The sceptical conclusion needs a premise Hume does not state
+(that reason gives no prior favouring uniformity). The maxim on miracles is false
+of a lottery. The claim that the dispute over liberty is verbal is not shown.
 
 ## What is not claimed
 

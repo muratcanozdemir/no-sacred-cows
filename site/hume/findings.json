@@ -103,5 +103,152 @@
   "title": "Witnesses who do not hear one another need not be independent",
   "thm": "H10.a9_needs_conditional_independence",
   "note": "Ahmed, 2015."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "The Treatise states the circle and a regress of powers",
+  "thm": "T.uniformity_unreached",
+  "note": "Hume, Treatise 1.3.6, read in full; the modelling is ours."
+ },
+ {
+  "prop": "7a7",
+  "status": "known",
+  "title": "Necessity is in the mind because instances are independent",
+  "thm": "T.necessity_is_in_the_mind",
+  "note": "Hume, Treatise 1.3.14; the argument rests on the independence of the instances (`T.needs_independent_instances`)."
+ },
+ {
+  "prop": "11a4",
+  "status": "known",
+  "title": "Analogy by degrees of likeness",
+  "thm": "D.graded",
+  "note": "Philo, Dialogues Part II; the demand that licenses an inference is not fixed by the cases (`D.demand_not_fixed_by_cases`)."
+ },
+ {
+  "prop": "11a4",
+  "status": "unsearched",
+  "title": "No record of worlds formed, and what a likelihood still does",
+  "thm": "D.no_proportion_for_worlds",
+  "note": "Philo's unique-effect point is Hume's; whether a likelihood reading escapes it is argued in the literature on design arguments, not read here."
+ },
+ {
+  "prop": "4a3",
+  "status": "known",
+  "title": "The causal maxim has no demonstration, and the three offered are circular",
+  "thm": "M.not_every_event_is_an_effect",
+  "note": "Hume, Treatise 1.3.3: the correlative argument, the 'caused by itself' argument (Clarke) and the 'caused by nothing' argument (Locke) each assume that a thing must have some source (`M.clarke_locke`)."
+ },
+ {
+  "prop": "12a6",
+  "status": "known",
+  "title": "Doubt about doubt reduces belief to nothing only if the doubts do not shrink",
+  "thm": "Ch.lowering_does_not_give_nothing",
+  "note": "Hume, Treatise 1.4.1; the shrinking-doubt case is checked to thirty levels, not proved for every level."
+ },
+ {
+  "prop": "6a1",
+  "status": "known",
+  "title": "Belief by number of chances as a division of one impulse",
+  "thm": "C.hume_die",
+  "note": "Hume, Treatise 1.3.11."
+ },
+ {
+  "prop": "10a3",
+  "status": "known",
+  "title": "Evidence fades along a chain unless the links are alike",
+  "thm": "Ch.long_chain_fades",
+  "note": "Hume, Treatise 1.3.13; the Caesar objection and its answer."
+ },
+ {
+  "prop": "11a2",
+  "status": "known",
+  "title": "Compatibility with evil is not support for a benevolent maker",
+  "thm": "E.mixed_phenomena_favour_indifference",
+  "note": "Philo, Dialogues X and XI."
+ },
+ {
+  "prop": "12a2",
+  "status": "known",
+  "title": "Coherence argument, and why custom cannot give it",
+  "thm": "W.habit_blind_to_unperceived",
+  "note": "Hume, Treatise 1.4.2."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "A vindication by long-run frequency cannot choose the straight rule",
+  "thm": "Vn.no_finite_stage_discriminates",
+  "note": "Millican, thesis §7.4, reporting the objection to Reichenbach and Salmon."
+ },
+ {
+  "prop": "4a8",
+  "status": "unsearched",
+  "title": "An exchangeable prior may learn, ignore the past or learn the opposite",
+  "thm": "Ex.exchangeable_priors_can_unlearn",
+  "note": "Follows from the weights alone; de Finetti's theorem is conditional on the prior. Millican makes the related point that independence is unmoved by evidence."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "Tolerance for every duration does not make a long regularity likely to last",
+  "thm": "Un.tolerance_does_not_decide",
+  "note": "Millican, thesis ch. 11, against Mackie."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "Harrod's success rate is the same in every continuity",
+  "thm": "Ha.same_rate_different_outcome",
+  "note": "Millican, thesis §12.4; the queue of extrapolations is his point."
+ },
+ {
+  "prop": "5a2",
+  "status": "known",
+  "title": "Induction is an operation of reason that has a cause and no foundation",
+  "thm": "Re.induction_is_reason_but_not_founded",
+  "note": "Millican (2009, 2012)."
+ },
+ {
+  "prop": "5a2",
+  "status": "unsearched",
+  "title": "One transitive founding relation would exclude every induced belief from reason",
+  "thm": "Re.one_relation_excludes_induced_belief",
+  "note": "A formal check of the dilemma Millican (2009) describes; the Enquiry avoids it by calling custom a cause only."
+ },
+ {
+  "prop": "4a7",
+  "status": "known",
+  "title": "The adequacy clause at T 29 states the converse of the Conceivability Principle",
+  "thm": "Mod.t29_does_not_give_cp",
+  "note": "Millican (2007) against Kail."
+ },
+ {
+  "prop": "8a1",
+  "status": "known",
+  "title": "The argument against the libertarian needs a semantic closure of necessity",
+  "thm": "Dt.epistemic_reading_leaves_gap",
+  "note": "Millican (2007, §3.7)."
+ },
+ {
+  "prop": "10a5",
+  "status": "known",
+  "title": "The maxim is not trivial of a kind of witness and fails on lotteries, names and comets",
+  "thm": "Te.type_maxim_wrongly_rejects",
+  "note": "Millican (2003, 2011), after Campbell and Price."
+ },
+ {
+  "prop": "10a5",
+  "status": "unsearched",
+  "title": "Subtracting the weaker proof from the stronger tracks Bayes only where the proofs are strong",
+  "thm": "Te.subtraction_approximates_bayes",
+  "note": "Gower on subtraction; the approximation is checked here."
+ },
+ {
+  "prop": "12a6",
+  "status": "unsearched",
+  "title": "Repeated doubt about doubt lowers belief by a bounded amount if each revision keeps the answer",
+  "thm": "Rf.falls_bounded",
+  "note": "Follows from the model of 1.4.1; no separate search was made."
  }
 ]
