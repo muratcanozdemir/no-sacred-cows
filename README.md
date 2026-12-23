@@ -30,10 +30,12 @@ and a map shows what cites what. The verdicts are one reading, not reviewed by a
 scholar of any of these philosophers.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
-`sorry`, custom axiom or assumed conclusion (and each `*/assumed.md` is
+`sorry`, custom axiom, opaque or unsafe declaration or assumed conclusion (and each `*/assumed.md` is
 current), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
-the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
+every `*/literature.md` names its text and translation and says how much was read, `RECURRING.md` is current, the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
 our own process.
+
+`RECURRING.md` lists the premises that recur across philosophers (cause or reason for everything, chains end, a cause contains its effect, conceivability, transparency of the mind, copying, order shows an author), generated from `site/recurring.json`; the identifications are ours.
 
 ## Comparative theology
 

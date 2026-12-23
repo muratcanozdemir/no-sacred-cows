@@ -19,6 +19,10 @@ jobs:
         run: |
           lake env lean Audit.lean
           git diff --exit-code -- '*/assumed.md'
+      - name: Literature surveys name their text and say how much was read
+        run: python3 site/check_literature.py
+      - name: Recurring premises exist and RECURRING.md is current
+        run: python3 site/recurring.py --check
       - name: Explorer agrees with Lean
         run: |
           lake env lean site/Explorer.lean > "$RUNNER_TEMP/table.txt"

@@ -8,7 +8,7 @@ borrowed or paid for. None of the monographs was obtained.
 *An Essay Concerning Human Understanding*, Book II, chapter 27, "Of Identity and
 Diversity" (added in the second edition, 1694), from
 [Project Gutenberg 10615](https://www.gutenberg.org/ebooks/10615), the whole
-chapter. The rest of the *Essay* is used only where the chapter needs it.
+chapter. Locke wrote in English, so there is no translator. The rest of the *Essay* is used only where the chapter needs it.
 
 **Section numbers.** The Gutenberg text numbers 31 sections; the literature
 cites Nidditch's edition, whose numbers are often two lower. Here "§" is
