@@ -24,16 +24,16 @@ acts to depend on character, which is less (§8.5).
 |---|---|---|---|
 | §7.1 | follows | The Copy Principle applied. | `H7.a1` |
 | §7.2 | premise | Needs that to perceive a power is to be able to foresee its effect. | `H7.a2`, `H7.a2_needs_foresight` |
-| §7.3 | premise | Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise. | `H7.a3`, `H7.a3_needs_transparency` |
-| §7.4 | premise | The same premise as for the body. | `H7.a4`, `H7.a4_needs_transparency` |
-| §7.5 | follows | The rule, applied evenly, reaches the Deity. | `H7.a5` |
+| §7.3 | premise | Needs that whatever power is felt is known through and through. A palsied limb and a sound one are the same from within (`H7.a3_needs_transparency`), so awareness of willing does not tell how far the will reaches. ¶52's third argument, from anatomy, uses the same premise. | `H7.a3`, `H7.a3_needs_transparency` |
+| §7.4 | premise | The same premise as for the body: a mind in disorder and one in health make the same effort from within and hold different numbers of ideas. | `H7.a4`, `H7.a4_needs_transparency` |
+| §7.5 | follows | The rule, applied evenly, reaches the Deity. The Treatise (1.3.14) states it against the Cartesians: no impression has power, so no idea of power in the deity either. It needs the copy principle. | `H7.a5`, `T.no_power_anywhere`, `T.no_power_needs_copy` |
 | §7.6 | follows | If the search is complete. ¶59 finds the source it missed. | `H7.a6` |
-| §7.7 | follows | By the Copy Principle: the instances add no quality, so the source is the felt transition. | `H7.a7_text`, `H7.a7` |
-| §7.8 | fails | The two do not pick out the same pairs. | `H7.a8_refutes_equivalence`, `H7.a8_ideal` |
-| §7.9 | fails | Constant conjunction does not give it. | `H7.a9_not_counterfactual` |
-| §8.1 | open | Only that without recurring kinds nothing is conjoined. The account of necessity is not proved. | `H8.a1` |
-| §8.2 | premise | Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record. | `H8.a2_needs_more_than_record` |
-| §8.3 | fails | The power to do as one chooses can belong to someone who could not choose otherwise. | `H8.a3_needs_only_this_liberty` |
+| §7.7 | follows | By the Copy Principle: the instances add no quality, so the source is the felt transition. | `H7.a7_text`, `H7.a7`, `T.repetition_presents_nothing_new`, `T.necessity_is_in_the_mind`, `T.needs_independent_instances` |
+| §7.8 | fails | The two do not pick out the same pairs. They coincide only when every instance has been noticed. Whether a causal claim is probable or necessary depends on how the instances are classed: pooled instances look probable and each class is uniform. | `H7.a8_refutes_equivalence`, `H7.a8_ideal`, `Mod.def1_without_def2`, `Mod.def2_without_def1`, `Mod.coincide_when_all_noticed`, `Mod.necessary_not_probable`, `Mod.pooled_is_probable`, `Mod.each_class_is_uniform` |
+| §7.9 | fails | Constant conjunction does not give it. Neither the counterfactual nor the regularity gives the other. | `H7.a9_not_counterfactual`, `Mod.first_without_counterfactual`, `Mod.counterfactual_without_first` |
+| §8.1 | open | Only that without recurring kinds nothing is conjoined. The account of necessity is not proved. The argument against the libertarian needs the meaning of necessity closed to the two definitions. If a thicker necessity can be referred to, even without content, the libertarian may say matter has it and minds lack it. | `H8.a1`, `Dt.semantic_closure_no_gap`, `Dt.epistemic_reading_leaves_gap` |
+| §8.2 | premise | Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record. A strict law at a fine grain looks chancy at a coarse one, so apparent irregularity does not show absence of law. | `H8.a2_needs_more_than_record`, `Dt.strict_not_universal`, `Dt.universal_not_strict`, `Dt.fine_strict`, `Dt.coarse_looks_chancy`, `Dt.chance_is_compatible_with_strict_law` |
+| §8.3 | fails | The power to do as one chooses can belong to someone who could not choose otherwise. Clarke and Collins differ in what they call necessary, and both can accept the same facts about the will. | `H8.a3_needs_only_this_liberty`, `Dt.clarke_collins_verbal`, `Dt.humean_agrees_with_collins` |
 | §8.4 | restates | With cause defined as constant conjunction, a cause that does not necessitate is ruled out by definition. | `H8.a4`, `H8.a4_needs_definition` |
 | §8.5 | fails | An act can depend on character without being fixed by it. | `H8.a5_refutes_dilemma`, `H8.a5_dependence_suffices` |
 | §8.6 | premise | Needs that moral feeling takes no account of the whole. | `H8.a6`, `H8.a6_needs_nearness` |

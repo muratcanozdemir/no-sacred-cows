@@ -121,14 +121,20 @@
  },
  "4a7": {
   "v": "follows",
-  "note": "Both continuations are consistent with any past.",
+  "note": "Both continuations are consistent with any past. The step from a conceivable change to a possible one is the Conceivability Principle. The one clause about adequate ideas (T 29) states the converse, that what is inconceivable is impossible; it does not restrict the principle Hume uses. Were the principle restricted to adequate ideas, a conceivable A without B would not show A without B possible, and an a priori power would survive (Kail). Causal necessity is not conceptual necessity: that B follows A in every law-abiding world leaves the denial conceivable.",
   "thm": [
-   "H4.a7"
+   "H4.a7",
+   "Mod.causal_necessity_is_not_conceptual",
+   "Mod.a_priori_power_clashes_with_conceivability",
+   "Mod.t29_does_not_give_cp",
+   "Mod.cp_does_not_give_t29",
+   "Mod.kail_restriction_leaves_room",
+   "Mod.cp_closes_the_room"
   ]
  },
  "4a8": {
   "v": "premise",
-  "note": "The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too.",
+  "note": "The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too. In the Treatise (1.3.6) Hume puts the circle in a sentence and adds a regress of powers: the same objection to each answer \"even in infinitum\". Both are modelled: from experience alone the principle is never reached; a prior helps only with a rule from prior to principle; a regress with no stopping level grounds nothing. If only deductive inferences were reasonable, the short argument from conceivability would end the matter with no circle; the longer argument is needed to the extent that Hume is no deductivist (Millican). Stove's probabilistic reading of the conclusion, that the past is irrelevant to the whole conjunction, fails for every prior on which the conjunction is possible and the first object is not certain to have the property; the irrelevance of the past to the future alone is satisfied by a fair prior. What the argument removes depends on the reading: if only the a priori sources, probable perception is left and the conclusion is fallibilism, which Locke already held; if all four sources (intuition, demonstration, senses, probability), nothing is left. Hume's own demarcation (T225) works by conflict with the universal principles, so it never touches a theory that agrees with custom, and the line the footnote T117n draws is by respectability, not by whether an operation is inferential. Probabilistic replies leave the gap open or fail on a prior (Millican). A vindication by limiting frequency cannot separate the straight rule from rivals that agree with it in the long run and differ in the short run. Exchangeability does not make the past evidence for the future: an exchangeable prior may learn, ignore or unlearn, and one that treats the events as independent never learns. A principle of tolerance does not fix the direction either: priors that give every duration some weight include one on which a regularity grows less likely to continue as it lasts. Harrod's ten-in-eleven success rate holds for every continuity, so it cannot bear on the case in hand; because the extrapolations form a queue, the current one succeeds exactly when the series has any success. A scale-invariant prior over duration is the remaining hope, and it rests on an improper prior.",
   "thm": [
    "H4.a8",
    "H4.a8_sequences",
@@ -140,7 +146,42 @@
    "H4.a8_needs_all_authority",
    "H4.a8_exchange_needs_more",
    "H4.a8_most_samples_match",
-   "H4.a8_needs_prior"
+   "H4.a8_needs_prior",
+   "T.circle_closed",
+   "T.uniformity_unreached",
+   "T.prior_alone_is_idle",
+   "T.prior_with_rule",
+   "T.regress_ungrounded",
+   "T.stop_grounds_below",
+   "St.hole_in_one",
+   "St.short_argument_needs_deductivism",
+   "St.hiss_absurd",
+   "St.fair_ipf",
+   "St.fair_not_hiss",
+   "Re.fallibilism_only",
+   "Re.nothing_left",
+   "Re.senses_differ_at_probable",
+   "Re.sympathies_subverted",
+   "Re.custom_not_subverted",
+   "Re.readings_differ_only_at_intuition",
+   "Vn.agree_in_the_long_run",
+   "Vn.differ_in_the_short_run",
+   "Vn.no_finite_stage_discriminates",
+   "Vn.three_observations",
+   "Ex.independent_iff",
+   "Ex.learns_iff",
+   "Ex.unlearns_iff",
+   "Ex.exchangeable_priors_can_learn",
+   "Ex.exchangeable_priors_can_ignore",
+   "Ex.exchangeable_priors_can_unlearn",
+   "Ex.independent_never_learns",
+   "Un.tolerance_does_not_decide",
+   "Un.flat_is_counter_inductive",
+   "Un.front_is_inductive_at_the_start",
+   "Ha.ten_in_eleven",
+   "Ha.queue",
+   "Ha.head_decides",
+   "Ha.same_rate_different_outcome"
   ]
  },
  "4a9": {
@@ -178,10 +219,17 @@
  },
  "5a2": {
   "v": "premise",
-  "note": "Elimination needs that reason and custom are the only candidates.",
+  "note": "Elimination needs that reason and custom are the only candidates. Custom causes the inference and does not found it. Induction is an operation of reason that rests on a step that is not cognitive. If whatever is an operation of reason must be cognitive all the way down, Humean induction fails that test, while Locke's perceived probable connexion passes it; this is the fork between rationalism and incurable scepticism that Hume refuses (EHU 12.3). If founding is one transitive relation and what is founded on custom is thereby excluded from reason, every induced belief is excluded; the Enquiry avoids this by speaking of custom only as a cause.",
   "thm": [
    "H5.a2",
-   "H5.a2_needs_only_two"
+   "H5.a2_needs_only_two",
+   "Re.locke_founded",
+   "Re.induction_is_reason_but_not_founded",
+   "Re.regress_premise_condemns_humean_induction",
+   "Re.regress_premise_holds_of_locke",
+   "Re.belief_founded_on_custom_via_one_relation",
+   "Re.one_relation_excludes_induced_belief",
+   "Re.founding_alone_does_not_reach_custom"
   ]
  },
  "5a3": {
@@ -201,9 +249,12 @@
  },
  "5a5": {
   "v": "follows",
-  "note": "Given that the mind can annex any idea to any other.",
+  "note": "Given that the mind can annex any idea to any other. The Treatise (1.3.7-8) gives the argument in full: believer and doubter conceive the same, so belief is no function of what is conceived; and belief needs both a present impression and a formed custom.",
   "thm": [
-   "H5.a5"
+   "H5.a5",
+   "B.belief_not_content",
+   "B.experiments",
+   "B.needs_both"
   ]
  },
  "5a6": {
@@ -230,18 +281,26 @@
  },
  "6a1": {
   "v": "premise",
-  "note": "Needs equal chances to be equally probable, which is an assignment made before experience.",
+  "note": "Needs equal chances to be equally probable, which is an assignment made before experience. The Treatise (1.3.11) models it: the impulse of the thought is divided over the sides and reunited on the figure, the contrary impulse destroying as much as its strength.",
   "thm": [
    "H6.a1",
-   "H6.a1_needs_equal_chances"
+   "H6.a1_needs_equal_chances",
+   "C.hume_die",
+   "C.equal_sides_no_belief",
+   "C.more_sides_more_belief",
+   "C.belief_depends_on_counts_only"
   ]
  },
  "6a2": {
   "v": "premise",
-  "note": "Carrying frequencies forward is the uniformity principle again.",
+  "note": "Carrying frequencies forward is the uniformity principle again. Contrary events betray contrary causes (the watch and the dust): no record of events refutes that, so it is a maxim and not a finding. Rule 6 of 1.3.15 needs the listed features to be all there are.",
   "thm": [
    "H6.a2",
-   "H6.a2_needs_uniformity"
+   "H6.a2_needs_uniformity",
+   "C.any_record_has_a_hidden_cause",
+   "C.three_in_four_is_fixed_by_dust",
+   "R.rule6_applies",
+   "R.rule6_needs_complete_features"
   ]
  },
  "9a1": {
@@ -277,7 +336,7 @@
  },
  "7a3": {
   "v": "premise",
-  "note": "Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise.",
+  "note": "Needs that whatever power is felt is known through and through. A palsied limb and a sound one are the same from within (`H7.a3_needs_transparency`), so awareness of willing does not tell how far the will reaches. ¶52's third argument, from anatomy, uses the same premise.",
   "thm": [
    "H7.a3",
    "H7.a3_needs_transparency"
@@ -285,7 +344,7 @@
  },
  "7a4": {
   "v": "premise",
-  "note": "The same premise as for the body.",
+  "note": "The same premise as for the body: a mind in disorder and one in health make the same effort from within and hold different numbers of ideas.",
   "thm": [
    "H7.a4",
    "H7.a4_needs_transparency"
@@ -293,9 +352,11 @@
  },
  "7a5": {
   "v": "follows",
-  "note": "The rule, applied evenly, reaches the Deity.",
+  "note": "The rule, applied evenly, reaches the Deity. The Treatise (1.3.14) states it against the Cartesians: no impression has power, so no idea of power in the deity either. It needs the copy principle.",
   "thm": [
-   "H7.a5"
+   "H7.a5",
+   "T.no_power_anywhere",
+   "T.no_power_needs_copy"
   ]
  },
  "7a6": {
@@ -308,42 +369,65 @@
  "7a7": {
   "v": "follows",
   "note": "By the Copy Principle: the instances add no quality, so the source is the felt transition.",
-  "thm": ["H7.a7_text", "H7.a7"]
+  "thm": [
+   "H7.a7_text",
+   "H7.a7",
+   "T.repetition_presents_nothing_new",
+   "T.necessity_is_in_the_mind",
+   "T.needs_independent_instances"
+  ]
  },
  "7a8": {
   "v": "fails",
-  "note": "The two do not pick out the same pairs.",
+  "note": "The two do not pick out the same pairs. They coincide only when every instance has been noticed. Whether a causal claim is probable or necessary depends on how the instances are classed: pooled instances look probable and each class is uniform.",
   "thm": [
    "H7.a8_refutes_equivalence",
-   "H7.a8_ideal"
+   "H7.a8_ideal",
+   "Mod.def1_without_def2",
+   "Mod.def2_without_def1",
+   "Mod.coincide_when_all_noticed",
+   "Mod.necessary_not_probable",
+   "Mod.pooled_is_probable",
+   "Mod.each_class_is_uniform"
   ]
  },
  "7a9": {
   "v": "fails",
-  "note": "Constant conjunction does not give it.",
+  "note": "Constant conjunction does not give it. Neither the counterfactual nor the regularity gives the other.",
   "thm": [
-   "H7.a9_not_counterfactual"
+   "H7.a9_not_counterfactual",
+   "Mod.first_without_counterfactual",
+   "Mod.counterfactual_without_first"
   ]
  },
  "8a1": {
   "v": "open",
-  "note": "Only that without recurring kinds nothing is conjoined. The account of necessity is not proved.",
+  "note": "Only that without recurring kinds nothing is conjoined. The account of necessity is not proved. The argument against the libertarian needs the meaning of necessity closed to the two definitions. If a thicker necessity can be referred to, even without content, the libertarian may say matter has it and minds lack it.",
   "thm": [
-   "H8.a1"
+   "H8.a1",
+   "Dt.semantic_closure_no_gap",
+   "Dt.epistemic_reading_leaves_gap"
   ]
  },
  "8a2": {
   "v": "premise",
-  "note": "Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record.",
+  "note": "Hidden causes can be posited for any record whatever, so the maxim is not drawn from the record. A strict law at a fine grain looks chancy at a coarse one, so apparent irregularity does not show absence of law.",
   "thm": [
-   "H8.a2_needs_more_than_record"
+   "H8.a2_needs_more_than_record",
+   "Dt.strict_not_universal",
+   "Dt.universal_not_strict",
+   "Dt.fine_strict",
+   "Dt.coarse_looks_chancy",
+   "Dt.chance_is_compatible_with_strict_law"
   ]
  },
  "8a3": {
   "v": "fails",
-  "note": "The power to do as one chooses can belong to someone who could not choose otherwise.",
+  "note": "The power to do as one chooses can belong to someone who could not choose otherwise. Clarke and Collins differ in what they call necessary, and both can accept the same facts about the will.",
   "thm": [
-   "H8.a3_needs_only_this_liberty"
+   "H8.a3_needs_only_this_liberty",
+   "Dt.clarke_collins_verbal",
+   "Dt.humean_agrees_with_collins"
   ]
  },
  "8a4": {
@@ -394,10 +478,13 @@
  },
  "10a3": {
   "v": "premise",
-  "note": "Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses.",
+  "note": "Stated here as the premise; it needs observations of witnesses that do not themselves come from witnesses. The Treatise (1.3.13) adds that evidence fades along a chain of testimony, and that history does not fade only because the links are alike: with distinct links confidence falls below a half after seventy at ninety-nine in a hundred, with alike links it stays at one link's.",
   "thm": [
    "H10.a3",
-   "H10.a3_needs_reduction"
+   "H10.a3_needs_reduction",
+   "Ch.falls_with_each_link",
+   "Ch.long_chain_fades",
+   "Ch.uniform_chain_does_not_fade"
   ]
  },
  "10a4": {
@@ -410,14 +497,32 @@
  },
  "10a5": {
   "v": "fails",
-  "note": "Read of one report it is trivial (Earman). Read of a kind of witness it is enough to make a report credible, but not needed: it rightly decides yes-or-no reports and wrongly rejects a lottery (Millican).",
+  "note": "Read of one report the maxim is trivial (Earman). Read of a kind of witness, with the falsehood of that kind of testimony compared with the unusualness of that kind of event and no dependence between them, it is a condition on odds: under independence the posterior favours the event exactly when the false-positive rate is below the event's rate (Millican). So read it is not trivial: a test wrong one time in a thousand for a condition that affects one in a million leaves the condition improbable. But it is not needed: it wrongly rejects reports of a lottery winner, a name or a comet that we rightly believe, because the chance of a false report of that particular event is not the general error rate. The sufficient version (the witness kind is more reliable than the event is rare) holds; the necessary one does not. Sobel's formula follows from the maxim but is only necessary, since a worthless tipster's prediction can satisfy it. Hume's subtraction of the weaker proof from the stronger approximates the Bayesian answer where the proofs are strong and is not invariant under change of scale (Gower). Miracles need not be contrary: a report can raise a rival without being a contrary miracle, while a demonstrative case is.",
   "thm": [
    "H10.a5_token",
    "H10.a5_type",
    "H10.a5_refutes_maxim",
    "H10.a5_sufficient",
    "H10.a5_revised",
-   "H10.a5_revised_needs_rarity"
+   "H10.a5_revised_needs_rarity",
+   "Te.established_gives_sobel",
+   "Te.sobel_not_sufficient",
+   "Te.diagnostic_not_established",
+   "Te.falsehood_exceeds_event",
+   "Te.few_positives_are_cases",
+   "Te.tipster_sobel",
+   "Te.tipster_not_established",
+   "Te.type_reading",
+   "Te.medical_type",
+   "Te.equal_is_not_established",
+   "Te.gower_not_invariant",
+   "Te.credibility_invariant",
+   "Te.three_to_one",
+   "Te.subtraction_approximates_bayes",
+   "Te.miracles_need_not_be_contrary",
+   "Te.demonstrative_case_is_contrary",
+   "Te.type_maxim_wrongly_rejects",
+   "Te.revised_maxim_accepts"
   ]
  },
  "10a6": {
@@ -461,22 +566,35 @@
  },
  "11a1": {
   "v": "premise",
-  "note": "Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation.",
+  "note": "Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation. With causes as powers, a cause above the effect's size yields it too; only a preference for the least cause gives exact proportion. Beaudoin's reading: the principle allows more where we know the kind of effect (a footprint has two feet), and the totality of a cause's effects may license more than one does; only a balance gives an exact bound. Swinburne's reply, that an unlimited power is simpler, is a premise about priors: both hypotheses entail the effect, so the posterior order is the prior order.",
   "thm": [
    "H11.a1",
-   "H11.a1_needs_no_preference"
+   "H11.a1_needs_no_preference",
+   "Pr.least_covers",
+   "Pr.more_effects_never_lower",
+   "Pr.unknown_kind_gives_least",
+   "Pr.known_kind_licenses_more",
+   "Pr.equal_likelihood_leaves_the_prior",
+   "Pr.simplicity_is_the_premise"
   ]
  },
  "11a2": {
   "v": "follows",
-  "note": "Some cause consistent with the effect does that much and no more.",
+  "note": "Some cause consistent with the effect does that much and no more. In the Dialogues (X, XI) the same rule is turned on evil: a benevolent maker is compatible with mixed phenomena but they favour an indifferent one; of four hypotheses only the fourth keeps weight, given that opposed principles would show as a combat and not as uniform laws.",
   "thm": [
-   "H11.a2"
+   "H11.a2",
+   "E.epicurus",
+   "E.best_world_may_have_evil",
+   "E.compatible_not_supported",
+   "E.mixed_phenomena_favour_indifference",
+   "H.unmixed_excluded",
+   "H.only_indifference_has_weight",
+   "H.third_needs_the_combat_premise"
   ]
  },
  "11a3": {
   "v": "premise",
-  "note": "Knowing the kind is projecting what its observed members did.",
+  "note": "Knowing the kind is projecting what its observed members did. Where the kind is not uniform the inference is a proportion: ninety-nine in a hundred.",
   "thm": [
    "H11.a3",
    "H11.a3_needs_uniform_kind"
@@ -484,10 +602,32 @@
  },
  "11a4": {
   "v": "premise",
-  "note": "Needs that analogy runs only through shared kinds.",
+  "note": "Needs that analogy runs only through shared kinds. In the Dialogues (Part II) Philo grades analogy by likeness instead: the house is as like a ship as can be, less like an eye, least like the universe, and how much likeness licenses an inference is a demand the count does not fix. The universe has no record of worlds formed, so no proportion carries over; and with order equally possible from mind or matter, only a difference of likelihood moves the odds. Philo's last move (Dialogues XII) is that the theist's and the atheist's claims hold of the same degrees of analogy, so the dispute is verbal until one names a bound. In the Dialogues (III to IX), a voice from the clouds favours a mind but an ordered world moves nothing if mind and matter explain it equally; the likeness of the world to an animal, a machine or a vegetable depends on which features are counted; an arrangement of finitely many atoms must recur, and survivors of the unfit are adjusted whatever their cause.",
   "thm": [
    "H11.a4",
-   "H11.a4_needs_kinds"
+   "H11.a4_needs_kinds",
+   "D.graded",
+   "D.some_demand_splits",
+   "D.cleanthes_demand",
+   "D.demand_not_fixed_by_cases",
+   "D.galileo",
+   "D.no_proportion_for_worlds",
+   "D.equal_likelihood_moves_nothing",
+   "D.likelihood_breaks_tie",
+   "V.both_hold",
+   "V.no_single_degree",
+   "V.a_bound_makes_it_real",
+   "Des.voice_favours_mind",
+   "Des.world_moves_nothing_if_equal",
+   "Des.stop_at_mind_or_matter",
+   "Des.brute_facts_equal",
+   "Des.aggregate_if_beyond_single",
+   "Cos.animal_beats_machine",
+   "Cos.ranking_depends_on_features",
+   "Cos.some_arrangement_recurs",
+   "Cos.adjustment_moves_nothing",
+   "Cos.extras_favour_design",
+   "Cos.whole_question_needs_a_premise"
   ]
  },
  "11a5": {
@@ -513,9 +653,17 @@
  },
  "12a2": {
   "v": "follows",
-  "note": "The same perceptions fit both.",
+  "note": "The same perceptions fit both. In the Treatise (1.4.2) the coherence argument is modelled: the porter's sound makes sense only if the door persisted unseen, but a habit comes from perceptions alone and so cannot carry us to what was never perceived. The same bundle treatment reaches the self (Treatise 1.4.6): memory discovers identity but cannot constitute it, since memory is not transitive and cause is.",
   "thm": [
-   "H12.a2"
+   "H12.a2",
+   "W.perceptions_cannot_choose",
+   "W.habit_blind_to_unperceived",
+   "W.extension_is_a_premise",
+   "S.memory_not_transitive",
+   "S.cause_transitive",
+   "S.memory_cannot_be_identity",
+   "S.identity_depends_on_threshold",
+   "S.threshold_three_joins_unlike_ends"
   ]
  },
  "12a3": {
@@ -528,10 +676,14 @@
  },
  "12a4": {
   "v": "premise",
-  "note": "Needs that what cannot be conceived apart cannot exist apart.",
+  "note": "Needs that what cannot be conceived apart cannot exist apart. In the Treatise (1.4.4): varying impressions of one object cannot all resemble it; and with colour removed, motion, extension and solidity depend on each other in a circle with no base. Let extension be coloured and the circle has a base, so the argument is as strong as the exclusion of colour.",
   "thm": [
    "H12.a4",
-   "H12.a4_needs_binding"
+   "H12.a4_needs_binding",
+   "Mo.variants_cannot_all_resemble",
+   "Mo.no_archetype_for_the_kind",
+   "Mo.nothing_clear_without_colour",
+   "Mo.all_clear_with_colour"
   ]
  },
  "12a5": {
@@ -545,10 +697,20 @@
  },
  "12a6": {
   "v": "premise",
-  "note": "Needs that there is no action without belief.",
+  "note": "Needs that there is no action without belief. In the Treatise (1.4.1) doubts about doubts lower belief at every step; whether they reduce it to nothing depends on whether the doubts shrink, which Hume says later reflections do. In the Treatise (1.4.7) the maxim against refined reasoning is built on refined reasoning; if it is, no threshold both adopts it and excludes the sceptical argument. Higher-order doubt lowers belief by a bounded amount when each revision keeps the preferred answer, so repeating the doubt does not reach nothing.",
   "thm": [
    "H12.a6",
-   "H12.a6_needs_belief"
+   "H12.a6_needs_belief",
+   "Ch.conf_strictly_falls",
+   "Ch.constant_doubt_reaches_nothing",
+   "Ch.fainter_doubt_keeps_belief",
+   "Ch.lowering_does_not_give_nothing",
+   "Co.adopting_admits_scepticism",
+   "Co.excluding_scepticism_refutes_maxim",
+   "Co.without_the_premise_a_threshold_exists",
+   "Rf.revision_keeps_the_answer",
+   "Rf.ninety_five_to_ninety_two",
+   "Rf.falls_bounded"
   ]
  },
  "12a7": {
