@@ -172,5 +172,15 @@
   "source": "Related: Rousseau, Social Contract I.8 (Cole): \"the mere impulse of appetite is slavery\".",
   "cost": "",
   "thm": "K3.a8_needs_priority"
+ },
+ {
+  "title": "One standpoint",
+  "premise": "The agent wills the law for all and the exception for himself from a single standpoint.",
+  "props": [
+   "2a18"
+  ],
+  "source": "Kant, Groundwork IV 424 (German): from one standpoint, reason, 'einen Widerspruch in unserm eigenen Willen'; from two, 'kein Widerspruch, wohl aber ein Widerstand der Neigung (antagonismus)'.",
+  "cost": "Gives up reading the transgressor's fault as a contradiction in his will; it becomes inclination resisting reason, as Kant himself says. Kleingeld's volitional reading needs this premise.",
+  "thm": "Standpoints.exception_needs_one_standpoint"
  }
 ]

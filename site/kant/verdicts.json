@@ -63,7 +63,10 @@
  "1a6": {
   "v": "follows",
   "note": "Duty and the dealer's advantage ask for the same act.",
-  "thm": ["K1.a6_two_reasons", "K1.a6"]
+  "thm": [
+   "K1.a6_two_reasons",
+   "K1.a6"
+  ]
  },
  "1a7": {
   "v": "restates",
@@ -272,10 +275,13 @@
   ]
  },
  "2a18": {
-  "v": "follows",
-  "note": "One cannot consistently will the rule for all and one's own exception as a rule.",
+  "v": "premise",
+  "note": "Needs that the law and the exception are weighed from one standpoint. Kant says that weighed from reason and from an inclined will in turn there is no contradiction, only antagonism.",
   "thm": [
-   "K2.a18"
+   "K2.a18",
+   "Standpoints.one_standpoint_contradicts",
+   "Standpoints.split_antagonism",
+   "Standpoints.exception_needs_one_standpoint"
   ]
  },
  "2a19": {
@@ -339,7 +345,10 @@
  "2a26": {
   "v": "follows",
   "note": "The rule permits what one would consent to, which duty may forbid.",
-  "thm": ["K2.a26_text", "K2.a26"]
+  "thm": [
+   "K2.a26_text",
+   "K2.a26"
+  ]
  },
  "2a27": {
   "v": "premise",
@@ -548,7 +557,10 @@
  "3a10": {
   "v": "follows",
   "note": "To borrow an object would be to claim to know it.",
-  "thm": ["K3.a10_text", "K3.a10"]
+  "thm": [
+   "K3.a10_text",
+   "K3.a10"
+  ]
  },
  "3a11": {
   "v": "follows",
@@ -560,7 +572,10 @@
  "3a12": {
   "v": "follows",
   "note": "Binding through interest would be heteronomy, which gives no moral law.",
-  "thm": ["K3.a12_text", "K3.a12"]
+  "thm": [
+   "K3.a12_text",
+   "K3.a12"
+  ]
  },
  "4a1": {
   "v": "follows",

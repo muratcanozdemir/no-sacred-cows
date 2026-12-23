@@ -53,7 +53,7 @@ together (II.32).
 | II.15 | premise | Needs that the agent wants help when in need: as an end no rational will gives up, or, on Kleingeld's reading, as part of the maxim. Without the want the maxim passes. | `Willing.egoist`, `Willing.egoist_needs_the_want`, `K2.a15`, `K2.a15_needs_neediness` |
 | II.16 | follows | Each test holds the law against more of what is willed, so what cannot be thought cannot be willed, and the two classes are distinct. | `Willing.ladder`, `Willing.ladder_needs_content`, `K2.a16` |
 | II.17 | fails | Four examples do not show it: a test can deliver all four and miss a fifth duty. | `K2.a17_refutes_completeness` |
-| II.18 | follows | One cannot consistently will the rule for all and one's own exception as a rule. | `K2.a18` |
+| II.18 | premise | Needs that the law and the exception are weighed from one standpoint. Kant says that weighed from reason and from an inclined will in turn there is no contradiction, only antagonism. | `K2.a18`, `Standpoints.one_standpoint_contradicts`, `Standpoints.split_antagonism`, `Standpoints.exception_needs_one_standpoint` |
 | II.19 | follows | What binds whatever one wants does not bind through wanting. | `K2.a19` |
 | II.20 | fails | Such a derivation does not show that others are bound. It does not show that they are not. | `K2.a20_refutes_cannot`, `K2.a20` |
 | II.21 | premise | Needs that something has worth and that chains of conditions end. An endless chain gives everything worth and nothing absolute worth. | `K2.a21`, `K2.a21_needs_ending_chains` |
@@ -96,6 +96,7 @@ What was read for each source is in `literature.md`.
 | II.14 | A rational will must will the development of its powers, and the help it may need unless the maxim tested already asks for it. | Kant, Metaphysical Elements of Ethics (Abbott): own perfection and the happiness of others are ends that are duties. |
 | II.15 | A rational will must will the development of its powers, and the help it may need unless the maxim tested already asks for it. | Kant, Metaphysical Elements of Ethics (Abbott): own perfection and the happiness of others are ends that are duties. |
 | II.17 | Resolved by a charitable reading. Read the claim as that the four examples illustrate the four classes of duty, not that they exhaust the duties. | Kant's own note: the division is only to arrange the examples |
+| II.18 | The agent wills the law for all and the exception for himself from a single standpoint. | Kant, Groundwork IV 424 (German): from one standpoint, reason, 'einen Widerspruch in unserm eigenen Willen'; from two, 'kein Widerspruch, wohl aber ein Widerstand der Neigung (antagonismus)'. |
 | II.20 | Resolved by a charitable reading. Say that what is so derived cannot be shown to be a law for all. | none found |
 | II.21 | Something has worth, chains of conditional worth end, and only persons can end them. | Aristotle, Nicomachean Ethics I.2 (Chase): if every end were chosen for a further one, "men would go on without limit". |
 | II.22 | Something has worth, chains of conditional worth end, and only persons can end them. | Aristotle, Nicomachean Ethics I.2 (Chase): if every end were chosen for a further one, "men would go on without limit". |

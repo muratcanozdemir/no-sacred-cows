@@ -22,7 +22,7 @@ it accounts for all 163, and each argument quotes the text it stands on.
 
 ## The harder proofs
 
-In five places the failure is derived from a model, not put into it.
+In six places the failure is derived from a model, not put into it.
 
 - **The lying promise** (`Practice.lends_iff`). A lender who cannot tell
   borrowers apart lends while liars are no more than the share
@@ -43,6 +43,13 @@ In five places the failure is derived from a model, not put into it.
   reading the wish for help can stand in the maxim itself, and no essential end
   has to be brought in (`Willing.egoist`).
 
+- **The exception** (`Standpoints.split_antagonism`). One who makes an exception
+  of himself contradicts his will only if law and exception are weighed from one
+  standpoint. Kant says that weighed from reason and from an inclined will in
+  turn there is "kein Widerspruch, wohl aber ein Widerstand der Neigung" (IV 424):
+  a model with two standpoints has no contradiction in either, and they pull
+  apart.
+
 Elsewhere many proofs are very short. The work is in seeing which premise each argument
 needs. Some countermodels only stipulate two properties that come apart. That
 shows logic does not force the conclusion. Whether the case described could
@@ -52,7 +59,7 @@ happen is for the reader to judge.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 32 | 21 | 8 | 12 | 1 |
+| 31 | 22 | 8 | 12 | 1 |
 
 ## What the book has to assume
 
