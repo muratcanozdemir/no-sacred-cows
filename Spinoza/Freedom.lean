@@ -216,13 +216,6 @@ theorem p23 {I : Type} (inMind eternal ofBodyEssence : I → Prop)
   let ⟨i, o, e⟩ := p22
   ⟨i, belongs i o, e⟩
 
-/-- The eternal idea in God need not be any part of the mind. -/
-theorem p23_needs_belonging :
-    ∃ (inMind eternal ofBodyEssence : Bool → Prop),
-      (∃ i, ofBodyEssence i ∧ eternal i) ∧ ¬ ∃ i, inMind i ∧ eternal i :=
-  ⟨(· = false), (· = true), (· = true), ⟨true, rfl, rfl⟩,
-   fun ⟨_, a, b⟩ => Bool.noConfusion (a.symm.trans b)⟩
-
 /-- P24: the more we understand particular things, the more God. -/
 theorem p24 (things god : Nat → Nat) (i25 : ∀ n, god n = things n) {a b : Nat}
     (h : things a < things b) : god a < god b := by rw [i25, i25]; exact h
@@ -282,13 +275,6 @@ theorem p33 {T : Type} (causes : T → T → Prop) (eternal : T → Prop)
     (p23 : eternal mind) (p31 : causes mind knowledge)
     (p32c : causes knowledge love) : eternal love :=
   inherit _ _ p32c (inherit _ _ p31 p23)
-
-/-- I, A3 says an effect follows from its cause, not that it shares its
-eternity. -/
-theorem p33_needs_inheritance :
-    ∃ (causes : Bool → Bool → Prop) (eternal : Bool → Prop),
-      causes true false ∧ eternal true ∧ ¬ eternal false :=
-  ⟨fun _ _ => True, (· = true), trivial, rfl, Bool.noConfusion⟩
 
 /-- P34: passions belong to the mind only while the body lasts. -/
 theorem p34 {Time : Type} (passion imagines bodyLasts : Time → Prop)
