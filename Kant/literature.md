@@ -8,8 +8,10 @@ and nothing borrowed or paid for.
 *Groundwork of the Metaphysics of Morals* (1785), in T. K. Abbott's translation,
 *Fundamental Principles of the Metaphysic of Morals*, Project Gutenberg 5682:
 the Preface, all three Sections and the Concluding Remark. Paragraphs are
-numbered as they come in that file. The German was not read, so nothing below
-turns on a German word. Where Abbott and later translators differ in a way that
+numbered as they come in that file. The German (Akademie edition IV, korpora.org) was read for the passages
+named below: IV 421-424 (the formula and the four examples), 429 and 436 (the
+formula of humanity and the unity of the three formulas) and 449-450 (the
+circle); the rest was not, so nothing else turns on a German word. Where Abbott and later translators differ in a way that
 matters, this is said.
 
 ## How much was read
@@ -17,6 +19,7 @@ matters, this is said.
 | Source | Read |
 |---|---|
 | Kant, *Groundwork*, tr. Abbott (Gutenberg 5682) | all, with its footnotes |
+| Kant, *Grundlegung*, Akademie IV 385-463 (korpora.org) | fetched in full; read in German at IV 421-424, 429, 436, 449-450 |
 | R. Johnson and A. Cureton, ["Kant's Moral Philosophy"](https://plato.stanford.edu/entries/kant-moral/), SEP | §5, §6 to §9, the opening of §10, §11 and §14 in part |
 | C. Korsgaard, ["Kant's Formula of Universal Law"](https://dash.harvard.edu/handle/1/3201869), *Pacific Philosophical Quarterly* 66 (1985) | the introduction, the logical, teleological and practical readings, the two tests and natural actions, and the conclusion; a few pages between not opened |
 | A. Wood, ["The Supreme Principle of Morality"](https://web.stanford.edu/~allenw/webpapers/SupremePrincipleMorality.pdf) | the pages on the universal law formulas and the start of the Formula of Humanity |
@@ -106,6 +109,18 @@ claim that one wills that all one's talents be developed is more than the
 argument needs or can support; that some talent of someone's be developed would
 do, with happiness as a necessary end and the hypothetical imperative.
 
+### The exception and the contradiction in the will
+
+Kant, IV 424 (German): "wenn wir alles aus einem und demselben Gesichtspunkte,
+nämlich der Vernunft, erwögen, so würden wir einen Widerspruch in unserm eigenen
+Willen antreffen". But we view the act once from reason and once from a will
+affected by inclination, "so ist wirklich hier kein Widerspruch, wohl aber ein
+Widerstand der Neigung (antagonismus)", so that universality becomes mere
+generality. Abbott has this, but the point is easy to pass over. It bears on the
+volitional reading (Kleingeld), which reads the transgressor's fault as a
+contradiction in his will: that needs one standpoint. Whether the literature
+draws this consequence was not searched.
+
 ### The Formula of Humanity and the regress
 
 Kant says rational nature is an end in itself, "stated here as a postulate"
@@ -122,7 +137,9 @@ essentially equivalent.
 
 Wood also holds that "each involves the other two", which Abbott has, is a
 mistranslation: the text says only that one of them unites the other two, and he
-takes that one to be the formula of autonomy.
+takes that one to be the formula of autonomy. The German (IV 436) confirms the
+grammar: "deren die eine die anderen zwei von selbst in sich vereinigt". Which
+formula is the one is not said in that sentence.
 
 ### Motive and moral worth (first Section)
 
@@ -134,7 +151,10 @@ the oldest objection.
 
 Allison: freedom and the moral law imply each other (the reciprocity thesis),
 and Section III contains a flawed deduction. Kant raises the charge of circle
-himself (¶176) and answers it with two standpoints (¶177-182). Whether the
+himself (¶176; IV 450: "eine Art von Cirkel"; freedom and self-legislation are
+"Wechselbegriffe", which can serve only to bring seemingly different
+representations of one object to one concept, as fractions of equal value to
+lowest terms) and answers it with two standpoints (¶177-182). Whether the
 answer is a proof is disputed; Kant gave a different one in the second
 *Critique*. There (§V, §VI) freedom and the unconditional law imply each other,
 and it is the law we know first: we judge that we can because we ought.
