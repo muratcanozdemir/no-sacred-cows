@@ -36,7 +36,7 @@ paragraph 30. Hume wrote in English, so there is no translator.
 | G. Campbell, *Dissertation on Miracles* (1766 scan) | passages found by search |
 | Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
 | Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
-| Hume, *Treatise* (Gutenberg 4705) | passages found by search |
+| Hume, *Treatise* (Gutenberg 4705) | 1.3.6 and 1.3.14 in full (fourth pass); other passages found by search |
 
 Millican's papers are at [davidhume.org](https://davidhume.org/scholarship/millican);
 others there were not opened.
@@ -233,3 +233,28 @@ Quoted from texts opened here:
 - *Treatise* 1.3.3 on the causal maxim; 1.3.6 on the uniformity principle and
   "probability is founded on the presumption of a resemblance"; 1.3.14:
   "necessity is something, that exists in the mind, not in objects".
+
+## Fourth pass: the *Treatise* arguments the *Enquiry* shortens (23 December 2026)
+
+Text: Gutenberg 4705, 1.3.6 and 1.3.14, read in full.
+
+- **1.3.6 has three arguments that Section IV does not state.** The circle in one
+  sentence: "probability is founded on the presumption of a resemblance ... and
+  therefore it is impossible this presumption can arise from probability. The
+  same principle cannot be both the cause and effect of another". A regress of
+  powers: grant that past production implies a power, and ask why the same power
+  is present now; the answer "gives still occasion to a new question of the same
+  kind, even in infinitum". And the conclusion that the inference "depends
+  solely on the union of ideas", i.e. association.
+- **1.3.14 argues necessity into the mind** from the independence of instances:
+  repetition "discovers nothing new" in the objects, "the one might have existed
+  and communicated motion, though the other never had been in being", so the
+  idea of power must come from a determination in the observer. The occasionalist
+  passage runs the copy principle against the Cartesians: if no impression has
+  power, the idea of a deity's power has none either.
+- In Lean (`Hume/Treatise.lean`): the circle as a closure that never reaches
+  uniformity from experience, and what a prior needs (a rule from prior to
+  principle, not the prior alone); the regress as a tower of claims, ungrounded
+  unless some level stops; repetition as presenting nothing new to the objects
+  while the mind's determination grows; the occasionalist argument, which needs
+  the copy principle.
