@@ -48,6 +48,16 @@ def audit (root : Name) : MetaM Unit := do
   let mut unsound : Array Name := #[]
   let mut assumed : Array String := #[]
   let mut oneStep : Array String := #[]
+  -- a premise must be a named `Prop`, not a declaration that merely exists:
+  -- no axiom, opaque constant, or unsafe/partial definition of our own
+  let mut smuggled : Array Name := #[]
+  for (n, info) in env.constants.toList do
+    let some m := env.getModuleIdxFor? n | continue
+    if (env.header.moduleNames[m.toNat]!).getRoot != root || n.isInternalDetail then continue
+    match info with
+    | .axiomInfo _ | .opaqueInfo _ => smuggled := smuggled.push n
+    | .defnInfo d => if d.safety != .safe then smuggled := smuggled.push n
+    | _ => pure ()
   for (n, info) in env.constants.toList do
     if let .thmInfo _ := info then
       let some m := env.getModuleIdxFor? n | continue
@@ -72,6 +82,8 @@ def audit (root : Name) : MetaM Unit := do
     s!"The hypothesis does all the work. Some are fair: the demonstration is itself a\nsingle citation.\n\n" ++
     s!"{list oneStep}\n"
   IO.println s!"{root}: total {total}, assumed {assumed.size}, oneStep {oneStep.size}"
+  unless smuggled.isEmpty do
+    throwError "audit failed: axiom, opaque, unsafe or partial declaration in {root}: {smuggled}"
   unless unsound.isEmpty && assumed.isEmpty do
     throwError "audit failed: sorry or custom axiom in {unsound}; assumed {assumed}"
 

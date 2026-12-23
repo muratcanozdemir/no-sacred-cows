@@ -7,7 +7,7 @@ borrowed or paid for. None of the standard monographs was obtained.
 
 *A Treatise Concerning the Principles of Human Knowledge* (1710, revised 1734),
 Part I, §1 to §156, from
-[Project Gutenberg 4723](https://www.gutenberg.org/ebooks/4723). That text also
+[Project Gutenberg 4723](https://www.gutenberg.org/ebooks/4723). Berkeley wrote in English, so there is no translator. That text also
 prints notes recording readings of the 1710 edition; they are not part of the
 argument unless marked. The Introduction, on abstract ideas, §1 to §25, is
 included; its sections are cited as Intro.n for paragraphs. The *Three Dialogues* (1713,

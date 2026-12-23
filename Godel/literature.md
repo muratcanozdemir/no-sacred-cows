@@ -7,6 +7,7 @@ from another source named here or from general knowledge.
 
 ## Text
 
+Gödel's manuscript is in English, so there is no translator.
 Gödel's manuscript of 1970 (*Collected Works* III) was not obtained. The axioms
 are stated after Scott's version as Benzmüller's paper presents it, in our
 words. What is said about the manuscript's definition of essence is from that

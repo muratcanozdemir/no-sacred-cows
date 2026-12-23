@@ -3,6 +3,11 @@
 Done after the first formalisation, not before. Not systematic: a few web
 searches and the sources below.
 
+## Text
+
+The *Ethics* is read in R. H. M. Elwes's English translation (Project Gutenberg 3800),
+and quoted as translated.
+
 ## How much was read
 
 | Source | Read |

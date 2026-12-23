@@ -7,6 +7,7 @@ from another source named here or from general knowledge.
 
 ## Text
 
+Paley wrote in English, so there is no translator.
 *Natural Theology* (1802),
 [scanned at archive.org](https://archive.org/details/naturaltheo00pale),
 chapters I and II read in full and the opening of III. OCR errors are corrected

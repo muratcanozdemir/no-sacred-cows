@@ -1,0 +1,70 @@
+[
+ {
+  "title": "Everything that exists has a cause or a reason",
+  "shared": "Some form of the demand that nothing is left without an explanation.",
+  "members": [
+   {"author": "spinoza", "premise": "Everything has a cause", "differs": "Cause or preventer, and the cause may lie in the thing's own nature."},
+   {"author": "leibniz", "premise": "The series needs a reason", "differs": "Asked of the whole series of contingent things, not of each member."},
+   {"author": "clarke", "premise": "Grounded in another or in itself", "differs": "A dilemma: dependence on another, or necessary existence."},
+   {"author": "avicenna", "premise": "Possible is caused, necessary is uncaused", "differs": "Sorted by modal status in itself, so what is necessary needs no cause."},
+   {"author": "descartes", "premise": "Every existence has a present cause", "differs": "A cause at each moment, not only at the start."},
+   {"author": "berkeley", "premise": "Every change has a cause", "differs": "Restricted to ideas that arise or change."}
+  ]
+ },
+ {
+  "title": "Chains of dependence end",
+  "shared": "A series of causes, grounds or conservers has a first or independent member.",
+  "members": [
+   {"author": "aquinas", "premise": "Derivation from a first", "differs": "An ordered series, in which each member works only through the one before."},
+   {"author": "avicenna", "premise": "Existence waits on the whole series", "differs": "Existence waits on a cause that already exists, so no endless going back."},
+   {"author": "clarke", "premise": "The series has a ground", "differs": "The whole of the dependent beings depends on one that is independent."},
+   {"author": "leibniz", "premise": "Borrowed reality ends", "differs": "About borrowed reality, not about causation of events."},
+   {"author": "descartes", "premise": "No endless chains", "differs": "One premise for chains of causes, of ideas and of conservers alike."},
+   {"author": "hume", "premise": "No endless chain of grounds", "differs": "About chains of inference, not of causes."}
+  ]
+ },
+ {
+  "title": "A cause contains what it gives",
+  "shared": "What is in the effect was already in the cause, in some form.",
+  "members": [
+   {"author": "aquinas", "premise": "The mover has what it gives", "differs": "The mover is itself actually F; no eminent form is mentioned."},
+   {"author": "descartes", "premise": "Causes give only what they have", "differs": "Formally or eminently, and also for what an idea represents."},
+   {"author": "berkeley", "premise": "Producing is containing power", "differs": "A thing produces only if a power is among its perceived qualities."}
+  ]
+ },
+ {
+  "title": "What can be conceived can exist as conceived",
+  "shared": "A link from conceivability to possibility or separability.",
+  "members": [
+   {"author": "hume", "premise": "Conceivable is possible, distinct is separable", "differs": "Applied to events: distinct events can be combined in any way."},
+   {"author": "hume", "premise": "Inconceivable apart is inseparable", "differs": "The converse direction, from not conceivable apart to not separable."},
+   {"author": "descartes", "premise": "Conceivable apart, so able to be apart", "differs": "Needs clear and distinct conception of each as a complete thing."},
+   {"author": "berkeley", "premise": "Distinct conceivability", "differs": "Used on sensible things: how they are could be so conceived."}
+  ]
+ },
+ {
+  "title": "The mind sees what is in it",
+  "shared": "Nothing in a mental item, power or operation escapes the one who has it.",
+  "members": [
+   {"author": "descartes", "premise": "Nothing in me is unknown to me", "differs": "About the powers of a thinking thing."},
+   {"author": "hume", "premise": "Reflection is transparent", "differs": "Operations of the mind that differ are perceived to differ."},
+   {"author": "berkeley", "premise": "Ideas are transparent", "differs": "Whatever is in an idea is noticed by whoever has it."}
+  ]
+ },
+ {
+  "title": "Ideas copy something",
+  "shared": "The content of an idea or image comes from something else it resembles.",
+  "members": [
+   {"author": "descartes", "premise": "A copy principle", "differs": "Every part of an image is copied from something real."},
+   {"author": "hume", "premise": "The Copy Principle has no exceptions", "differs": "Every idea has its impression, and no other source."}
+  ]
+ },
+ {
+  "title": "Order shows an author",
+  "shared": "Regular order or adaptation to an end points to one intelligent source.",
+  "members": [
+   {"author": "paley", "premise": "No contrivance without a contriver", "differs": "From relation of parts to an end, in artefacts and organisms."},
+   {"author": "berkeley", "premise": "Order has one author", "differs": "Concerns the regular order of ideas of sense, ascribed to one spirit."}
+  ]
+ }
+]

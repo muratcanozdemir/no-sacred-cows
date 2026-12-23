@@ -7,6 +7,7 @@ from another source named here or from general knowledge.
 
 ## Text
 
+Clarke wrote in English, so there is no translator.
 The 1705 lectures as reprinted in an early nineteenth-century edition,
 [scanned at archive.org](https://archive.org/details/adiscourseconce00butlgoog),
 propositions I to III read, VII quoted in the part used. Spelling and OCR errors
