@@ -33,10 +33,17 @@ theorem a3 {A : Type} (false_ authored : A → Prop) (truthful : ∀ a, authored
     (all : ∀ a, authored a) : ∀ a, ¬ false_ a :=
   fun a => truthful a (all a)
 
-/-- A maker can author no falsehood while other causes produce some. -/
+/-- Where an appearance comes from. -/
+inductive Source | maker | fever
+  deriving DecidableEq
+
+/-- A maker can author no falsehood while other causes produce some: what a
+fever produces is false, and what the maker authors is not. -/
 theorem a3_needs_every_appearance :
-    ∃ false_ authored : Bool → Prop, (∀ a, authored a → ¬ false_ a) ∧ ∃ a, false_ a :=
-  ⟨fun a => a = true, fun a => a = false, fun _ h h' => by simp [h] at h', true, rfl⟩
+    let false_ : Source → Prop := fun s => s = .fever
+    let authored : Source → Prop := fun s => s = .maker
+    (∀ a, authored a → ¬ false_ a) ∧ ∃ a, false_ a :=
+  ⟨fun _ h h' => by simp_all, .fever, rfl⟩
 
 /-- §12 ¶122. Extension cannot be conceived without colour, colour is only in the
 mind, so extension is. The last step needs what cannot be conceived apart to be
@@ -48,10 +55,22 @@ theorem a4 {Q : Type} (conceivedOnlyWith existsOnlyWith : Q → Q → Prop) (inM
     inMind extension :=
   follows _ _ (conceptionBinds _ _ h) c
 
+/-- A thing is extended or not, coloured or not. -/
+structure Thing where
+  extended : Bool
+  coloured : Bool
+
+/-- What one who has only sight meets: only things that are coloured. For him,
+extension never comes without colour. -/
+def sighted : List Thing := [⟨true, true⟩, ⟨false, true⟩]
+
+/-- In what he has met, whatever is extended is coloured, so extension is conceived
+only with colour. Yet a thing in the dark is extended and has no colour. What
+cannot be conceived apart need not be unable to exist apart. -/
 theorem a4_needs_binding :
-    ∃ conceivedOnlyWith existsOnlyWith : Bool → Bool → Prop,
-      conceivedOnlyWith true false ∧ ¬ existsOnlyWith true false :=
-  ⟨fun _ _ => True, fun _ _ => False, trivial, id⟩
+    (∀ t ∈ sighted, t.extended = true → t.coloured = true) ∧
+      ∃ t : Thing, t.extended = true ∧ t.coloured = false :=
+  ⟨by decide, ⟨true, false⟩, rfl, rfl⟩
 
 /-! #### §12 ¶124-125: infinite divisibility
 
@@ -91,17 +110,39 @@ theorem a6 {Person : Type} (acts believes : Person → Prop) (needs : ∀ p, act
     (p : Person) (pyrrhonist : ¬ believes p) : ¬ acts p :=
   fun h => pyrrhonist (needs p h)
 
-/-- A sceptic may hold that one acts on appearances without believing. -/
-theorem a6_needs_belief : ∃ acts believes : Unit → Prop, acts () ∧ ¬ believes () :=
-  ⟨fun _ => True, fun _ => False, trivial, id⟩
+/-- An agent has a credence in the world behind appearances and a habit of acting. -/
+structure Agent where
+  credence : Nat
+  habit : Nat
+
+def Agent.believes (a : Agent) : Prop := 50 ≤ a.credence
+def Agent.acts (a : Agent) : Prop := 1 ≤ a.habit
+
+/-- A sceptic may hold that one acts on appearances without believing: no
+credence, a long habit. This is what Hume says of the Pyrrhonist, who is carried
+by custom and not by an argument. -/
+theorem a6_needs_belief : ∃ a : Agent, a.acts ∧ ¬ a.believes :=
+  ⟨⟨0, 100⟩, by simp [Agent.acts], by simp [Agent.believes]⟩
 
 /-- §12 ¶130. If settling the origin of worlds needs at least what settling that
 a stone falls needs, and we lack the second, we lack the first. -/
 theorem a7 (stone worlds : Prop) (harder : worlds → stone) (cannot : ¬ stone) : ¬ worlds :=
   fun h => cannot (harder h)
 
-theorem a7_needs_ordering : ∃ stone worlds : Prop, worlds ∧ ¬ stone :=
-  ⟨False, True, trivial, id⟩
+/-- What each question needs and what we have. A fall of a stone needs a thousand
+observed falls and we have ten; the origin of worlds needs one sign of a maker's
+hand and, let us say, we have it. -/
+structure Question where
+  need : Nat
+  have_ : Nat
+
+def Question.settled (q : Question) : Prop := q.need ≤ q.have_
+
+/-- "Harder" is a fact about what each needs. If it goes the other way, a world
+can be settled where a stone is not. -/
+theorem a7_needs_ordering :
+    ∃ stone worlds : Question, worlds.settled ∧ ¬ stone.settled ∧ worlds.need < stone.need :=
+  ⟨⟨1000, 10⟩, ⟨1, 1⟩, by simp [Question.settled], by simp [Question.settled], by decide⟩
 
 /-- §12 ¶131. A demonstration that is not about quantity or number. -/
 theorem a8_refutes_only_quantity {T : Type} (red round coloured : T → Prop)
@@ -119,8 +160,9 @@ theorem a9 {World Thing : Type} (exists_ : World → Thing → Prop) (empty : Wo
 /-- If something, a number say, exists in every conceivable world, then some
 existence can be demonstrated. -/
 theorem a9_needs_empty_world :
-    ∃ exists_ : Bool → Nat → Prop, ∀ w, ∃ x, exists_ w x :=
-  ⟨fun _ _ => True, fun _ => ⟨0, trivial⟩⟩
+    ∃ exists_ : List Nat → Nat → Prop, ∀ w, ∃ x, exists_ w x :=
+  -- a world is what exists besides the numbers, which exist in every world
+  ⟨fun w x => x = 0 ∨ x ∈ w, fun _ => ⟨0, Or.inl rfl⟩⟩
 
 /-- §12 ¶132. Keep what reasons about quantity or about matters of fact; burn the
 rest. A volume holding only this rule does neither. -/
@@ -133,11 +175,15 @@ theorem a10 {V : Type} (abstract experimental keep : V → Prop)
 /-- The same rulebook survives a rule that keeps any demonstrative reasoning,
 if demonstration reaches beyond quantity and number: the rule then does not
 condemn itself. -/
+inductive Kind | quantity | fact | logic
+  deriving DecidableEq
+
 theorem a10_needs_narrow_abstract :
-    ∃ abstract experimental demonstrative keep : Unit → Prop,
-      ¬ abstract () ∧ ¬ experimental () ∧ keep () ∧
-      ∀ v, keep v → demonstrative v ∨ experimental v :=
-  ⟨fun _ => False, fun _ => False, fun _ => True, fun _ => True, id, id, trivial,
-    fun _ _ => Or.inl trivial⟩
+    let abstract (v : List Kind) := Kind.quantity ∈ v
+    let experimental (v : List Kind) := Kind.fact ∈ v
+    let demonstrative (v : List Kind) := Kind.quantity ∈ v ∨ Kind.logic ∈ v
+    let rulebook : List Kind := [.logic]
+    ¬ abstract rulebook ∧ ¬ experimental rulebook ∧ demonstrative rulebook := by
+  decide
 
 end Hume.H12

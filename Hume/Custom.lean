@@ -12,19 +12,33 @@ theorem a1 (argument custom believes : Prop) (by_custom : custom → believes)
 
 /-- That needs custom to be indifferent to the discovery: a mind could drop a
 habit on learning that nothing supports it. -/
+structure Mind where
+  habit : Nat
+  rationalist : Bool
+
+/-- A mind believes while it has the habit, unless it is a rationalist who has
+learned that nothing argues for it. -/
+def Mind.believes (m : Mind) (knowsNoArgument : Bool) : Prop :=
+  1 ≤ m.habit ∧ ¬ (m.rationalist = true ∧ knowsNoArgument = true)
+
 theorem a1_needs_independence :
-    ∃ (custom believes : Bool → Prop),
-      (∀ knowsNoArgument, custom knowsNoArgument) ∧ believes false ∧ ¬ believes true :=
-  ⟨fun _ => True, fun k => k = false, fun _ => trivial, rfl, by simp⟩
+    ∃ humean rationalist : Mind, humean.believes true ∧ ¬ rationalist.believes true ∧
+      humean.habit = rationalist.habit :=
+  ⟨⟨5, false⟩, ⟨5, true⟩, by simp [Mind.believes], by simp [Mind.believes], rfl⟩
 
 /-- §5 ¶35-36. Not reason, therefore custom: valid if there is no third thing. -/
 theorem a2 {Cause : Type} (c reason custom : Cause) (only : c = reason ∨ c = custom)
     (notReason : c ≠ reason) : c = custom :=
   only.resolve_left notReason
 
+inductive Cause | reason | custom | instinct
+  deriving DecidableEq
+
+/-- A third source of belief, an instinct that is neither argument nor repeated
+experience, leaves "not reason" short of "custom". -/
 theorem a2_needs_only_two :
-    ∃ c reason custom : Fin 3, c ≠ reason ∧ c ≠ custom :=
-  ⟨2, 0, 1, by decide, by decide⟩
+    ∃ c : Cause, c ≠ .reason ∧ c ≠ .custom :=
+  ⟨.instinct, by decide, by decide⟩
 
 /-- §5 ¶36. Custom is said to be the only hypothesis that explains why a
 thousand instances teach what one does not. Probability reckoned by Laplace's
@@ -83,9 +97,16 @@ theorem a8 {M : Type} (needful fallible usedFor : M → Prop) (reason : M)
     (_vital : needful reason) : ¬ usedFor reason :=
   fun h => wisdom reason h errs
 
+structure Faculty where
+  errorsPerHundred : Nat
+  vital : Bool
+
+/-- Nature does lean on faculties that err: sight is needful and wrong one time in
+a hundred. So "she would not trust it to anything fallible" is a premise about
+her wisdom, not a fact. -/
 theorem a8_needs_wisdom :
-    ∃ needful fallible usedFor : Unit → Prop, needful () ∧ fallible () ∧ usedFor () :=
-  ⟨fun _ => True, fun _ => True, fun _ => True, trivial, trivial, trivial⟩
+    ∃ sight : Faculty, sight.vital = true ∧ 0 < sight.errorsPerHundred :=
+  ⟨⟨1, true⟩, rfl, by decide⟩
 
 end Hume.H5
 
@@ -121,10 +142,17 @@ theorem a1 {Being Mechanism : Type} (infers : Being → Prop) (how : Being → M
     how man = m :=
   (analogy man dog hm hd).trans dogHow
 
+inductive Being | dog | man
+  deriving DecidableEq
+
+inductive Mech | custom | argument
+  deriving DecidableEq
+
+/-- Both infer, by different means: the dog by custom, the man (so a rationalist
+holds) by argument. Like performances need not have like causes. -/
 theorem a1_needs_analogy :
-    ∃ (infers : Bool → Prop) (how : Bool → Bool), infers false ∧ infers true ∧
-      how false ≠ how true :=
-  ⟨fun _ => True, id, trivial, trivial, by decide⟩
+    ∃ how : Being → Mech, how .dog ≠ how .man :=
+  ⟨fun b => if b = .dog then .custom else .argument, by decide⟩
 
 /-- §9 ¶84, note. One experiment can suffice, through a general habit that kinds
 are uniform: a uniformity principle one level up. -/
@@ -133,9 +161,10 @@ theorem a2 {Kind Thing : Type} (kind : Thing → Kind) (does : Thing → Prop)
     (first next : Thing) (same : kind first = kind next) (seen : does first) : does next :=
   (uniform first next same).1 seen
 
+/-- A kind that is not uniform in this: of two samples of one salt, one dissolves
+and one does not (they differ in purity, which the kind does not record). -/
 theorem a2_needs_uniform_kind :
-    ∃ (kind : Bool → Unit) (does : Bool → Prop),
-      kind false = kind true ∧ does false ∧ ¬ does true :=
-  ⟨fun _ => (), fun t => t = false, rfl, rfl, by simp⟩
+    ∃ (kind : Nat → Nat) (does : Nat → Prop), kind 0 = kind 1 ∧ does 0 ∧ ¬ does 1 :=
+  ⟨fun _ => 0, fun n => n = 0, rfl, rfl, by simp⟩
 
 end Hume.H9
