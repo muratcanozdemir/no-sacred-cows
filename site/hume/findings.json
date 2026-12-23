@@ -103,5 +103,33 @@
   "title": "Witnesses who do not hear one another need not be independent",
   "thm": "H10.a9_needs_conditional_independence",
   "note": "Ahmed, 2015."
+ },
+ {
+  "prop": "4a8",
+  "status": "known",
+  "title": "The Treatise states the circle and a regress of powers",
+  "thm": "T.uniformity_unreached",
+  "note": "Hume, Treatise 1.3.6, read in full; the modelling is ours."
+ },
+ {
+  "prop": "7a7",
+  "status": "known",
+  "title": "Necessity is in the mind because instances are independent",
+  "thm": "T.necessity_is_in_the_mind",
+  "note": "Hume, Treatise 1.3.14; the argument rests on the independence of the instances (`T.needs_independent_instances`)."
+ },
+ {
+  "prop": "11a4",
+  "status": "known",
+  "title": "Analogy by degrees of likeness",
+  "thm": "D.graded",
+  "note": "Philo, Dialogues Part II; the demand that licenses an inference is not fixed by the cases (`D.demand_not_fixed_by_cases`)."
+ },
+ {
+  "prop": "11a4",
+  "status": "unsearched",
+  "title": "No record of worlds formed, and what a likelihood still does",
+  "thm": "D.no_proportion_for_worlds",
+  "note": "Philo's unique-effect point is Hume's; whether a likelihood reading escapes it is argued in the literature on design arguments, not read here."
  }
 ]

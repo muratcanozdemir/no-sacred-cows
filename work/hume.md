@@ -64,3 +64,13 @@ Branch `hume-deeper`. Started 2026-12-23.
 - Miracles (H10): not yet audited line by line (a1..a4 small; a5 lottery is real)
 Order of attack: Providence (needs Dialogues), then Necessity/liberty, Scepticism,
 Custom, Ideas.
+
+## State (2026-12-23, end of first Hume pass)
+Done and committed: Treatise.lean, Dialogues.lean (Part II), Providence and
+Necessity (H7 a3/a4) countermodels with content, site JSON (verdicts, findings),
+accounts regenerated (`python3 site/build.py --accounts`), writeup paragraph,
+literature.md. Build and site check green. PR opened from `hume-deeper`.
+NOT done (leave for a later Hume pass, listed honestly in the PR): Dialogues
+Parts 5, 10-12; Treatise 1.3.2-3, 1.3.7-13, 1.3.15, 1.4.2; placeholders in
+Ideas, Custom, Scepticism, H8 liberty; Stove/Garrett/Strawson secondary.
+Next philosopher: Spinoza (branch `spinoza-deeper`, state in work/spinoza.md).

@@ -128,7 +128,7 @@
  },
  "4a8": {
   "v": "premise",
-  "note": "The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too.",
+  "note": "The circle is real if every probable argument rests on uniformity. Splitting that into one presupposition for each inference gives a regress, no better if chains must end. A priori probability is not ruled out: whether it helps depends on the prior, and the Williams-Stove sampling argument needs one too. In the Treatise (1.3.6) Hume puts the circle in a sentence and adds a regress of powers: the same objection to each answer \"even in infinitum\". Both are modelled: from experience alone the principle is never reached; a prior helps only with a rule from prior to principle; a regress with no stopping level grounds nothing.",
   "thm": [
    "H4.a8",
    "H4.a8_sequences",
@@ -140,7 +140,13 @@
    "H4.a8_needs_all_authority",
    "H4.a8_exchange_needs_more",
    "H4.a8_most_samples_match",
-   "H4.a8_needs_prior"
+   "H4.a8_needs_prior",
+   "T.circle_closed",
+   "T.uniformity_unreached",
+   "T.prior_alone_is_idle",
+   "T.prior_with_rule",
+   "T.regress_ungrounded",
+   "T.stop_grounds_below"
   ]
  },
  "4a9": {
@@ -277,7 +283,7 @@
  },
  "7a3": {
   "v": "premise",
-  "note": "Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise.",
+  "note": "Needs that whatever power is felt is known through and through. A palsied limb and a sound one are the same from within (`H7.a3_needs_transparency`), so awareness of willing does not tell how far the will reaches. ¶52's third argument, from anatomy, uses the same premise.",
   "thm": [
    "H7.a3",
    "H7.a3_needs_transparency"
@@ -285,7 +291,7 @@
  },
  "7a4": {
   "v": "premise",
-  "note": "The same premise as for the body.",
+  "note": "The same premise as for the body: a mind in disorder and one in health make the same effort from within and hold different numbers of ideas.",
   "thm": [
    "H7.a4",
    "H7.a4_needs_transparency"
@@ -293,9 +299,11 @@
  },
  "7a5": {
   "v": "follows",
-  "note": "The rule, applied evenly, reaches the Deity.",
+  "note": "The rule, applied evenly, reaches the Deity. The Treatise (1.3.14) states it against the Cartesians: no impression has power, so no idea of power in the deity either. It needs the copy principle.",
   "thm": [
-   "H7.a5"
+   "H7.a5",
+   "T.no_power_anywhere",
+   "T.no_power_needs_copy"
   ]
  },
  "7a6": {
@@ -308,7 +316,13 @@
  "7a7": {
   "v": "follows",
   "note": "By the Copy Principle: the instances add no quality, so the source is the felt transition.",
-  "thm": ["H7.a7_text", "H7.a7"]
+  "thm": [
+   "H7.a7_text",
+   "H7.a7",
+   "T.repetition_presents_nothing_new",
+   "T.necessity_is_in_the_mind",
+   "T.needs_independent_instances"
+  ]
  },
  "7a8": {
   "v": "fails",
@@ -461,7 +475,7 @@
  },
  "11a1": {
   "v": "premise",
-  "note": "Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation.",
+  "note": "Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation. With causes as powers, a cause above the effect's size yields it too; only a preference for the least cause gives exact proportion.",
   "thm": [
    "H11.a1",
    "H11.a1_needs_no_preference"
@@ -476,7 +490,7 @@
  },
  "11a3": {
   "v": "premise",
-  "note": "Knowing the kind is projecting what its observed members did.",
+  "note": "Knowing the kind is projecting what its observed members did. Where the kind is not uniform the inference is a proportion: ninety-nine in a hundred.",
   "thm": [
    "H11.a3",
    "H11.a3_needs_uniform_kind"
@@ -484,10 +498,18 @@
  },
  "11a4": {
   "v": "premise",
-  "note": "Needs that analogy runs only through shared kinds.",
+  "note": "Needs that analogy runs only through shared kinds. In the Dialogues (Part II) Philo grades analogy by likeness instead: the house is as like a ship as can be, less like an eye, least like the universe, and how much likeness licenses an inference is a demand the count does not fix. The universe has no record of worlds formed, so no proportion carries over; and with order equally possible from mind or matter, only a difference of likelihood moves the odds.",
   "thm": [
    "H11.a4",
-   "H11.a4_needs_kinds"
+   "H11.a4_needs_kinds",
+   "D.graded",
+   "D.some_demand_splits",
+   "D.cleanthes_demand",
+   "D.demand_not_fixed_by_cases",
+   "D.galileo",
+   "D.no_proportion_for_worlds",
+   "D.equal_likelihood_moves_nothing",
+   "D.likelihood_breaks_tie"
   ]
  },
  "11a5": {

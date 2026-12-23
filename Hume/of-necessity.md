@@ -24,11 +24,11 @@ acts to depend on character, which is less (§8.5).
 |---|---|---|---|
 | §7.1 | follows | The Copy Principle applied. | `H7.a1` |
 | §7.2 | premise | Needs that to perceive a power is to be able to foresee its effect. | `H7.a2`, `H7.a2_needs_foresight` |
-| §7.3 | premise | Needs that whatever power is felt is known through and through. ¶52's third argument, from anatomy, uses the same premise. | `H7.a3`, `H7.a3_needs_transparency` |
-| §7.4 | premise | The same premise as for the body. | `H7.a4`, `H7.a4_needs_transparency` |
-| §7.5 | follows | The rule, applied evenly, reaches the Deity. | `H7.a5` |
+| §7.3 | premise | Needs that whatever power is felt is known through and through. A palsied limb and a sound one are the same from within (`H7.a3_needs_transparency`), so awareness of willing does not tell how far the will reaches. ¶52's third argument, from anatomy, uses the same premise. | `H7.a3`, `H7.a3_needs_transparency` |
+| §7.4 | premise | The same premise as for the body: a mind in disorder and one in health make the same effort from within and hold different numbers of ideas. | `H7.a4`, `H7.a4_needs_transparency` |
+| §7.5 | follows | The rule, applied evenly, reaches the Deity. The Treatise (1.3.14) states it against the Cartesians: no impression has power, so no idea of power in the deity either. It needs the copy principle. | `H7.a5`, `T.no_power_anywhere`, `T.no_power_needs_copy` |
 | §7.6 | follows | If the search is complete. ¶59 finds the source it missed. | `H7.a6` |
-| §7.7 | follows | By the Copy Principle: the instances add no quality, so the source is the felt transition. | `H7.a7_text`, `H7.a7` |
+| §7.7 | follows | By the Copy Principle: the instances add no quality, so the source is the felt transition. | `H7.a7_text`, `H7.a7`, `T.repetition_presents_nothing_new`, `T.necessity_is_in_the_mind`, `T.needs_independent_instances` |
 | §7.8 | fails | The two do not pick out the same pairs. | `H7.a8_refutes_equivalence`, `H7.a8_ideal` |
 | §7.9 | fails | Constant conjunction does not give it. | `H7.a9_not_counterfactual` |
 | §8.1 | open | Only that without recurring kinds nothing is conjoined. The account of necessity is not proved. | `H8.a1` |

@@ -34,6 +34,7 @@ paragraph 30. Hume wrote in English, so there is no translator.
 | J. Norton, "A Material Solution to the Problem of Induction" (2009) | the opening pages |
 | J. Butler, *Analogy of Religion* (Gutenberg 53346) | a passage of II.ii found by search |
 | G. Campbell, *Dissertation on Miracles* (1766 scan) | passages found by search |
+| Hume, *Dialogues concerning Natural Religion* (Gutenberg 4583) | Part II in full (fourth pass) |
 | Locke, *Essay* (Gutenberg 10615, 10616) | passages found by search |
 | Berkeley, *Principles* (Gutenberg 4723) | passages found by search |
 | Hume, *Treatise* (Gutenberg 4705) | 1.3.6 and 1.3.14 in full (fourth pass); other passages found by search |
@@ -258,3 +259,14 @@ Text: Gutenberg 4705, 1.3.6 and 1.3.14, read in full.
   unless some level stops; repetition as presenting nothing new to the objects
   while the mind's determination grows; the occasionalist argument, which needs
   the copy principle.
+
+- **Dialogues, Part II (read in full).** Philo grades analogy by likeness ("wherever
+  you depart, in the least, from the similarity of the cases, you diminish
+  proportionably the evidence"), denies that a part is a rule for the whole,
+  and presses that the universe is "single, individual, without parallel, or
+  specific resemblance". He allows that order from matter and from mind are
+  equally possible before experience. Cleanthes answers with the Copernican case;
+  Philo's reply is that astronomers found other earths. In Lean
+  (`Hume/Dialogues.lean`): likeness as agreement of features, with a demand that
+  the cases do not fix; an empty record of worlds; likelihood weights that move
+  only when the likelihoods differ. Parts V, X, XI and XII were not read.

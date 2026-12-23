@@ -30,6 +30,19 @@ work is in seeing which premise each one needs.
 |---|---|---|---|---|
 | 15 | 35 | 4 | 14 | 7 |
 
+## The *Treatise* and the *Dialogues*
+
+Two texts beside the *Enquiry* sharpen three of its arguments. The *Treatise*
+(1.3.6) states the circle in one sentence and adds a regress of powers; both are
+modelled. From experience alone the principle of uniformity is never reached, a
+prior helps only with a rule from prior to principle, and a regress with no
+stopping level grounds nothing. The *Treatise* (1.3.14) argues necessity into
+the mind from the independence of instances: repetition adds nothing to the
+objects and everything to the mind's determination, if the instances are
+independent. In the *Dialogues* (Part II) Philo grades analogy by likeness. How
+much likeness licenses an inference is a demand that the cases do not fix, and
+the universe has no record of worlds formed.
+
 ## Induction
 
 The first horn is safe: any past can be continued either way (`H4.a7`), so no

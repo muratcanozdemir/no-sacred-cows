@@ -22,10 +22,10 @@ for burning volumes contains neither kind of reasoning (§12.10).
 
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
-| §11.1 | premise | Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation. | `H11.a1`, `H11.a1_needs_no_preference` |
+| §11.1 | premise | Needs that nothing favours one sufficient cause over another, such as simplicity or best explanation. With causes as powers, a cause above the effect's size yields it too; only a preference for the least cause gives exact proportion. | `H11.a1`, `H11.a1_needs_no_preference` |
 | §11.2 | follows | Some cause consistent with the effect does that much and no more. | `H11.a2` |
-| §11.3 | premise | Knowing the kind is projecting what its observed members did. | `H11.a3`, `H11.a3_needs_uniform_kind` |
-| §11.4 | premise | Needs that analogy runs only through shared kinds. | `H11.a4`, `H11.a4_needs_kinds` |
+| §11.3 | premise | Knowing the kind is projecting what its observed members did. Where the kind is not uniform the inference is a proportion: ninety-nine in a hundred. | `H11.a3`, `H11.a3_needs_uniform_kind` |
+| §11.4 | premise | Needs that analogy runs only through shared kinds. In the Dialogues (Part II) Philo grades analogy by likeness instead: the house is as like a ship as can be, less like an eye, least like the universe, and how much likeness licenses an inference is a demand the count does not fix. The universe has no record of worlds formed, so no proportion carries over; and with order equally possible from mind or matter, only a difference of likelihood moves the odds. | `H11.a4`, `H11.a4_needs_kinds`, `D.graded`, `D.some_demand_splits`, `D.cleanthes_demand`, `D.demand_not_fixed_by_cases`, `D.galileo`, `D.no_proportion_for_worlds`, `D.equal_likelihood_moves_nothing`, `D.likelihood_breaks_tie` |
 | §11.5 | restates | What follows from a belief does not depend on its warrant. | `H11.a5` |
 | §11.6 | open | If inference needs kinds observed together, a simple proof is at hand (H11.a6). It would also take back what ¶105-106 grant. | `H11.a6` |
 | §12.1 | follows | Every argument uses a faculty. | `H12.a1` |
