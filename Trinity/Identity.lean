@@ -1,8 +1,10 @@
 import Justification.Basic
 /-! The logical problem: each person is God, there is one God, and the persons are
-distinct. Lateran IV, chapter 2 (Tanner's English); Aquinas I.28.3 ad 1 and I.39.1
-(Dominican Fathers); Belgic Confession 8; Augsburg I. The relative-identity theorem
-is Geach's, in Molto's statement of it (PhD, York 2014, §7.0.9), read second hand.
+distinct. Athanasian Creed (Latin: "non tres dii, sed unus est Deus", "alia est
+enim persona Patris alia Filii alia Spiritus Sancti"); Lateran IV, chapter 2
+(Tanner's English); Aquinas I.28.3 ad 1 and I.39.1 (Dominican Fathers); Belgic
+Confession 8; Augsburg I. Relative identity is a later proposal; no text of it
+was read, and the lemma below is only the logic of it.
 
 A reading is how "x is y" is taken in "each of the three persons is that reality",
 on four things: the Father, the Son, the Spirit (0, 1, 2) and the one reality (3). -/
@@ -51,7 +53,7 @@ theorem creedal_is_not_equivalence (m : Reading) (l : Lombard m)
   rintro ⟨sy, tr⟩
   exact apart 0 1 (by decide) (by decide) (by decide) (tr _ _ _ (l 0 (by decide)) (sy _ _ (l 1 (by decide))))
 
-/-- Geach's point, in Molto's form: if the Father is the same divinity as the Son
+/-- The logic of relative identity: if the Father is the same divinity as the Son
 and not the same person, and the Father is the same person as himself, then
 "the same divinity" does not obey Leibniz's law. Relative identity gives up
 that law for the relation that holds between persons. -/
@@ -106,5 +108,24 @@ theorem collective_alone_open : Justification.LeavesOpen Collective NoCommonReal
     fun ⟨r, h0, h1, _⟩ => absurd (h0.trans h1.symm) (by decide)⟩,
    ⟨collectiveNature, fun p hp => ⟨hp, rfl⟩,
     fun h => h ⟨3, Or.inl rfl, Or.inl rfl, Or.inl rfl⟩⟩⟩
+
+/-! ### The Athanasian counting -/
+
+/-- "Et tamen non tres aeterni, sed unus aeternus": one P, when any two things with
+P are the same by `same`. -/
+def NumberOne {α : Type} (same : α → α → Prop) (P : α → Prop) : Prop :=
+  ∀ x y, P x → P y → same x y
+
+/-- Counted by person, three divine persons are three gods. -/
+theorem counted_by_person_is_three : ¬ NumberOne (α := Fin 3) (· = ·) (fun _ => True) :=
+  fun h => absurd (h 0 1 trivial trivial) (by decide)
+
+/-- Counted by the one nature, they are one God, and the persons stay three. So the
+creed's "et tamen" needs a counting that is not identity of persons. Which one it
+uses is a premise. -/
+theorem counted_by_nature_is_one :
+    NumberOne (α := Fin 3) (fun _ _ => True) (fun _ => True) ∧
+      ∀ x y : Fin 3, x ≠ y → ¬ (x = y) :=
+  ⟨fun _ _ _ _ => trivial, fun _ _ h e => h e⟩
 
 end Trinity.Identity

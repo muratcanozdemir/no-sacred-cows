@@ -1,119 +1,114 @@
-# Literature survey: the Trinity, Catholic, Lutheran, Reformed and the filioque (23 December 2026)
+# Literature survey: the Trinity, in the creeds, councils and confessions (24 December 2026)
 
-Not systematic: a few web searches and the sources below, nothing borrowed or
-paid for. “Full” means the text was read, “part” the relevant sections,
-“summary” an abstract or search summary, “second hand” that it is known only
-from another source named here or from general knowledge. The Latin and Greek
-originals of the creeds and councils were not read; every text below is read in
-English, in the translation named. Quotations are as translated.
+Primary texts only. No secondary literature is relied on: where search results
+mentioned some, it was not read and nothing here depends on it. “Full” means
+the text was read, “part” the relevant sections. The Greek of the Creed of
+Constantinople and the Latin of the Athanasian Creed were read in the original;
+everything else is read in English, in the translation named, and quotations are
+as translated. No translator is named on several of the pages used, and that is
+said where it is so.
 
 ## The question
 
-Two problems, which the literature often runs together.
+Two problems.
 
-1. **The logical problem.** Each person is God, there is one God, and the
-   persons are distinct. With absolute identity and its usual laws these cannot
-   all hold. A formalisation has to say which law or which reading of “is” each
-   tradition gives up, and the texts themselves say little about it.
-2. **The filioque.** Whether the Spirit proceeds from the Father alone or from
-   the Father and the Son. Here the texts do give arguments, and the Latin one
-   (Aquinas, ST I.36.2) is short enough to check.
+1. **The logical problem.** Each person is God, there is one God, the persons are
+   distinct. The creeds say all three; what “is” means in them is not said.
+2. **The filioque.** Whether the Spirit proceeds from the Father alone or from the
+   Father and the Son. Both sides give arguments in their own texts.
 
 ## Primary texts
 
-| Text | Read | Translation and source |
+| Text | Read | Language and source |
 |---|---|---|
-| Lateran IV (1215), ch. 1 “Firmiter” and ch. 2 on the error of Abbot Joachim | full | Tanner, via [papalencyclicals.net](https://www.papalencyclicals.net/councils/ecum12.htm) |
-| Council of Florence, *Cantate Domino* (1442), the Trinity paragraph | part | English, [papalencyclicals.net](https://www.papalencyclicals.net/councils/ecum17.htm); translator not named |
-| Aquinas, *Summa* I q.28 aa.2–3, q.39 a.1, q.36 a.2 | full (these articles) | English Dominican Fathers, [New Advent](https://www.newadvent.org/summa/1028.htm); q.27, 29, 30 and 39 aa.2–8 not read |
-| Augustine, *De Trinitate* V.9 | part | Haddan, [New Advent](https://www.newadvent.org/fathers/130105.htm); Book VII not read |
-| *Augsburg Confession* I | full | Latin, [la.wikisource](https://la.wikisource.org/wiki/Confessio_Augustana); English, [bookofconcord.org](https://bookofconcord.org/augsburg-confession/), as in *Triglot Concordia* |
-| *Belgic Confession* 8 and 9 | full | English, [CRC translation](https://www.crcna.org/welcome/beliefs/confessions/belgic-confession) |
-| Pontifical Council for Promoting Christian Unity, *The Greek and Latin Traditions regarding the Procession of the Holy Spirit* (1995) | part (the sections on the monarchy of the Father, *ekporeusis* and the filioque) | English, [EWTN](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259) |
+| Creed of Constantinople (381) | full | Greek, Dossetti's edition, [fourthcentury.com](https://www.fourthcentury.com/constantinople-381-creed-greek); “τὸ ἐκ τοῦ πατρὸς ἐκπορευόμενον”, no filioque |
+| Athanasian Creed (*Quicumque*) | full | Latin and English, [Fordham](https://sourcebooks.web.fordham.edu/source/quicumque.asp); “Spiritus Sanctus a Patre et Filio … procedens”; “non tres dii, sed unus est Deus” |
+| Lateran IV (1215), chs. 1 and 2 | full | English, Tanner, [papalencyclicals.net](https://www.papalencyclicals.net/councils/ecum12.htm) |
+| Florence, *Cantate Domino* (1442), the Trinity paragraph | part | English, [papalencyclicals.net](https://www.papalencyclicals.net/councils/ecum17.htm), translator not named |
+| Aquinas, *Summa* I q.28 aa.2–3, q.36 a.2, q.39 a.1 | full (these articles) | English Dominican Fathers, [New Advent](https://www.newadvent.org/summa/1028.htm); other questions not read |
+| Augustine, *De Trinitate* V.9 | part | English, Haddan, [New Advent](https://www.newadvent.org/fathers/130105.htm) |
+| Gregory of Nazianzus, Orations 31.8–9 and 39.12 | part | English, NPNF, [Or. 31](https://www.newadvent.org/fathers/310231.htm), [Or. 39](https://www.newadvent.org/fathers/310239.htm) |
+| Photios, *Mystagogy of the Holy Spirit*, §§19–96 | full for these sections | English, translator not named, [myriobiblos.gr](https://myriobiblos.gr/texts/english/photios_mystagogy2.html) and parts 3–6; §§1–18 not read |
+| *Tomus* of 1285, Gregory II of Cyprus, items 1–11 | full for these items | English, A. Papadakis's translation as reproduced at [oodegr.com](https://oodegr.com/english/oikoumenismos/filioque_beccus.htm); the Greek not read |
+| Confession of Dositheus (1672), decree 1 | part | English, [crivoice.org](https://www.crivoice.org/creeddositheus.html) |
+| *Augsburg Confession* I | full | Latin, [la.wikisource](https://la.wikisource.org/wiki/Confessio_Augustana), and English, [bookofconcord.org](https://bookofconcord.org/augsburg-confession/) |
+| *Belgic Confession* 8 and 9 | full | English, [CRC](https://www.crcna.org/welcome/beliefs/confessions/belgic-confession) |
+| *Westminster Confession* II.3 | part | English, [opc.org](https://www.opc.org/wcf.html) |
 
-Not read: the Nicene-Constantinopolitan Creed and the Athanasian Creed in the
-texts themselves (the Latin pages found were stubs; the English was only
-glanced at), Photios's *Mystagogy*, Gregory of Cyprus, Gregory Palamas, the
-Cappadocian Fathers, Anselm's *De processione*, the *Formula of Concord*, the
-Westminster standards, any Orthodox confession. **The Orthodox tradition is
-therefore represented only through the 1995 Catholic document and through what
-the Latin texts say of it; that is the opponent's account, which the project
-rule forbids relying on.** It must be repaired before any claim about what
-Orthodoxy holds.
-
-## Secondary literature
-
-| Source | Read |
-|---|---|
-| D. Molto, *The Strong Theory of Relative Identity*, PhD, York (2014), [PDF](https://etheses.whiterose.ac.uk/id/eprint/8873/1/PhD-Finaldraft10.pdf) | abstract, contents, §§7.0.6–7.0.9 on Social and Latin Trinitarianism and Geach on Aquinas; the rest not read |
-| E. Yang, *Monotheism and the Trinity*, Cambridge Elements (2026) | summary and reference list only |
-| Search summary of the Routledge Encyclopedia entry (Swinburne, Craig, Leftow, Brower, Rea, van Inwagen) | summary only; the page itself was refused |
-| Branson, Cain, Bertini, van Inwagen, Geach, Brower and Rea, Leftow, Craig | second hand, through Molto and the search results; none read |
-| Y. Kim, *Axiom-Free Ontological Trinity*, Archive of Formal Proofs (2026) | abstract only. It is a formalisation of ontological arguments in Isabelle/HOL, not of the doctrine |
-
-I found no earlier formalisation of the doctrine in Lean. Branson is reported
-to give a consistency proof of Gregory of Nyssa's solution in standard
-predicate logic; that was reached only through a search summary.
+**Not read.** Maximus the Confessor, *Letter to Marinus* (the page was blocked);
+Gregory Palamas; Basil, *On the Holy Spirit*; the Cappadocian Fathers beyond
+Gregory of Nazianzus; Augustine's Books VII and XV; Aquinas's questions 27, 29,
+30, 33 to 35, 37; Anselm, *On the Procession of the Holy Spirit*; the *Formula of
+Concord* and the *Smalcald Articles* on the Trinity; the Heidelberg Catechism and
+the Second Helvetic Confession (the pages did not load); Philaret's catechism;
+the Greek of Photios, of the *Tomus* and of Gregory. The Orthodox side is
+therefore Photios, the *Tomus*, Gregory of Nazianzus, the Creed and Dositheus.
 
 ## Readings of the contested points
 
 ### What “is” means in “the Father is God”
 
-- Lateran IV, ch. 2: each of the three persons “is that reality”, one substance,
-  essence or nature, the Lombard's *res*. The council rejects Joachim's reading
-  that the unity is only collective, “as many persons are said to be one
-  people”. So the council excludes the social reading of the unity.
+- *Quicumque*: each person is God (“Deus Pater, Deus Filius, Deus Spiritus
+  Sanctus”), and “non tres dii, sed unus est Deus”; likewise for eternal,
+  uncreated, almighty, and Lord. “Alia est enim persona Patris alia Filii alia
+  Spiritus Sancti.” The creed counts by one thing for the predicates and by
+  another for the persons.
+- Lateran IV, ch. 2: each of the three persons “is that reality”, the Lombard's
+  *res*, “substance, essence or divine nature”. It rejects Joachim's unity as
+  collective, “as many persons are said to be one people”.
 - Aquinas I.28.3 ad 1: things identified with the same are identified with each
   other “if the identity be real and logical”, not if they differ logically.
-  This restricts transitivity, so that the essence is the Father and the Son
-  without the Father being the Son. Geach reads Aquinas as a relative-identity
-  theorist (Molto, §7.0.9, quoting Anscombe and Geach 1961); that is Geach's
-  reading, not Aquinas's statement.
-- Aquinas I.39.1: essence is the same as person; the persons are really distinct
-  by opposed relations; a relation differs from the essence only in our way of
+  I.39.1: essence is the same as person; the persons are really distinct by
+  opposed relations; a relation differs from the essence only in our way of
   thinking.
 - Belgic 8: three persons “really, truly, and eternally distinct” by their
-  incommunicable properties, “the Father is not the Son”, “only one God”.
-- Augsburg I: one divine essence, three persons of one essence; “person” means
-  “not a part or quality in another, but that which subsists of itself”.
-- Augustine V.9: “three persons, not that it might be spoken, but that it might
-  not be left unspoken”.
+  incommunicable properties, “only one God”. Augsburg I: “not a part or quality
+  in another, but that which subsists of itself”.
+- Gregory, Or. 31.9: the difference of names comes from “the difference of
+  manifestation, or rather of their mutual relations”, and from “being
+  Unbegotten or Begotten, or Proceeding”.
 
-Four options appear in the secondary account, each giving up something
-different (Molto): absolute identity with a consistent reading of “is”, relative
-identity (Geach, van Inwagen, Cain), constitution (Brower and Rea, Leftow), and
-the social reading (Swinburne, Craig). Molto argues the social reading entails
-tritheism. That is his argument, not a settled result.
+### Whether the Spirit is from the Son
 
-### Why the Spirit is from the Son (Latin)
+- Latin, Aquinas I.36.2: persons are distinguished only by relations; a relation
+  distinguishes only if opposed; the only opposed relations in God are those of
+  origin; the Father's two relations are not opposed to each other; so the Son
+  and the Spirit are opposed, and “either the Son is from the Holy Ghost; which no
+  one says; or that the Holy Ghost is from the Son”. Florence: the Father and
+  the Son are “one principle” of the Spirit, “not two principles”. *Quicumque*,
+  Westminster II.3 and Belgic 8 say the Spirit is from the Father and the Son.
+- Greek, Creed of 381: the Spirit “ἐκ τοῦ πατρὸς ἐκπορευόμενον”. Gregory, Or.
+  39.12: the Spirit is from the Father “not after the manner of the Son” but “by
+  Procession”.
+- Photios: the Spirit has one cause, and two causes divide the Spirit (§§43, 45,
+  63); what is not common to the three belongs to exactly one (§§36, 64); if the
+  Spirit were from the Son, the Spirit would differ from the Father by two marks
+  and the Son by one (§32); the same procession from both would erase the
+  marks, and an opposed one would be Manichaean (§35); another hypostasis
+  would then come from the Spirit (§37); the Father would be both immediate and
+  remote cause (§62); “Spirit of the Son” is not “from the Son” (§§49–56).
+- *Tomus* 1285: the Father is the only cause and source of divinity; “through the
+  Son” is the eternal manifestation, not the Spirit's coming into being (items
+  3–5); the common essence is not the cause of a hypostasis (6); the Father and
+  the Son “not as two principles” still make a plurality of causes (7); if the
+  Father causes by nature, the Spirit, having the nature, would cause as well,
+  and the number of causes grows (8).
+- Dositheus 1672: “the Holy Spirit proceeding from the Father, and consubstantial
+  with the Father and the Son”.
 
-- ST I.36.2: persons are distinguished only by relations; a relation
-  distinguishes only as opposed; the only opposed relations in God are those of
-  origin; the Father has two relations, to Son and to Spirit, which are not
-  opposed to each other. So the Son and the Spirit must be opposed to each
-  other, and “either the Son is from the Holy Ghost; which no one says; or that
-  the Holy Ghost is from the Son”.
-- Florence: the Father and the Son are one principle of the Spirit, “not two
-  principles”; “everything is one where the difference of a relation does not
-  prevent this”.
-
-### What the other side says (second hand only)
-
-- 1995 document: the Father alone is the *aitia*, the sole cause of Son and
-  Spirit; the Greek *ekporeusis* (origin from the Father alone) is not the Latin
-  *processio*, which is broader; the filioque “must be understood and presented
-  by the Catholic Church in such a way that it cannot appear to contradict the
-  Monarchy of the Father”. This is the document's own account of the Greek
-  position, not an Orthodox text.
+**What the two sides share.** Both use the origin relations and the distinction
+by mark or relation; Gregory's “mutual relations” is where Aquinas's premise
+comes from. They differ on whether the distinction needs the Spirit to be
+opposed to the Son by origin (Aquinas), and on what is counted as a cause
+(Photios and the *Tomus*: the person; Florence: the principle).
 
 ## What is planned, and what is known
 
-- The Latin argument (ST I.36.2) as a finite model: persons, origin relations,
-  opposition. Likely result: it follows from stated premises, and the Orthodox
-  premises that block it can be named. Not known to have been checked in Lean.
-- The logical problem: models of each way out, showing which law fails. Known
-  in informal and some formal literature (Branson, Molto); nothing new is
-  claimed.
-- Lutheran and Reformed texts give the same Latin formulation and the filioque,
-  so on this doctrine they do not diverge from Catholic teaching in the texts
-  read. That is a finding about the documents, to be shown, not assumed.
+- The Latin argument (I.36.2) as a finite model. Not known to have been checked
+  in Lean.
+- The Greek objection as stated by Photios and the *Tomus*: unique cause per
+  person, and the nature cannot ground causation.
+- The Athanasian counting.
+- Lutheran and Reformed texts read here say the same on the persons; Belgic 8
+  and Westminster II.3 say the filioque, and Augsburg I does not mention the
+  procession.
