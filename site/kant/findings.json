@@ -82,5 +82,12 @@
   "title": "The law of nature is not the law of permission",
   "thm": "K2.a11_refutes_equivalence",
   "note": "Wood."
+ },
+ {
+  "prop": "2a18",
+  "status": "known",
+  "title": "The exception-maker's conflict is antagonism, not contradiction",
+  "thm": "Standpoints.split_antagonism",
+  "note": "Kant says so at IV 424, read in the German. Whether the secondary literature draws the consequence for Kleingeld's and Korsgaard's readings was not searched."
  }
 ]
