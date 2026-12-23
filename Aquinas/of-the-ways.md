@@ -18,7 +18,7 @@ and repairs with their sources.
 | III.1 | fails | That each thing is at some time absent does not give a time at which all are. | `shift_refutes_third_way`, `finitely_many_perish` |
 | III.2 | premise | It needs that moments come one after another, so that from an empty moment nothing gets started. | `nothing_then_something_not_excluded`, `nothing_stays_nothing` |
 | III.3 | premise | The same premise as the second way, which the text cites. | `series_needs_derivation`, `arrive_at_first` |
-| IV.1 | fails | Comparison needs no greatest. Among finitely many there is a greatest, but only of those there are. | `degrees_refutes_maximum`, `finite_has_greatest` |
+| IV.1 | fails | Comparison needs no greatest. Among finitely many there is a greatest, but only of those there are. The Latin adds that the greatest in a kind causes all in it; Aquinas grounds that in participation (I.44.1), which needs a bearer to exist and the maxima of truth, good and being to be one. | `degrees_refutes_maximum`, `finite_has_greatest`, `caused_without_bearer`, `bearer_from_derivation`, `maxima_not_identified`, `one_maximum` |
 | V.1 | premise | It needs that ends come only from direction; then each such thing has a director. | `some_director`, `directors_not_one` |
 | V.2 | fails | A director for each is not a director of all. | `directors_not_one` |
 
@@ -35,6 +35,6 @@ What was read for each source is in `literature.md`.
 | III.1 | Resolved at a cost. Take finitely many things, each gone for good in time, and endless time: then there is a time with none. It gives up endless generation, which the same author says reason cannot exclude. | Summa I.46.2 |
 | III.2 | After any moment there is a next, and what exists then had something before it. | Aristotle, Physics VI, against indivisible moments, which cuts the other way. |
 | III.3 | Whatever is at work in a series has its work, at some finite remove, from a member nothing else moves. | Aristotle, Physics VIII.5, the stick and the hand. The distinction of series ordered per se from per accidens (Summa I.46.2 ad 7), at second hand. |
-| IV.1 | Not resolved. Finitely many things have a greatest among them, which need not be a perfection, nor a cause of anything. | Metaphysics II.1 |
+| IV.1 | Not resolved. Finitely many things have a greatest among them, which need not be a perfection, nor a cause of anything. Aquinas grounds the causal step in I.44.1: what has a perfection by participation is caused by what is it, and subsisting being is one. The ground needs an essential bearer, which the premise of the second way supplies, and it needs the maxima of truth, good and being to be one: three further premises, none of which the fourth way states. | Metaphysics II.1; Summa theologiae I q.44 a.1 and I q.3 a.4, in Latin. |
 | V.1 | What lacks intelligence tends to an end only if an intelligent being directs it. | Summa I-II.1.2; the arrow and the archer. Aristotle, Physics II.8, has ends in nature without a director. |
 | V.2 | Not resolved. An argument from the single order of nature to a single director is needed; question 11 offers one, not formalised here. | Summa I.11.3 |

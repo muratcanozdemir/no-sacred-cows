@@ -10,12 +10,12 @@ and repairs with their sources.
 
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
-| Najāt.1 | restates | With possible read as not necessary, this is excluded middle. | `either` |
+| Najāt.1 | premise | The division of whatever exists into necessary and possible in itself is excluded middle. The argument then reads possible as caused and necessary as uncaused, and each half of that identification is a premise: a thing that might not have been can lack a cause, and a thing necessary in itself can have one. | `division`, `uncaused_iff_necessary_in_itself`, `needs_possible_caused`, `needs_necessary_uncaused` |
 | Najāt.2 | premise | A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members. | `needs_one_cause`, `circle_refutes_one_cause` |
 | Najāt.3 | follows | A cause of the whole causes each member, itself included. | `no_member_causes_whole`, `cause_is_outside` |
 | Najāt.4 | follows | Valid from the two premises, and no premise against an infinite regress is used. | `necessary_exists`, `finite_needs_no_totality` |
 | Ishārāt.1 | premise | It needs that the cause is one thing. All the units together cause all the units, and no unit is preferred to another. | `plural_cause_needs_no_outside` |
-| ʿArshiyya.1 | premise | It needs that a thing exists only if its series of causes is complete. | `needs_realisation`, `possibles_terminate` |
+| ʿArshiyya.1 | premise | It needs that a thing exists only if its series of causes is complete. That the cause of existence exists along with the effect puts the whole chain in existence at once; this does not stop an endless chain, and finitely many things at once is a further premise. | `needs_realisation`, `possibles_terminate`, `endless_chain_coexists`, `necessary_among_coexisting` |
 | Nature.1 | premise | It needs that causes necessitate. With a necessary first cause, everything it leads to is then in every world. | `contingency_needs_unnecessitating`, `effects_in_every_world` |
 | Nature.2 | restates | That necessity is what makes the thing the one it is says that there is one. Lack of a cause does not by itself give it. | `uniqueness_needs_individuation`, `one_necessary_of_individuation` |
 
@@ -25,6 +25,7 @@ What was read for each source is in `literature.md`.
 
 | § | Premise added, or repair | Source |
 |---|---|---|
+| Najāt.1 | What might not have been, in itself, receives existence from something else; and what is necessary in itself has no cause. | Ilāhiyyāt I.7 (as cited by the Stanford Encyclopedia article on Ibn Sina's metaphysics): the possible “in itself does not exist and therefore always receives existence from something else”, and independence and dependence correspond to necessity and non-necessity. The Arabic was not seen. |
 | Najāt.2 | If there are possible things, one thing gives existence to all of them together. | Ishārāt IV.12, which argues for an external cause; Hume (Dialogues IX) denies it. Related: al-Ghazali's Incoherence, against the philosophers on endless causes, read here only at second hand. |
 | Ishārāt.1 | If there are possible things, one thing gives existence to all of them together. | Ishārāt IV.12, which argues for an external cause; Hume (Dialogues IX) denies it. Related: al-Ghazali's Incoherence, against the philosophers on endless causes, read here only at second hand. |
 | ʿArshiyya.1 | A thing exists only if it is uncaused or some cause of it already exists, with no endless going back. | ʿArshiyya, “that is impossible”; related: Aristotle, Metaphysics II.2. |

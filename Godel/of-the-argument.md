@@ -15,7 +15,7 @@ and repairs with their sources.
 | A.3 | restates | Given that nothing positive is empty and positivity passes to what is entailed, this premise holds only if something is Godlike. | `godlike_positive_needs_god`, `short_proof` |
 | T.1 | follows | From axioms 1 and 2. | `positive_possible` |
 | T.2 | follows | Valid from the five axioms in the modal logic KB; S5 is not needed. | `necessarily_god`, `godlike_essence` |
-| C.1 | follows | Sobel's collapse, from the same axioms. | `modal_collapse` |
+| C.1 | follows | Sobel's collapse, from the same axioms. It follows from the completeness half of the first axiom. With only the other half, and Godlike defined as having necessarily just the positive properties, a necessary Godlike being still follows and nothing collapses (a reconstruction in the spirit of Anderson's emendation, which was not read). | `modal_collapse`, `necessarily_god_a`, `no_collapse` |
 
 ## Premises, repairs and sources
 

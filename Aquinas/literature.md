@@ -10,7 +10,14 @@ from another source named here or from general knowledge.
 *Summa Theologiae* I, q.2, a.3, the body of the article, in the translation of
 the Fathers of the English Dominican Province,
 [Project Gutenberg 17611](https://www.gutenberg.org/ebooks/17611), read in full.
-The Latin and the *Summa contra Gentiles* version were not consulted.
+The Latin of I q.2 a.3 was then read in full
+([corpusthomisticum.org](https://www.corpusthomisticum.org/sth1002.html)), together
+with the bodies of I q.3 a.4 (God is his own being), I q.3 a.5 (opening only) and
+I q.44 a.1 (all beings are from God). The *Summa contra Gentiles* version was not
+consulted. From the Latin: the second way speaks of causes “ordinatis” and of
+removing the cause removing the effect; the fourth way's causal step, that the
+maximum in a kind causes all of that kind, is grounded by Aquinas in I q.44 a.1 on
+participation and on subsisting being being one.
 
 ## Readings of the contested points
 

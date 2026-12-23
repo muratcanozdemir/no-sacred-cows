@@ -21,13 +21,14 @@ sixteenth-century teaching. A formalisation has to keep the three apart.
 | Text | Read | Language and source |
 |---|---|---|
 | Trent, Session VI: all chapters and the 33 canons | full | [Latin](https://la.wikisource.org/wiki/Concilium_Tridentinum); chapters 7, 8, 16 and canons also in [English](https://www.papalencyclicals.net/councils/trent/sixth-session.htm), no translator named |
+| Trent, Session VI, chapter 9 and canons 12–17, again in Latin | full | Latin, same page |
 | Trent, Session V, decree on original sin | part (canons) | Latin, same page |
 | *Augsburg Confession* II, IV and VI | full | [Latin](https://la.wikisource.org/wiki/Confessio_Augustana) and [English](https://bookofconcord.org/augsburg-confession/) (*Triglot Concordia*, 1921) |
 | *Apology* II, III, IV (both parts), VII–VIII | full | [English](https://bookofconcord.org/apology-of-the-augsburg-confession/) only, with insertions from the German in brackets |
 | *Smalcald Articles* II.1; III on sin, good works | full | [English](https://bookofconcord.org/smalcald-articles/) |
 | — III on repentance | part | English |
 | *Formula of Concord*, Epitome I (rejections), II and III | part | [Latin](https://la.wikisource.org/wiki/Formula_Concordiae_Epitome) |
-| *Formula*, Solid Declaration II, III, IV | full | [English](https://bookofconcord.org/solid-declaration/) |
+| *Formula*, Solid Declaration II, III, IV, and VII.69–71 on weak faith | full | [English](https://bookofconcord.org/solid-declaration/) |
 | *Joint Declaration* | part (preamble, §§8–44, appendix) | [English](https://ecumenism.net/archive/docu/1999_lwf_pcpcu_joint_declaration_on_justification.php); §25 also checked in [German](https://www.unifr.ch/iso/de/assets/public/files/Lehre/Referenztexte/Westkirche/GE_1999.pdf) |
 | Catholic *Response*, 25 June 1998 | full | English, [archived Vatican page](https://web.archive.org/web/20160502211532/https://www.vatican.va/roman_curia/pontifical_councils/chrstuni/documents/rc_pc_chrstuni_doc_01081998_off-answer-catholic_en.html) |
 | *Official Common Statement* and *Annex*, 1999 | full | English, [CESNUR](https://www.cesnur.org/testi/cath_luth_2.htm) and [EWTN](https://www.ewtn.com/catholicism/library/annex-to-common-statement-28801) |
@@ -122,6 +123,7 @@ before testing it.
   salvation. SD IV.31–34: faith can be lost. Trent's canons 13–16 condemn
   several kinds of certainty. Declaration §§34–36 distinguishes assurance from
   security.
+- Trent, chapter 9 (Latin): belief that forgiveness is by God's mercy for Christ's sake is needed; one who boasts of certainty is not thereby forgiven; the justified need not settle “absque ulla dubitatione” that they are; “nullus scire valeat certitudine fidei cui non potest subesse falsum se gratiam Dei esse consecutum”. Canons 13 and 16 condemn doubt-free certainty as necessary for forgiveness, and infallible certainty of perseverance without special revelation. SD VII.70 (English): “whosoever believeth in the Son of God, be it with a strong or with a weak faith, has eternal life”. `Assurance.lean` tries canons 13 and 16 against the Formula and Declaration §36; canons 14 and 15 are not tried.
 - *Smalcald* II.1: nothing in this article can be yielded. Declaration §18:
   “an indispensable criterion”. Jüngel objected (second hand); the *Response*
   places it under the rule of faith; the *Annex* says no teaching may

@@ -12,6 +12,14 @@ are stated after Scott's version as Benzmüller's paper presents it, in our
 words. What is said about the manuscript's definition of essence is from that
 paper.
 
+The four-page *Formalization, mechanization and automation* abstract of
+Benzmüller and Woltzenlogel Paleo ([arXiv 1308.4526](https://arxiv.org/pdf/1308.4526))
+was read in full: it gives Scott's axioms, definitions and theorems in the order
+used here. The Stanford Encyclopedia's *Ontological Arguments*, the section on
+Gödel's argument and on what positive properties could be, was read. Anderson's
+paper of 1990 was not, and `Godel/Variant.lean` is a reconstruction in its spirit,
+not Anderson's definitions.
+
 ## Readings of the contested points
 
 - **Which definition of essence.** Scott adds that an essence of x is had by x.
