@@ -13,7 +13,7 @@ published site; history stays out of it).
    Placeholders are listed in `work/<phil>.md` and replaced.
 3. Every new or changed argument gets: Lean (no `sorry`, no `axiom`), verdict,
    premises, repairs, write-up and site JSON, as in the earlier books.
-4. Run `lake build` after each Lean change; run the site checker before a PR.
+4. Run `lake build` after each Lean change. Before every push: `lake env lean Audit.lean` (regenerates */assumed.md, which CI diffs), `python3 site/build.py --accounts`, `python3 site/build.py`, `python3 site/check_site.py _site`.
 
 ## Loop (one unit = one source section or one argument cluster)
 1. Read the passage. Immediately append notes to `work/<phil>.md` under
