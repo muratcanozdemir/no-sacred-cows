@@ -16,6 +16,18 @@ Branch `hume-deeper`. Started 2026-12-23.
   occasionalism vs copy principle; two definitions; four corollaries.
   Corollary 2: no moral/physical necessity distinction; no power/exercise.
 
+- Dialogues Part 2 (l.498-897, read in full): Demea/Philo on nature vs being of God;
+  Cleanthes' design argument (l.577-595); Philo l.608-637 graded analogy ("wherever
+  you depart in the least from the similarity you diminish proportionably the
+  evidence"; circulation of blood frogs->men->sap; house vs universe);
+  l.671-710 order proves design only so far as experienced to come from mind;
+  equal possibility a priori of order from matter or mind; l.722-811 part to
+  whole, small corner of the universe, embryo world; l.824-834 unique effect:
+  "single, individual, without parallel, or specific resemblance"; l.841-895
+  Copernican reply (Cleanthes) and Philo: we have other earths, Galileo's
+  similarity of moon to earth; "have worlds ever been formed under your eye".
+  Touches H11 (providence) a3, a4, a6 and the whole H11 design discussion.
+
 ## Done
 - Hume/Treatise.lean (circle, regress, repetition, occasionalism). Commit c467565.
 - literature.md fourth pass section.
