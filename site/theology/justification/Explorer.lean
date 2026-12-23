@@ -19,6 +19,8 @@ def will (v : V) : Bool := v 0 && v 1 && !v 2 && !v 3 && v 4 && !v 5 && v 6
 def growth (v : V) : Bool := !v 0 && (!v 2 || v 0) && (!v 3 || v 1) && v 1
 def apology (v : V) : Bool := !v 0 && !v 4 && v 1 && v 2
 def common (v : V) : Bool := v 0 && !v 1 && !v 2
+def formulaA (v : V) : Bool := v 0 && v 1 && v 3 && (!v 1 || !v 2)
+def declarationA (v : V) : Bool := v 0 && v 1 && (!v 1 || !v 2)
 def sin (c : Nat → Bool) (v : V) : Bool := if c 5 then v 0 && v 1 else v 0
 
 def rows : List Row := [
@@ -43,7 +45,11 @@ def rows : List Row := [
   ⟨3, fun c v => v 0 && v 1 && (!c 12 || v 2), fun _ v => v 0 && v 1 && v 2⟩,
   ⟨2, fun c v => (v 0 || v 1) && (!c 11 || v 0), fun _ v => v 0⟩,
   ⟨3, fun _ v => !v 0 && v 1 && v 2, fun c v => v (if c 8 then 1 else 0) && v 2⟩,
-  ⟨3, fun _ => common, fun c v => !sin c v⟩]
+  ⟨3, fun _ => common, fun c v => !sin c v⟩,
+  ⟨5, fun _ => formulaA, fun _ v => v 2⟩,
+  ⟨5, fun _ => declarationA, fun _ v => v 2⟩,
+  ⟨5, fun _ => formulaA, fun _ v => v 4⟩,
+  ⟨5, fun _ => declarationA, fun _ v => v 4⟩]
 
 def verdict (c : Nat → Bool) (r : Row) : String :=
   let ms := (List.range (2 ^ r.n)).filter fun m => r.doc c m.testBit
