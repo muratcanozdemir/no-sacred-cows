@@ -47,10 +47,11 @@ pages under `theology/`.
 ## The Trinity
 
 Why the Latin church says the Spirit is from the Son (Aquinas, *Summa* I q.36
-a.2), and what "is" must mean if each person is the one God (Lateran IV).
-Results: `Trinity/writeup.md`; texts and what was read: `Trinity/literature.md`;
-page: `theology/trinity/`. The Greek position is taken from the 1995 Vatican
-document only; no Orthodox text was read.
+a.2) and the Greek church does not (Photios, the *Tomus* of 1285), and what
+"is" must mean if each person is the one God (the *Quicumque*, Lateran IV).
+Results: `Trinity/writeup.md`; texts and what was read: `Trinity/literature.md`
+(primary texts only); page: `theology/trinity/`. Not read: Maximus, Palamas,
+Basil, the *Formula of Concord*, and the Greek of Photios and the *Tomus*.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 

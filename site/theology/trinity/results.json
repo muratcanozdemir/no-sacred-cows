@@ -10,15 +10,6 @@
  },
  {
   "section": "origin",
-  "premises": "The same, with what is said of the Father (from no one; the source of Son and Spirit) added",
-  "result": "Nothing is added: the argument does not use it",
-  "verdict": "Idle",
-  "thms": [
-   "Origin.filioque_without_father_premises"
-  ]
- },
- {
-  "section": "origin",
   "premises": "The same, without the denial that the Son is from the Spirit",
   "result": "Only that one is from the other",
   "verdict": "Does not follow",
@@ -28,26 +19,26 @@
  },
  {
   "section": "origin",
-  "premises": "The strong monarchy (whatever is from anyone is immediately from the Father) with the opposition premise",
-  "result": "Cannot both hold of three distinct persons",
-  "verdict": "Exclusive",
-  "thms": [
-   "Origin.monarchy_excludes_opposition"
-  ]
- },
- {
-  "section": "origin",
-  "premises": "The strong monarchy, three distinct persons",
+  "premises": "One cause for each person (Photios §§45, 63; <i>Tomus</i> 7), the Spirit from the Father, three distinct persons",
   "result": "The Spirit is not from the Son",
   "verdict": "Follows",
   "thms": [
-   "Origin.strong_monarchy_denies_filioque"
+   "Origin.unique_cause_denies_filioque"
   ]
  },
  {
   "section": "origin",
-  "premises": "The Greek reading: persons told apart by mode of origin, strong monarchy",
-  "result": "Consistent, and the Spirit is not from the Son; the opposition premise fails in it",
+  "premises": "The Latin premises (opposition required, Son not from the Spirit) with one cause for each person",
+  "result": "Cannot all hold of three distinct persons, the Spirit being from the Father",
+  "verdict": "Exclusive",
+  "thms": [
+   "Origin.latin_greek_exclusive"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "The Greek model: Son and Spirit from the Father alone, one cause each, each person with a mark of its own (Gregory, Or. 31.9)",
+  "result": "Consistent; the Spirit is not from the Son; the opposition premise fails in it",
   "verdict": "Consistent",
   "thms": [
    "Origin.greek_consistent",
@@ -56,30 +47,58 @@
  },
  {
   "section": "origin",
-  "premises": "The Latin reading",
-  "result": "Consistent, and the Spirit is from the Son",
+  "premises": "The Latin model: the Spirit from the Father and the Son, the Father and the Son one principle (Florence)",
+  "result": "Consistent; counted by person the Spirit has two causes",
   "verdict": "Consistent",
   "thms": [
-   "Origin.latin_consistent"
+   "Origin.latin_consistent",
+   "Origin.latin_not_unique_cause"
   ]
  },
  {
   "section": "origin",
-  "premises": "The weak monarchy (every other person is from the Father, directly or through another)",
-  "result": "Holds in the Latin model; the strong monarchy does not",
+  "premises": "One cause per person against one principle per person",
+  "result": "One cause per person gives one principle per person for any reflexive sameness, and counting principles by identity is counting persons",
   "verdict": "Compatible",
   "thms": [
-   "Origin.latin_weak_monarchy",
-   "Origin.latin_not_strong"
+   "Origin.unique_cause_gives_principle",
+   "Origin.unique_principle_eq"
   ]
  },
  {
   "section": "origin",
-  "premises": "Everything but the monarchy and the opposition premise",
+  "premises": "The Father causes the Spirit by the common nature (<i>Tomus</i> 8), and nothing is from itself",
+  "result": "Impossible: the Spirit, having the nature, would cause itself",
+  "verdict": "Follows",
+  "thms": [
+   "Origin.nature_ground_absurd"
+  ]
+ },
+ {
+  "section": "origin",
+  "premises": "Everything but the opposition premise and the unit of counting causes",
   "result": "Satisfied by a model with the filioque and one without",
   "verdict": "Left open",
   "thms": [
-   "Origin.without_monarchy_open"
+   "Origin.shared_premises_open"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "Each person is God, “non tres dii, sed unus Deus” (<i>Quicumque</i>), counted by person",
+  "result": "Three gods",
+  "verdict": "Follows",
+  "thms": [
+   "Identity.counted_by_person_is_three"
+  ]
+ },
+ {
+  "section": "identity",
+  "premises": "The same, counted by the one nature",
+  "result": "One God, and the persons are still three",
+  "verdict": "Consistent",
+  "thms": [
+   "Identity.counted_by_nature_is_one"
   ]
  },
  {
@@ -102,8 +121,8 @@
  },
  {
   "section": "identity",
-  "premises": "Relative identity (Geach, as stated by Molto)",
-  "result": "The relation “the same divinity” does not obey Leibniz’s law; the reading is consistent",
+  "premises": "A relation of “the same divinity” that is not “the same person”",
+  "result": "It does not obey Leibniz’s law; the reading is consistent",
   "verdict": "Follows",
   "thms": [
    "Identity.same_divinity_not_leibnizian",

@@ -43,26 +43,28 @@ def build_trinity(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
     body = f"""<h1>Three persons, one God.</h1>
-<p class="lead">Two questions about the Trinity, tried in Lean on the texts of the councils and confessions: why the Latin church says the Spirit is from the Son, and what “is” must mean if each person is the one God.</p>
+<p class="lead">Two questions about the Trinity, tried in Lean on the creeds, councils and confessions of the Greek and Latin churches: why the Latin church says the Spirit is from the Son and the Greek church says not, and what “is” must mean if each person is the one God.</p>
 <div class="prose">
 <h2>What it comes to</h2>
 <ul>
-<li><strong>The Latin argument is short and rests on one premise.</strong> Aquinas’s <cite>Summa</cite> I q.36 a.2 needs three distinct persons, that distinct persons differ only by opposed relations, and that the Son is not from the Spirit. Nothing said of the Father is used.</li>
-<li><strong>The Greek position, as the 1995 Vatican document reports it, denies that premise, and the strong monarchy of the Father contradicts it.</strong> The two cannot both be held of three distinct persons. A weaker monarchy, the Father as ultimate source, fits the Latin model.</li>
-<li><strong>If “is” is identity, “each person is the one reality” makes the persons one.</strong> The creedal “is” is therefore not an equivalence relation. The ways out each give up something different: relative identity gives up Leibniz’s law for the relation, and the social reading gives up that each person is the reality.</li>
+<li><strong>The Latin argument is short and rests on one premise.</strong> Aquinas’s <cite>Summa</cite> I q.36 a.2 needs three distinct persons, that distinct persons differ only by opposed relations, and that the Son is not from the Spirit.</li>
+<li><strong>Photios and the <cite>Tomus</cite> of 1285 object with a different premise: one cause for each person.</strong> With the Spirit from the Father it excludes the filioque, and the two premises cannot both be held. Here what is said of the Father is not idle.</li>
+<li><strong>The unit of counting causes is the whole disagreement.</strong> Florence counts principles, and calls the Father and the Son one. The <cite>Tomus</cite> counts persons, and condemns “not as two principles” as a plurality of causes. Which unit is right is not settled by the proofs.</li>
+<li><strong>If causation passes by the common nature, the Spirit causes itself.</strong> That is the <cite>Tomus</cite>’s own argument, and it holds. The Latin argument does not ground causation in the nature but in the opposition of relations.</li>
+<li><strong>If “is” is identity, “each person is the one reality” makes the persons one.</strong> The creedal “is” is not an equivalence relation, and the <cite>Quicumque</cite>’s “and yet not three” needs a count that is not a count of persons.</li>
 <li><strong>Lateran IV condemns the social reading only given that “is” is identity.</strong> Without that premise the condemnation is left open.</li>
 </ul>
 </div>
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>Lateran IV (Tanner), Florence’s <cite>Cantate Domino</cite>, Aquinas (the English Dominican Fathers), Augustine, the <cite>Augsburg Confession</cite> I, the <cite>Belgic Confession</cite> 8 and 9, and the 1995 Vatican document on the procession of the Spirit, all in English. The <cite>Augsburg Confession</cite> and the <cite>Belgic Confession</cite> state three distinct persons of one essence; the <cite>Belgic Confession</cite> adds that the Spirit proceeds from the Father and the Son, and the <cite>Augsburg Confession</cite> says nothing of the procession. The paraphrases on this page are ours.</p>
+<p>Greek: the Creed of Constantinople. Latin: the <cite>Quicumque</cite> and the <cite>Augsburg Confession</cite> I. In English: Lateran IV, Florence’s <cite>Cantate Domino</cite>, Aquinas, Augustine, Gregory of Nazianzus, Photios’s <cite>Mystagogy</cite>, the <cite>Tomus</cite> of 1285 (Papadakis’s translation), the Confession of Dositheus, the <cite>Belgic Confession</cite> 8 and 9 and the <cite>Westminster Confession</cite> II.3. No secondary literature is relied on. The Greek of the Creed is Dossetti’s edition. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
-<p>That the Latin argument rests on the opposition of relations, and that the creedal “is” cannot be plain identity, are old. The relative-identity solution is Geach’s, and the statement used here is Molto’s. What is added here is that each step is checked.</p>
+<p>That the Latin argument rests on the opposition of relations, and that the Greek side counts causes by person, are stated in the texts themselves. What is added here is that each step is checked and the premise on which the two sides part is named.</p>
 <h2>Limits</h2>
 <ul>
-<li>The Greek position is taken from the 1995 Catholic document. No Orthodox text was read, so what Orthodoxy holds is the Catholic account of it.</li>
-<li>The Nicene-Constantinopolitan and Athanasian Creeds, the Cappadocian Fathers and the <cite>Formula of Concord</cite> were not read, and no Reformed text beyond the <cite>Belgic Confession</cite>.</li>
+<li>Photios, the <cite>Tomus</cite>, Gregory and Dositheus were read in English, and the Greek of the last three was not seen. Photios’s first eighteen paragraphs were not read.</li>
+<li>Maximus the Confessor’s letter to Marinus, Palamas, Basil and Anselm on the procession were not read. The Heidelberg Catechism, the Second Helvetic Confession and the <cite>Formula of Concord</cite> on the Trinity were not read.</li>
 <li>The models are of three persons and one reality. They say nothing of the incarnation, or of how the persons act.</li>
 <li>Nothing here says whether any of these teachings is true.</li>
 </ul>
@@ -98,7 +100,7 @@ def build_justification(site):
 <div class="prose"><h2><a href="justification/">Justification</a></h2>
 <p>Catholic and Lutheran: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999.</p>
 <h2><a href="trinity/">The Trinity</a></h2>
-<p>Catholic, Lutheran and Reformed: the filioque, and what “is” means in “each person is God”.</p></div>""", 1)
+<p>Greek and Latin: the filioque, and what “is” means in “each person is God”.</p></div>""", 1)
 
     tables = ""
     for direction, title in DIRECTIONS:
