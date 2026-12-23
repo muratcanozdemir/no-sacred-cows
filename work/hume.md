@@ -32,13 +32,21 @@ Branch `hume-deeper`. Started 2026-12-23.
 - Hume/Treatise.lean (circle, regress, repetition, occasionalism). Commit c467565.
 - literature.md fourth pass section.
 
+- Hume/Dialogues.lean (Part II: graded analogy via feature agreement, unique
+  effect / empty record, equal possibility and likelihood weights). Built.
+- Hume/Providence.lean: a1_needs_no_preference, a3_needs_uniform_kind,
+  a4_needs_kinds REPLACED by structured models (statement forms changed).
+  SITE NOT YET UPDATED: site/hume/verdicts.json (l.467-490) and Hume/of-scepticism.md
+  rows 25-28 refer to these; revisit at the site step.
+
 ## Plan (tick when done)
 - [x] Placeholder audit (below). Induction.lean is already structured (priors, Laplace, sample counts); leave it.
 - [ ] Replace placeholders in Induction (a1,a2,a3...), Ideas, Necessity
 - [ ] Read T 1.3.2, 1.3.3 (causal maxim) -> model vs Enquiry's causal premise
 - [ ] Read T 1.3.7-8 (belief as vivacity) -> Ideas/Custom
 - [ ] Read T 1.3.12-13, 1.3.15 (chances, rules) -> Miracles/Providence
-- [ ] Read Dialogues Parts 2, 5, 10-12 -> Providence (§11), design arguments
+- [x] Dialogues Part 2
+- [ ] Dialogues Parts 5, 10, 11, 12 (Part 11/12 Philo's retreat; 10 evil) -> Providence/literature
 - [ ] T 1.4.2 (external world) -> Scepticism (§12)
 - [ ] Verdicts/premises/repairs/site JSON for new args; writeup; README
 - [ ] Gates: lake build, site checker; PR + Monitor
