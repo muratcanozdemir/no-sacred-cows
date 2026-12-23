@@ -64,10 +64,14 @@
  },
  "4a1": {
   "v": "fails",
-  "note": "Comparison needs no greatest. Among finitely many there is a greatest, but only of those there are.",
+  "note": "Comparison needs no greatest. Among finitely many there is a greatest, but only of those there are. The Latin adds that the greatest in a kind causes all in it; Aquinas grounds that in participation (I.44.1), which needs a bearer to exist and the maxima of truth, good and being to be one.",
   "thm": [
    "degrees_refutes_maximum",
-   "finite_has_greatest"
+   "finite_has_greatest",
+   "caused_without_bearer",
+   "bearer_from_derivation",
+   "maxima_not_identified",
+   "one_maximum"
   ]
  },
  "5a1": {

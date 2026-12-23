@@ -21,12 +21,12 @@
  },
  {
   "title": "Independent things come apart",
-  "premise": "Of two independent beings, either could exist without the other.",
+  "premise": "Either of two independent beings could exist without the other; or else distinct things differ in place, and the necessary being is at every place.",
   "props": [
    "4a1"
   ],
-  "source": "Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise.",
-  "cost": "Hume turns the same principle against necessary existence.",
+  "source": "Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise. Discourse VII and VI, read in the 1705 text; Clarke's Fourth Reply to Leibniz (1716, Bennett's edition), where two drops of water exactly alike would still be two, “their locations would be different”.",
+  "cost": "Hume turns the same principle against necessary existence. The place version gives up the claim that the necessary being has no variety: it must have no place of its own, and so needs the premise of Proposition VI.",
   "thm": "only_one_necessary"
  }
 ]

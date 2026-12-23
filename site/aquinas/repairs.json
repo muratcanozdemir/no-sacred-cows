@@ -9,9 +9,9 @@
  {
   "prop": "4a1",
   "outcome": "unresolved",
-  "text": "Finitely many things have a greatest among them, which need not be a perfection, nor a cause of anything.",
-  "thm": "finite_has_greatest",
-  "source": "Metaphysics II.1"
+  "text": "Finitely many things have a greatest among them, which need not be a perfection, nor a cause of anything. Aquinas grounds the causal step in I.44.1: what has a perfection by participation is caused by what is it, and subsisting being is one. The ground needs an essential bearer, which the premise of the second way supplies, and it needs the maxima of truth, good and being to be one: three further premises, none of which the fourth way states.",
+  "thm": "bearer_from_derivation",
+  "source": "Metaphysics II.1; Summa theologiae I q.44 a.1 and I q.3 a.4, in Latin."
  },
  {
   "prop": "5a2",

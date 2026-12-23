@@ -412,5 +412,49 @@
   "verdict": "clear",
   "thm": "Converse.clear_of_notSin_broad",
   "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 22,
+  "canon": "Trent, canon 13",
+  "says": "that one must believe without any doubt from one’s own weakness that one’s sins are forgiven, to obtain forgiveness",
+  "side": "Formula",
+  "reading": "",
+  "verdict": "clear",
+  "thm": "Assurance.formula_clear_of_canon13",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 23,
+  "canon": "Trent, canon 13",
+  "says": "that one must believe without any doubt from one’s own weakness that one’s sins are forgiven, to obtain forgiveness",
+  "side": "Declaration §36",
+  "reading": "",
+  "verdict": "clear",
+  "thm": "Assurance.declaration_clear_of_canon13",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 24,
+  "canon": "Trent, canon 16",
+  "says": "that one is infallibly certain of persevering to the end, without a special revelation",
+  "side": "Formula",
+  "reading": "",
+  "verdict": "open",
+  "thm": "Assurance.formula_open_on_canon16",
+  "set": {}
+ },
+ {
+  "direction": "trent",
+  "row": 25,
+  "canon": "Trent, canon 16",
+  "says": "that one is infallibly certain of persevering to the end, without a special revelation",
+  "side": "Declaration §36",
+  "reading": "",
+  "verdict": "open",
+  "thm": "Assurance.declaration_open_on_canon16",
+  "set": {}
  }
 ]

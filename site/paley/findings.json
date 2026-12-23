@@ -26,5 +26,12 @@
   "title": "Many contrivers are not excluded",
   "thm": "one_contriver_not_given",
   "note": "Hume, Dialogues V."
+ },
+ {
+  "prop": "3a1",
+  "status": "unsearched",
+  "title": "Paley's reply to the survivors hypothesis fits a viability filter and not differential reproduction",
+  "thm": "differential_reproduction_enriches",
+  "note": "That Paley's target was the Epicurean survivors view, not selection, is a familiar historical point; the counting form of it was not looked for."
  }
 ]

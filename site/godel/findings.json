@@ -26,5 +26,12 @@
   "title": "Any individual can be the Godlike one",
   "thm": "any_individual_can_be_god",
   "note": "Close to old complaints that positivity is unexplained; this form was not looked for."
+ },
+ {
+  "prop": "3a1",
+  "status": "known",
+  "title": "Dropping completeness avoids the collapse",
+  "thm": "no_collapse",
+  "note": "Anderson (1990), Anderson and Gettings (1996) and Fitting (2002) change axioms or definitions to avoid Sobel's collapse; this reconstruction and its small model are not taken from them."
  }
 ]

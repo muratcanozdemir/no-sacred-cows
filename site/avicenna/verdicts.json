@@ -1,9 +1,12 @@
 {
  "1a1": {
-  "v": "restates",
-  "note": "With possible read as not necessary, this is excluded middle.",
+  "v": "premise",
+  "note": "The division of whatever exists into necessary and possible in itself is excluded middle. The argument then reads possible as caused and necessary as uncaused, and each half of that identification is a premise: a thing that might not have been can lack a cause, and a thing necessary in itself can have one.",
   "thm": [
-   "either"
+   "division",
+   "uncaused_iff_necessary_in_itself",
+   "needs_possible_caused",
+   "needs_necessary_uncaused"
   ]
  },
  "1a2": {
@@ -39,10 +42,12 @@
  },
  "3a1": {
   "v": "premise",
-  "note": "It needs that a thing exists only if its series of causes is complete.",
+  "note": "It needs that a thing exists only if its series of causes is complete. That the cause of existence exists along with the effect puts the whole chain in existence at once; this does not stop an endless chain, and finitely many things at once is a further premise.",
   "thm": [
    "needs_realisation",
-   "possibles_terminate"
+   "possibles_terminate",
+   "endless_chain_coexists",
+   "necessary_among_coexisting"
   ]
  },
  "4a1": {

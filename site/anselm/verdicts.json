@@ -38,10 +38,15 @@
   ]
  },
  "2a2": {
-  "v": "restates",
-  "note": "That God can be conceived in words and not in fact distinguishes two senses; it adds no premise and proves nothing further.",
+  "v": "premise",
+  "note": "Thinking the word and understanding the thing let the fool speak without refuting III, but they do not carry III to II: that what does not exist can be thought not to exist, in the second way, is for the unsurpassed the conclusion itself. Chapter XV, that God is greater than can be conceived, forbids reading “in the understanding” as grasped as it is.",
   "thm": [
-   "cannot_be_conceived_not"
+   "fool_and_anselm_consistent",
+   "word_reading_refuted",
+   "bridge_is_the_conclusion",
+   "fourth_does_not_bridge",
+   "fifteen_against_grasp",
+   "fifteen_with_description"
   ]
  },
  "3a1": {

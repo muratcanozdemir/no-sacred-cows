@@ -74,7 +74,7 @@ def build(site):
 <h2>Limits</h2>
 <ul>
 <li>The proofs are short. The work is in how each sentence became a premise.</li>
-<li>These are selected condemnations, not all of them. Assurance of salvation is not tried.</li>
+<li>These are selected condemnations, not all of them. Of assurance of salvation, canons 13 and 16 are tried and 14 and 15 are not.</li>
 <li>Declaration §21 is taken to say what the <cite>Formula</cite> says about the will.</li>
 <li>The <cite>Apology</cite> and the <cite>Solid Declaration</cite> were read in English only.</li>
 <li>Nothing here says whether any of these teachings is true.</li>
