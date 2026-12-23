@@ -473,3 +473,60 @@ relevant propositions not located); the scholastic manuals of Suarez,
 Burgersdijk and Heereboord; Descartes's French and the Latin of the Second
 Replies. The Short Treatise argument for I, P5 is surely discussed in the
 commentary, which was not searched.
+
+## Thirteenth survey: the deeper run (23 December 2026)
+
+Done before the Lean in `Eternity.lean` and `Individuation.lean`, and the
+addition to `Necessity.lean`. The Latin was read against the English the earlier
+models were built from.
+
+| Source | Read |
+|---|---|
+| Y. Nakamura, [arXiv:2605.02331](https://arxiv.org/abs/2605.02331) (v2, 19 May 2026) | **in full** (10 pages); its repository was read in the second survey, not again |
+| Spinoza, *Ethica*, Latin (Gebhardt text, [The Latin Library](https://www.thelatinlibrary.com/spinoza.html)) | Part I: D1-D8, A1-A7, P1-P13 and the demonstrations of P16, P28, P33, P36; Part II: D2, P8 with corollary, P13; Part V: P21-P40 with demonstrations and scholia |
+| Elwes translation, Project Gutenberg 3800 | as in the second survey; not re-read in full |
+
+**Not read in full.** The *Ethics* itself was not read through in either
+language. Parts III and IV were not re-read against the Latin; their models rest
+on the English and on earlier checks.
+
+**Looked for and not obtained.** Della Rocca, "Spinoza's Substance Monism"
+(2002), and Garrett, "Ethics IP5" (1990, reprinted 2018): the open copies tried
+refused automated access (403), or no longer exist (404). The Kyoto survey of
+Garrett's reading (Edamura) and the Crane and Sandler article on identity and
+distinction returned an access-refused page. Garrett's reply on I, P5 is
+therefore known only through Nakamura's account of it (section 2.3 and 8.5).
+
+### Readings
+
+- **A4.** The Latin says the knowledge of an effect "a cognitione causae dependet,
+  et eandem involvit": it depends on, *and involves*, the knowledge of the cause.
+  Both verbs run from effect to cause. Neither gives the converse, which
+  Morrison's reconstruction avoids and which `p25_needs_converse` needs.
+- **P5.** "Concedetur ergo non dari nisi unam ejusdem attributi", as Nakamura
+  quotes it. Nakamura's all-attributes result (Della Rocca's PSR premise gives
+  only "sharing every attribute implies identity") is our `AttrDiscernible`, the
+  premise of `shareAll_iff_p5`. His models treat attributes as modes and set
+  `expressesEternalEssence` true throughout (his own caveats F1, F2); ours keep
+  attributes in a type of their own.
+- **P33.** The Latin demonstration is not "given a necessary nature, ...". It
+  argues that a different order would need a different divine nature, "ac
+  proinde (per propositionem 11) illa etiam deberet existere", so there would be
+  two Gods, against P14, corollary I. `Necessity.lean` states that step; it
+  needs P11 read across worlds.
+- **V, P23.** The demonstration passes from "in Deo datur idea quae corporis
+  humani essentiam exprimit" to "aliquid necessario est quod ad essentiam mentis
+  humanae pertinet (per propositionem 13 partis II)". But II, P13 says the object
+  of the mind is "corpus ... actu existens et nihil aliud", and II, D2 counts as
+  belonging to a thing's essence what, given, gives the thing. An idea given at
+  every time does not do that for a mind that lasts as long as the body.
+  Spinoza's own gloss in the scholium (the mind "quatenus ... involvit") is the
+  repair; II, P8 corollary says the idea of what endures involves its existence.
+
+### What was already known
+
+| Result here | Prior work |
+|---|---|
+| P5 by the modes, with a countermodel for each of three premises | Nakamura lists the route through Garrett's reading as open (section 8.5); Garrett's own papers were not read, so we cannot say how far his argument is the one reconstructed |
+| P33's demonstration needs P11 across worlds | none found; the search was short |
+| V, P23 against II, P13 and II, D2; V, P33 needs a complete cause; V, P38 needs a measure | none searched. The literature on V, P21-P23 is large and unread here, and the objection is likely to have been made |
