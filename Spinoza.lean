@@ -1,6 +1,7 @@
 import Spinoza.Basic
 import Spinoza.Propositions
 import Spinoza.Models
+import Spinoza.Individuation
 import Spinoza.God
 import Spinoza.Combinations
 import Spinoza.Theology
@@ -22,6 +23,7 @@ import Spinoza.Affects
 import Spinoza.Emotions
 import Spinoza.Bondage
 import Spinoza.Freedom
+import Spinoza.Eternity
 import Spinoza.Gaps
 import Spinoza.Repairs
 import Spinoza.Readings

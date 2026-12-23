@@ -100,11 +100,11 @@ theorem p13 {Thing Affection : Type} (occursIn : Affection → Thing → Prop)
 /-- If what happens in a body also happens in a larger body containing it, the
 premises fit a mind whose object is the larger one. -/
 theorem p13_needs_one_subject :
-    ∃ (occursIn : Unit → Bool → Prop) (perceives : Unit → Prop)
-      (object body : Bool),
+    ∃ (occursIn : Nat → List Nat → Prop) (perceives : Nat → Prop)
+      (object body : List Nat),
       (∀ f, perceives f → occursIn f object) ∧
       (∃ f, occursIn f body ∧ perceives f) ∧ object ≠ body :=
-  ⟨fun _ _ => True, fun _ => True, true, false, fun _ _ => trivial,
-   ⟨(), trivial, trivial⟩, Bool.noConfusion⟩
+  ⟨fun f b => f ∈ b, fun f => f = 0, [0, 1], [0], fun f h => by simp [h],
+   ⟨0, by simp, rfl⟩, by decide⟩
 
 end Spinoza

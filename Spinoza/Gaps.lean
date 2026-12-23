@@ -354,10 +354,20 @@ theorem p49 {T : Type} (needs ofEssence : T → T → Prop) {volition idea : T}
     (nothingBesides : ∀ a b, ofEssence a b → a = b) : volition = idea :=
   nothingBesides _ _ (d2 _ _ ii_a3 involves)
 
-/-- Mutual dependence does not by itself give identity. -/
+/-- Mutual dependence does not by itself give identity. Roles in one exchange: a
+buyer is conceived through a seller and a seller through a buyer, and they are two. -/
+inductive Role | buyer | seller
+  deriving DecidableEq
+
+/-- A role is conceived through the other role of the same exchange. -/
+def Role.other : Role → Role
+  | .buyer => .seller
+  | .seller => .buyer
+
 theorem p49_needs_identity :
-    ∃ needs : Bool → Bool → Prop, needs true false ∧ needs false true ∧ true ≠ false :=
-  ⟨fun _ _ => True, trivial, trivial, Bool.noConfusion⟩
+    ∃ needs : Role → Role → Prop, needs .buyer .seller ∧ needs .seller .buyer ∧
+      Role.buyer ≠ Role.seller ∧ ∀ r s, needs r s ↔ s = r.other :=
+  ⟨fun r s => s = r.other, rfl, rfl, by decide, fun _ _ => Iff.rfl⟩
 
 end Spinoza.E2
 
