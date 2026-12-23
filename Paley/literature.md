@@ -10,7 +10,12 @@ from another source named here or from general knowledge.
 *Natural Theology* (1802),
 [scanned at archive.org](https://archive.org/details/naturaltheo00pale),
 chapters I and II read in full and the opening of III. OCR errors are corrected
-by hand; omissions are marked.
+by hand; omissions are marked. Chapter IV (succession) and chapter V (the
+application continued: imperfection, superfluous parts, the answers from chance,
+from the survival of the fit, from use arising out of the parts, from a principle
+of order, and from our ignorance) were read in full from the same scan; chapter VI
+(the argument cumulative) was not. `Paley/Chance.lean` formalises what chapter V
+says of the survivors answer and of imperfection and ignorance.
 
 ## Readings of the contested points
 

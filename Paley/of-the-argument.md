@@ -14,7 +14,7 @@ and repairs with their sources.
 | I.2 | premise | The watch can favour design over chance without making design the more probable. It needs a comparison of the hypotheses beforehand. | `likelihood_needs_priors`, `equal_priors` |
 | II.1 | restates | This is the premise of the whole book, stated as if it were analytic. If “design” means made by a designer, then what needs proof is that the eye is designed. | `eye_has_contriver` |
 | II.2 | premise | It needs that a contriver is not merely a previous maker. Then length makes no difference. | `regress_needs_authorship`, `length_makes_no_difference` |
-| III.1 | premise | Fit to an end can come from keeping what works, with no foresight, where small steps lead to it. It needs that there is no such path. | `selection_needs_path`, `selection_reaches` |
+| III.1 | premise | Fit to an end can come from keeping what works, with no foresight, where small steps lead to it. It needs that there is no such path. Paley's own reply to the survivors hypothesis (V, §IV) works against a filter that removes only what cannot live, which leaves the viable and unadapted as common as the adapted; it does not touch differential reproduction, which enriches the adapted without bound. His claim that defects and unexplained parts leave the inference as it was holds when they are equally likely on both hypotheses. | `selection_needs_path`, `selection_reaches`, `viability_filter_leaves_unadapted`, `differential_reproduction_enriches`, `neutral_part_changes_nothing`, `defect_needs_neutrality` |
 | III.2 | follows | From the premise, for the eye and for each contrivance. Not one author for all. | `eye_has_contriver`, `one_contriver_not_given` |
 
 ## Premises, repairs and sources
@@ -26,4 +26,4 @@ What was read for each source is in `literature.md`.
 | I.1 | Whatever shows relation of parts to an end had an intelligent author. | Cicero, De natura deorum II, the sundial; Ray, The Wisdom of God (1691). Hume, Dialogues II, V and VIII, attacks it before Paley. At second hand. |
 | I.2 | Before the mark is seen, design is not much less probable than its absence. | Sober's likelihood reading, which holds that priors are what the argument cannot supply. |
 | II.2 | What produced a thing from a mechanism it did not arrange is not its contriver. | Paley's own distinction of the carpenter and the stream of water (II). |
-| III.1 | There is no series of small improvements leading to the eye, each kept. | Paley rejects a “principle of order” and the winnowing of chance forms (ch. V, at second hand); Darwin (1859) supplies the path. |
+| III.1 | There is no series of small improvements leading to the eye, each kept. | Paley rejects a “principle of order” and the winnowing of chance forms (ch. V, at second hand); Darwin (1859) supplies the path. Natural Theology V, §§I, IV and VII, read in full: the replies to the survivors hypothesis and to ignorance and imperfection. |

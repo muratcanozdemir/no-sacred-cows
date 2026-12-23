@@ -24,6 +24,10 @@ way the sentences are put into Lean, and no theologian has reviewed it.
 | Canon 32, merit as worth | Apology | falls under | `apology_under_worth` |
 | Canon 5, sin as contradiction to God | Apology, §§29–30 | falls under | `Sin.under_canon5_broad` |
 | Canon 5, sin as needing consent | Apology, §§29–30 | clear | `clear_of_canon5_strict` |
+| Canon 13, forgiveness needs certainty free of doubt from one's weakness | Formula (SD VII.70) | clear | `Assurance.formula_clear_of_canon13` |
+| | Declaration §36 | clear | `declaration_clear_of_canon13` |
+| Canon 16, infallible certainty of perseverance without revelation | Formula | open | `formula_open_on_canon16` |
+| | Declaration §36 | open | `declaration_open_on_canon16` |
 
 ### Lutheran rejections against Catholic teaching
 
@@ -70,6 +74,10 @@ way the sentences are put into Lean, and no theologian has reviewed it.
 
 - The arguments are short. What the models add is that each “open” and each
   “clear” can really be held; the work is in the premises.
-- A selection of canons and rejections, not all of them. Assurance of salvation
-  is tested in neither direction.
+- A selection of canons and rejections, not all of them. Of assurance of
+  salvation canons 13 and 16 are tried, 14 and 15 are not. That the certainty of
+  Epitome III.6 and the “certainty of faith” of Trent's chapter 9 are one is a
+  premise (`certainty_clash_needs_same_sense`); given it, the two exclude each
+  other (`certainty_clash`). §36's “concerned about his salvation” is read as
+  doubt arising from one's weakness.
 - §21 is taken to say what the Formula says about the will.

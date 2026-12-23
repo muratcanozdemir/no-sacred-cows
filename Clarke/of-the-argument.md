@@ -17,7 +17,7 @@ and repairs with their sources.
 | II.3 | fails | The series may be there in every world though no member is. | `composition_refutes_whole` |
 | II.4 | restates | That there could have been nothing is assumed. | `empty_world_blocks` |
 | III.1 | premise | It needs that whatever has no external ground has one in its own necessity. | `self_existence_needs_ground`, `independent_is_necessary` |
-| VII.1 | premise | It needs that independent beings can exist apart. A being that exists necessarily then leaves no room for another. | `uniqueness_needs_separability`, `only_one_necessary` |
+| VII.1 | premise | Two arguments, each with a premise. One needs that independent beings can exist apart, which a necessary being does not allow. The other, from the uniformity of absolute necessity, becomes sound once distinct things are said to differ in place and the necessary being is everywhere (Proposition VI); that rests on the sixth proposition and on Clarke's reply to Leibniz that numerical difference needs no difference in quality. | `uniqueness_needs_separability`, `only_one_necessary`, `one_by_place`, `uniqueness_needs_place`, `uniqueness_needs_omnipresence`, `place_not_quality` |
 
 ## Premises, repairs and sources
 
@@ -29,4 +29,4 @@ What was read for each source is in `literature.md`.
 | II.2 | The whole of the dependent beings depends on some independent being. | Leibniz, On the Ultimate Origination of Things (1697); Wollaston's hanging chain, quoted in Clarke's note. Hume (Dialogues IX) denies that the whole needs a cause beyond its parts. |
 | II.3 | Resolved at a cost. Add that there might have been nothing, as the second argument does. The whole is then contingent, at the price of assuming the possibility that the atheist who holds the world necessary denies. | Clarke, II |
 | III.1 | Whatever exists either depends on another or exists necessarily. | Clarke, I; Leibniz, Monadology §32. Waterland pressed Clarke on what grounds necessity itself, at second hand. |
-| VII.1 | Of two independent beings, either could exist without the other. | Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise. |
+| VII.1 | Either of two independent beings could exist without the other; or else distinct things differ in place, and the necessary being is at every place. | Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise. Discourse VII and VI, read in the 1705 text; Clarke's Fourth Reply to Leibniz (1716, Bennett's edition), where two drops of water exactly alike would still be two, “their locations would be different”. |

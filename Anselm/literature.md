@@ -11,7 +11,17 @@ S. N. Deane's translation (1903), from a scan at
 [archive.org](https://archive.org/details/cu31924014583540). Read: *Proslogion*
 II to IV, Gaunilo's reply on behalf of the fool, and Anselm's answer, chapters I
 to V. The rest of the *Proslogion*, which derives the attributes, is not
-formalised.
+formalised, except XV.
+
+The Latin of the *Proslogion* ([thelatinlibrary.com](https://www.thelatinlibrary.com/anselmproslogion.html))
+was read in full, and II to IV and XV against Deane's translation. The Latin
+of Gaunilo and of the reply was not to be had, so those are read in Deane
+only. From the Latin: IV's distinction is between thinking the word and
+understanding the thing (“aliter cogitatur re, cum vox eam significans
+cogitatur, aliter cum id ipsum quod res est intelligitur”); II's step is
+that what is in the understanding alone “potest cogitari esse et in re”;
+and XV says God is “quiddam maius quam cogitari possit”, which the model
+reads as understood by description and not grasped as it is.
 
 ## Readings of the contested points
 

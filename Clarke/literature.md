@@ -10,7 +10,17 @@ from another source named here or from general knowledge.
 The 1705 lectures as reprinted in an early nineteenth-century edition,
 [scanned at archive.org](https://archive.org/details/adiscourseconce00butlgoog),
 propositions I to III read, VII quoted in the part used. Spelling and OCR errors
-are corrected by hand. Propositions IV to VI and VIII to XII are not formalised.
+are corrected by hand. Propositions IV to VI and VIII to XII are not formalised. The text of
+VI and VII was re-read in the same OCR scan; the argument of VII from the
+uniformity of absolute necessity is formalised in `Clarke/Place.lean`, and the
+reply to Leibniz it relies on is read from the correspondence below.
+
+The Leibniz–Clarke correspondence, in Jonathan Bennett's modernised edition
+([earlymoderntexts.com](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf)
+and [part 2](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715_2.pdf)),
+was searched for what is said of indiscernibles and place, and Clarke's fourth
+reply (§§1-2) and Leibniz's replies to it read in those passages; the rest is not
+read.
 
 ## Readings of the contested points
 
