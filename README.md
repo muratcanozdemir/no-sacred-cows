@@ -376,7 +376,8 @@ last survey in `Spinoza/literature.md`.
 | "Break faith only to escape death" can be universal without ending common laws (IV, P72) | `E4.p72_narrow_rule` |
 | A clear conception of something in a state is not one of the state (V, P4) | `E5.p4_not_of_the_whole` |
 | God's intellectual love clashes with V, P17 if it is love as III defines it (V, P35) | `E5.p35_against_p17` |
-| Eternity of a cause does not pass to its effect by I, A3 alone (V, P33) | `E5.p33_needs_inheritance` |
+| The idea of the body's essence is not among the ideas II, P13 says constitute the mind; V, P23 needs the idea of the body in act to involve it | `E5.essence_never_constitutes`, `E5.p23_needs_involvement` |
+| Eternity of a cause does not pass to its effect unless the cause is a complete one (V, P33) | `E5.p33_needs_adequacy` |
 
 Each account ends with a table of the premises added, the repairs tried and
 their sources, generated from `site/premises.json` and `site/repairs.json`.

@@ -308,23 +308,23 @@
  },
  {
   "title": "The eternal idea belongs to the mind",
-  "premise": "The eternal idea of the body's essence in God is part of the human mind.",
+  "premise": "The idea of the body in act involves the idea of its essence, so that what P22 puts in God is part of what constitutes the mind.",
   "props": [
    "5p23"
   ],
-  "source": "",
+  "source": "II, P8 corollary (an idea of what endures \"involves\" its existence besides being in God's attributes) and the scholium to V, P23 (the mind \"quatenus corporis essentiam sub aeternitatis specie involvit\" is eternal). Against it, II, P13 (\"corpus ... actu existens et nihil aliud\") and II, D2.",
   "cost": "",
-  "thm": "E5.p23_needs_belonging"
+  "thm": "E5.p23_needs_involvement"
  },
  {
-  "title": "Eternity passes to effects",
-  "premise": "What an eternal thing causes is eternal.",
+  "title": "Eternity passes to what an adequate cause produces",
+  "premise": "The cause is a complete one: the effect is there whenever it is (I, A3 with \"determinata\" read as sufficient; V, P31 calls the mind an adequate cause, III, D1).",
   "props": [
    "5p33"
   ],
-  "source": "The Ethics' own I, P21-P22 give it for what follows absolutely or through infinite modes.",
+  "source": "III, D1 (adequate cause: the effect is understood through it alone). Eternity is modelled as being there at every time, which stands in for I, D8.",
   "cost": "",
-  "thm": "E5.p33_needs_inheritance"
+  "thm": "E5.p33_needs_adequacy"
  },
  {
   "title": "Intellectual love is not the affect",
@@ -345,5 +345,25 @@
   "source": "III, P40, which the demonstration cites, states this condition.",
   "cost": "Narrower than the proposition, which puts no such condition.",
   "thm": "E3.p45_needs_no_cause"
+ },
+ {
+  "title": "Each idea of the second and third kind adds a part",
+  "premise": "What the mind understands is counted by the eternal ideas it has, one for each thing understood; a common notion covering many things does not add many parts.",
+  "props": [
+   "5p38"
+  ],
+  "source": "V, P29 (what is understood under the form of eternity comes from the idea of the body's essence); II, P38 (common notions).",
+  "cost": "",
+  "thm": "E5.p38_needs_a_measure"
+ },
+ {
+  "title": "A possible God exists in every world",
+  "premise": "A divine nature instantiated in one world is instantiated in every world: P11 read across worlds, so that the God of another possible order would also exist here.",
+  "props": [
+   "1p33"
+  ],
+  "source": "I, P7 (existence belongs to the nature of substance); the demonstration of P33 uses it in the words \"illa etiam deberet existere\". Read within one world only, P11 leaves each world its own one God.",
+  "cost": "",
+  "thm": "p33_demonstration_needs_cross_world_p11"
  }
 ]

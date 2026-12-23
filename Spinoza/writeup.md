@@ -41,6 +41,17 @@ Three repairs:
 | Substances sharing one attribute share all | equivalent to P5, so it assumes the conclusion |
 | God exists, and no substance's attributes are a proper part of another's | gives P5 and monism |
 
+A fourth route goes through the modes. Suppose each mode is in exactly one
+substance, modes of one nature are one mode, and each substance has, in each of
+its attributes, the mode that follows from it absolutely (P21). Then substances
+sharing an attribute share that mode, so are one (`p5_by_modes`). Each of the
+three premises is needed, with a countermodel for each: twins whose modes differ
+only in number (`twins_not_pii`), one mode in two substances (`shared_not_home`),
+and twins with no modes (`bare_twins_not_immediate`). This is in the spirit of
+Garrett's reply as Nakamura reports it. I have not read Garrett's papers, so it
+is a reconstruction and not his argument. P21 is stated of God's attributes; for
+a rival substance it has to be assumed.
+
 The third is the interesting one. God has every attribute, so every other
 substance's attributes are part of God's. Forbid proper parts and nothing can be
 distinct from God (`monism_of_god`). The price is that God's existence must come
@@ -78,7 +89,12 @@ in infinite ways". This is where the formalisation gives least.
   (`regress_follows_unending`).
 - P33, that things could not have been otherwise, follows if God's nature is
   necessary and determines what exists (`p33`). Given the first, the second is
-  equivalent to P33.
+  equivalent to P33. The demonstration argues for the first: a different order
+  would need a different divine nature, which by P11 would exist as well, and P14
+  allows one God. That works only if P11 is read across worlds, so that a God who
+  could exist does (`nature_necessary_from_p11_p14`,
+  `p33_demonstration_needs_cross_world_p11`). Read within a world, each world can
+  have its own one God.
 
 So necessitarianism is carried by P16, and P16 is taken as given rather than
 derived.
@@ -124,8 +140,19 @@ What remains:
   rule of breaking faith only to escape death leaves common laws possible,
   though it may defeat itself in another way.
 - **God's love** (V, P35). The clash with V, P17 is known.
-- **Two small points with no precedent found:** "infinitely surpassed" (IV, P3)
-  and the eternity of love (V, P33). The search for them was short.
+- **The eternity of the mind** (V, P23). The mind is given as the idea of the body
+  "existing in act, and nothing else" (II, P13), and by II, D2 what belongs to a
+  thing's essence is given when the thing is. The idea of the body's essence is
+  given at every time and the mind only while the body lasts. So P23 needs the
+  idea of the body in act to involve the idea of its essence, which the scholium
+  to P23 and II, P8 corollary say (`essence_never_constitutes`,
+  `p23_needs_involvement`). P33 needs the cause to be a complete one, and P38
+  needs a measure of the part that remains that counts what is understood, not
+  ideas (`p33_needs_adequacy`, `p38_needs_a_measure`). Eternity is modelled as
+  being given at every time, which stands in for I, D8 and is not it. I did not
+  search the literature on these.
+- **One small point with no precedent found:** "infinitely surpassed" (IV, P3).
+  The search for it was short.
 
 I do not claim that any of this is new.
 

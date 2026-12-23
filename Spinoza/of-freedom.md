@@ -14,11 +14,15 @@ and 36 the hypothesis says nearly what the conclusion says.
 | 4 | gives a clear conception of something in each state, as the note allows ("in part") | `E5.p4`, `E5.p4_not_of_the_whole` |
 | 6 | less subject only compared with conceiving simply (P5), so it sits with IV, P11; the less feeling per thing runs through III, P48 | `E5.p6_only_against_simple` |
 | 17, 35 | if God's intellectual love is love as III defines it, the two clash | `E5.p35_against_p17` |
-| 23 | the eternal idea in God must belong to the mind | `E5.p23`, `E5.p23_needs_belonging` |
-| 33 | I, A3 alone does not pass eternity from cause to effect; I, P21-P22 may | `E5.p33`, `E5.p33_needs_inheritance` |
+| 23 | II, P13 allows only the idea of the body in act to constitute the mind, and II, D2 would not count an idea given at every time as belonging to its essence; P23 needs the idea of the body in act to involve the idea of its essence (II, P8, corollary) | `E5.p23`, `E5.essence_never_constitutes`, `E5.essence_idea_not_essential_by_d2`, `E5.p23_needs_involvement`, `E5.p23_by_involvement` |
+| 33 | the cause must be a complete one (V, P31: an adequate cause); with a bounded co-cause the effect is bounded | `E5.p33`, `E5.p33_by_adequate_cause`, `E5.p33_needs_adequacy` |
+| 38 | the part that remains grows with what is understood only if each thing understood adds an eternal idea | `E5.p38_one_thing_each`, `E5.p38_needs_a_measure` |
 
-The eternity of the mind is modelled by a predicate with no theory of eternity
-behind it, so nothing here decides between the readings of P23. The preface and
+The mind in `Spinoza/Eternity.lean` has a career: a body that lasts for a time,
+and at each moment the idea of the body in act. Eternity there is being given at
+every time, a stand-in for I, D8, which says eternity is not duration; so the
+model shows what P23 and P33 need, and does not decide between the readings of
+P23. The preface and
 axioms are not formalised; the axioms enter as hypotheses.
 
 The clash at P35 is avoided if "intellectual love" is a different thing from the
@@ -34,6 +38,7 @@ What was read for each source is in `literature.md`.
 | P | Verdict | Premise added, or repair | Source |
 |---|---|---|---|
 | 3 | needs a premise | An affect and the idea of it are the same. | Descartes, Passions of the Soul 19 (in J. Bennett's version): the perception of a volition "is really one and the same thing as the volition". He says it of volitions, and calls the perception passive. Also Spinoza, Emendation 34-35, on the idea of an idea. |
-| 23 | needs a premise | The eternal idea of the body's essence in God is part of the human mind. | none found in what was read |
-| 33 | needs a premise | What an eternal thing causes is eternal. | The Ethics' own I, P21-P22 give it for what follows absolutely or through infinite modes. |
+| 23 | needs a premise | The idea of the body in act involves the idea of its essence, so that what P22 puts in God is part of what constitutes the mind. | II, P8 corollary (an idea of what endures "involves" its existence besides being in God's attributes) and the scholium to V, P23 (the mind "quatenus corporis essentiam sub aeternitatis specie involvit" is eternal). Against it, II, P13 ("corpus ... actu existens et nihil aliud") and II, D2. |
+| 33 | needs a premise | The cause is a complete one: the effect is there whenever it is (I, A3 with "determinata" read as sufficient; V, P31 calls the mind an adequate cause, III, D1). | III, D1 (adequate cause: the effect is understood through it alone). Eternity is modelled as being there at every time, which stands in for I, D8. |
 | 35 | needs a premise | God's love involves no passage to greater perfection. | Descartes, Passions of the Soul, distinguishes a "purely intellectual joy that arises in the soul through an action of the soul alone" from joy as a passion (J. Bennett's version). The note to V, P33 says Spinoza's love lacks the transition that defines pleasure. |
+| 38 | needs a premise | What the mind understands is counted by the eternal ideas it has, one for each thing understood; a common notion covering many things does not add many parts. | V, P29 (what is understood under the form of eternity comes from the idea of the body's essence); II, P38 (common notions). |
