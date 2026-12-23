@@ -21,7 +21,7 @@ Branch `hume-deeper`. Started 2026-12-23.
 - literature.md fourth pass section.
 
 ## Plan (tick when done)
-- [ ] Placeholder audit: list Bool-constant countermodels in Hume/*.lean
+- [x] Placeholder audit (below). Induction.lean is already structured (priors, Laplace, sample counts); leave it.
 - [ ] Replace placeholders in Induction (a1,a2,a3...), Ideas, Necessity
 - [ ] Read T 1.3.2, 1.3.3 (causal maxim) -> model vs Enquiry's causal premise
 - [ ] Read T 1.3.7-8 (belief as vivacity) -> Ideas/Custom
@@ -30,3 +30,17 @@ Branch `hume-deeper`. Started 2026-12-23.
 - [ ] T 1.4.2 (external world) -> Scepticism (§12)
 - [ ] Verdicts/premises/repairs/site JSON for new args; writeup; README
 - [ ] Gates: lake build, site checker; PR + Monitor
+
+## Placeholder audit (statement is Bool/Unit/True-False constants; replace with models)
+- Ideas (H2): a2_needs_transparency, a2_needs_no_new_degree, a4_needs_direction
+- Necessity (H7): a2_needs_foresight, a3_needs_transparency, a4_needs_transparency
+- Necessity (H8): a2_needs_more_than_record, a3_needs_only_this_liberty,
+  a4_needs_definition, a6_needs_nearness
+- Custom (H5): a1_needs_independence, a2_needs_only_two, a4_needs_finite,
+  a8_needs_wisdom; (H9) a1_needs_analogy, a2_needs_uniform_kind
+- Providence (H11): a1_needs_no_preference, a3_needs_uniform_kind, a4_needs_kinds
+- Scepticism (H12): a3_needs_every_appearance, a4_needs_binding, a6_needs_belief,
+  a7_needs_ordering, a9_needs_empty_world, a10_needs_narrow_abstract
+- Miracles (H10): not yet audited line by line (a1..a4 small; a5 lottery is real)
+Order of attack: Providence (needs Dialogues), then Necessity/liberty, Scepticism,
+Custom, Ideas.
