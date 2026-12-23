@@ -10,31 +10,30 @@ Build: `lake build`
 
 ## Site
 
-Seven books and six proofs of God so far. The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human
-Understanding*, Kant's *Groundwork of the Metaphysics of Morals*, Descartes's
-*Meditations*, Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on
-identity in Locke's *Essay*.
+Seven books, six proofs of God and one doctrine in comparative theology so far.
+The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
+Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
+Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
+Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
+The doctrine: justification, Catholic and Lutheran.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
-missing. Spinoza's are in `site/`, Hume's in `site/hume/`, Kant's in
-`site/kant/`, Descartes's in `site/descartes/`, Leibniz's in `site/leibniz/`,
-Berkeley's in `site/berkeley/`, Locke's in `site/locke/`, and each proof of God's
-in `site/` under its author's name.
+missing. Each philosopher's files are in `site/<name>/` (Spinoza's in `site/`),
+and the doctrines' in `site/theology/<doctrine>/`.
 
 The site is generated, not written by hand: `python3 site/build.py` reads the
-Lean files, the JSON files in `site/`, `site/hume/` and `site/kant/` and the
-seven texts (`site/ethics.json`, `site/hume/enquiry.json`,
-`site/kant/groundwork.json`, `site/descartes/meditations.json`, `site/leibniz/monadology.json`, `site/berkeley/treatise.json`, `site/locke/essay.json`), and writes `_site/`. Each philosopher has a subpath
-(`spinoza/`, `hume/`, `kant/`, `descartes/`, `leibniz/`, `berkeley/`, `locke/`), and the front page lists them. Each proposition has a page, and a map
-shows what cites what. The verdicts are one reading, not
-reviewed by a Spinoza scholar.
+Lean files, the JSON files under `site/` and the texts, and writes `_site/`.
+Each philosopher has a subpath (`spinoza/`, `hume/`, and so on), the doctrines
+share `theology/`, and the front page lists them. Each proposition has a page,
+and a map shows what cites what. The verdicts are one reading, not reviewed by a
+scholar of any of these philosophers.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
-`sorry`, custom axiom or assumed conclusion, the explorers' JavaScript agrees
-with Lean (`site/Explorer.lean`, `site/hume/Explorer.lean`,
-`site/kant/Explorer.lean`, `site/descartes/Explorer.lean`, `site/leibniz/Explorer.lean`,
-`site/berkeley/Explorer.lean`, `site/locke/Explorer.lean`), and the site builds.
+`sorry`, custom axiom or assumed conclusion (and each `*/assumed.md` is
+current), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
+the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
+our own process.
 
 ## Comparative theology
 
