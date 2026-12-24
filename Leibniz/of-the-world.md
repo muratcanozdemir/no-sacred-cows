@@ -39,6 +39,8 @@ for each (VI.3).
 | VI.1 | restates | That the state is as good as its monarch is what is being said. | `best_city` |
 | VI.2 | premise | A law of nature may allow no history in which that happens. It needs that the best world is one where it does. | `requital_needs_such_a_world` |
 | VI.3 | fails | The best whole need not be best for each part, as Theodicy §214 allows. | `best_whole_not_best_part`, `best_whole_any_loss` |
+| Origin.1 | premise | With two measures, variety and order, there may be no world that beats every other: the one that exists is the best only if one measure fixes it. Leibniz himself gives both, greatest variety with greatest order. | `best_needs_one_measure` |
+| Origin.2 | premise | The identification of moral with physical perfection of minds is what lets the world of most reality be the one with most joy; a world can bring most into existence and have least joy. | `most_reality_needs_moral_identification` |
 
 ## Premises, repairs and sources
 
@@ -61,3 +63,5 @@ What was read for each source is in `literature.md`.
 | V.9 | Resolved at a cost. Add that the laws of impact settle each outcome. Then the two conservation laws are not what shuts the soul out. | Theodicy §345 on the laws of motion |
 | VI.2 | In the best world the laws of nature bring about what justice asks. | Related: Monadology §87 to §89. |
 | VI.3 | Resolved at a cost. Read 'best for ourselves' as said to those who take the good of the whole as their own, which §90 goes on to require. | §90's condition; Theodicy §214 |
+| Origin.1 | Perfection is a single amount, of essence, so that among worlds one has most. | Leibniz, Ultimate Origination, read in Bennett's translation; Monadology §58 asks variety and order together. |
+| Origin.2 | A world with more reality in its minds has more happiness. | Leibniz, Ultimate Origination, read in Bennett's translation. |

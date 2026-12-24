@@ -214,5 +214,25 @@
   "source": "Related: Monadology §87 to §89.",
   "cost": "It is not derived from the laws.",
   "thm": "requital_needs_such_a_world"
+ },
+ {
+  "title": "One measure of perfection",
+  "premise": "Perfection is a single amount, of essence, so that among worlds one has most.",
+  "props": [
+   "7a1"
+  ],
+  "source": "Leibniz, Ultimate Origination, read in Bennett's translation; Monadology §58 asks variety and order together.",
+  "cost": "Variety and order pull apart, and then no world beats the rest.",
+  "thm": "best_needs_one_measure"
+ },
+ {
+  "title": "Moral perfection is reality of minds",
+  "premise": "A world with more reality in its minds has more happiness.",
+  "props": [
+   "7a2"
+  ],
+  "source": "Leibniz, Ultimate Origination, read in Bennett's translation.",
+  "cost": "Reality and happiness can come apart, and then the world that brings most into existence is not the happiest.",
+  "thm": "most_reality_needs_moral_identification"
  }
 ]

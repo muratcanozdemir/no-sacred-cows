@@ -575,5 +575,25 @@
   "uses": [
    "4a5"
   ]
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   91
+  ],
+  "claim": "What exists is what brings the most essence into existence, and perfection is the amount of essence.",
+  "quote": "the one that exists is the one through which the most essence or possibility is brought into existence",
+  "uses": []
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   92
+  ],
+  "claim": "The world with the most reality is also the morally best, since moral perfection is physical perfection of minds.",
+  "quote": "moral perfection is really physical perfection with respect to minds",
+  "uses": [
+   "7a1"
+  ]
  }
 ]
