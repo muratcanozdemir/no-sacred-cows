@@ -15,6 +15,7 @@ import Justification
 import Trinity
 import Eucharist
 import Baptism
+import Predestination
 import Lean
 open Lean Meta
 
@@ -108,3 +109,4 @@ def audit (root : Name) : MetaM Unit := do
 #eval audit `Trinity
 #eval audit `Eucharist
 #eval audit `Baptism
+#eval audit `Predestination
