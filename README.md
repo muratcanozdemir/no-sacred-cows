@@ -39,8 +39,8 @@ our own process.
 
 ## Comparative theology
 
-Justification, Catholic and Lutheran: the Council of Trent, the Lutheran
-confessions and the 1999 Joint Declaration. The results are in
+Justification, five traditions: the Council of Trent, the Lutheran
+confessions, the 1999 Joint Declaration, Westminster, Dositheus and Wesley. The results are in
 `Justification/writeup.md`, the texts in `Justification/literature.md`, and the
 pages under `theology/`.
 
@@ -80,6 +80,26 @@ Dort, the Formula of Concord and Dositheus. Results: `Predestination/writeup.md`
 texts and what was read: `Predestination/literature.md` (primary texts only); page:
 `theology/predestination/`. Not read: any Arminian document, Molina, Luther's *Bondage of
 the Will*, Calvin, Augustine on grace.
+
+## Why the traditions divide
+
+Across the five doctrines, 21 atoms divide the traditions' documents. At least
+five independent premises are needed to express them, and five are enough
+(`Fragmentation/Roots.lean`). On three of them the Reformation traditions form a
+ladder: Wesleyan, Lutheran, Reformed. Results: `Fragmentation/writeup.md`; what
+was read: `Fragmentation/literature.md`; the page is `theology/fragmentation/`.
+
+## Roadmap
+
+- **A decision tree**, if the two results above hold up: a short sequence of
+  questions (righteousness reckoned or made, conversion God's alone or not, the
+  gift tied to the decree or to the means, whether signs give what they signify,
+  how causes are counted among the persons) that places a position among the
+  traditions, each answer checked against the table in `Fragmentation/Table.lean`.
+  It waits on reading the Wesleyan, Catholic and Orthodox texts outside
+  justification, so that the cells now empty are filled.
+- Reading Heidelberg, Dort, Calvin, the Methodist Articles, Palamas and the
+  Baptist confessions, which would fill cells now empty.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 

@@ -16,6 +16,7 @@ def build(site):
     build_eucharist(site)
     build_baptism(site)
     build_predestination(site)
+    build_fragmentation(site)
 
 
 def build_trinity(site):
@@ -285,7 +286,9 @@ def build_justification(site):
 <h2><a href="baptism/">Baptism</a></h2>
 <p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p>
 <h2><a href="predestination/">Predestination and free will</a></h2>
-<p>Catholic, Orthodox, Lutheran and Reformed: foreknowledge, the decree, election and the freedom of the will.</p></div>""", 1)
+<p>Catholic, Orthodox, Lutheran and Reformed: foreknowledge, the decree, election and the freedom of the will.</p>
+<h2><a href="fragmentation/">Why the traditions divide</a></h2>
+<p>How few independent premises account for every split recorded in the five doctrines above, and the order the traditions fall in.</p></div>""", 1)
 
     trows = json.loads((here / "traditions.json").read_text(encoding="utf-8"))
     for r in trows:
@@ -361,3 +364,64 @@ def build_justification(site):
 <noscript><p>The explorer needs JavaScript. The <a href="../">table of results</a> does not.</p></noscript>
 <div id="choices"></div>
 {lists}""", 3, f'<script type="application/json" id="rows">{data}</script>\n<script src="lab.js"></script>')
+
+
+def build_fragmentation(site):
+    here = site.ROOT / "site" / "theology" / "fragmentation"
+    rows = json.loads((here / "results.json").read_text(encoding="utf-8"))
+    thms = site.theorems("Fragmentation")
+    for r in rows:
+        for t in r["thms"]:
+            assert t in thms, t
+    out = site.OUT / "theology" / "fragmentation"
+    out.mkdir(parents=True, exist_ok=True)
+    nav = (f'<a href="../../theology/">Theology</a> <a href="./">Why the traditions divide</a> '
+           f'<a href="{site.REPO}">Source</a>')
+    foot = ('<span>Built on the documents read for the five doctrines. Not reviewed by a theologian.</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/Fragmentation/literature.md">What was read</a>')
+    tables = ""
+    for key, title in (("count", "How many premises"), ("shape", "The order"), ("limits", "What it does not say")):
+        lines = ""
+        for r in (r for r in rows if r["section"] == key):
+            links = ""
+            for t in r["thms"]:
+                x = thms[t]
+                url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+                links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                          f'<a href="{url}">{escape(t)}</a></details>')
+            lines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                      f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+        tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
+                   f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
+    body = f"""<h1>Why the traditions divide.</h1>
+<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed and Wesleyan traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, at least five independent premises are needed, and five are enough.</p>
+<div class="prose">
+<h2>What it comes to</h2>
+<ul>
+<li><strong>Twenty-one atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
+<li><strong>Five of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, whether the supper gives the body to faith, and the Latin counting of the persons are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least five members. Five do express all twenty-one.</li>
+<li><strong>The Reformation divisions are a ladder.</strong> On three of the premises each tradition holds all those held by the one before it, and every cell is read from a document.</li>
+<li><strong>The Trinitarian split is on its own.</strong> Nothing else in the table moves with the Latin and Greek counting of causes.</li>
+</ul>
+<table><thead><tr><th></th><th>Righteousness reckoned, not made</th><th>Conversion is God’s alone</th><th>The gift follows the decree, not the outward means</th></tr></thead>
+<tbody><tr><th>Catholic, Orthodox</th><td>no</td><td>no</td><td>no</td></tr>
+<tr><th>Wesleyan</th><td>yes</td><td>no</td><td>no</td></tr>
+<tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td></tr>
+<tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td></tr></tbody></table>
+<p><strong>Verdict: needs a premise.</strong> The count is proved on the table of atoms. Calling the atoms of one root a single principle is ours.</p>
+</div>
+{tables}
+<div class="prose">
+<h2>Texts</h2>
+<p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. The paraphrases on this page are ours.</p>
+<h2>Known before</h2>
+<p>That the Reformed, Lutheran and Wesleyan positions fall in such an order is familiar from the history of doctrine. What is added is that each cell is read from a document and the lower bound is proved. No earlier formal comparison across doctrines was found in three searches.</p>
+<h2>Limits</h2>
+<ul>
+<li>The count is a minimum on the documents read. More reading can raise it.</li>
+<li>Authority of tradition is, on the four traditions where it is commonly stated, exactly the denial of the second premise. The table cannot say whether it is a further premise, the same one, or its cause.</li>
+<li>The Wesleyan cells are the sermons on justification only, the Memorialist cells Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
+<li>Nothing here says whether any of these teachings is true, or that the splits were caused by these premises.</li>
+</ul>
+</div>"""
+    (out / "index.html").write_text(site.page("Why the traditions divide", body, 2, "", nav, foot), encoding="utf-8")
