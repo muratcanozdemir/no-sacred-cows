@@ -1,6 +1,6 @@
 import Fragmentation.Roots
 
-/-! What the five roots are called, and what the count does not say.
+/-! What the six roots are called, and what the count does not say.
 
 The proofs in `Roots.lean` are arithmetic on the table. Calling root 0 "righteousness reckoned,
 not made" is a premise: it identifies the atoms it expresses as one principle. Each identification
@@ -12,47 +12,43 @@ below is named, with the text that links the atoms, or says that none was read.
 * `mono` (root 1): `willPassive`, `unconditional` and, negated, `foreseenFaith`. Westminster IX.3,
   X.2, Solid Declaration XI.88: the will contributes nothing, so election cannot follow what the
   will does.
-* `decree` (root 2, negated): `canFall`, `necessary`, `bodyAtAltar`, `byMouth`, `literal`,
-  `unbelievers`, `confersByAct`, `essence`, and `signAndSeal`: the Reformed alone deny that the
-  gift is tied to the outward means or to one's standing. Westminster XVII.2 ("the immutability of
-  the decree of election") and XXVIII.6 ("not so inseparably annexed"). The link is the Reformed
-  texts' own; the others hold the denial of it.
+* `decree` (root 2, negated): `canFall`, `necessary`, `confersByAct`, `essence`, and
+  `signAndSeal`. Westminster XVII.2 ("the immutability of the decree of election") and XXVIII.6
+  ("not so inseparably annexed"). The link is the Reformed texts' own.
 * `signs` (root 3): `givesToFaith`. Only Zwingli denies it.
 * `count` (root 4): `relationsOnly`, `oneCause`: how causes are counted among the persons
   (`Trinity/Origin.lean`).
+* `spiritual` (root 5, negated): `bodyAtAltar`, `byMouth`, `unbelievers`, `literal`. Belgic 35,
+  Westminster XXIX.7, Methodist Article XVIII: the body is received spiritually, by faith.
 
-No text read links `breadRemains` or `persistsAfterUse` to any root: they move with roots 1 and 0
-on the traditions read, and that is all. -/
+No text read links `breadRemains`, `persistsAfterUse` or `scriptureSuffices` to any root: they
+move with root 0 on the traditions read, and that is all. -/
 
 namespace Fragmentation
 open Tradition
 
 /-- The atoms for which a text read links the atom to the principle of its root. -/
 def bridged : Atom → Bool
-  | .breadRemains | .persists => false
+  | .breadRemains | .persists | .scriptureSuffices => false
   | _ => true
 
 def residue : List Atom := allA.filter (!bridged ·)
 
-theorem residue_is : residue = [.persists, .breadRemains] ∨ residue = [.breadRemains, .persists] := by
+theorem residue_is : residue = [.breadRemains, .persists, .scriptureSuffices] := by
   decide
 
-/-- The five pairwise incompatible atoms all have a text linking them to their root, so the
-lower bound does not rest on the two without one. -/
+/-- The six pairwise incompatible atoms all have a text linking them to their root, so the
+lower bound does not rest on those without one. -/
 theorem clique_bridged : clique.all bridged = true := by decide
 
-/-- A premise, not read from any text here: the commonly stated positions on the authority of
-church tradition beyond scripture. Catholic and Orthodox hold it, Lutheran and Reformed do not;
-the Wesleyan position is not known from the sermons read. -/
-def authority : Tradition → Option Bool
-  | cath => some true | orth => some true | luth => some false | ref => some false
-  | _ => none
+/-- The rule of faith is not the will in conversion under another name: the Wesleyan holds that
+scripture suffices and that the will is not passive. -/
+theorem scripture_not_will :
+    Compat .scriptureSuffices .willPassive = false := by decide
 
-/-- On the four traditions where it is stated, authority is exactly the denial of root 1. The
-table cannot tell the two apart; a tradition holding one without the other would. The only
-candidate in the table is the Wesleyan, for whom the authority position is not read. -/
-theorem authority_not_separable_from_mono :
-    ∀ t, authority t ≠ none → authority t = some (!(root 1 t)) := by
-  intro t; cases t <;> simp [authority, root]
+/-- It does move exactly with root 0, on every tradition where it is read. No text read says
+that one follows from the other. -/
+theorem scripture_with_reckoning : Expresses (root 0) false .scriptureSuffices :=
+  six_suffice .scriptureSuffices
 
 end Fragmentation

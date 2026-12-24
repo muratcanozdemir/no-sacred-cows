@@ -48,11 +48,11 @@ def Catholic (d : Doctrine) : Prop :=
     d.givesBodyToFaith
 
 /-- Dositheus and Damascus: the bread changed, the body on the altar, received, taken by
-the impious as well (decree 17), the words literal. Dositheus says the word "transubstantiation" does not explain the
-manner. Whether the presence lasts outside the use was not read and is left out. -/
+the impious as well (decree 17), the words literal, and the reserved bread the body after the
+use as before it. Dositheus says the word "transubstantiation" does not explain the manner. -/
 def Orthodox (d : Doctrine) : Prop :=
   ¬ d.breadRemains ∧ d.bodyAtAltar ∧ d.receivedByMouth ∧ d.unbelieversReceiveBody ∧
-    d.wordsLiteral ∧ d.givesBodyToFaith
+    d.wordsLiteral ∧ d.givesBodyToFaith ∧ d.persistsAfterUse
 
 /-- Epitome VII: the bread remains in the sacramental union, the body on the altar,
 received by the mouth by all, only in the use, the words as they read. -/
@@ -78,21 +78,31 @@ def Memorialist (d : Doctrine) : Prop :=
   d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.wordsLiteral ∧
     ¬ d.givesBodyToFaith
 
+/-- Methodist Articles XVI and XVIII: the bread is not changed, the body is given "only after a
+heavenly and spiritual manner" and received by faith, so not on the altar, not by the mouth and
+not by those without faith (the last is our reading of "the mean ... is faith"). Whether the
+words are literal is not addressed. -/
+def Wesleyan (d : Doctrine) : Prop :=
+  d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.unbelieversReceiveBody ∧
+    d.givesBodyToFaith
+
 /-- Each bundle is consistent: there is a doctrine that satisfies it. -/
 theorem all_consistent :
     (∃ d, Catholic d) ∧ (∃ d, Orthodox d) ∧ (∃ d, Lutheran d) ∧ (∃ d, Reformed d) ∧
-      (∃ d, Memorialist d) :=
+      (∃ d, Memorialist d) ∧ (∃ d, Wesleyan d) :=
   ⟨⟨⟨False, True, True, True, True, True, True⟩, id, trivial, trivial, trivial, trivial, trivial⟩,
-    ⟨⟨False, True, True, True, True, True, True⟩, id, trivial, trivial, trivial, trivial, trivial⟩,
+    ⟨⟨False, True, True, True, True, True, True⟩, id, trivial, trivial, trivial, trivial, trivial,
+      trivial⟩,
     ⟨⟨True, True, True, True, False, True, True⟩, trivial, trivial, trivial, trivial, id,
       trivial, trivial⟩,
     ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, id, id, trivial⟩,
-    ⟨⟨True, False, False, True, True, False, False⟩, trivial, id, id, id, id⟩⟩
+    ⟨⟨True, False, False, True, True, False, False⟩, trivial, id, id, id, id⟩,
+    ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, trivial⟩⟩
 
 /-- On these atoms the Catholic and Orthodox bundles can both hold. -/
 theorem catholic_orthodox_compatible : ∃ d, Catholic d ∧ Orthodox d :=
   ⟨⟨False, True, True, True, True, True, True⟩, ⟨id, trivial, trivial, trivial, trivial, trivial⟩,
-    ⟨id, trivial, trivial, trivial, trivial, trivial⟩⟩
+    ⟨id, trivial, trivial, trivial, trivial, trivial, trivial⟩⟩
 
 /-- Trent canon 2 against the Lutheran thesis: the bread. -/
 theorem catholic_lutheran_clash (d : Doctrine) : Catholic d → Lutheran d → False :=

@@ -7,8 +7,8 @@ tradition where the texts settle it, is the root's value or its negation (one fl
 atom). Two atoms that no single root can express are *incompatible*. A set of roots *covers* the
 atoms if each atom is expressed by one of them.
 
-What is proved here is arithmetic on the table: (1) any cover has at least five roots, because
-five atoms are pairwise incompatible; (2) five roots cover every atom. Identifying a root with a
+What is proved here is arithmetic on the table: (1) any cover has at least six roots, because
+six atoms are pairwise incompatible; (2) six roots cover every atom. Identifying a root with a
 doctrinal principle is a premise, stated in `Premises.lean`; so is the reading of the texts that
 made the table. -/
 
@@ -49,31 +49,33 @@ theorem compat_of_expresses {r : Tradition → Bool} {f g : Bool} {a b : Atom}
   · exact Or.inl (this false hfg.symm)
   · exact Or.inr (this true hfg.symm)
 
-/-- Five atoms no two of which one root can express: the Reformation's faith alone, the will in
-conversion, loss of grace, whether the supper gives the body to faith, and the Latin account of
-the persons. -/
-def clique : List Atom := [.faithAlone, .willPassive, .canFall, .givesToFaith, .relationsOnly]
+/-- Six atoms no two of which one root can express: faith alone, the will in conversion, loss of
+grace, the body on the altar, whether the supper gives the body to faith, and the Latin account
+of the persons. -/
+def clique : List Atom :=
+  [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .givesToFaith, .relationsOnly]
 
 theorem clique_incompatible :
-    Compat .faithAlone .willPassive = false ∧ Compat .faithAlone .canFall = false ∧
-    Compat .faithAlone .givesToFaith = false ∧ Compat .faithAlone .relationsOnly = false ∧
-    Compat .willPassive .canFall = false ∧ Compat .willPassive .givesToFaith = false ∧
-    Compat .willPassive .relationsOnly = false ∧ Compat .canFall .givesToFaith = false ∧
-    Compat .canFall .relationsOnly = false ∧ Compat .givesToFaith .relationsOnly = false := by
+    clique.Pairwise (fun a b => Compat a b = false) := by
   decide
 
-/-- Any family of roots that expresses every atom has at least five members. -/
-theorem at_least_five (n : Nat) (roots : Fin n → Tradition → Bool)
-    (hcover : ∀ a, ∃ i f, Expresses (roots i) f a) : 5 ≤ n := by
+/-- Any family of roots that expresses every atom has at least six members. -/
+theorem at_least_six (n : Nat) (roots : Fin n → Tradition → Bool)
+    (hcover : ∀ a, ∃ i f, Expresses (roots i) f a) : 6 ≤ n := by
   apply Nat.ge_of_not_lt
   intro hn
   have pick : ∀ a, ∃ i : Fin n, ∃ f, Expresses (roots i) f a := hcover
   obtain ⟨i1, f1, h1⟩ := pick .faithAlone
   obtain ⟨i2, f2, h2⟩ := pick .willPassive
   obtain ⟨i3, f3, h3⟩ := pick .canFall
-  obtain ⟨i4, f4, h4⟩ := pick .givesToFaith
-  obtain ⟨i5, f5, h5⟩ := pick .relationsOnly
-  obtain ⟨c12, c13, c14, c15, c23, c24, c25, c34, c35, c45⟩ := clique_incompatible
+  obtain ⟨i4, f4, h4⟩ := pick .bodyAtAltar
+  obtain ⟨i5, f5, h5⟩ := pick .givesToFaith
+  obtain ⟨i6, f6, h6⟩ := pick .relationsOnly
+  have c := clique_incompatible
+  simp only [clique, List.pairwise_cons, List.mem_cons, List.not_mem_nil, or_false,
+    forall_eq_or_imp, forall_eq, List.Pairwise.nil, and_true, false_imp_iff,
+    implies_true] at c
+  obtain ⟨⟨c12, c13, c14, c15, c16⟩, ⟨c23, c24, c25, c26⟩, ⟨c34, c35, c36⟩, ⟨c45, c46⟩, c56⟩ := c
   have d : ∀ {i j : Fin n} {f g a b}, Expresses (roots i) f a → Expresses (roots j) g b →
       Compat a b = false → i ≠ j := by
     intro i j f g a b ha hb hab hij
@@ -81,76 +83,84 @@ theorem at_least_five (n : Nat) (roots : Fin n → Tradition → Bool)
     have := compat_of_expresses ha hb
     simp_all
   have e12 := d h1 h2 c12; have e13 := d h1 h3 c13; have e14 := d h1 h4 c14
-  have e15 := d h1 h5 c15; have e23 := d h2 h3 c23; have e24 := d h2 h4 c24
-  have e25 := d h2 h5 c25; have e34 := d h3 h4 c34; have e35 := d h3 h5 c35
-  have e45 := d h4 h5 c45
+  have e15 := d h1 h5 c15; have e16 := d h1 h6 c16; have e23 := d h2 h3 c23
+  have e24 := d h2 h4 c24; have e25 := d h2 h5 c25; have e26 := d h2 h6 c26
+  have e34 := d h3 h4 c34; have e35 := d h3 h5 c35; have e36 := d h3 h6 c36
+  have e45 := d h4 h5 c45; have e46 := d h4 h6 c46; have e56 := d h5 h6 c56
   have := i1.isLt; have := i2.isLt; have := i3.isLt; have := i4.isLt; have := i5.isLt
+  have := i6.isLt
   simp only [ne_eq, Fin.ext_iff] at *
   omega
 
-/-! ### Five roots that suffice -/
+/-! ### Six roots that suffice -/
 
-/-- The five roots, by the tradition they hold in. -/
-def root : Fin 5 → Tradition → Bool
+/-- The six roots, by the tradition they hold in. -/
+def root : Fin 6 → Tradition → Bool
   | 0 => fun t => match t with   -- righteousness reckoned, not made
-    | cath => false | orth => false | luth => true | ref => true | wes => true | mem => false
+    | cath => false | orth => false | _ => true
   | 1 => fun t => match t with   -- conversion is God's alone
-    | cath => false | orth => false | wes => false | luth => true | ref => true | mem => true
-  | 2 => fun t => match t with   -- the gift follows the decree, not the outward means
-    | cath => false | orth => false | wes => false | luth => false | ref => true | mem => true
+    | luth => true | ref => true | _ => false
+  | 2 => fun t => match t with   -- grace is not lost, and is not tied to the means
+    | ref => true | _ => false
   | 3 => fun t => match t with   -- signs give what they signify, to faith at least
     | mem => false | _ => true
   | 4 => fun t => match t with   -- how causes are counted among the persons
-    | cath => true | orth => false | _ => false
+    | cath => true | _ => false
+  | 5 => fun t => match t with   -- the body is given spiritually only, not at the altar
+    | ref => true | wes => true | mem => true | _ => false
 
 /-- The root that expresses each atom, and with which flip. -/
-def cover : Atom → Fin 5 × Bool
-  | .forensic | .faithAlone | .certain => (0, false)
-  | .meritAfter => (0, true)
-  | .willPassive | .unconditional | .breadRemains => (1, false)
-  | .foreseenFaith | .persists => (1, true)
+def cover : Atom → Fin 6 × Bool
+  | .forensic | .faithAlone | .certain | .breadRemains | .scriptureSuffices => (0, false)
+  | .meritAfter | .persists => (0, true)
+  | .willPassive | .unconditional => (1, false)
+  | .foreseenFaith => (1, true)
   | .signAndSeal => (2, false)
-  | .canFall | .essence | .confersByAct | .necessary | .bodyAtAltar | .byMouth
-  | .unbelievers | .literal => (2, true)
+  | .canFall | .essence | .confersByAct | .necessary => (2, true)
   | .givesToFaith => (3, false)
   | .relationsOnly => (4, false)
   | .oneCause => (4, true)
+  | .bodyAtAltar | .byMouth | .unbelievers | .literal => (5, true)
 
-theorem five_suffice : ∀ a, Expresses (root (cover a).1) (cover a).2 a := by
+theorem six_suffice : ∀ a, Expresses (root (cover a).1) (cover a).2 a := by
   intro a t b h
   revert h
   cases a <;> cases t <;> simp [cover, root, sign, Atom.row, List.find?]
 
-/-- Exactly five: no fewer roots can express the table, and five do. -/
-theorem exactly_five :
-    (∀ n (roots : Fin n → Tradition → Bool), (∀ a, ∃ i f, Expresses (roots i) f a) → 5 ≤ n) ∧
+/-- Exactly six: no fewer roots can express the table, and six do. -/
+theorem exactly_six :
+    (∀ n (roots : Fin n → Tradition → Bool), (∀ a, ∃ i f, Expresses (roots i) f a) → 6 ≤ n) ∧
     (∀ a, ∃ i f, Expresses (root i) f a) :=
-  ⟨at_least_five, fun a => ⟨(cover a).1, (cover a).2, five_suffice a⟩⟩
+  ⟨at_least_six, fun a => ⟨(cover a).1, (cover a).2, six_suffice a⟩⟩
 
-/-! ### Every cell the chain depends on is read from a text, not chosen -/
+/-! ### Which positions include which -/
 
-/-- The first three roots, for the five traditions that have positions on them. -/
-def cell (t : Tradition) (i : Fin 5) : Option Bool :=
+/-- What was read for a tradition on a root, through any atom. -/
+def cell (t : Tradition) (i : Fin 6) : Option Bool :=
   match allA.find? (fun a => (cover a).1 == i && (sign t a).isSome) with
   | some a => (sign t a).map (xor · (cover a).2)
   | none => none
 
+/-- On the four roots that divide the western traditions (reckoned, God alone, grace not lost,
+spiritual presence only), every cell is read from a document. -/
 theorem cells_read :
-    cell cath 0 = some false ∧ cell cath 1 = some false ∧ cell cath 2 = some false ∧
-    cell orth 0 = some false ∧ cell orth 1 = some false ∧ cell orth 2 = some false ∧
-    cell wes 0 = some true ∧ cell wes 1 = some false ∧ cell wes 2 = some false ∧
-    cell luth 0 = some true ∧ cell luth 1 = some true ∧ cell luth 2 = some false ∧
-    cell ref 0 = some true ∧ cell ref 1 = some true ∧ cell ref 2 = some true := by
+    [cath, orth, wes, luth, ref].map (fun t => [0, 1, 2, 5].map (cell t)) =
+      [[some false, some false, some false, some false],
+       [some false, some false, some false, some false],
+       [some true, some false, some false, some true],
+       [some true, some true, some false, some false],
+       [some true, some true, some true, some true]] := by
   decide
 
-/-- Reading the first three roots as membership, each tradition holds all those of the one
-before it: Catholic and Orthodox hold none, the Wesleyan the first, the Lutheran the first two,
-the Reformed all three. -/
-theorem chain :
-    (∀ i : Fin 3, cell cath i.castSucc.castSucc = cell orth i.castSucc.castSucc) ∧
-    (∀ i : Fin 3, (cell cath i.castSucc.castSucc = some true → cell wes i.castSucc.castSucc = some true)) ∧
-    (∀ i : Fin 3, (cell wes i.castSucc.castSucc = some true → cell luth i.castSucc.castSucc = some true)) ∧
-    (∀ i : Fin 3, (cell luth i.castSucc.castSucc = some true → cell ref i.castSucc.castSucc = some true)) := by
+/-- The positions of `t` on those roots include all those of `s`. -/
+def Below (s t : Tradition) : Bool :=
+  ([0, 1, 2, 5] : List (Fin 6)).all fun i => cell s i != some true || cell t i == some true
+
+/-- The Reformed hold all that the others hold, and all hold what the Catholic and Orthodox hold,
+but the Wesleyan and the Lutheran are not comparable: no single ladder. -/
+theorem not_a_ladder :
+    Below wes ref = true ∧ Below luth ref = true ∧ Below cath wes = true ∧
+    Below cath luth = true ∧ Below wes luth = false ∧ Below luth wes = false := by
   decide
 
 end Fragmentation
