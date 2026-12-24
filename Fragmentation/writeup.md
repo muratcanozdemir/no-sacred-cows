@@ -6,60 +6,74 @@ the table of atoms (`Fragmentation/Table.lean`), and no theologian has reviewed 
 
 ### The count (`Fragmentation/Roots.lean`)
 
-There are 21 atoms on which two traditions' documents disagree, in justification, baptism, the
-eucharist, predestination and the Trinity. A *root* is a yes or no for each tradition; it
+There are 22 atoms on which two traditions' documents disagree, in justification, baptism, the
+eucharist, predestination and the Trinity, and on whether
+scripture suffices. A *root* is a yes or no for each tradition; it
 *expresses* an atom if the atom's answer, wherever the documents give one, is the root's value or
 its negation.
 
 | Result | Theorem |
 |---|---|
-| Five atoms, no two expressible by one root: faith alone, the will in conversion, loss of grace, whether the supper gives the body to faith, the Latin counting of the persons | `clique_incompatible` |
-| Any family of roots that expresses every atom has at least five | `at_least_five` |
-| Five roots express every atom | `five_suffice`, `exactly_five` |
+| Six atoms, no two expressible by one root: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons | `clique_incompatible` |
+| Any family of roots that expresses every atom has at least six | `at_least_six` |
+| Six roots express every atom | `six_suffice`, `exactly_six` |
 
-**Verdict: proved, on the table.** At least five independent premises are needed, and five are
+**Verdict: proved, on the table.** At least six independent premises are needed, and six are
 enough.
 
-### What the five are called
+### What the six are called
 
 | Root | Atoms it expresses | Texts |
 |---|---|---|
 | Righteousness reckoned, not made | forensic justification, faith alone, assurance, no merit | Westminster XI, XVI.5; Wesley sermon 5; Epitome III.6 |
 | Conversion is God's alone | the will passive, election unconditional, not on foreseen faith | Westminster IX.3, X.2; Solid Declaration XI.88 |
-| The gift follows the decree, not the outward means (Reformed alone) | no loss of grace, baptism not necessary, body not at the altar, not by the mouth, words not literal, sign and seal | Westminster XVII.2, XXVIII.6 |
-| Signs give what they signify, to faith at least | the supper gives the body to faith (only Zwingli denies it) | Belgic 35, Westminster XXIX |
+| Grace is not tied to the means or lost (Reformed alone) | no loss of grace, assurance not of the essence, baptism not necessary and not conferring, sign and seal | Westminster XVII.2, XXVIII.6 |
+| Signs give what they signify, to faith at least | the supper gives the body to faith (only Zwingli denies it) | Belgic 35, Westminster XXIX, Methodist Article XVIII |
 | How causes are counted among the persons | persons differ by relation only; one cause for each person | Aquinas I.36.2; Photios; *Tomus* 1285 |
+| The body is given spiritually only | not at the altar, not by the mouth, not to unbelievers, words not literal | Belgic 35, Westminster XXIX.7, Methodist Article XVIII |
 
 **Verdict: needs a premise.** Calling the atoms of one root a single principle is ours. The
-proofs do not need it: the count of five is on the table alone, and its five incompatible atoms all
+proofs do not need it: the count of six is on the table alone, and its six incompatible atoms all
 have a text linking them to their root.
 
-### The shape (`chain`, `cells_read`)
+### No single ladder (`not_a_ladder`, `cells_read`)
 
-On the first three roots each tradition holds all those held by the one before it, and every cell is
-read from a document, not chosen:
+On the four roots that divide the western traditions, every cell is read from a document:
 
-| | reckoned | God alone | follows the decree |
-|---|---|---|---|
-| Catholic, Orthodox | no | no | no |
-| Wesleyan | yes | no | no |
-| Lutheran | yes | yes | no |
-| Reformed | yes | yes | yes |
+| | reckoned | God alone | grace not lost | spiritual only |
+|---|---|---|---|---|
+| Catholic, Orthodox | no | no | no | no |
+| Wesleyan | yes | no | no | yes |
+| Lutheran | yes | yes | no | no |
+| Reformed | yes | yes | yes | yes |
 
-The Reformation divisions are a ladder. The Wesleyan holds the first rung without the second, the
-Lutheran the first two without the third, the Reformed all three; no tradition read holds a higher
-rung without the lower. The Catholic and the Orthodox differ from each other on none of the three,
-and on the fifth root only (Latin and Greek counting). The Trinitarian root cuts across the others:
-nothing else in the table moves with it.
+The Reformed hold everything the others hold. The Wesleyan and the Lutheran each hold something the
+other does not: Wesley's Articles give the body in the supper "only after a heavenly and spiritual
+manner", with the Reformed, and the Lutheran confessions put it at the altar, while on conversion
+it is the Lutheran who stands with the Reformed. The Catholic and the Orthodox differ on none of
+the four.
+
+### The rule of faith (`scripture_not_will`, `scripture_with_reckoning`)
+
+That scripture suffices is a separate matter from who converts the will: the Wesleyan holds the
+first and denies that the will is passive. On the five traditions read it goes exactly with the
+first root, reckoned righteousness. No text read says that either follows from the other.
+
+**Verdict: needs a premise.**
+
+### A decision tree (`Fragmentation/Tree.lean`)
+
+Six yes-or-no answers, one for each root, fit at most one of the six positions
+(`fits_unique`), and answers that fit a position reach it (`classify_complete`). A mixture no
+document holds is not forced onto the nearest one (`classify_sound`,
+`unreckoned_alone_unplaced`). It sorts only the positions read; a Baptist, whose confession is not
+in the table, would not be told apart.
 
 ### What it does not say
 
-- **Authority.** On the four traditions where the position is commonly stated, authority of
-  tradition is exactly the denial of the second root (`authority_not_separable_from_mono`).
-  Whether it is a further root, the same root, or the cause of the second, the table cannot say.
-  The Wesleyan authority position was not read and is the one case that could tell them apart.
-- **Two atoms without a bridge.** That the bread remains, and that the presence persists outside
-  the use, move with the first and second roots on the traditions read. No text read links them.
+- **Three atoms without a bridge.** That the bread remains, that the presence persists outside the
+  use, and that scripture suffices move with the first root on the traditions read. No text read
+  links them to it.
 - **Atoms with one position.** Only atoms two traditions disagree on are in the table. Reprobation,
   the decree fixing all, heretic baptism and the Orthodox rule for the lay baptizer have one
   position in the documents read and are left out.
@@ -67,9 +81,8 @@ nothing else in the table moves with it.
 ## Limits
 
 - The count is a minimum on the documents read. A new cell can show that two atoms one root
-  expressed cannot share it, so more reading can raise the number, and cannot lower it below five.
-- The Wesleyan cells are the sermons on justification only, the Memorialist cells Zwingli on the
-  supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
+  expressed cannot share it, so more reading can raise the number, and cannot lower it below six.
+- The Wesleyan baptism cells are open, the Memorialist cells Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
   Trinitarian split; the Protestant bundles are silent.
 - Which atoms a tradition's bundle includes is our reading, and the table is kept in step with the
   bundles by theorems (`J_cath` and the others) in one direction only: the bundle gives the table's
