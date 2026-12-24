@@ -82,10 +82,155 @@
   "paras": [
    6
   ],
+  "claim": "Nothing outside acts on the self-existent being, so nothing alters it.",
+  "quote": "nothing being alterable but what is capable of being affected by somewhat without itself",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   6
+  ],
+  "claim": "So it has existed from everlasting and will exist to everlasting.",
+  "quote": "must of necessity have existed from everlasting",
+  "uses": [
+   "4a1"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   7
+  ],
+  "claim": "A necessity absolute in itself has no relation to place, so the being is everywhere.",
+  "quote": "has no relation to time or place",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   7
+  ],
+  "claim": "Something is infinite of itself, else an effect would be perfecter than its cause.",
+  "quote": "unless an effect could be perfecter than its cause",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   9
+  ],
   "claim": "There can be only one self-existent being.",
   "quote": "they may either of them be supposed to exist alone",
   "uses": [
    "3a1"
+  ]
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   8
+  ],
+  "claim": "Absolute necessity is uniform and cannot ground a number of beings.",
+  "quote": "cannot be the ground of existence of a number of beings",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   10
+  ],
+  "claim": "The cause has every perfection of its effects, so the original cause is intelligent.",
+  "quote": "that perfection would be caused by nothing",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   11
+  ],
+  "claim": "Intelligence is a distinct perfection, since composition adds nothing to what is composed.",
+  "quote": "still only those very things of which it was compounded",
+  "uses": [
+   "7a1"
+  ]
+ },
+ {
+  "id": "7a3",
+  "paras": [
+   12
+  ],
+  "claim": "Motion cannot be self-existent: its determination would be every way at once, and the effect rest.",
+  "quote": "the effect of it could be nothing else but a perpetual rest",
+  "uses": [
+   "3a1"
+  ]
+ },
+ {
+  "id": "8a1",
+  "paras": [
+   13
+  ],
+  "claim": "Intelligence without liberty is no agency.",
+  "quote": "to act necessarily, is really and properly not to act at all",
+  "uses": [
+   "7a1"
+  ]
+ },
+ {
+  "id": "8a2",
+  "paras": [
+   14
+  ],
+  "claim": "The regress of causes needs a being with a principle of acting in itself.",
+  "quote": "must of necessity have in itself a principle of acting",
+  "uses": [
+   "2a2",
+   "3a1"
+  ]
+ },
+ {
+  "id": "8a3",
+  "paras": [
+   15
+  ],
+  "claim": "If the cause were a necessary agent, nothing could have been otherwise; the planets show it could.",
+  "quote": "nothing which is not, could possibly have been",
+  "uses": [
+   "8a1"
+  ]
+ },
+ {
+  "id": "9a1",
+  "paras": [
+   16
+  ],
+  "claim": "Foreknowledge adds no necessity to what is foreknown.",
+  "quote": "fore-knowledge has no influence at all in any respect",
+  "uses": [
+   "8a1"
+  ]
+ },
+ {
+  "id": "10a1",
+  "paras": [
+   17
+  ],
+  "claim": "God is free, yet cannot but do what is best and wisest.",
+  "quote": "yet he cannot but do always what is best and wisest in the whole",
+  "uses": [
+   "8a1",
+   "7a1"
   ]
  }
 ]

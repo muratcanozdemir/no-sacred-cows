@@ -21,10 +21,52 @@
   "note": "The dilemma for the principle of sufficient reason (van Inwagen, Bennett), at second hand."
  },
  {
-  "prop": "4a1",
+  "prop": "6a1",
   "status": "unsearched",
   "title": "The uniformity argument for one necessary being rests on omnipresence",
   "thm": "one_by_place",
   "note": "Clarke's own reply to Leibniz makes place the individuator; that the seventh proposition then depends on the sixth was not looked for."
+ },
+ {
+  "prop": "6a2",
+  "status": "unsearched",
+  "title": "The first argument for unity is Leibniz's principle in Clarke's hands",
+  "thm": "unity_needs_indiscernibles",
+  "note": "Clarke's reply to Leibniz denies that things alike in every quality are one; the argument from uniform necessity then fails. That Clarke's seventh proposition and his Fourth Reply pull against each other was not looked for."
+ },
+ {
+  "prop": "7a1",
+  "status": "unsearched",
+  "title": "The adequacy principle overgenerates unless limited to positive perfections",
+  "thm": "adequacy_needs_restriction",
+  "note": "Clarke's own reply to Gildon and Toland restricts it; that the restriction is needed to keep the sixth proposition consistent was not looked for."
+ },
+ {
+  "prop": "7a2",
+  "status": "known",
+  "title": "Properties of arrangement are not inherited from the parts",
+  "thm": "structural_property_not_inherited",
+  "note": "The emergentist objection to Clarke's argument; Hobbes (as Clarke reports him) held intelligence to be of that kind."
+ },
+ {
+  "prop": "8a2",
+  "status": "unsearched",
+  "title": "The regress argument gives a source of action, not liberty",
+  "thm": "independence_not_liberty",
+  "note": "Clarke separates the two by the premise that to act is to be able to do otherwise."
+ },
+ {
+  "prop": "8a3",
+  "status": "known",
+  "title": "Unique best and arbitrary world do not go together",
+  "thm": "arbitrary_world_needs_ties",
+  "note": "Leibniz, Fourth Paper §§1-3, against Clarke's Third Reply, read in Bennett's edition."
+ },
+ {
+  "prop": "9a1",
+  "status": "known",
+  "title": "Foreknowledge fixes the outcome only if it is a fact about the past",
+  "thm": "hard_foreknowledge_is_not_free",
+  "note": "The Ockhamist reply to the fixity of the past; Pike (1965), at second hand."
  }
 ]
