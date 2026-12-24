@@ -127,7 +127,7 @@ def build_eucharist(site):
 <h2>Limits</h2>
 <ul>
 <li>The Latin of Aquinas, Trent and the Lutheran books was not read, nor was the German of Luther. Solid Declaration VIII, on the person of Christ, was not read, and the Lutheran account of the body's presence rests on it.</li>
-<li>The Orthodox side is Dositheus and Damascus alone, and the memorialist side Zwingli and the Baptist Confession. The <cite>epiclesis</cite>, the Mass as sacrifice, adoration, and who receives (Aquinas III q.80) were not read.</li>
+<li>The Orthodox side is Dositheus and Damascus alone. The Baptist Confession of 1689 has Christ spiritually present to faith, and is not counted as memorialist. The <cite>epiclesis</cite>, the Mass as sacrifice, adoration, and who receives (Aquinas III q.80) were not read.</li>
 <li>The models say nothing of the sacrifice, of time beyond before and after, or of how a body occupies a place. “Local presence” is a primitive relation.</li>
 <li>The table of traditions uses seven atoms. It does not separate Zwingli from Calvin except on one, and the bundles are our reading of the documents.</li>
 <li>Nothing here says whether any of these teachings is true.</li>
@@ -166,7 +166,7 @@ def build_baptism(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
     body = f"""<h1>Baptism.</h1>
-<p class="lead">What four traditions say baptism gives, whether the baptized person's own faith is needed, and what that does to the baptism of infants, tried in Lean.</p>
+<p class="lead">What six traditions say about baptism: what it gives, whether the baptized person's own faith is needed, and who may be baptized, tried in Lean.</p>
 <div class="prose">
 <h2>What it comes to</h2>
 <ul>
@@ -174,6 +174,7 @@ def build_baptism(site):
 <li><strong>Trent gives up that faith of one's own is needed.</strong> Grace is conferred “through the act performed” (sacraments VIII), and infants are baptized “in the faith alone of the Church” (baptism XIII).</li>
 <li><strong>The Reformed give up that baptism confers.</strong> It is a sign and seal, and “grace and salvation are not so inseparably annexed unto it” (Westminster XXVIII.5).</li>
 <li><strong>Dositheus gives up that the infant's faith must be its own.</strong> The benefits are guaranteed “by the faith of those that bring them” (decree 16). The Lutheran texts read do not say how an infant believes.</li>
+<li><strong>The Baptists give up baptizing infants.</strong> Those who profess faith “are the only proper subjects” of baptism (Confession of 1689, 29.2). That parts them from the Reformed, whose confession baptizes the infants of believers.</li>
 <li><strong>Necessity decides who can agree.</strong> Trent, Augsburg IX and Dositheus say baptism is necessary and Westminster says it is not, so the Reformed bundle cannot be held with any of the others.</li>
 <li><strong>Tertullian's delay is the best plan only if death time is known.</strong> If baptism forgives the sins before it, the later the better; if dying unbaptized is lost, baptism at birth is strictly better in every world where death comes first.</li>
 <li><strong>Trent and Dositheus divide on baptism by a heretic only given a premise.</strong> It is that Dositheus's rule for the lay emergency baptizer covers a heretical one.</li>
@@ -183,10 +184,10 @@ def build_baptism(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>In English: Trent session 7 (canons on the sacraments in general and on baptism), the <cite>Augsburg Confession</cite> IX, Luther's <cite>Small Catechism</cite> IV, the Heidelberg Catechism 69–74, the Westminster Confession XXVIII, the Confession of Dositheus decree 16, Tertullian <cite>On Baptism</cite> 18, and Cyril of Jerusalem, <cite>Catechetical Lectures</cite> 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<p>In English: Trent session 7 (canons on the sacraments in general and on baptism), the <cite>Augsburg Confession</cite> IX, Luther's <cite>Small Catechism</cite> IV, the Heidelberg Catechism 69–74, the Westminster Confession XXVIII, the Baptist Confession of 1689 (28–29), the Methodist Article XVII, the Confession of Dositheus decree 16, Tertullian <cite>On Baptism</cite> 18, and Cyril of Jerusalem, <cite>Catechetical Lectures</cite> 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
 <h2>Limits</h2>
 <ul>
-<li>No Latin, German or Greek was read. The Baptist confessions, the Large Catechism, Calvin, Augustine and Cyprian's letters were not read, so there is no Baptist bundle and no account of how an infant believes in the Lutheran books.</li>
+<li>No Latin, German or Greek was read. The Large Catechism, Calvin, Augustine and Cyprian's letters were not read, so there is no account of how an infant believes in the Lutheran books.</li>
 <li>The models say nothing of the mode of baptism, of the Spirit's part, of the baptism of desire, or of the sins after baptism beyond what is counted.</li>
 <li>The bundles are our reading of the documents.</li>
 <li>Nothing here says whether any of these teachings is true.</li>
@@ -284,7 +285,7 @@ def build_justification(site):
 <h2><a href="eucharist/">The Eucharist</a></h2>
 <p>Catholic, Orthodox, Lutheran, Reformed and memorialist: what “this is my body” says, where the body is, and whether the bread remains.</p>
 <h2><a href="baptism/">Baptism</a></h2>
-<p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p>
+<p>Catholic, Orthodox, Lutheran, Reformed, Wesleyan and Baptist: what baptism gives, what faith has to do with it, and who may be baptized.</p>
 <h2><a href="predestination/">Predestination and free will</a></h2>
 <p>Catholic, Orthodox, Lutheran and Reformed: foreknowledge, the decree, election and the freedom of the will.</p>
 <h2><a href="fragmentation/">Why the traditions divide</a></h2>
@@ -394,34 +395,36 @@ def build_fragmentation(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
     body = f"""<h1>Why the traditions divide.</h1>
-<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed and Wesleyan traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, and on whether scripture suffices, at least six independent premises are needed, and six are enough.</p>
+<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed, Wesleyan and Baptist traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, and on whether scripture suffices, at least seven independent premises are needed, and seven are enough.</p>
 <div class="prose">
 <h2>What it comes to</h2>
 <ul>
-<li><strong>Twenty-two atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
-<li><strong>Six of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, and the Latin counting of the persons are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least six members. Six do express all twenty-two.</li>
+<li><strong>Twenty-three atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
+<li><strong>Seven of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons, and infant baptism are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least seven members. Seven do express all twenty-three.</li>
 <li><strong>There is no single ladder.</strong> The Reformed hold what the Lutheran and the Wesleyan hold. The Wesleyan stands with the Reformed on how the body is given, the Lutheran on who converts the will.</li>
+<li><strong>Infant baptism stands alone.</strong> The Baptists answer as the Reformed do on reckoned righteousness, conversion, perseverance and the supper, and refuse to baptize infants. No other premise separates the two.</li>
 <li><strong>Scripture’s sufficiency is not the question of the will.</strong> The Wesleyan holds that scripture suffices and that the will is not passive. It goes with reckoned righteousness on every tradition read, though no text read derives one from the other.</li>
 <li><strong>The Trinitarian split is on its own.</strong> Nothing else in the table moves with the Latin and Greek counting of causes.</li>
 </ul>
-<table><thead><tr><th></th><th>Righteousness reckoned, not made</th><th>Conversion is God’s alone</th><th>Grace is not tied to the means or lost</th><th>The body is given spiritually only</th></tr></thead>
-<tbody><tr><th>Catholic, Orthodox</th><td>no</td><td>no</td><td>no</td><td>no</td></tr>
-<tr><th>Wesleyan</th><td>yes</td><td>no</td><td>no</td><td>yes</td></tr>
-<tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td><td>no</td></tr>
-<tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr></tbody></table>
+<table><thead><tr><th></th><th>Righteousness reckoned, not made</th><th>Conversion is God’s alone</th><th>Grace is not tied to the means or lost</th><th>The body is given spiritually only</th><th>Infants are baptized</th></tr></thead>
+<tbody><tr><th>Catholic, Orthodox</th><td>no</td><td>no</td><td>no</td><td>no</td><td>yes</td></tr>
+<tr><th>Wesleyan</th><td>yes</td><td>no</td><td>no</td><td>yes</td><td>yes</td></tr>
+<tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td><td>no</td><td>yes</td></tr>
+<tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+<tr><th>Baptist</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>no</td></tr></tbody></table>
 <p><strong>Verdict: needs a premise.</strong> The count is proved on the table of atoms. Calling the atoms of one root a single principle is ours.</p>
 </div>
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. Beyond them, the Methodist Articles of Religion, the decree of Trent’s fourth session on scripture, Westminster I, the Epitome’s rule and norm, and Dositheus 1–3 and 15–17. The paraphrases on this page are ours.</p>
+<p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. Beyond them, the Methodist Articles of Religion, the decree of Trent’s fourth session on scripture, Westminster I, the Epitome’s rule and norm, the Baptist Confession of 1689 (chapters 1–3, 9–11, 16–18 and 29–30 in the parts that bear on the table), and Dositheus 1–3 and 15–17. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
 <p>That Methodist and Reformed teaching on the supper are close, and that Lutherans side with the Reformed on grace in conversion, is familiar from the history of doctrine. What is added is that each cell is read from a document and the lower bound is proved. No earlier formal comparison across doctrines was found in three searches.</p>
 <h2>Limits</h2>
 <ul>
 <li>The count is a minimum on the documents read. More reading can raise it.</li>
-<li>No text read links the bread remaining, the presence lasting, or the sufficiency of scripture to any of the six premises.</li>
-<li>The Wesleyan baptism cells are open, the Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
+<li>No text read links the bread remaining, the presence lasting, or the sufficiency of scripture to any of the seven premises.</li>
+<li>Apart from infant baptism the Wesleyan baptism cells are open, the Baptist ones too, the Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
 <li>Nothing here says whether any of these teachings is true, or that the splits were caused by these premises.</li>
 </ul>
 </div>"""

@@ -69,8 +69,7 @@ What baptism gives, what the baptized person's faith has to do with it, whether 
 is necessary, and when it is valid: Trent session 7, the Augsburg Confession and
 Small Catechism, Heidelberg and Westminster, Dositheus, Tertullian and Cyril.
 Results: `Baptism/writeup.md`; texts and what was read: `Baptism/literature.md`
-(primary texts only); page: `theology/baptism/`. Not read: the Baptist confessions,
-the Large Catechism, Calvin, Augustine, Cyprian's letters.
+(primary texts only); page: `theology/baptism/`. Not read: the Large Catechism, Calvin, Augustine, Cyprian's letters.
 
 ## Predestination and free will
 
@@ -83,20 +82,21 @@ the Will*, Calvin, Augustine on grace.
 
 ## Why the traditions divide
 
-Across the five doctrines and the rule of faith, 22 atoms divide the traditions'
-documents. At least six independent premises are needed to express them, and six
+Across the five doctrines and the rule of faith, 23 atoms divide the traditions'
+documents. At least seven independent premises are needed to express them, and seven
 are enough (`Fragmentation/Roots.lean`). The Reformed hold what the Lutheran and
-the Wesleyan hold, and those two are not comparable. A decision tree over the six
+the Wesleyan hold, and those two are not comparable. The Baptists are parted from the
+Reformed by infant baptism alone. A decision tree over the seven
 premises sorts the positions read (`Fragmentation/Tree.lean`). Results:
 `Fragmentation/writeup.md`; what was read: `Fragmentation/literature.md`; the page
 is `theology/fragmentation/`.
 
 ## Roadmap
 
-- **Publishing the decision tree** as a page, once the Wesleyan baptism cells and
-  the Baptist confession are read.
-- Reading Heidelberg, Dort, Calvin, Palamas, Wesley on the new birth and the
-  Baptist confessions, which would fill cells now empty or add a tradition.
+- **Publishing the decision tree** as a page, once the Wesleyan baptism cells are
+  read.
+- Reading Heidelberg, Dort, Calvin, Palamas and Wesley on the new birth,
+  which would fill cells now empty.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 

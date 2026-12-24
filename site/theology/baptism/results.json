@@ -192,5 +192,14 @@
   "thms": [
    "Traditions.lutheran_orthodox_compatible"
   ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Baptist and Reformed",
+  "result": "Cannot be held together: the Confession of 1689 baptizes only those who profess faith, Westminster also the infants of believers",
+  "verdict": "Proved",
+  "thms": [
+   "Traditions.baptist_reformed_clash"
+  ]
  }
 ]

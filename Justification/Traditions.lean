@@ -82,6 +82,12 @@ def Wesleyan (d : Doctrine) : Prop :=
   d.forensic ∧ d.faithAlone ∧ ¬ d.willPassive ∧ d.canFall ∧ d.certainOfGrace ∧
     d.assuranceOfEssence
 
+/-- Second London Baptist Confession (1689) 9.3, 10.2, 11.1-2, 16.5, 17.1, 18.2-3: on these
+atoms it says what Westminster says. -/
+def Baptist (d : Doctrine) : Prop :=
+  d.forensic ∧ d.faithAlone ∧ ¬ d.meritAfter ∧ d.willPassive ∧ ¬ d.canFall ∧
+    d.certainOfGrace ∧ ¬ d.assuranceOfEssence
+
 /-! ### Pairs that clash -/
 
 theorem catholic_lutheran_clash (d : Doctrine) : ¬ (Catholic d ∧ Lutheran d) := by

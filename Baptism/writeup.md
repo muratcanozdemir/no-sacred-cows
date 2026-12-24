@@ -12,7 +12,7 @@ reviewed it.
 | Without own faith (Trent) | consistent | `drop_only_by_faith` |
 | Without “infants lack faith” (Dositheus 16) | consistent | `drop_infant_no_faith` |
 | Without “baptism confers” (Westminster XXVIII.5–6) | consistent | `drop_confers` |
-| Without baptizing infants | consistent | `drop_infant_clear` |
+| Without baptizing infants (Second London 29.2) | consistent | `drop_infant_clear` |
 | An obstacle is a sin of one's own and infants have none (Cyprian 58) | no infant has an obstacle | `infant_clear_if_obstacle_is_own_sin` |
 | An infant carries an obstacle | consistent, needs a premise Trent does not give | `obex_exit` |
 
@@ -49,10 +49,11 @@ Orthodox cannot be held together (`catholic_reformed_clash`, `lutheran_reformed_
 `reformed_orthodox_clash`): the Reformed bundle denies what the others assert, on whether the
 act confers and on necessity. Catholic and Orthodox clash only under a named identification
 (`catholic_orthodox_clash`, `catholic_orthodox_compatible_without_ident`). Lutheran and
-Orthodox are consistent (`lutheran_orthodox_compatible`). There is no Baptist bundle.
+Orthodox are consistent (`lutheran_orthodox_compatible`). The Baptist
+and Reformed bundles cannot be held together, on infant baptism (`baptist_reformed_clash`).
 
 ## Limits
 
-The Baptist confessions, the Large Catechism, Calvin, Augustine and Cyprian on heretical
+The Large Catechism, Calvin, Augustine and Cyprian on heretical
 baptism were not read, and no Latin, Greek or German was. The models say nothing about the
 mode of baptism, the Spirit, desire, or sin after baptism beyond a count.

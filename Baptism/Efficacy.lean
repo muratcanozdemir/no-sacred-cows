@@ -73,8 +73,8 @@ theorem drop_confers : ∃ F : Frame, OnlyByFaith F ∧ InfantNoFaith F ∧ Infa
   · intro x hi hf; exact hf
   · exact ⟨(), trivial, trivial, id⟩
 
-/-- Drop `InfantClear`: baptize no infants. A Baptist exit; the Baptist documents were not
-read, so it is only recorded as the fourth way out. -/
+/-- Drop `InfantClear`: baptize no infants. The fourth way out, taken by the Second London
+Baptist Confession 29.2. -/
 theorem drop_infant_clear : ∃ F : Frame, Confers F ∧ OnlyByFaith F ∧ InfantNoFaith F := by
   refine ⟨one False True False False False, ?_, ?_, ?_⟩
   · intro x hb; exact hb.elim

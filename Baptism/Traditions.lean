@@ -4,8 +4,8 @@ Catholic: Trent, session 7 (canons on the sacraments in general, and on baptism)
 papalencyclicals.net, translator not named. Lutheran: Augsburg Confession IX and Luther's
 Small Catechism IV (Concordia, bookofconcord.org). Reformed: Heidelberg Catechism 69–74 and
 Westminster Confession XXVIII (Westminster Confession as printed on the page read). Orthodox:
-the Confession of Dositheus, decree 16 (Robert Young's English as on crivoice.org). The
-Baptist confessions could not be read, so there is no Baptist bundle. The bundles are our
+the Confession of Dositheus, decree 16 (Robert Young's English as on crivoice.org). Baptist: the Second
+London Confession (1689) 28-29. Wesleyan: Methodist Article XVII. The bundles are our
 reading; each atom is a premise, and where two traditions use one word for different things
 nothing is identified here. -/
 
@@ -58,6 +58,21 @@ bare signs and of necessity give grace to those who receive them. -/
 def Orthodox (d : Doctrine) : Prop :=
   d.necessary ∧ d.infantsBaptized ∧ d.faithOfChurchSuffices ∧ d.layMustBeOrthodox ∧
     d.confersByAct ∧ ¬ d.signAndSeal
+
+/-- Second London Confession 29.2: those who profess repentance and faith "are the only proper
+subjects". Whether baptism confers, seals or is necessary is left open. -/
+def Baptist (d : Doctrine) : Prop :=
+  ¬ d.infantsBaptized
+
+/-- Methodist Article XVII: "The Baptism of young children is to be retained in the Church."
+The other Wesleyan baptism atoms are left open. -/
+def Wesleyan (d : Doctrine) : Prop :=
+  d.infantsBaptized
+
+/-- Infant baptism parts the Baptist from the Reformed: Confession 29.2 against
+Westminster XXVIII.4. -/
+theorem baptist_reformed_clash (d : Doctrine) : ¬ (Baptist d ∧ Reformed d) :=
+  fun ⟨b, r⟩ => b r.2.2.2.1
 
 /-- Catholic and Reformed disagree on whether baptism confers by the act. -/
 theorem catholic_reformed_clash (d : Doctrine) : ¬ (Catholic d ∧ Reformed d) :=

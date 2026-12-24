@@ -1,8 +1,8 @@
 [
  {
   "section": "count",
-  "premises": "Six atoms, no two of which one root can express: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, and the Latin account of the persons",
-  "result": "Pairwise incompatible: each of the fifteen pairs is parted by some tradition's answers",
+  "premises": "Seven atoms, no two of which one root can express: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin account of the persons, and infant baptism",
+  "result": "Pairwise incompatible: each of the twenty-one pairs is parted by some tradition’s answers",
   "verdict": "Proved",
   "thms": [
    "clique_incompatible"
@@ -10,21 +10,21 @@
  },
  {
   "section": "count",
-  "premises": "Any family of roots that expresses all 22 atoms",
-  "result": "Has at least six members",
+  "premises": "Any family of roots that expresses all 23 atoms",
+  "result": "Has at least seven members",
   "verdict": "Proved",
   "thms": [
-   "at_least_six"
+   "at_least_seven"
   ]
  },
  {
   "section": "count",
-  "premises": "The six roots of the table",
-  "result": "Express every one of the 22 atoms, so six are enough",
+  "premises": "The seven roots of the table",
+  "result": "Express every one of the 23 atoms, so seven are enough",
   "verdict": "Proved",
   "thms": [
-   "six_suffice",
-   "exactly_six"
+   "seven_suffice",
+   "exactly_seven"
   ]
  },
  {
@@ -38,9 +38,18 @@
   ]
  },
  {
+  "section": "shape",
+  "premises": "The Baptist and Reformed answers on reckoned righteousness, conversion, perseverance, signs and the supper",
+  "result": "The same on all five; they are parted by infant baptism",
+  "verdict": "Proved",
+  "thms": [
+   "baptist_reformed"
+  ]
+ },
+ {
   "section": "limits",
   "premises": "Calling the atoms of one root a single principle",
-  "result": "Our identification; the count does not depend on it, and the five incompatible atoms all have a text linking them to their root",
+  "result": "Our identification; the count does not depend on it, and the incompatible atoms all have a text linking them to their root",
   "verdict": "Needs a premise",
   "thms": [
    "clique_bridged"
@@ -57,7 +66,7 @@
  },
  {
   "section": "limits",
-  "premises": "Scripture suffices, read for five traditions",
+  "premises": "Scripture suffices, read for six traditions",
   "result": "Not the will in conversion under another name; goes exactly with reckoned righteousness, with no text read linking the two",
   "verdict": "Needs a premise",
   "thms": [

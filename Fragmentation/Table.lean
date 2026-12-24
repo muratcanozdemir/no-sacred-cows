@@ -15,15 +15,15 @@ asserts the atom, `some false` if its bundle denies it, `none` if the texts read
 The table keeps only atoms on which two traditions disagree, so every row is a split.
 
 Traditions: Catholic, Lutheran, Reformed, Orthodox, Wesleyan, and
-Memorialist (Zwingli, eucharist only). The table is checked against the bundles in
+Memorialist (Zwingli, eucharist only), Baptist (Second London Confession). The table is checked against the bundles in
 `entry_of_J_catholic` and the lemmas after it. -/
 
 namespace Fragmentation
 
-inductive Tradition | cath | luth | ref | orth | wes | mem
+inductive Tradition | cath | luth | ref | orth | wes | mem | bapt
   deriving DecidableEq, BEq, Repr
 
-def allT : List Tradition := [.cath, .luth, .ref, .orth, .wes, .mem]
+def allT : List Tradition := [.cath, .luth, .ref, .orth, .wes, .mem, .bapt]
 
 inductive Atom
   | forensic | faithAlone | meritAfter | willPassive | canFall | certain | essence
@@ -31,40 +31,42 @@ inductive Atom
   | breadRemains | bodyAtAltar | byMouth | unbelievers | persists | literal | givesToFaith
   | unconditional | foreseenFaith
   | relationsOnly | oneCause
-  | scriptureSuffices
+  | scriptureSuffices | infantsBaptized
   deriving DecidableEq, BEq, Repr
 
 def allA : List Atom :=
   [.forensic, .faithAlone, .meritAfter, .willPassive, .canFall, .certain, .essence,
    .confersByAct, .signAndSeal, .necessary,
    .breadRemains, .bodyAtAltar, .byMouth, .unbelievers, .persists, .literal, .givesToFaith,
-   .unconditional, .foreseenFaith, .relationsOnly, .oneCause, .scriptureSuffices]
+   .unconditional, .foreseenFaith, .relationsOnly, .oneCause, .scriptureSuffices, .infantsBaptized]
 
 open Tradition in
 /-- What each tradition says of each atom. -/
 def Atom.row : Atom → List (Tradition × Bool)
-  | .forensic => [(cath, false), (luth, true), (ref, true), (wes, true)]
-  | .faithAlone => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, true)]
-  | .meritAfter => [(cath, true), (luth, false), (ref, false), (orth, true)]
-  | .willPassive => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, false)]
-  | .canFall => [(cath, true), (luth, true), (ref, false), (orth, true), (wes, true)]
-  | .certain => [(cath, false), (luth, true), (ref, true), (wes, true)]
-  | .essence => [(ref, false), (wes, true)]
+  | .forensic => [(cath, false), (luth, true), (ref, true), (wes, true), (bapt, true)]
+  | .faithAlone => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, true), (bapt, true)]
+  | .meritAfter => [(cath, true), (luth, false), (ref, false), (orth, true), (bapt, false)]
+  | .willPassive => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, false), (bapt, true)]
+  | .canFall => [(cath, true), (luth, true), (ref, false), (orth, true), (wes, true), (bapt, false)]
+  | .certain => [(cath, false), (luth, true), (ref, true), (wes, true), (bapt, true)]
+  | .essence => [(ref, false), (wes, true), (bapt, false)]
   | .confersByAct => [(cath, true), (ref, false), (orth, true)]
   | .signAndSeal => [(cath, false), (luth, false), (ref, true), (orth, false)]
   | .necessary => [(cath, true), (luth, true), (ref, false), (orth, true)]
-  | .breadRemains => [(cath, false), (luth, true), (ref, true), (orth, false), (mem, true), (wes, true)]
-  | .bodyAtAltar => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false), (wes, false)]
-  | .byMouth => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false), (wes, false)]
-  | .unbelievers => [(luth, true), (ref, false), (orth, true), (wes, false)]
-  | .persists => [(cath, true), (luth, false), (ref, false), (orth, true)]
-  | .literal => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false)]
-  | .givesToFaith => [(cath, true), (luth, true), (ref, true), (orth, true), (mem, false), (wes, true)]
-  | .unconditional => [(luth, true), (ref, true), (orth, false)]
-  | .foreseenFaith => [(luth, false), (ref, false), (orth, true)]
+  | .breadRemains => [(cath, false), (luth, true), (ref, true), (orth, false), (mem, true), (wes, true), (bapt, true)]
+  | .bodyAtAltar => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false), (wes, false), (bapt, false)]
+  | .byMouth => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false), (wes, false), (bapt, false)]
+  | .unbelievers => [(luth, true), (ref, false), (orth, true), (wes, false), (bapt, false)]
+  | .persists => [(cath, true), (luth, false), (ref, false), (orth, true), (bapt, false)]
+  | .literal => [(cath, true), (luth, true), (ref, false), (orth, true), (mem, false), (bapt, false)]
+  | .givesToFaith => [(cath, true), (luth, true), (ref, true), (orth, true), (mem, false), (wes, true), (bapt, true)]
+  | .unconditional => [(luth, true), (ref, true), (orth, false), (bapt, true)]
+  | .foreseenFaith => [(luth, false), (ref, false), (orth, true), (bapt, false)]
   | .relationsOnly => [(cath, true), (orth, false)]
   | .oneCause => [(cath, false), (orth, true)]
-  | .scriptureSuffices => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, true)]
+  | .scriptureSuffices => [(cath, false), (luth, true), (ref, true), (orth, false), (wes, true), (bapt, true)]
+  | .infantsBaptized => [(cath, true), (luth, true), (ref, true), (orth, true), (wes, true),
+      (bapt, false)]
 
 def sign (t : Tradition) (a : Atom) : Option Bool :=
   (a.row.find? (fun p => decide (p.1 = t))).map (·.2)
@@ -98,10 +100,11 @@ def isJ : Atom → Bool
 def bval (a : Atom) (d : Baptism.Traditions.Doctrine) : Prop :=
   match a with
   | .confersByAct => d.confersByAct | .signAndSeal => d.signAndSeal | .necessary => d.necessary
+  | .infantsBaptized => d.infantsBaptized
   | _ => False
 
 def isB : Atom → Bool
-  | .confersByAct | .signAndSeal | .necessary => true
+  | .confersByAct | .signAndSeal | .necessary | .infantsBaptized => true
   | _ => false
 
 def eval (a : Atom) (d : Eucharist.Traditions.Doctrine) : Prop :=
@@ -126,7 +129,7 @@ def isP : Atom → Bool
   | _ => false
 
 /-! What binds beyond scripture: Trent session 4, Dositheus 2, Epitome (rule and norm),
-Westminster I.6 and I.10, Methodist Article V. -/
+Westminster I.6 and I.10, Methodist Article V, Second London Confession 1.1 and 1.10. -/
 
 structure Rule where
   /-- Nothing beyond what scripture says or implies binds faith. -/
@@ -134,7 +137,7 @@ structure Rule where
 
 def ruleBundle : Tradition → Rule → Prop
   | cath, d | orth, d => ¬ d.scriptureSuffices
-  | luth, d | ref, d | wes, d => d.scriptureSuffices
+  | luth, d | ref, d | wes, d | bapt, d => d.scriptureSuffices
   | mem, _ => True
 
 def sval (a : Atom) (d : Rule) : Prop :=
@@ -194,6 +197,21 @@ theorem E_ref (d) (h : Eucharist.Traditions.Reformed d) : Agrees ref isE (eval �
 theorem E_wes (d) (h : Eucharist.Traditions.Wesleyan d) : Agrees wes isE (eval · d) := by
   intro a ha b hb; obtain ⟨h1, h2, h3, h4, h5⟩ := h
   cases a <;> simp_all [isE, sign, Atom.row, eval, List.find?]
+theorem J_bapt (d) (h : Justification.Traditions.Baptist d) : Agrees bapt isJ (jval · d) := by
+  intro a ha b hb; obtain ⟨h1, h2, h3, h4, h5, h6, h7⟩ := h
+  cases a <;> simp_all [isJ, sign, Atom.row, jval, List.find?]
+theorem P_bapt (d) (h : Predestination.Traditions.Baptist d) : Agrees bapt isP (pval · d) := by
+  intro a ha b hb; obtain ⟨h1, h2⟩ := h
+  cases a <;> simp_all [isP, sign, Atom.row, pval, List.find?]
+theorem E_bapt (d) (h : Eucharist.Traditions.Baptist d) : Agrees bapt isE (eval · d) := by
+  intro a ha b hb; obtain ⟨h1, h2, h3, h4, h5, h6, h7⟩ := h
+  cases a <;> simp_all [isE, sign, Atom.row, eval, List.find?]
+theorem B_bapt (d) (h : Baptism.Traditions.Baptist d) : Agrees bapt isB (bval · d) := by
+  intro a ha b hb; unfold Baptism.Traditions.Baptist at h
+  cases a <;> simp_all [isB, sign, Atom.row, bval, List.find?]
+theorem B_wes (d) (h : Baptism.Traditions.Wesleyan d) : Agrees wes isB (bval · d) := by
+  intro a ha b hb; unfold Baptism.Traditions.Wesleyan at h
+  cases a <;> simp_all [isB, sign, Atom.row, bval, List.find?]
 theorem E_mem (d) (h : Eucharist.Traditions.Memorialist d) : Agrees mem isE (eval · d) := by
   intro a ha b hb; obtain ⟨h1, h2, h3, h4, h5⟩ := h
   cases a <;> simp_all [isE, sign, Atom.row, eval, List.find?]
