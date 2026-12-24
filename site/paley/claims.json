@@ -65,5 +65,70 @@
    "3a1",
    "2a1"
   ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   7
+  ],
+  "claim": "Each example proves a contriver by itself, and nothing further can detract from it.",
+  "quote": "no future consideration can detract any thing from the force of the example",
+  "uses": []
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   8
+  ],
+  "claim": "Of endlessly many possible laws, only a narrow range would keep the heavens in order, so there was choice.",
+  "quote": "choice, out of boundless variety",
+  "uses": []
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   9
+  ],
+  "claim": "The universe cannot be the eternal thing, for what is contrived has a contriver before it.",
+  "quote": "the contriver must have existed before the contrivance",
+  "uses": []
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   10
+  ],
+  "claim": "A law presupposes an agent distinct from it.",
+  "quote": "A law presupposes an agent",
+  "uses": []
+ },
+ {
+  "id": "6a3",
+  "paras": [
+   11
+  ],
+  "claim": "Uniformity of plan proves a unity of counsel, not one maker.",
+  "quote": "goes no further than to a unity of counsel",
+  "uses": []
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   12
+  ],
+  "claim": "In most cases the design of a contrivance is beneficial, so the designer is good.",
+  "quote": "the design of the contrivance is beneficial",
+  "uses": []
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   13
+  ],
+  "claim": "Pleasure is added where pain would have served, which shows goodness.",
+  "quote": "superadded pleasure",
+  "uses": [
+   "7a1"
+  ]
  }
 ]

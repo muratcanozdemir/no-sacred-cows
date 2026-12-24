@@ -1,6 +1,6 @@
 # Theorems that assume their point
 
-Written by `lake env lean Audit.lean`: a mechanical check over the 18 theorems
+Written by `lake env lean Audit.lean`: a mechanical check over the 29 theorems
 in this project. It does not judge whether a premise is reasonable. It only finds
 conclusions assumed literally, so both lists are a floor: a conclusion can be
 assumed in two or three hypotheses that merely chain into it, and many here are.
