@@ -57,6 +57,11 @@ def Reformed (d : Doctrine) : Prop :=
   d.unconditionalElection ∧ d.decreeFixesAll ∧ d.reprobation ∧ d.willWhollyLost ∧ d.graceDecides ∧
     d.electionCauseOfSalvation ∧ ¬ d.foreseenFaithElection
 
+/-- Second London Baptist Confession 3.5-6 and 10.2: election "without any other thing in the
+creature as a condition or cause". -/
+def Baptist (d : Doctrine) : Prop :=
+  d.unconditionalElection ∧ ¬ d.foreseenFaithElection
+
 /-- Dositheus 3. -/
 def Orthodox (d : Doctrine) : Prop :=
   d.foreseenFaithElection ∧ d.willsAllSaved ∧ d.willSurvivesAndMayRefuse ∧ ¬ d.unconditionalElection

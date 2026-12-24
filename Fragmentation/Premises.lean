@@ -1,6 +1,6 @@
 import Fragmentation.Roots
 
-/-! What the six roots are called, and what the count does not say.
+/-! What the seven roots are called, and what the count does not say.
 
 The proofs in `Roots.lean` are arithmetic on the table. Calling root 0 "righteousness reckoned,
 not made" is a premise: it identifies the atoms it expresses as one principle. Each identification
@@ -20,6 +20,8 @@ below is named, with the text that links the atoms, or says that none was read.
   (`Trinity/Origin.lean`).
 * `spiritual` (root 5, negated): `bodyAtAltar`, `byMouth`, `unbelievers`, `literal`. Belgic 35,
   Westminster XXIX.7, Methodist Article XVIII: the body is received spiritually, by faith.
+* `profession` (root 6): `infantsBaptized`. Second London Confession 29.2: only those who
+  profess faith are baptized. No other atom in the table moves with it.
 
 No text read links `breadRemains`, `persistsAfterUse` or `scriptureSuffices` to any root: they
 move with root 0 on the traditions read, and that is all. -/
@@ -37,7 +39,7 @@ def residue : List Atom := allA.filter (!bridged ·)
 theorem residue_is : residue = [.breadRemains, .persists, .scriptureSuffices] := by
   decide
 
-/-- The six pairwise incompatible atoms all have a text linking them to their root, so the
+/-- The seven pairwise incompatible atoms all have a text linking them to their root, so the
 lower bound does not rest on those without one. -/
 theorem clique_bridged : clique.all bridged = true := by decide
 
@@ -49,6 +51,6 @@ theorem scripture_not_will :
 /-- It does move exactly with root 0, on every tradition where it is read. No text read says
 that one follows from the other. -/
 theorem scripture_with_reckoning : Expresses (root 0) false .scriptureSuffices :=
-  six_suffice .scriptureSuffices
+  seven_suffice .scriptureSuffices
 
 end Fragmentation

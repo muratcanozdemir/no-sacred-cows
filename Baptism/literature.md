@@ -29,13 +29,14 @@ out of the texts.
 | Luther, *Small Catechism*, Holy Baptism (four parts) | full | English, [bookofconcord.org](https://bookofconcord.org/small-catechism/), translator not named |
 | *Heidelberg Catechism*, Lord's Day 26–27 (Q&A 69–74) | full | English, [CRC](https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism), translator not named |
 | *Westminster Confession* XXVIII | full | English, [opc.org](https://opc.org/wcf.html) |
+| Second London Baptist Confession (1689) 28–29 | full (chapters 28–29) | English, [Wikisource](https://en.wikisource.org/wiki/1689_Baptist_Confession_of_Faith); the proof texts were not examined |
+| Methodist Articles of Religion XVII | full | English, [Wikisource](https://en.wikisource.org/wiki/Methodist_Articles_of_Religion) |
 | Confession of Dositheus (1672), decree 16 | full | English, [crivoice.org](https://www.crivoice.org/creeddositheus.html), translator not named; the page also carries editorial notes, which were not taken for the text |
 | Tertullian, *On Baptism* 18 | part (chapters 18–19) | English, S. Thelwall in ANF vol. 3, [New Advent](https://www.newadvent.org/fathers/0321.htm); the Latin was not read |
 | Cyprian, Epistle 58 (to Fidus, ANF numbering; 64 in the Latin numbering) | full | English, ANF vol. 5, [New Advent](https://www.newadvent.org/fathers/050658.htm); the Latin was not read |
 | Cyril of Jerusalem, *Catechetical Lecture* 3 | part (sections 1–14) | English, Gifford in NPNF, [New Advent](https://www.newadvent.org/fathers/310103.htm) |
 
-**Not read.** The Baptist confessions (the Second London Confession ch. 29 and
-Schleitheim art. 1 could not be had), so there is no Baptist bundle; Luther's Large
+**Not read.** Schleitheim art. 1; Luther's Large
 Catechism, which is where the Lutheran account of an infant's faith stands; the
 *Formula of Concord*; Calvin, *Institutes* IV.15–16; Zwingli on baptism; Augustine
 (*On baptism, against the Donatists*, the letters on infants); Aquinas III q.66–69; Cyprian
@@ -67,6 +68,12 @@ Council of Carthage (418); Orthodox liturgy, chrismation and the baptism of desi
 - **Orthodox.** Dositheus 16: “of the highest necessity”; infants need it because of
   “original sin”; “the faith of those that bring them” (Justin, as cited); the baptizer in
   an emergency must be “Orthodox, and has the proper intention”.
+- **Baptist.** Second London 29.1: baptism is “a sign” of fellowship with Christ, of
+  engrafting and remission; 29.2: those who profess repentance and faith “are the only proper
+  subjects”; 29.4: immersion is necessary to its due administration. Chapters 28–29 do not
+  say that baptism is necessary to salvation.
+- **Wesleyan.** Article XVII: baptism is “a sign of regeneration or the new birth”, and the
+  baptism of young children “is to be retained”.
 - **Tertullian and Cyprian.** Tertullian counsels delay, especially for infants and the
   unmarried, and warns of the sponsors' danger. Cyprian's council refuses to wait for the
   eighth day: no one is to be kept from grace, and an infant “has not sinned, except” in

@@ -73,7 +73,8 @@ def Reformed (d : Doctrine) : Prop :=
 /-- Zwingli, and the Baptist Confession 30.5–7 on the elements: the bread remains, the
 words are figurative, the body is not given. Baptist 30.7 has the worthy receivers feed
 on Christ "really and indeed, yet ... spiritually", which is closer to the Reformed
-bundle; only Zwingli is taken here. -/
+bundle; so only Zwingli is taken here and the Baptist bundle is
+separate. -/
 def Memorialist (d : Doctrine) : Prop :=
   d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.wordsLiteral ∧
     ¬ d.givesBodyToFaith
@@ -85,6 +86,14 @@ words are literal is not addressed. -/
 def Wesleyan (d : Doctrine) : Prop :=
   d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.unbelieversReceiveBody ∧
     d.givesBodyToFaith
+
+/-- Second London Baptist Confession 30.4-8: the bread remains, the names are used
+"figuratively", Christ is "not corporally or carnally, but spiritually present to the faith of
+believers", who "really and indeed" feed on him; the ungodly cannot partake; reserving the
+elements is contrary to the institution. -/
+def Baptist (d : Doctrine) : Prop :=
+  d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.unbelieversReceiveBody ∧
+    ¬ d.persistsAfterUse ∧ ¬ d.wordsLiteral ∧ d.givesBodyToFaith
 
 /-- Each bundle is consistent: there is a doctrine that satisfies it. -/
 theorem all_consistent :

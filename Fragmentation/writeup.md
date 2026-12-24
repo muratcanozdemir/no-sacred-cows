@@ -6,7 +6,7 @@ the table of atoms (`Fragmentation/Table.lean`), and no theologian has reviewed 
 
 ### The count (`Fragmentation/Roots.lean`)
 
-There are 22 atoms on which two traditions' documents disagree, in justification, baptism, the
+There are 23 atoms on which two traditions' documents disagree, in justification, baptism, the
 eucharist, predestination and the Trinity, and on whether
 scripture suffices. A *root* is a yes or no for each tradition; it
 *expresses* an atom if the atom's answer, wherever the documents give one, is the root's value or
@@ -14,14 +14,14 @@ its negation.
 
 | Result | Theorem |
 |---|---|
-| Six atoms, no two expressible by one root: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons | `clique_incompatible` |
-| Any family of roots that expresses every atom has at least six | `at_least_six` |
-| Six roots express every atom | `six_suffice`, `exactly_six` |
+| Seven atoms, no two expressible by one root: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons, infant baptism | `clique_incompatible` |
+| Any family of roots that expresses every atom has at least seven | `at_least_seven` |
+| Seven roots express every atom | `seven_suffice`, `exactly_seven` |
 
-**Verdict: proved, on the table.** At least six independent premises are needed, and six are
-enough.
+**Verdict: proved, on the table.** At least seven independent premises are needed, and seven
+are enough.
 
-### What the six are called
+### What the seven are called
 
 | Root | Atoms it expresses | Texts |
 |---|---|---|
@@ -31,9 +31,10 @@ enough.
 | Signs give what they signify, to faith at least | the supper gives the body to faith (only Zwingli denies it) | Belgic 35, Westminster XXIX, Methodist Article XVIII |
 | How causes are counted among the persons | persons differ by relation only; one cause for each person | Aquinas I.36.2; Photios; *Tomus* 1285 |
 | The body is given spiritually only | not at the altar, not by the mouth, not to unbelievers, words not literal | Belgic 35, Westminster XXIX.7, Methodist Article XVIII |
+| Infants are baptized (only the Baptist denies it) | infant baptism | Second London 29.2 against Westminster XXVIII.4 |
 
 **Verdict: needs a premise.** Calling the atoms of one root a single principle is ours. The
-proofs do not need it: the count of six is on the table alone, and its six incompatible atoms all
+proofs do not need it: the count of seven is on the table alone, and its seven incompatible atoms all
 have a text linking them to their root.
 
 ### No single ladder (`not_a_ladder`, `cells_read`)
@@ -47,27 +48,29 @@ On the four roots that divide the western traditions, every cell is read from a 
 | Lutheran | yes | yes | no | no |
 | Reformed | yes | yes | yes | yes |
 
-The Reformed hold everything the others hold. The Wesleyan and the Lutheran each hold something the
+Among these four the Reformed hold everything the others hold. The Wesleyan and the Lutheran each hold something the
 other does not: Wesley's Articles give the body in the supper "only after a heavenly and spiritual
 manner", with the Reformed, and the Lutheran confessions put it at the altar, while on conversion
 it is the Lutheran who stands with the Reformed. The Catholic and the Orthodox differ on none of
 the four.
 
+The Baptist answers all four as the Reformed do, and the signs root too, and is parted from them
+by infant baptism alone (`baptist_reformed`).
+
 ### The rule of faith (`scripture_not_will`, `scripture_with_reckoning`)
 
 That scripture suffices is a separate matter from who converts the will: the Wesleyan holds the
-first and denies that the will is passive. On the five traditions read it goes exactly with the
+first and denies that the will is passive. On the six traditions read it goes exactly with the
 first root, reckoned righteousness. No text read says that either follows from the other.
 
 **Verdict: needs a premise.**
 
 ### A decision tree (`Fragmentation/Tree.lean`)
 
-Six yes-or-no answers, one for each root, fit at most one of the six positions
+Seven yes-or-no answers, one for each root, fit at most one of the seven positions
 (`fits_unique`), and answers that fit a position reach it (`classify_complete`). A mixture no
 document holds is not forced onto the nearest one (`classify_sound`,
-`unreckoned_alone_unplaced`). It sorts only the positions read; a Baptist, whose confession is not
-in the table, would not be told apart.
+`unreckoned_alone_unplaced`). It sorts only the positions read.
 
 ### What it does not say
 
@@ -81,8 +84,8 @@ in the table, would not be told apart.
 ## Limits
 
 - The count is a minimum on the documents read. A new cell can show that two atoms one root
-  expressed cannot share it, so more reading can raise the number, and cannot lower it below six.
-- The Wesleyan baptism cells are open, the Memorialist cells Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
+  expressed cannot share it, so more reading can raise the number, and cannot lower it below seven.
+- Apart from infant baptism the Wesleyan and Baptist baptism cells are open. The Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
   Trinitarian split; the Protestant bundles are silent.
 - Which atoms a tradition's bundle includes is our reading, and the table is kept in step with the
   bundles by theorems (`J_cath` and the others) in one direction only: the bundle gives the table's
