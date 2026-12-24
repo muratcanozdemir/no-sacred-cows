@@ -33,5 +33,40 @@
   "title": "The division by modality and the division by cause are two",
   "thm": "uncaused_iff_necessary_in_itself",
   "note": "That Avicenna's possible is first a modality of the essence is standard (Ibn Sina scholarship); that the Najāt version reads it causally and needs two bridge premises was not looked for."
+ },
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "The argument for an independent being fails if parts cause wholes",
+  "thm": "argument_a_needs_transfer",
+  "note": "Morvarid (2022) presents this as the many-to-one objection."
+ },
+ {
+  "prop": "5a1",
+  "status": "unsearched",
+  "title": "Simplicity follows only if wholes come from their parts",
+  "thm": "simplicity_needs_parts_first",
+  "note": "That priority monism is a countermodel was not looked for in the literature on the Healing."
+ },
+ {
+  "prop": "5a2",
+  "status": "known",
+  "title": "Necessary beings with natures",
+  "thm": "quiddity_needs_cause",
+  "note": "Adamson raises forms and numbers as necessary existents that are not God."
+ },
+ {
+  "prop": "5a3",
+  "status": "known",
+  "title": "Immaterial does not give thinking",
+  "thm": "intellect_needs_subsisting_intelligible_to_think",
+  "note": "Adamson notes the step uses premises from the psychology and that blue is a colour and not every colour is blue."
+ },
+ {
+  "prop": "5a4",
+  "status": "unsearched",
+  "title": "Pure good: in itself or in act",
+  "thm": "pure_good_needs_in_itself_reading",
+  "note": "Not looked for."
  }
 ]

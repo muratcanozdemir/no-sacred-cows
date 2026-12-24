@@ -87,5 +87,49 @@
   "uses": [
    "1a4"
   ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   9
+  ],
+  "claim": "The necessary existent has no parts.",
+  "quote": "it would be necessary through them",
+  "uses": [
+   "1a4"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   10
+  ],
+  "claim": "The necessary existent has no quiddity beyond being.",
+  "quote": "Everything that has a quiddity which is not being (anniyya) is caused",
+  "uses": [
+   "1a4"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   11
+  ],
+  "claim": "The necessary existent is an intellect that thinks itself.",
+  "quote": "what is like this intellects itself",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "5a4",
+  "paras": [
+   12
+  ],
+  "claim": "What necessarily exists through itself is pure good.",
+  "quote": "Whatever necessarily exists through itself is pure good",
+  "uses": [
+   "1a4"
+  ]
  }
 ]

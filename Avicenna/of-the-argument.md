@@ -11,13 +11,17 @@ and repairs with their sources.
 | § | Verdict | Note | Theorems |
 |---|---|---|---|
 | Najāt.1 | premise | The division of whatever exists into necessary and possible in itself is excluded middle. The argument then reads possible as caused and necessary as uncaused, and each half of that identification is a premise: a thing that might not have been can lack a cause, and a thing necessary in itself can have one. | `division`, `uncaused_iff_necessary_in_itself`, `needs_possible_caused`, `needs_necessary_uncaused` |
-| Najāt.2 | premise | A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members. | `needs_one_cause`, `circle_refutes_one_cause` |
+| Najāt.2 | premise | A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members. Morvarid's reconstruction of the argument for an independent being uses instead that whatever causes a whole causes its parts; parts that cause the whole they make refute that. | `needs_one_cause`, `circle_refutes_one_cause`, `some_thing_uncaused`, `argument_a_needs_transfer` |
 | Najāt.3 | follows | A cause of the whole causes each member, itself included. | `no_member_causes_whole`, `cause_is_outside` |
 | Najāt.4 | follows | Valid from the two premises, and no premise against an infinite regress is used. | `necessary_exists`, `finite_needs_no_totality` |
 | Ishārāt.1 | premise | It needs that the cause is one thing. All the units together cause all the units, and no unit is preferred to another. | `plural_cause_needs_no_outside` |
 | ʿArshiyya.1 | premise | It needs that a thing exists only if its series of causes is complete. That the cause of existence exists along with the effect puts the whole chain in existence at once; this does not stop an endless chain, and finitely many things at once is a further premise. | `needs_realisation`, `possibles_terminate`, `endless_chain_coexists`, `necessary_among_coexisting` |
 | Nature.1 | premise | It needs that causes necessitate. With a necessary first cause, everything it leads to is then in every world. | `contingency_needs_unnecessitating`, `effects_in_every_world` |
 | Nature.2 | restates | That necessity is what makes the thing the one it is says that there is one. Lack of a cause does not by itself give it. | `uniqueness_needs_individuation`, `one_necessary_of_individuation` |
+| Attributes.1 | premise | Follows if a whole is necessary through its parts. If the whole comes first and the parts are from it, an uncaused whole may have parts. | `necessary_is_simple`, `simplicity_needs_parts_first` |
+| Attributes.2 | premise | Follows if whatever has a nature beyond being is caused. A form or a number that has a nature and no cause is excluded by the premise and not by an argument. | `necessary_has_no_quiddity`, `quiddity_needs_cause` |
+| Attributes.3 | premise | Needs that what subsists by itself and is intelligible also thinks. A form that subsists and is intelligible does not think unless the premise says so. | `first_is_intellect`, `intellect_needs_subsisting_intelligible_to_think` |
+| Attributes.4 | premise | If suffering absence means that there is a way things could be in which the thing is not, only what exists in every world is pure good. If it means being absent at some time in the actual world, what is possible in itself but everlastingly caused is as good. | `pure_good_is_necessary`, `pure_good_needs_in_itself_reading` |
 
 ## Premises, repairs and sources
 
@@ -30,3 +34,7 @@ What was read for each source is in `literature.md`.
 | Ishārāt.1 | If there are possible things, one thing gives existence to all of them together. | Ishārāt IV.12, which argues for an external cause; Hume (Dialogues IX) denies it. Related: al-Ghazali's Incoherence, against the philosophers on endless causes, read here only at second hand. |
 | ʿArshiyya.1 | A thing exists only if it is uncaused or some cause of it already exists, with no endless going back. | ʿArshiyya, “that is impossible”; related: Aristotle, Metaphysics II.2. |
 | Nature.1 | Wherever a cause exists, its effect does. | Najāt, that the possible must become necessary through its cause. al-Ghazali rejects necessary connection (Tahafut, discussion 17), at second hand. |
+| Attributes.1 | If a thing has parts, they are prior to it and give rise to it. | Ishārāt IV.21, as quoted in Adamson (read). That the same step serves for uniqueness and for simplicity is Adamson's point, taken from the Healing, not read in the original. |
+| Attributes.2 | Whatever has a quiddity that is not being is caused. | Healing VIII.4.11, as quoted in Adamson (read). |
+| Attributes.3 | Whatever is an intelligible form and subsists by itself also thinks. | Ishārāt III.22, as quoted in Adamson (read). Adamson notes it comes from Avicenna's psychology. |
+| Attributes.4 | What is possible in itself suffers absence in itself, so is not pure good. | Najāt, as quoted in Adamson (read). |

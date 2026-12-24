@@ -39,5 +39,45 @@
   "source": "Ilāhiyyāt I.7 (as cited by the Stanford Encyclopedia article on Ibn Sina's metaphysics): the possible “in itself does not exist and therefore always receives existence from something else”, and independence and dependence correspond to necessity and non-necessity. The Arabic was not seen.",
   "cost": "Each half has a countermodel: a brute contingent that has no cause, and a thing necessary by its essence that has one.",
   "thm": "needs_possible_caused"
+ },
+ {
+  "title": "A whole is necessary through its parts",
+  "premise": "If a thing has parts, they are prior to it and give rise to it.",
+  "props": [
+   "5a1"
+  ],
+  "source": "Ishārāt IV.21, as quoted in Adamson (read). That the same step serves for uniqueness and for simplicity is Adamson's point, taken from the Healing, not read in the original.",
+  "cost": "A whole that is prior to its parts, as in priority monism, is uncaused and has them.",
+  "thm": "simplicity_needs_parts_first"
+ },
+ {
+  "title": "A nature beyond being is caused",
+  "premise": "Whatever has a quiddity that is not being is caused.",
+  "props": [
+   "5a2"
+  ],
+  "source": "Healing VIII.4.11, as quoted in Adamson (read).",
+  "cost": "It sets aside Platonic forms and numbers as necessary beings with natures; Adamson raises them against the proof.",
+  "thm": "quiddity_needs_cause"
+ },
+ {
+  "title": "What subsists by itself and is intelligible thinks",
+  "premise": "Whatever is an intelligible form and subsists by itself also thinks.",
+  "props": [
+   "5a3"
+  ],
+  "source": "Ishārāt III.22, as quoted in Adamson (read). Adamson notes it comes from Avicenna's psychology.",
+  "cost": "A form that subsists by itself, if there is one, is intelligible and does not think.",
+  "thm": "intellect_needs_subsisting_intelligible_to_think"
+ },
+ {
+  "title": "Possible in itself suffers absence",
+  "premise": "What is possible in itself suffers absence in itself, so is not pure good.",
+  "props": [
+   "5a4"
+  ],
+  "source": "Najāt, as quoted in Adamson (read).",
+  "cost": "It reads absence as absence in some world; the celestial intellects, possible in itself and everlasting, are not absent in the actual world.",
+  "thm": "pure_good_needs_in_itself_reading"
  }
 ]
