@@ -49,6 +49,11 @@ written down there is little left to do; the content is in the premise.
   appearances can be conceived apart whether or not they are of one thing.
 - **Dreams** (`Minds.dream_passes`). A dreamer with no world can have any waking
   life's experiences for ever.
+- **Existence and imperfection** (`Obj5.nonexistent_not_imperfect`). On Gassendi's
+  objection that what does not exist is neither perfect nor imperfect, the
+  supremely perfect read as imperfect in no respect need not exist; and listing
+  properties of a nature needs that they are compatible
+  (`Obj5.listing_properties_needs_compatibility`).
 - **The nerves** (`D6.a15`, `D6.a15_best`). One signal for two causes: no reading
   is right for both, and the usual cause is the best reading. This needs nothing
   added.
@@ -63,7 +68,7 @@ showing that it is needed.
 
 Descartes answers many of these in the Objections and Replies; his
 Replies to the first six sets were read, in Haldane and Ross, with the
-objections except Gassendi's, but not divided into arguments, and of the seventh
+objections, Gassendi's on the fifth Meditation only, but not divided into arguments, and of the seventh
 set only the basket of apples. The translation is Veitch's; the Latin was
 spot-checked and the French not read.
 The models are small. Those named above are built from how something behaves or
