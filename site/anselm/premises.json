@@ -48,5 +48,65 @@
   "source": "Proslogion IV, read in Latin (“aliter cum id ipsum quod res est intelligitur”), with Deane's translation.",
   "cost": "For what cannot be so thought, this premise is the conclusion.",
   "thm": "bridge_is_the_conclusion"
+ },
+ {
+  "title": "What exists at one world is open back",
+  "premise": "The worlds open from one are open back to it, and the unsurpassed, if it exists at a world, exists at every world open from it.",
+  "props": [
+   "4a4"
+  ],
+  "source": "Anselm, Reply I, read in Latin: “quidquid cogitari potest et non est; si esset, posset vel actu vel intellectu non esse”. The reading with worlds is Malcolm's and Hartshorne's, cited at second hand.",
+  "cost": "Symmetry makes what is possible and what is necessary the same for every world; a defender of weaker logics will not grant it.",
+  "thm": "modal_reply_needs_symmetry"
+ },
+ {
+  "title": "Whatever has no beginning, end or parts cannot be thought not to be",
+  "premise": "What has no beginning, no end and no parts cannot be conceived not to exist.",
+  "props": [
+   "4a5"
+  ],
+  "source": "Anselm, Reply IV, read in Latin: “illa quippe omnia et sola possunt cogitari non esse, quae initium, aut finem, aut partium habent coniunctionem”.",
+  "cost": "It says whatever is plain exists necessarily, which is a premise about the world and not about what one can think.",
+  "thm": "sola_needs_necessity"
+ },
+ {
+  "title": "What is conceived is what exists",
+  "premise": "What is conceived as unable to fail to be is unable to fail to be.",
+  "props": [
+   "4a6"
+  ],
+  "source": "Anselm, Reply IX, read in Latin: “quapropter necesse est esse quod cogitat; quia quidquid non esse potest, non est quod cogitat”.",
+  "cost": "For the unsurpassed it is the conclusion itself, once existence goes with being unable to fail to be.",
+  "thm": "ix_needs_factivity"
+ },
+ {
+  "title": "Perfections fit together",
+  "premise": "Whatever lacks a perfection can be thought together with it and with all its other perfections, and having one more is greater.",
+  "props": [
+   "5a1"
+  ],
+  "source": "Anselm, Proslogion V and Reply X, read in Latin: “quidquid melius est esse quam non esse”.",
+  "cost": "It is Leibniz's objection to Descartes, raised against Anselm: if two perfections exclude each other, nothing is unsurpassed. Chapters VI to XI are Anselm's attempts to show that the apparent conflicts are not real.",
+  "thm": "perfection_needs_fit"
+ },
+ {
+  "title": "Mercy is the effect, not the feeling",
+  "premise": "Being merciful is relieving the wretched, not being moved by their misery.",
+  "props": [
+   "5a2"
+  ],
+  "source": "Anselm, Proslogion VIII, read in Latin: “misericors secundum nos, et non es secundum te”.",
+  "cost": "Then the feeling that made mercy better to have than not to have is not what is ascribed.",
+  "thm": "merciful_impassible_refutes"
+ },
+ {
+  "title": "Justice is what befits the supremely good",
+  "premise": "Sparing the wicked is just if it befits the supremely good, even if they do not deserve it.",
+  "props": [
+   "5a3"
+  ],
+  "source": "Anselm, Proslogion X, read in Latin: “non quia illorum meritis, sed quia bonitati tuae condecens est”.",
+  "cost": "A second measure of justice beside desert. Applied to unequal treatment of equally wicked persons, it does not give a reason, which XI admits.",
+  "thm": "fit_not_desert"
  }
 ]

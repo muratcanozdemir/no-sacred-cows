@@ -121,5 +121,71 @@
   "uses": [
    "1a2"
   ]
+ },
+ {
+  "id": "4a4",
+  "paras": [
+   10
+  ],
+  "claim": "If the unsurpassed existed it could not fail to be, so what can be conceived and does not exist is not it.",
+  "quote": "its non-existence, either in reality or in the understanding, would be possible",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "4a5",
+  "paras": [
+   11
+  ],
+  "claim": "Only what has a beginning, an end or parts can be conceived not to exist.",
+  "quote": "neither beginning nor end nor composition of parts",
+  "uses": [
+   "2a1"
+  ]
+ },
+ {
+  "id": "4a6",
+  "paras": [
+   12
+  ],
+  "claim": "Whoever conceives the unsurpassed conceives what cannot fail to be, so what he conceives exists.",
+  "quote": "what he conceives of must exist",
+  "uses": [
+   "2a1"
+  ]
+ },
+ {
+  "id": "5a1",
+  "paras": [
+   13
+  ],
+  "claim": "The unsurpassed has every perfection: whatever it is better to be than not to be.",
+  "quote": "whatever it is better to be than not to be",
+  "uses": [
+   "1a1"
+  ]
+ },
+ {
+  "id": "5a2",
+  "paras": [
+   14
+  ],
+  "claim": "God is merciful and impassible, merciful as we feel it and not as he feels.",
+  "quote": "we experience the effect of compassion",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "5a3",
+  "paras": [
+   15
+  ],
+  "claim": "Sparing the wicked is just because it befits the supremely good, not because it is deserved.",
+  "quote": "compatible with thy goodness",
+  "uses": [
+   "5a1"
+  ]
  }
 ]
