@@ -66,5 +66,34 @@
   "uses": [
    "2a2"
   ]
+ },
+ {
+  "id": "4a1",
+  "paras": [
+   9
+  ],
+  "claim": "If what is so of a thing is necessarily so, every compatible system of properties has a thing.",
+  "quote": "for every compatible system of properties there is a thing",
+  "uses": []
+ },
+ {
+  "id": "4a2",
+  "paras": [
+   10
+  ],
+  "claim": "If a perfect being is possible and could not exist contingently, it exists.",
+  "quote": "perfection could not exist contingently",
+  "uses": []
+ },
+ {
+  "id": "4a3",
+  "paras": [
+   11
+  ],
+  "claim": "The necessity of a positive property is positive: positive properties are necessarily positive.",
+  "quote": "the necessity of a positive property is positive",
+  "uses": [
+   "1a1"
+  ]
  }
 ]

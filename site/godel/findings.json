@@ -33,5 +33,26 @@
   "title": "Dropping completeness avoids the collapse",
   "thm": "no_collapse",
   "note": "Anderson (1990), Anderson and Gettings (1996) and Fitting (2002) change axioms or definitions to avoid Sobel's collapse; this reconstruction and its small model are not taken from them."
+ },
+ {
+  "prop": "4a2",
+  "status": "known",
+  "title": "The proof needs only a symmetric frame",
+  "thm": "hartshorne_kb",
+  "note": "That the logic KB suffices is Benzmüller and Woltzenlogel Paleo's (2014); Kanckos and Lethen (2021) show why, from Gödel's notes, and Benzmüller (2026) confirms it in a Lean 4 port of the Isabelle theories."
+ },
+ {
+  "prop": "4a1",
+  "status": "known",
+  "title": "Rigidity of all properties overgenerates",
+  "thm": "rigid_everything_overgenerates",
+  "note": "Gödel calls it the inferior way; Sobel reads it as evidence that Gödel accepted the collapse, which Kanckos and Lethen argue misreads the translation of “Wesen”."
+ },
+ {
+  "prop": "4a3",
+  "status": "known",
+  "title": "Gödel's lifting of Proslogion II and III",
+  "thm": "a4_iff_possibly_positive",
+  "note": "Kanckos and Lethen, section 6. That the two lifted forms are equivalent in KB with the first axiom is theirs; checked here."
  }
 ]
