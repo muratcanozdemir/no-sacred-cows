@@ -121,5 +121,81 @@
   "uses": [
    "5a1"
   ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   6
+  ],
+  "claim": "An endless regress of causes is impossible per se and not impossible per accidens.",
+  "quote": "it is not impossible to proceed to infinity “accidentally”",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   7
+  ],
+  "claim": "Infinitely many movers, all moved while they move, would be moved together in a finite time, which is impossible.",
+  "quote": "all those infinites are moved in a finite time",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "6a3",
+  "paras": [
+   8
+  ],
+  "claim": "If the movers go back without end, all are instrumental and nothing is moved.",
+  "quote": "there will be nothing as a principal mover",
+  "uses": [
+   "1a2"
+  ]
+ },
+ {
+  "id": "6a4",
+  "paras": [
+   9
+  ],
+  "claim": "Contrary things keep one order always or for the most part only under someone’s government.",
+  "quote": "except under someone’s government",
+  "uses": [
+   "5a1"
+  ]
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   10
+  ],
+  "claim": "Existence is other than essence in whatever can be understood without knowing that it exists.",
+  "quote": "I can understand what a man is or what a phoenix is and nevertheless not know whether either has existence in reality",
+  "uses": []
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   11
+  ],
+  "claim": "A thing that is its own existence cannot be other than one.",
+  "quote": "cannot be other than one",
+  "uses": [
+   "7a1"
+  ]
+ },
+ {
+  "id": "7a3",
+  "paras": [
+   12
+  ],
+  "claim": "What has existence other than its essence has it from another, and the series ends in what is existence only.",
+  "quote": "everything the existence of which is other than its own nature has existence from another",
+  "uses": [
+   "7a1",
+   "1a2"
+  ]
  }
 ]

@@ -40,5 +40,54 @@
   "title": "The participation principle needs a bearer, which the second way's premise supplies",
   "thm": "bearer_from_derivation",
   "note": "That the fourth way depends on the second through participation is a familiar reading; the countermodel was not looked for."
+ },
+ {
+  "prop": "6a1",
+  "status": "known",
+  "title": "The regress that is impossible is the one ordered per se",
+  "thm": "per_accidens_regress_not_excluded",
+  "note": "Aquinas's own distinction, in the article read; its role in the second way is standard in the commentaries, second hand."
+ },
+ {
+  "prop": "6a2",
+  "status": "unsearched",
+  "title": "Infinitely many bodies need not make an infinite body",
+  "thm": "infinitely_many_bodies_finite_body_needs_least_size",
+  "note": "The first reason of I.13 passes from infinitely many movers to one infinite body; that this needs a least size was not looked for in the literature."
+ },
+ {
+  "prop": "6a3",
+  "status": "unsearched",
+  "title": "An endless instrumental series breaks no stated rule",
+  "thm": "instrumental_regress_needs_source",
+  "note": "That the instrumental argument restates the premise that action has a source was not looked for."
+ },
+ {
+  "prop": "6a4",
+  "status": "unsearched",
+  "title": "Contrary tendencies can reach one order without a further governor",
+  "thm": "order_without_governor_needs_governor",
+  "note": "The reply that natures themselves direct is Aquinas's own (Summa I.103); here the point is that the premise, read so, adds nothing. Not looked for in the literature."
+ },
+ {
+  "prop": "7a1",
+  "status": "known",
+  "title": "The argument for the real distinction needs transparent essences",
+  "thm": "real_distinction_needs_transparency",
+  "note": "The epistemic form of the argument is discussed in the secondary literature on De ente (second hand); that it needs transparency was not checked against it."
+ },
+ {
+  "prop": "7a2",
+  "status": "unsearched",
+  "title": "Uniqueness of pure being needs the three ways to be all",
+  "thm": "uniqueness_needs_only_three_ways",
+  "note": "Not looked for."
+ },
+ {
+  "prop": "7a3",
+  "status": "known",
+  "title": "The causal step needs a ground that is not efficient",
+  "thm": "formal_ground_needs_efficient_only",
+  "note": "That Aquinas restricts the denial to efficient causes is in the Latin (“dico sicut a causa efficiente”)."
  }
 ]
