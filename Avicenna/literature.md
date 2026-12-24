@@ -1,4 +1,4 @@
-# Literature survey: Avicenna, the proof of the Necessary Existent (20 December 2026)
+# Literature survey: Avicenna, the Necessary Existent and its attributes (24 December 2026)
 
 Not systematic: a few web searches and the sources below, nothing borrowed or
 paid for. “Full” means the text was read, “part” the relevant sections,
@@ -15,6 +15,16 @@ The handout was read in full. The books themselves were not obtained, so the
 passages are as the handout gives them, and no page numbers are cited. The
 Arabic was not consulted.
 
+Added: Peter Adamson, “From the necessary existent to God”
+([chapter 9 of *Interpreting Avicenna*](https://traditionalhikma.com/wp-content/uploads/2018/11/From-the-Necessary-Existent-to-God-Adamson.pdf)),
+read in full. It quotes in translation, with section numbers, the *Healing*
+(Marmura), the *Ishārāt* (Inati; Mayer) and the *Najāt* (McGinnis and Reisman) on
+uniqueness, simplicity, the absence of quiddity, intellect and goodness. Those
+passages are used here as Adamson gives them; the *Metaphysics of the Healing* was
+looked for and found only as unauthorised copies, which were not used. Also read:
+Morvarid's reconstruction of the argument for an independent being (the section
+from the dichotomy to argument A and the principle-of-sufficient-reason versions).
+
 ## Readings of the contested points
 
 - **Infinite regress.** The *Najāt* and *Ishārāt* versions treat the whole
@@ -27,6 +37,14 @@ Arabic was not consulted.
 - **What “necessary” and “possible” mean.** Morvarid distinguishes several
   readings, giving several arguments. Here “possible” is read as “caused”,
   following the *ʿArshiyya*'s opening division.
+
+- **Attributes.** Adamson: positive attributes come from the rule that an attribute
+  is existence together with a negation or a relation, and most of the negations
+  (one, simple, no genus, intellect) rest on being uncaused, the relations on being
+  a cause. He notes that the step to intellect uses premises from the psychology and
+  that forms or numbers, if necessary, would be necessary existents that are not
+  God. Al-Ghazālī, al-Rāzī and al-Shahrastānī on necessity and existence, second hand
+  through Adamson.
 
 ## What is already known
 
