@@ -237,7 +237,10 @@
  "2a7": {
   "v": "follows",
   "note": "Explanations use only figure and motion, which he has argued are ideas.",
-  "thm": ["explained_without_matter", "phenomena_without_bodies"]
+  "thm": [
+   "explained_without_matter",
+   "phenomena_without_bodies"
+  ]
  },
  "2a8": {
   "v": "premise",
@@ -293,7 +296,10 @@
  "4a1": {
   "v": "follows",
   "note": "From §1 and §25.",
-  "thm": ["nothing_hidden_in_ideas", "nothing_hidden"]
+  "thm": [
+   "nothing_hidden_in_ideas",
+   "nothing_hidden"
+  ]
  },
  "4a2": {
   "v": "follows",
@@ -426,7 +432,10 @@
  "0a8": {
   "v": "follows",
   "note": "From general names standing for many particulars that differ.",
-  "thm": ["no_one_settled_idea", "definition_fits_many"]
+  "thm": [
+   "no_one_settled_idea",
+   "definition_fits_many"
+  ]
  },
  "0a9": {
   "v": "follows",
@@ -449,6 +458,28 @@
    "omission_needs_no_particular",
    "omission_is_attention",
    "any_go_between_can_be_dropped"
+  ]
+ },
+ "6a1": {
+  "v": "premise",
+  "note": "That it is perceived as one sensation does not make the heat and the pain one quality: a sensation with a degree of heat and a tone has the two as different aspects of it.",
+  "thm": [
+   "one_sensation_needs_one_quality"
+  ]
+ },
+ "6a2": {
+  "v": "premise",
+  "note": "Pain in the mind gives heat in the mind only for the degrees that are pain, unless a quality has one status at every degree, which the First Dialogue presses and Hylas gives up.",
+  "thm": [
+   "all_degrees_in_mind",
+   "degrees_needs_same_status"
+  ]
+ },
+ "6a3": {
+  "v": "premise",
+  "note": "If warmth is a pleasure it is in the mind with the pain; if it is an indolence nothing puts it there.",
+  "thm": [
+   "warmth_in_mind_needs_pleasure"
   ]
  }
 }

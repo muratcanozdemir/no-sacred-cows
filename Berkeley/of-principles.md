@@ -42,6 +42,9 @@ shared quality, is the conclusion against matter in another form.
 | I.23 | premise | Needs that I produce nothing except by willing it knowingly, and that each idea has a cause. | `unwilled_needs_all_willing`, `uncaused_needs_a_premise`, `owned_not_caused` |
 | I.24 | premise | A cause for each idea is not one cause for all, and nor is a common cause for every two. It needs that order has a single author. | `each_caused_not_one_cause`, `pairwise_common_not_common` |
 | I.25 | open | Only that vividness does not settle which ideas are real. Not that order and coherence do. | `marks_do_not_settle_reality` |
+| Dial. I.1 | premise | That it is perceived as one sensation does not make the heat and the pain one quality: a sensation with a degree of heat and a tone has the two as different aspects of it. | `one_sensation_needs_one_quality` |
+| Dial. I.2 | premise | Pain in the mind gives heat in the mind only for the degrees that are pain, unless a quality has one status at every degree, which the First Dialogue presses and Hylas gives up. | `all_degrees_in_mind`, `degrees_needs_same_status` |
+| Dial. I.3 | premise | If warmth is a pleasure it is in the mind with the pain; if it is an indolence nothing puts it there. | `warmth_in_mind_needs_pleasure` |
 
 ## Premises, repairs and sources
 
@@ -65,3 +68,6 @@ What was read for each source is in `literature.md`.
 | I.21 | Each idea that arises or changes has a cause. | Principles §26. Related: the principle of sufficient reason, as in Descartes, Spinoza and Leibniz. |
 | I.23 | Each idea that arises or changes has a cause. | Principles §26. Related: the principle of sufficient reason, as in Descartes, Spinoza and Leibniz. |
 | I.24 | Ideas in regular order are all produced by one spirit. | Principles §146, from harmony and correspondence. |
+| Dial. I.1 | What is perceived as one simple sensation is one quality, so heat and pain are identical. | Three Dialogues I, read in Gutenberg 4724. |
+| Dial. I.2 | If a degree of heat exists only in a mind, so does every other degree. | Three Dialogues I (Philonous's pressure on Hylas). |
+| Dial. I.3 | A gentle degree of heat is a pleasure, not an indolence. | Three Dialogues I (Hylas calls it indolence). |
