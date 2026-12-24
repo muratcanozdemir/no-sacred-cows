@@ -15,7 +15,7 @@ The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
 Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
-The doctrines: justification, Catholic and Lutheran; the Trinity; the Eucharist; and baptism.
+The doctrines: justification, Catholic and Lutheran; the Trinity; the Eucharist; baptism; and predestination and free will.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
@@ -71,6 +71,15 @@ Small Catechism, Heidelberg and Westminster, Dositheus, Tertullian and Cyril.
 Results: `Baptism/writeup.md`; texts and what was read: `Baptism/literature.md`
 (primary texts only); page: `theology/baptism/`. Not read: the Baptist confessions,
 the Large Catechism, Calvin, Augustine, Cyprian's letters.
+
+## Predestination and free will
+
+Whether foreknowledge, the decree and the creature's freedom can hold together:
+Boethius, Augustine, Aquinas, Trent session 6, the Westminster Confession, the Canons of
+Dort, the Formula of Concord and Dositheus. Results: `Predestination/writeup.md`;
+texts and what was read: `Predestination/literature.md` (primary texts only); page:
+`theology/predestination/`. Not read: any Arminian document, Molina, Luther's *Bondage of
+the Will*, Calvin, Augustine on grace.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 

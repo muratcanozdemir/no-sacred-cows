@@ -374,6 +374,8 @@ def home():
 <p>What “this is my body” says, where the body is, and whether the bread remains: five traditions in their own documents.</p>
 <h2><a href="theology/baptism/">Baptism</a></h2>
 <p>What baptism gives, what faith has to do with it, and who may be baptized: four traditions in their own documents.</p>
+<h2><a href="theology/predestination/">Predestination and free will</a></h2>
+<p>Foreknowledge, the decree, election and the freedom of the will: four traditions in their own documents.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

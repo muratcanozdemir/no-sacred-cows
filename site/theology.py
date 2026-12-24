@@ -15,6 +15,7 @@ def build(site):
     build_trinity(site)
     build_eucharist(site)
     build_baptism(site)
+    build_predestination(site)
 
 
 def build_trinity(site):
@@ -193,6 +194,63 @@ def build_baptism(site):
     (out / "index.html").write_text(site.page("Baptism", body, 2, "", nav, foot), encoding="utf-8")
 
 
+def build_predestination(site):
+    here = site.ROOT / "site" / "theology" / "predestination"
+    rows = json.loads((here / "results.json").read_text(encoding="utf-8"))
+    thms = site.theorems("Predestination")
+    for r in rows:
+        for t in r["thms"]:
+            assert t in thms, t
+    out = site.OUT / "theology" / "predestination"
+    out.mkdir(parents=True, exist_ok=True)
+    nav = (f'<a href="../../theology/">Theology</a> <a href="./">Predestination and free will</a> '
+           f'<a href="{site.REPO}">Source</a>')
+    foot = ('<span>English texts, listed with what was read. Not reviewed by a theologian.</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/Predestination/literature.md">What was read</a>')
+    tables = ""
+    for key, title in (("foreknowledge", "Does God's foreknowledge make the future necessary?"),
+                       ("sovereignty", "Can the decree fix everything and the will be free?"),
+                       ("election", "Who is elected, and why?"), ("traditions", "Where the traditions part")):
+        lines = ""
+        for r in (r for r in rows if r["section"] == key):
+            links = ""
+            for t in r["thms"]:
+                x = thms[t]
+                url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+                links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                          f'<a href="{url}">{escape(t)}</a></details>')
+            lines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                      f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+        tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
+                   f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
+    body = f"""<h1>Predestination and free will.</h1>
+<p class="lead">Whether God's foreknowledge, His decree and the creature's freedom can hold together, tried in Lean on the texts of five traditions.</p>
+<div class="prose">
+<h2>What it comes to</h2>
+<ul>
+<li><strong>Infallible foreknowledge makes the event necessary only if it is fixed beforehand.</strong> Boethius's two necessities and Aquinas's reply to the objection are one move: “if He foreknows it, it will be” is necessary in every case, and the event is necessary only if the foreknowledge is already settled when it is made. Aquinas and Boethius deny that by putting God's knowing in an eternal present.</li>
+<li><strong>A decree that fixes every act leaves no room for “could have done otherwise, the decree being as it is”.</strong> Westminster III.1 and IX.1 are consistent if freedom is acting from one's own will, and Trent's canon 4 is consistent with them if “can refuse” is a power that reaches beyond what the decree leaves open.</li>
+<li><strong>God's will to save all, its being effective, and some being lost cannot all hold.</strong> Westminster takes the will that comes about to be a will for the elect, Dositheus makes the will depend on the creature's use of free will, and no document read denies that some are lost.</li>
+<li><strong>Dositheus and Westminster cannot both be right about why God elects.</strong> Dositheus 3 has election follow the foreseen use of free will, Westminster III.5 has it not. The Lutheran Epitome does not decide it.</li>
+<li><strong>Trent canon 17 and Westminster III.3 meet only given an identification.</strong> It is that being “foreordained to everlasting death” for sin is “predestined unto evil”.</li>
+</ul>
+<p><strong>Verdict: needs a premise.</strong> The proofs say what each choice costs; they do not say which is true.</p>
+</div>
+{tables}
+<div class="prose">
+<h2>Texts</h2>
+<p>In English: Boethius, <cite>Consolation</cite> V (H. R. James); Augustine, <cite>City of God</cite> V.9 (Dods); Aquinas, <cite>Summa</cite> I q.14 a.13 and q.19 a.8; Trent session 6 (chapters 12–13, canons 3–6, 15–17); the Westminster Confession III and IX; the Canons of Dort, Head I and Head III/IV art. 16; the Formula of Concord, Epitome XI; the Confession of Dositheus decree 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<h2>Limits</h2>
+<ul>
+<li>No Arminian document could be read, so there is no Arminian bundle, and Molina's <cite>Concordia</cite>, Luther's <cite>Bondage of the Will</cite>, Calvin's <cite>Institutes</cite> III.21–24 and Augustine on grace were not read. No Latin, Greek or German was read.</li>
+<li>The models say nothing of the difference between the will of precept and of decree beyond what is named, of limited atonement, of perseverance, or of middle knowledge.</li>
+<li>The bundles are our reading of the documents.</li>
+<li>Nothing here says whether any of these teachings is true.</li>
+</ul>
+</div>"""
+    (out / "index.html").write_text(site.page("Predestination and free will", body, 2, "", nav, foot), encoding="utf-8")
+
+
 def build_justification(site):
     here = site.ROOT / "site" / "theology" / "justification"
     claims = json.loads((here / "claims.json").read_text(encoding="utf-8"))
@@ -225,7 +283,9 @@ def build_justification(site):
 <h2><a href="eucharist/">The Eucharist</a></h2>
 <p>Catholic, Orthodox, Lutheran, Reformed and memorialist: what “this is my body” says, where the body is, and whether the bread remains.</p>
 <h2><a href="baptism/">Baptism</a></h2>
-<p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p></div>""", 1)
+<p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p>
+<h2><a href="predestination/">Predestination and free will</a></h2>
+<p>Catholic, Orthodox, Lutheran and Reformed: foreknowledge, the decree, election and the freedom of the will.</p></div>""", 1)
 
     tables = ""
     for direction, title in DIRECTIONS:
