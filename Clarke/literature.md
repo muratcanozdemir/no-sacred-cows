@@ -9,19 +9,27 @@ from another source named here or from general knowledge.
 
 Clarke wrote in English, so there is no translator.
 The 1705 lectures as reprinted in an early nineteenth-century edition,
-[scanned at archive.org](https://archive.org/details/adiscourseconce00butlgoog),
-propositions I to III read, VII quoted in the part used. Spelling and OCR errors
-are corrected by hand. Propositions IV to VI and VIII to XII are not formalised. The text of
-VI and VII was re-read in the same OCR scan; the argument of VII from the
-uniformity of absolute necessity is formalised in `Clarke/Place.lean`, and the
-reply to Leibniz it relies on is read from the correspondence below.
+[scanned at archive.org](https://archive.org/details/adiscourseconce00butlgoog).
+Spelling and OCR errors are corrected by hand; the quotations on the site are
+taken from that scan.
 
-The Leibniz–Clarke correspondence, in Jonathan Bennett's modernised edition
-([earlymoderntexts.com](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf)
-and [part 2](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715_2.pdf)),
-was searched for what is said of indiscernibles and place, and Clarke's fourth
-reply (§§1-2) and Leibniz's replies to it read in those passages; the rest is not
-read.
+How much was read:
+
+| Source | Read |
+|---|---|
+| Propositions I to III | Read in full |
+| Proposition IV (the substance of the self-existent being is incomprehensible) | Read in part: the corollaries against infinite space as God's essence and against the schoolmen's "pure act" |
+| Propositions V, VI, VII | Read in full, with Clarke's corollaries on simplicity, the Trinity and Spinoza's definition of substance |
+| Proposition VIII (intelligence), all four arguments | Read in full, with the answers to Gildon, Toland and Hobbes |
+| Proposition IX (liberty), all five arguments | Read in full, with the quoted passages from Spinoza's *Ethics* I, P16, P17, P32, P33 as Clarke gives them (second hand: Clarke's footnotes) |
+| Proposition X (infinite power; the immaterial soul; the last judgment of the understanding; foreknowledge; the original of evil) | Read in part: infinite power, the last judgment, foreknowledge and evil in full; the sections on matter and thinking (Hobbes) skimmed |
+| Propositions XI and XII (wisdom; moral attributes, moral necessity) | Read in part: the a priori arguments and the necessity of the moral attributes; the discussion of providence not read |
+| *Discourse* on the obligations of natural religion and the later parts of the volume | Not read |
+| Leibniz–Clarke correspondence (Bennett's modernised edition, [part 1](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf), [part 2](https://www.earlymoderntexts.com/assets/pdfs/leibniz1715_2.pdf)) | Read in part: Clarke's Third reply on indifferent options, Leibniz's Fourth paper §§1-3, Clarke's Fourth reply §§1-6, Leibniz's Fifth paper on moral necessity, Clarke's Fifth reply on necessity; the rest searched, not read |
+
+Bennett's edition is a modernisation by an editor; Clarke's and Leibniz's words
+quoted from it are Bennett's. The seventeenth-century texts of the correspondence
+(Clarke's 1717 edition) were not obtained.
 
 ## Readings of the contested points
 
@@ -35,10 +43,26 @@ read.
 - **Composition.** Rowe argues that a series of contingent beings need not be
   contingent.
 
+- **Whether moral necessity is consistent with freedom.** Leibniz (Fifth paper
+  §§7-10, read) says it is; Clarke's *Demonstration* XII agrees, and his Fifth reply
+  calls "moral necessity" a figure of speech and puts liberty in the source of the
+  action (read). The dispute is over indifferent options: Clarke's Third reply holds
+  that the power to choose among them is a perfection, Leibniz's Fourth paper that
+  there is then no choice (read). That a unique best and an arbitrary world do not go
+  together is Leibniz's point against Clarke.
+- **Foreknowledge and liberty.** Clarke (X): certainty is not necessity; foreknowledge
+  adds nothing. The Ockhamist distinction of hard and soft facts, and Pike's argument
+  from the fixity of the past, are known to us at second hand only, as general
+  knowledge; no secondary source on Clarke's treatment was read.
+- **Emergence.** Whether intelligence could arise from matter and motion: Clarke
+  against Hobbes, Gildon and Toland, as Clarke reports them (second hand).
+
 ## What is already known
 
-All the difficulties found here. No formalisation of Clarke's version turned up
-in one search.
+The difficulties in Props. I to III, as before. The hard/soft point on foreknowledge
+and Leibniz's point about ties are known. The overgeneration of the adequacy principle
+and the dependence of the first argument for unity on Leibniz's principle were not
+looked for in the literature. No formalisation of Clarke's version turned up in one search.
 
 ## Sources
 
