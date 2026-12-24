@@ -53,9 +53,11 @@ def Reformed (d : Doctrine) : Prop :=
   d.signAndSeal ∧ ¬ d.confersByAct ∧ ¬ d.necessary ∧ d.infantsBaptized ∧ d.neverRepeated
 
 /-- Dositheus 16: remission of original sin, necessary even for infants, by the faith of
-those who bring them, the baptizer orthodox in emergency. -/
+those who bring them, the baptizer orthodox in emergency. Dositheus 15: the sacraments are not
+bare signs and of necessity give grace to those who receive them. -/
 def Orthodox (d : Doctrine) : Prop :=
-  d.necessary ∧ d.infantsBaptized ∧ d.faithOfChurchSuffices ∧ d.layMustBeOrthodox
+  d.necessary ∧ d.infantsBaptized ∧ d.faithOfChurchSuffices ∧ d.layMustBeOrthodox ∧
+    d.confersByAct ∧ ¬ d.signAndSeal
 
 /-- Catholic and Reformed disagree on whether baptism confers by the act. -/
 theorem catholic_reformed_clash (d : Doctrine) : ¬ (Catholic d ∧ Reformed d) :=
@@ -66,19 +68,19 @@ Dositheus's proviso is about the lay emergency baptizer, Trent IV about baptism 
 `ident` says an orthodox-only lay baptizer excludes heretical ones. -/
 theorem catholic_orthodox_clash (d : Doctrine)
     (ident : d.layMustBeOrthodox → ¬ d.hereticValid) : ¬ (Catholic d ∧ Orthodox d) :=
-  fun ⟨c, o⟩ => ident o.2.2.2 c.2.2.2.2.2.2.1
+  fun ⟨c, o⟩ => ident o.2.2.2.1 c.2.2.2.2.2.2.1
 
 /-- Without `ident` they do not clash. -/
 theorem catholic_orthodox_compatible_without_ident :
     ∃ d : Doctrine, Catholic d ∧ Orthodox d :=
   ⟨⟨True, False, True, True, False, True, True, True, True⟩,
     ⟨trivial, id, trivial, trivial, id, trivial, trivial, trivial⟩,
-    ⟨trivial, trivial, trivial, trivial⟩⟩
+    ⟨trivial, trivial, trivial, trivial, trivial, id⟩⟩
 
 /-- Lutheran and Orthodox are compatible on every atom both settle. -/
 theorem lutheran_orthodox_compatible : ∃ d : Doctrine, Lutheran d ∧ Orthodox d :=
-  ⟨⟨False, False, True, True, True, True, False, True, False⟩, ⟨trivial, trivial, id⟩,
-    ⟨trivial, trivial, trivial, trivial⟩⟩
+  ⟨⟨True, False, True, True, True, True, False, True, False⟩, ⟨trivial, trivial, id⟩,
+    ⟨trivial, trivial, trivial, trivial, trivial, id⟩⟩
 
 /-- Lutheran and Reformed disagree on necessity: Augsburg IX, Westminster XXVIII.5. -/
 theorem lutheran_reformed_clash (d : Doctrine) : ¬ (Lutheran d ∧ Reformed d) :=
