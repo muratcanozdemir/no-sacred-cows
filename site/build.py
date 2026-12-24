@@ -370,6 +370,8 @@ def home():
 <p>Catholic and Lutheran: do the condemnations of the sixteenth century still apply?</p>
 <h2><a href="theology/trinity/">The Trinity</a></h2>
 <p>Why the Latin church says the Spirit is from the Son and the Greek church does not, and what “is” must mean if each person is God.</p>
+<h2><a href="theology/eucharist/">The Eucharist</a></h2>
+<p>What “this is my body” says, where the body is, and whether the bread remains: five traditions in their own documents.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")

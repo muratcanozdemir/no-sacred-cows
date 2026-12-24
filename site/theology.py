@@ -13,6 +13,7 @@ DIRECTIONS = [("trent", "Trent’s canons against Lutheran teaching"),
 def build(site):
     build_justification(site)
     build_trinity(site)
+    build_eucharist(site)
 
 
 def build_trinity(site):
@@ -72,6 +73,66 @@ def build_trinity(site):
     (out / "index.html").write_text(site.page("The Trinity", body, 2, "", nav, foot), encoding="utf-8")
 
 
+def build_eucharist(site):
+    here = site.ROOT / "site" / "theology" / "eucharist"
+    rows = json.loads((here / "results.json").read_text(encoding="utf-8"))
+    thms = site.theorems("Eucharist")
+    for r in rows:
+        for t in r["thms"]:
+            assert t in thms, t
+    out = site.OUT / "theology" / "eucharist"
+    out.mkdir(parents=True, exist_ok=True)
+    nav = (f'<a href="../../theology/">Theology</a> <a href="./">The Eucharist</a> '
+           f'<a href="{site.REPO}">Source</a>')
+    foot = ('<span>English texts, listed with what was read. Not reviewed by a theologian.</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/Eucharist/literature.md">What was read</a>')
+    tables = ""
+    for key, title in (("words", "What do “this” and “is” say?"), ("presence", "Where is the body?"),
+                       ("conversion", "Does the bread remain?"), ("traditions", "Where the traditions part")):
+        lines = ""
+        for r in (r for r in rows if r["section"] == key):
+            links = ""
+            for t in r["thms"]:
+                x = thms[t]
+                url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+                links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                          f'<a href="{url}">{escape(t)}</a></details>')
+            lines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                      f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+        tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
+                   f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
+    body = f"""<h1>This is my body.</h1>
+<p class="lead">What the councils and confessions of five traditions say about the bread and the wine, tried in Lean: what “this” and “is” must be, how the body can be at the altar and in heaven, and whether the bread remains.</p>
+<div class="prose">
+<h2>What it comes to</h2>
+<ul>
+<li><strong>Five sentences cannot all hold, and each tradition leaves by a different door.</strong> “Is” is identity; the words are true; what they point at is locally on the altar; the body is locally in heaven; a body is locally in one place. Aquinas states the objection himself (<cite>Summa</cite> III q.75 a.1, objection 3).</li>
+<li><strong>Lutheran, Zwingli and the Reformed give up identity.</strong> The Lutheran keeps the real presence in a mode that is not local, Zwingli does not.</li>
+<li><strong>Catholic and Orthodox give up that the thing pointed at is locally on the altar.</strong> “This” is the body, there after the manner of substance (III.76.5, Trent 13.1). Dositheus says one body is in many places.</li>
+<li><strong>With a fixed “this” and “is” as identity, the words could not make the sentence true.</strong> Aquinas lets “this” stand for what is under the species (III.78.5); the Lutheran and the sign readings let “is” be a relation that begins to hold.</li>
+<li><strong>The argument that the bread does not remain rests on a disjunction.</strong> A thing begins to be where it was not by moving there or by something's being converted into it (III.75.2). The Epitome of the <cite>Formula of Concord</cite> says God has other modes of being in a place, and that is the premise the Lutheran side denies.</li>
+<li><strong>Accidents without a subject need an exception to the common law of nature.</strong> Aquinas says so himself (III.77.1 ad 1). The Lutherans and the Reformed avoid it by keeping the bread.</li>
+</ul>
+<p><strong>Verdict: needs a premise.</strong> Which door is right is not decided by the proofs. The models say what each door costs.</p>
+</div>
+{tables}
+<div class="prose">
+<h2>Texts</h2>
+<p>Greek: the words of institution. In English: Lateran IV, Trent session 13, Aquinas III q.75–78, the <cite>Augsburg Confession</cite> X, the <cite>Formula of Concord</cite> (Epitome VII, parts of the Solid Declaration), the Marburg Articles, Zwingli's <cite>Account of the Faith</cite>, Calvin's <cite>Institutes</cite> IV.17 (parts), the Belgic, Heidelberg, Westminster and Second Helvetic confessions, the Baptist Confession of 1689, the Confession of Dositheus, John of Damascus and Cyril of Jerusalem. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<h2>Known before</h2>
+<p>That the five sentences conflict is Aquinas's own objection, and the Lutheran modes of presence are Luther's, quoted in the Solid Declaration. What is added is that each text's reply is exactly one door, and that each step is checked.</p>
+<h2>Limits</h2>
+<ul>
+<li>The Latin of Aquinas, Trent and the Lutheran books was not read, nor was the German of Luther. Solid Declaration VIII, on the person of Christ, was not read, and the Lutheran account of the body's presence rests on it.</li>
+<li>The Orthodox side is Dositheus and Damascus alone, and the memorialist side Zwingli and the Baptist Confession. The <cite>epiclesis</cite>, the Mass as sacrifice, adoration, and who receives (Aquinas III q.80) were not read.</li>
+<li>The models say nothing of the sacrifice, of time beyond before and after, or of how a body occupies a place. “Local presence” is a primitive relation.</li>
+<li>The table of traditions uses seven atoms. It does not separate Zwingli from Calvin except on one, and the bundles are our reading of the documents.</li>
+<li>Nothing here says whether any of these teachings is true.</li>
+</ul>
+</div>"""
+    (out / "index.html").write_text(site.page("The Eucharist", body, 2, "", nav, foot), encoding="utf-8")
+
+
 def build_justification(site):
     here = site.ROOT / "site" / "theology" / "justification"
     claims = json.loads((here / "claims.json").read_text(encoding="utf-8"))
@@ -100,7 +161,9 @@ def build_justification(site):
 <div class="prose"><h2><a href="justification/">Justification</a></h2>
 <p>Catholic and Lutheran: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999.</p>
 <h2><a href="trinity/">The Trinity</a></h2>
-<p>Greek and Latin: the filioque, and what “is” means in “each person is God”.</p></div>""", 1)
+<p>Greek and Latin: the filioque, and what “is” means in “each person is God”.</p>
+<h2><a href="eucharist/">The Eucharist</a></h2>
+<p>Catholic, Orthodox, Lutheran, Reformed and memorialist: what “this is my body” says, where the body is, and whether the bread remains.</p></div>""", 1)
 
     tables = ""
     for direction, title in DIRECTIONS:
