@@ -65,6 +65,13 @@ written down there is little left to do; the content is in the premise.
   is not one cause for all, nor is a common cause for every two
   (`pairwise_common_not_common`), and an owner is not a cause.
 
+- **Heat and pain** (`one_sensation_needs_one_quality`, `degrees_needs_same_status`,
+  `warmth_in_mind_needs_pleasure`). In the First Dialogue, that intense heat is a
+  pain puts the heat in the mind only if what is perceived as one sensation is
+  one quality; the lesser degrees stay out of it unless a quality has one status
+  at every degree; and warmth, if an indolence and not a pleasure, is not put in
+  the mind by the argument.
+
 ## What was known
 
 The difficulties with the first argument, the master argument and §146 are known;

@@ -182,7 +182,7 @@ found or specifically searched for beyond that.
 | Source | Read |
 |---|---|
 | *Principles*, Part I, Gutenberg 4723 | all 156 sections |
-| *Dialogues*, Gutenberg 4724 | the master argument, the continuity passage, and passages found by search; not the rest |
+| *Dialogues*, Gutenberg 4724 | the First Dialogue's argument from pain and heat in full (to the relativity argument), the master argument, the continuity passage, and passages found by search; not the rest |
 | [SEP, "George Berkeley"](https://plato.stanford.edu/entries/berkeley/) (Downing and Hilbert, revised 2026) | all |
 | Kearns (2021) | all |
 | J. Bennett, ["Berkeley and God"](https://www.earlymoderntexts.com/assets/jfb/berkgod.pdf), *Philosophy* 40 (1965) | all |
