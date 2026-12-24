@@ -1,4 +1,4 @@
-# Literature survey: Aquinas, the Five Ways (20 December 2026)
+# Literature survey: Aquinas, the Five Ways and three further texts (24 December 2026)
 
 Not systematic: a few web searches and the sources below, nothing borrowed or
 paid for. “Full” means the text was read, “part” the relevant sections,
@@ -13,8 +13,21 @@ the Fathers of the English Dominican Province,
 The Latin of I q.2 a.3 was then read in full
 ([corpusthomisticum.org](https://www.corpusthomisticum.org/sth1002.html)), together
 with the bodies of I q.3 a.4 (God is his own being), I q.3 a.5 (opening only) and
-I q.44 a.1 (all beings are from God). The *Summa contra Gentiles* version was not
-consulted. From the Latin: the second way speaks of causes “ordinatis” and of
+I q.44 a.1 (all beings are from God). *Summa theologiae* I q.46 a.1 and a.2 (the eternity of the world; the
+distinction of causes *per se* and *per accidens* in a.2 ad 7) was read in Latin
+([corpusthomisticum.org](https://www.corpusthomisticum.org/sth1044.html), which holds
+questions 44 to 49) and in the Dominican translation
+([New Advent](https://www.newadvent.org/summa/1046.htm)). The *Summa contra
+Gentiles* I.13 and 15 were read in full in Latin and in the English Dominican
+translation, on one bilingual page
+([isidore.co](https://isidore.co/aquinas/ContraGentiles1.htm)): the proofs from
+motion with the part and whole argument, three reasons against an endless series of
+movers, the second route, the fourth (from Aristotle's *Metaphysics* II) and the
+governance argument from Damascene. *De ente et essentia*, chapter 4, was read in
+Latin ([corpusthomisticum.org](https://www.corpusthomisticum.org/oee.html)) and in
+R. T. Miller's translation ([Fordham](https://sourcebooks.fordham.edu/basis/aquinas-esse.asp)).
+Not read: the *Summa contra Gentiles* II and the commentaries on the *Physics* and
+*Metaphysics*; *De potentia* q.3 a.5; the Leonine critical text. From the Latin: the second way speaks of causes “ordinatis” and of
 removing the cause removing the effect; the fourth way's causal step, that the
 maximum in a kind causes all of that kind, is grounded by Aquinas in I q.44 a.1 on
 participation and on subsisting being being one.
@@ -28,6 +41,19 @@ participation and on subsisting being being one.
   shift. Others supply a premise, or read “at some time” atemporally (Haldane,
   as the Stanford Encyclopedia reports). Rundle takes the necessary being to be
   matter and energy (as reported there).
+- **Per se and per accidens.** I.46.2 ad 7 (Latin and English read): the regress
+  ruled out is of causes each required now for the effect (the stone, the stick, the
+  hand); the generation of men, each generating as a man, may go back without end.
+  The same article and I.46.1 hold that an endless past can be neither shown nor
+  refuted by reason, and *Contra Gentiles* I.13 says the proofs from motion are
+  “most efficacious” on the supposition that the world is eternal.
+- **The reasons of I.13 against an endless series of movers.** Read as three: infinite
+  bodies moved in finite time; no first, so no motion; instrumental causes need a
+  principal one. Commentary on their relation to the second way is second hand only.
+- **The real distinction and the dependence of being.** *De ente* 4 argues from
+  what can be grasped without knowing that the thing exists, then from the cause of
+  existence to a first that is “esse tantum”. Readings of the first step as
+  epistemic or as metaphysical are known to me at second hand only.
 - **The fourth.** Read as Platonic; the dependence on a maximum is the standard
   difficulty (second hand).
 
