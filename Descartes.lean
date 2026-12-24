@@ -8,3 +8,4 @@ import Descartes.Body
 import Descartes.Circle
 import Descartes.Minds
 import Descartes.Readings
+import Descartes.Gassendi
