@@ -49,5 +49,58 @@
    "eye_has_contriver",
    "one_contriver_not_given"
   ]
+ },
+ "4a1": {
+  "v": "premise",
+  "note": "Where one instance entails a contriver, nothing else can take it away. Read as evidence, as the likelihood reading has it, further facts can: disorder elsewhere may bring the odds from nine to one back to even.",
+  "thm": [
+   "entailed_stays",
+   "evidence_can_detract_not_entail"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "A narrow range among endlessly many means nothing without a measure over the possible laws, and equal weight to endlessly many cannot be one. With a deeper account that fixes the law, as Paley's emanation, there was no choice.",
+  "thm": [
+   "endless_laws_needs_a_measure"
+  ]
+ },
+ "6a1": {
+  "v": "premise",
+  "note": "Follows if the contriver is prior in time. If prior in dependence only, as a foot to its footprint, an everlasting contrived thing breaks nothing.",
+  "thm": [
+   "contrived_has_earlier",
+   "contrived_not_eternal_needs_temporal_priority"
+  ]
+ },
+ "6a2": {
+  "v": "premise",
+  "note": "A law with an agent that is only a power in things has no mind. The step from a power at the centre to an intelligence is a further premise, that arranging the powers demands one.",
+  "thm": [
+   "power_agent_needs_mind"
+  ]
+ },
+ "6a3": {
+  "v": "premise",
+  "note": "Two designers who follow the same rules make the same plan, and a plan copied down a line of descent is the same. Paley concedes it goes no further than a unity of counsel.",
+  "thm": [
+   "one_designer_needs_more_than_uniformity",
+   "uniform_by_copying"
+  ]
+ },
+ "7a1": {
+  "v": "premise",
+  "note": "Beneficial design in most cases is what a designer aiming at survival leaves too, if the pleasures are attached to what keeps animals alive.",
+  "thm": [
+   "beneficial_use_needs_more_than_survival_aim"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "If a designer of survival picks pleasure or pain at random, pleasures favour goodness by the odds. If pleasure serves as well as pain or better, a designer of survival picks it as often and the odds do not move.",
+  "thm": [
+   "superadded_pleasure_favours_goodness",
+   "superadded_pleasure_needs_pain_to_serve_as_well"
+  ]
  }
 }

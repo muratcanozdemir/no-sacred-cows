@@ -16,6 +16,13 @@ and repairs with their sources.
 | II.2 | premise | It needs that a contriver is not merely a previous maker. Then length makes no difference. | `regress_needs_authorship`, `length_makes_no_difference` |
 | III.1 | premise | Fit to an end can come from keeping what works, with no foresight, where small steps lead to it. It needs that there is no such path. Paley's own reply to the survivors hypothesis (V, §IV) works against a filter that removes only what cannot live, which leaves the viable and unadapted as common as the adapted; it does not touch differential reproduction, which enriches the adapted without bound. His claim that defects and unexplained parts leave the inference as it was holds when they are equally likely on both hypotheses. | `selection_needs_path`, `selection_reaches`, `viability_filter_leaves_unadapted`, `differential_reproduction_enriches`, `neutral_part_changes_nothing`, `defect_needs_neutrality` |
 | III.2 | follows | From the premise, for the eye and for each contrivance. Not one author for all. | `eye_has_contriver`, `one_contriver_not_given` |
+| VI.1 | premise | Where one instance entails a contriver, nothing else can take it away. Read as evidence, as the likelihood reading has it, further facts can: disorder elsewhere may bring the odds from nine to one back to even. | `entailed_stays`, `evidence_can_detract_not_entail` |
+| XXII.1 | premise | A narrow range among endlessly many means nothing without a measure over the possible laws, and equal weight to endlessly many cannot be one. With a deeper account that fixes the law, as Paley's emanation, there was no choice. | `endless_laws_needs_a_measure` |
+| XXIII–XXV.1 | premise | Follows if the contriver is prior in time. If prior in dependence only, as a foot to its footprint, an everlasting contrived thing breaks nothing. | `contrived_has_earlier`, `contrived_not_eternal_needs_temporal_priority` |
+| XXIII–XXV.2 | premise | A law with an agent that is only a power in things has no mind. The step from a power at the centre to an intelligence is a further premise, that arranging the powers demands one. | `power_agent_needs_mind` |
+| XXIII–XXV.3 | premise | Two designers who follow the same rules make the same plan, and a plan copied down a line of descent is the same. Paley concedes it goes no further than a unity of counsel. | `one_designer_needs_more_than_uniformity`, `uniform_by_copying` |
+| XXVI.1 | premise | Beneficial design in most cases is what a designer aiming at survival leaves too, if the pleasures are attached to what keeps animals alive. | `beneficial_use_needs_more_than_survival_aim` |
+| XXVI.2 | premise | If a designer of survival picks pleasure or pain at random, pleasures favour goodness by the odds. If pleasure serves as well as pain or better, a designer of survival picks it as often and the odds do not move. | `superadded_pleasure_favours_goodness`, `superadded_pleasure_needs_pain_to_serve_as_well` |
 
 ## Premises, repairs and sources
 
@@ -27,3 +34,10 @@ What was read for each source is in `literature.md`.
 | I.2 | Before the mark is seen, design is not much less probable than its absence. | Sober's likelihood reading, which holds that priors are what the argument cannot supply. |
 | II.2 | What produced a thing from a mechanism it did not arrange is not its contriver. | Paley's own distinction of the carpenter and the stream of water (II). |
 | III.1 | There is no series of small improvements leading to the eye, each kept. | Paley rejects a “principle of order” and the winnowing of chance forms (ch. V, at second hand); Darwin (1859) supplies the path. Natural Theology V, §§I, IV and VII, read in full: the replies to the survivors hypothesis and to ignorance and imperfection. |
+| VI.1 | What shows contrivance in one example entails a contriver, so no other fact can weaken it. | Paley, ch. VI, read in full. |
+| XXII.1 | Among the endlessly many possible laws, how many would do is a proportion that bears on design. | Paley, ch. XXII, read in full. |
+| XXIII–XXV.1 | What contrives is earlier in time than what it contrives. | Paley, ch. XXIII, read in full. |
+| XXIII–XXV.2 | The arranging of the powers of nature demands intelligence in the highest degree. | Paley, ch. XXIII, read in full. |
+| XXIII–XXV.3 | A uniform plan comes from one designer. | Paley, ch. XXV, read in full. |
+| XXVI.1 | A designer whose contrivances are in most cases beneficial to their bearers is good. | Paley, ch. XXVI, read in full. |
+| XXVI.2 | Pain would have served as well as pleasure for the purposes of the animals' survival. | Paley, ch. XXVI, read in full. |

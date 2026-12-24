@@ -33,5 +33,54 @@
   "title": "Paley's reply to the survivors hypothesis fits a viability filter and not differential reproduction",
   "thm": "differential_reproduction_enriches",
   "note": "That Paley's target was the Epicurean survivors view, not selection, is a familiar historical point; the counting form of it was not looked for."
+ },
+ {
+  "prop": "4a1",
+  "status": "known",
+  "title": "Cumulative arguments and independent defeaters",
+  "thm": "evidence_can_detract_not_entail",
+  "note": "The distinction between a demonstrative and a probabilistic reading is the standard one on Paley (Stanford Encyclopedia, read in part)."
+ },
+ {
+  "prop": "5a1",
+  "status": "known",
+  "title": "Fine-tuning needs a measure",
+  "thm": "endless_laws_needs_a_measure",
+  "note": "The normalisation problem for fine-tuning arguments is McGrew, McGrew and Vestrup (2001), second hand; Paley's chapter XXII is an early form of the argument, not previously formalised here."
+ },
+ {
+  "prop": "6a1",
+  "status": "unsearched",
+  "title": "Earlier in time or in dependence",
+  "thm": "contrived_not_eternal_needs_temporal_priority",
+  "note": "Not looked for in the literature on Paley."
+ },
+ {
+  "prop": "6a2",
+  "status": "unsearched",
+  "title": "A power in things is not yet a mind",
+  "thm": "power_agent_needs_mind",
+  "note": "Not looked for."
+ },
+ {
+  "prop": "6a3",
+  "status": "known",
+  "title": "Uniformity of plan and unity",
+  "thm": "one_designer_needs_more_than_uniformity",
+  "note": "Paley's own concession in the chapter; Hume's Dialogues V raises many designers (second hand)."
+ },
+ {
+  "prop": "7a1",
+  "status": "known",
+  "title": "Benevolence and survival",
+  "thm": "beneficial_use_needs_more_than_survival_aim",
+  "note": "The objection from the natural world's indifference is Hume's (Dialogues X–XI) and Darwin's (second hand)."
+ },
+ {
+  "prop": "7a2",
+  "status": "unsearched",
+  "title": "The superadded pleasure as a likelihood",
+  "thm": "superadded_pleasure_favours_goodness",
+  "note": "The likelihood form, and that it depends on pain serving as well, was not looked for."
  }
 ]

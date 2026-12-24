@@ -38,5 +38,75 @@
   "source": "Paley rejects a “principle of order” and the winnowing of chance forms (ch. V, at second hand); Darwin (1859) supplies the path. Natural Theology V, §§I, IV and VII, read in full: the replies to the survivors hypothesis and to ignorance and imperfection.",
   "cost": "An empirical premise, about which biology has since had much to say. Paley's reply to the filter shows that viability alone is not enough, which differential reproduction does not need; and his neutrality of defects and of ignorance is itself a premise about likelihoods.",
   "thm": "selection_needs_path"
+ },
+ {
+  "title": "An instance is a proof, not evidence",
+  "premise": "What shows contrivance in one example entails a contriver, so no other fact can weaken it.",
+  "props": [
+   "4a1"
+  ],
+  "source": "Paley, ch. VI, read in full.",
+  "cost": "On the likelihood reading, other facts can weaken it.",
+  "thm": "evidence_can_detract_not_entail"
+ },
+ {
+  "title": "There is a measure over possible laws",
+  "premise": "Among the endlessly many possible laws, how many would do is a proportion that bears on design.",
+  "props": [
+   "5a1"
+  ],
+  "source": "Paley, ch. XXII, read in full.",
+  "cost": "Equal weight to endlessly many laws cannot be a probability; some measure must be chosen, and the argument inherits that choice.",
+  "thm": "endless_laws_needs_a_measure"
+ },
+ {
+  "title": "The contriver is earlier in time",
+  "premise": "What contrives is earlier in time than what it contrives.",
+  "props": [
+   "6a1"
+  ],
+  "source": "Paley, ch. XXIII, read in full.",
+  "cost": "Prior in dependence only, as the foot to the footprint of Augustine, leaves it everlasting; Aquinas allows that (second hand here).",
+  "thm": "contrived_not_eternal_needs_temporal_priority"
+ },
+ {
+  "title": "Powers in things are managed by a mind",
+  "premise": "The arranging of the powers of nature demands intelligence in the highest degree.",
+  "props": [
+   "6a2"
+  ],
+  "source": "Paley, ch. XXIII, read in full.",
+  "cost": "Chapter V's answers from chance and from a principle of order are about just this arranging.",
+  "thm": "power_agent_needs_mind"
+ },
+ {
+  "title": "One plan, one maker",
+  "premise": "A uniform plan comes from one designer.",
+  "props": [
+   "6a3"
+  ],
+  "source": "Paley, ch. XXV, read in full.",
+  "cost": "Paley concedes unity of counsel only, and subordinate agents are not excluded.",
+  "thm": "one_designer_needs_more_than_uniformity"
+ },
+ {
+  "title": "Beneficial design shows benevolence",
+  "premise": "A designer whose contrivances are in most cases beneficial to their bearers is good.",
+  "props": [
+   "7a1"
+  ],
+  "source": "Paley, ch. XXVI, read in full.",
+  "cost": "A designer of survival leaves the same traces, and predators' teeth serve their bearers.",
+  "thm": "beneficial_use_needs_more_than_survival_aim"
+ },
+ {
+  "title": "Pleasure was not needed",
+  "premise": "Pain would have served as well as pleasure for the purposes of the animals' survival.",
+  "props": [
+   "7a2"
+  ],
+  "source": "Paley, ch. XXVI, read in full.",
+  "cost": "If pleasure motivates better than pain, the added pleasure is no sign of goodness.",
+  "thm": "superadded_pleasure_needs_pain_to_serve_as_well"
  }
 ]
