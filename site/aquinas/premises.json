@@ -41,5 +41,75 @@
   "source": "Summa I-II.1.2; the arrow and the archer. Aristotle, Physics II.8, has ends in nature without a director.",
   "cost": "Gives a director for each thing, not one for all.",
   "thm": "some_director"
+ },
+ {
+  "title": "Endless regress is excluded only per se",
+  "premise": "What is at work in a series of movers now has its work from a first now; a series in which each waits only on an earlier act is not so ordered.",
+  "props": [
+   "6a1"
+  ],
+  "source": "Summa I.46.2 ad 7, read in Latin and in the Dominican translation: “per se” and “per accidens”.",
+  "cost": "Nothing says which series the world's causes are; Aquinas allows that reason cannot exclude an endless past.",
+  "thm": "per_accidens_regress_not_excluded"
+ },
+ {
+  "title": "Moved bodies have a least size",
+  "premise": "The bodies moved in a series of movers do not shrink without limit.",
+  "props": [
+   "6a2"
+  ],
+  "source": "Summa contra Gentiles I.13 (Latin and the English Dominican translation, read in full): the first reason from infinite bodies moved in finite time.",
+  "cost": "The physics it also rests on (a mover is moved while it moves; contact; no infinite body is moved in finite time) is Aristotle's and is not examined here.",
+  "thm": "infinitely_many_bodies_finite_body_needs_least_size"
+ },
+ {
+  "title": "Action has a source",
+  "premise": "Whatever acts has its action from a member of the series that has its own power.",
+  "props": [
+   "6a3"
+  ],
+  "source": "Summa contra Gentiles I.13, third reason (instrumental causes need a principal cause).",
+  "cost": "It is the premise of the second way again, restated about acting.",
+  "thm": "instrumental_regress_needs_source"
+ },
+ {
+  "title": "Order of contraries needs a governor",
+  "premise": "Contrary natures that keep one order always or for the most part do so only under someone's government.",
+  "props": [
+   "6a4"
+  ],
+  "source": "Summa contra Gentiles I.13, from Damascene, read in Latin and English.",
+  "cost": "If the tendencies of the natures count as governing, no further governor is required.",
+  "thm": "order_without_governor_needs_governor"
+ },
+ {
+  "title": "Essences are transparent",
+  "premise": "Whatever belongs to what a thing is, is grasped in grasping what it is.",
+  "props": [
+   "7a1"
+  ],
+  "source": "On Being and Essence 4, read in Latin (“nulla essentia sine his, quae sunt partes essentiae, intelligi potest”) and in Miller's translation.",
+  "cost": "That water is hydrogen and oxygen is no part of what one grasps in knowing water; if essences can be partly hidden, the argument fails.",
+  "thm": "real_distinction_needs_transparency"
+ },
+ {
+  "title": "Nature is multiplied in three ways only",
+  "premise": "Two things of one nature differ by a difference, by being in different matters, or by one being received and the other not.",
+  "props": [
+   "7a2"
+  ],
+  "source": "On Being and Essence 4, read in Latin and Miller's translation.",
+  "cost": "Duns Scotus's bare individuation, a difference that is neither of these (second hand).",
+  "thm": "uniqueness_needs_only_three_ways"
+ },
+ {
+  "title": "Whatever is not from its nature is from another",
+  "premise": "Whatever belongs to a thing is either caused by its nature or comes from outside it, and an essence causes only as an efficient cause.",
+  "props": [
+   "7a3"
+  ],
+  "source": "On Being and Essence 4, read in Latin and Miller's translation.",
+  "cost": "A brute fact falls between; Spinoza's causa sui (second hand) grounds existence in essence without efficient causation.",
+  "thm": "brute_existence_needs_cause"
  }
 ]

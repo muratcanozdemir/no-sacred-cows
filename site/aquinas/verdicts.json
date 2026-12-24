@@ -88,5 +88,62 @@
   "thm": [
    "directors_not_one"
   ]
+ },
+ "6a1": {
+  "v": "premise",
+  "note": "The distinction is what the second way needs, and what it leaves open: an endless past of generators, each begotten by an earlier, breaks no rule, while a series in which each waits on the others now is the one the argument excludes. Why the second is impossible is the premise of the series, not a consequence of the distinction.",
+  "thm": [
+   "per_accidens_regress_not_excluded",
+   "endless_past_each_step_finite",
+   "no_first_day"
+  ]
+ },
+ "6a2": {
+  "v": "premise",
+  "note": "Infinitely many bodies in contact make one infinite body only if their sizes do not shrink. Bodies of sizes one, a half, a quarter, in contact, make a finite body, so the argument needs a least size.",
+  "thm": [
+   "infinitely_many_bodies_finite_body_needs_least_size",
+   "least_size_infinite"
+  ]
+ },
+ "6a3": {
+  "v": "premise",
+  "note": "An endless series in which each acts only through the one before, all acting at once, breaks nothing stated here. The argument needs that action has a source, in some member that has its own power.",
+  "thm": [
+   "instrumental_regress_needs_source",
+   "no_principal_no_action"
+  ]
+ },
+ "6a4": {
+  "v": "premise",
+  "note": "Contrary tendencies that settle into one order from any start need no further governor in the model. The premise that order of this kind needs one is the claim that natural tendencies are themselves directed.",
+  "thm": [
+   "order_without_governor_needs_governor"
+  ]
+ },
+ "7a1": {
+  "v": "premise",
+  "note": "That it can be understood without knowing the thing exists shows existence is no part of the essence only if whatever is part of an essence is grasped on grasping it.",
+  "thm": [
+   "existence_not_part",
+   "real_distinction_needs_transparency"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "Follows if a nature is multiplied only by difference, matter or reception. Two things that are existence only and differ in nothing but being two meet none of those.",
+  "thm": [
+   "pure_being_unique",
+   "uniqueness_needs_only_three_ways"
+  ]
+ },
+ "7a3": {
+  "v": "premise",
+  "note": "Needs that whatever is not caused by the thing's nature has a cause from outside, which leaves out what is merely there, and that it is only an efficient cause that the essence is denied; an essence may ground existence without producing it.",
+  "thm": [
+   "first_is_pure_being",
+   "brute_existence_needs_cause",
+   "formal_ground_needs_efficient_only"
+  ]
  }
 }
