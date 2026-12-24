@@ -11,10 +11,12 @@
  },
  "1a2": {
   "v": "premise",
-  "note": "A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members.",
+  "note": "A totality can have every member caused and no one cause of the whole. It needs that one thing causes the whole, however many the members. Morvarid's reconstruction of the argument for an independent being uses instead that whatever causes a whole causes its parts; parts that cause the whole they make refute that.",
   "thm": [
    "needs_one_cause",
-   "circle_refutes_one_cause"
+   "circle_refutes_one_cause",
+   "some_thing_uncaused",
+   "argument_a_needs_transfer"
   ]
  },
  "1a3": {
@@ -64,6 +66,38 @@
   "thm": [
    "uniqueness_needs_individuation",
    "one_necessary_of_individuation"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "Follows if a whole is necessary through its parts. If the whole comes first and the parts are from it, an uncaused whole may have parts.",
+  "thm": [
+   "necessary_is_simple",
+   "simplicity_needs_parts_first"
+  ]
+ },
+ "5a2": {
+  "v": "premise",
+  "note": "Follows if whatever has a nature beyond being is caused. A form or a number that has a nature and no cause is excluded by the premise and not by an argument.",
+  "thm": [
+   "necessary_has_no_quiddity",
+   "quiddity_needs_cause"
+  ]
+ },
+ "5a3": {
+  "v": "premise",
+  "note": "Needs that what subsists by itself and is intelligible also thinks. A form that subsists and is intelligible does not think unless the premise says so.",
+  "thm": [
+   "first_is_intellect",
+   "intellect_needs_subsisting_intelligible_to_think"
+  ]
+ },
+ "5a4": {
+  "v": "premise",
+  "note": "If suffering absence means that there is a way things could be in which the thing is not, only what exists in every world is pure good. If it means being absent at some time in the actual world, what is possible in itself but everlastingly caused is as good.",
+  "thm": [
+   "pure_good_is_necessary",
+   "pure_good_needs_in_itself_reading"
   ]
  }
 }
