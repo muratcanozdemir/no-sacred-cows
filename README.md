@@ -15,7 +15,7 @@ The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
 Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
-The doctrines: justification, Catholic and Lutheran; the Trinity; and the Eucharist.
+The doctrines: justification, Catholic and Lutheran; the Trinity; the Eucharist; and baptism.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
@@ -62,6 +62,15 @@ Confession, Dositheus and Damascus. Results: `Eucharist/writeup.md`; texts and
 what was read: `Eucharist/literature.md` (primary texts only); page:
 `theology/eucharist/`. Not read: the Latin and German, Solid Declaration VIII,
 the *epiclesis*, and Aquinas III q.80.
+
+## Baptism
+
+What baptism gives, what the baptized person's faith has to do with it, whether it
+is necessary, and when it is valid: Trent session 7, the Augsburg Confession and
+Small Catechism, Heidelberg and Westminster, Dositheus, Tertullian and Cyril.
+Results: `Baptism/writeup.md`; texts and what was read: `Baptism/literature.md`
+(primary texts only); page: `theology/baptism/`. Not read: the Baptist confessions,
+the Large Catechism, Calvin, Augustine, Cyprian's letters.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
