@@ -1,4 +1,4 @@
-# Literature survey: Anselm, *Proslogion* II to IV (20 December 2026)
+# Literature survey: Anselm, *Proslogion* II to XI, Gaunilo and the reply (24 December 2026)
 
 Not systematic: a few web searches and the sources below, nothing borrowed or
 paid for. “Full” means the text was read, “part” the relevant sections,
@@ -14,9 +14,12 @@ to V. The rest of the *Proslogion*, which derives the attributes, is not
 formalised, except XV.
 
 The Latin of the *Proslogion* ([thelatinlibrary.com](https://www.thelatinlibrary.com/anselmproslogion.html))
-was read in full, and II to IV and XV against Deane's translation. The Latin
-of Gaunilo and of the reply was not to be had, so those are read in Deane
-only. From the Latin: IV's distinction is between thinking the word and
+was read in full, and II to IV, V to XI and XV against Deane's translation. The
+Latin of Gaunilo's *Liber pro insipiente* and of Anselm's *Liber apologeticus
+contra Gaunilonem* (chapters I to X; the Migne text, from a PDF on a third-party
+site, not Schmitt's critical edition) was read in full, and compared with
+Deane's English of the reply. Not read: Schmitt's edition and the
+Charlesworth facing-page edition; the *Monologion* and *De veritate*. From the Latin: IV's distinction is between thinking the word and
 understanding the thing (“aliter cogitatur re, cum vox eam significans
 cogitatur, aliter cum id ipsum quod res est intelligitur”); II's step is
 that what is in the understanding alone “potest cogitari esse et in re”;
@@ -37,6 +40,25 @@ reads as understood by description and not grasped as it is.
   Eder and Ramharter (2015, summary) use an operator for “it is conceivable
   that”. Malcolm and Hartshorne locate a second, modal argument in III and the
   reply (second hand).
+- **A second argument in the reply.** Malcolm (1960, second hand) finds in the
+  reply, and in *Proslogion* III, an argument from necessary existence that
+  Hartshorne (1941) takes up. The Latin of the reply's first chapter gives the
+  step in Anselm's own words: what can be conceived and does not exist, were it
+  to exist, could fail to be. Modelled in `Anselm/Modal.lean`; the symmetry
+  problem, that the premises can be run backward, is in the Stanford
+  Encyclopedia article (read in full for the modal section), citing Leftow
+  (2005) for the weaker logic B.
+- **The criterion of IV.** “Illa omnia et sola” (reply IV, Latin read) is
+  the claim that what can be conceived not to exist is just what has a beginning,
+  an end or parts; read here as a claim about what exists necessarily. No
+  commentary on the converse half was found in the sources read.
+- **Whether perfections fit together.** Leibniz's objection to Descartes, as
+  summarised in the Stanford Encyclopedia article (read), applies to
+  *Proslogion* V, “quidquid melius est esse quam non esse”. Chapters VI to XI
+  (Latin and Deane read) are Anselm's replies for sensibility, omnipotence,
+  mercy and justice; the modelling of VIII and X (“secundum nos”, “secundum te”)
+  is in `Anselm/Perfection.lean`. No secondary reading of those chapters was
+  consulted.
 - **The island.** That Gaunilo's island can be resisted, because greatness in
   islands has no highest degree, is Plantinga's (1974, second hand). The
   Stanford Encyclopedia's section on parodies was read.
