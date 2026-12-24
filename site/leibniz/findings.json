@@ -61,5 +61,19 @@
   "title": "The two conservation laws leave the outcome open",
   "thm": "conservation_not_determination",
   "note": "The mechanics is elementary; whether it has been said of §80 was not searched."
+ },
+ {
+  "prop": "7a1",
+  "status": "unsearched",
+  "title": "Variety and order as two measures",
+  "thm": "best_needs_one_measure",
+  "note": "That the best world needs one measure was not looked for in the literature."
+ },
+ {
+  "prop": "7a2",
+  "status": "known",
+  "title": "Moral perfection as metaphysical perfection",
+  "thm": "most_reality_needs_moral_identification",
+  "note": "The objection that Leibniz confuses the two is raised in the text and answered there; it is the standard objection to the Theodicy (second hand)."
  }
 ]

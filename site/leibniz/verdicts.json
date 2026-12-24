@@ -230,7 +230,10 @@
  "3a13": {
   "v": "follows",
   "note": "With §33: the opposite of a necessary truth is impossible, whatever is chosen.",
-  "thm": ["necessary_under_any_choice", "not_by_will"]
+  "thm": [
+   "necessary_under_any_choice",
+   "not_by_will"
+  ]
  },
  "4a1": {
   "v": "premise",
@@ -249,7 +252,10 @@
  "4a3": {
   "v": "follows",
   "note": "The principle of sufficient reason (§32) applied to the choice.",
-  "thm": ["choice_has_reason", "reason_unique"]
+  "thm": [
+   "choice_has_reason",
+   "reason_unique"
+  ]
  },
  "4a4": {
   "v": "premise",
@@ -401,6 +407,20 @@
   "thm": [
    "best_whole_not_best_part",
    "best_whole_any_loss"
+  ]
+ },
+ "7a1": {
+  "v": "premise",
+  "note": "With two measures, variety and order, there may be no world that beats every other: the one that exists is the best only if one measure fixes it. Leibniz himself gives both, greatest variety with greatest order.",
+  "thm": [
+   "best_needs_one_measure"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "The identification of moral with physical perfection of minds is what lets the world of most reality be the one with most joy; a world can bring most into existence and have least joy.",
+  "thm": [
+   "most_reality_needs_moral_identification"
   ]
  }
 }
