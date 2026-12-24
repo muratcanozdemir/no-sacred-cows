@@ -9,3 +9,4 @@ import Berkeley.Nature
 import Berkeley.Spirits
 import Berkeley.Abstraction
 import Berkeley.Readings
+import Berkeley.Dialogues
