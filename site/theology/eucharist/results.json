@@ -1,0 +1,197 @@
+[
+ {
+  "section": "words",
+  "premises": "“This” stands for one thing throughout, “is” is identity, and the words are to make the sentence true (Aquinas III.78.5)",
+  "result": "Impossible: the sentence has the same truth value at every time",
+  "verdict": "Excluded",
+  "thms": [
+   "Words.rigid_identity_not_effective",
+   "Words.true_after_true_before"
+  ]
+ },
+ {
+  "section": "words",
+  "premises": "“This” stands for what is under the species, the bread before and the body after; “is” is identity (Aquinas III.78.5)",
+  "result": "Consistent; the words are effective; “this bread is my body” is false at every time",
+  "verdict": "Consistent",
+  "thms": [
+   "Words.role_reading_effective",
+   "Words.bread_is_never_body"
+  ]
+ },
+ {
+  "section": "words",
+  "premises": "“This” stands for the bread throughout; “is” is a relation that begins to hold: the sacramental union (<i>Formula of Concord</i>, Epitome VII aff. 2) or the sign relation (Heidelberg 78)",
+  "result": "Consistent; the words are effective",
+  "verdict": "Consistent",
+  "thms": [
+   "Words.union_reading_effective"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "“Is” is identity; the words are true; what they point at is locally on the altar; the body is locally in heaven; a body is locally in one place; the altar is not heaven",
+  "result": "Cannot all hold (Aquinas III.75.1 obj. 3)",
+  "verdict": "Exclusive",
+  "thms": [
+   "Presence.five_inconsistent",
+   "Presence.exit_list"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "Give up that “is” is identity: the bread is the body by union, the body present in a mode that is not local",
+  "result": "Consistent, with real presence (Lutheran)",
+  "verdict": "Consistent",
+  "thms": [
+   "Presence.exit_union"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "Give up that “is” is identity: the bread signifies the body, which is not there in any mode",
+  "result": "Consistent, without real presence (Zwingli, Heidelberg 78)",
+  "verdict": "Consistent",
+  "thms": [
+   "Presence.exit_sign"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "Give up that what the words point at is locally on the altar: “this” is the body, there after the manner of substance (Aquinas III.76.5; Trent 13.1; Dositheus 17)",
+  "result": "Consistent, with real presence (Catholic, Orthodox)",
+  "verdict": "Consistent",
+  "thms": [
+   "Presence.exit_not_local"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "Give up that a body is locally in one place (Solid Declaration VII 103; Dositheus 17)",
+  "result": "Consistent, with real presence",
+  "verdict": "Consistent",
+  "thms": [
+   "Presence.exit_many_places"
+  ]
+ },
+ {
+  "section": "presence",
+  "premises": "Give up that the body is locally in heaven (Epitome VII neg. 11; Solid Declaration VII 119)",
+  "result": "Consistent, with real presence",
+  "verdict": "Consistent",
+  "thms": [
+   "Presence.exit_not_enclosed"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The body begins to be on the altar; a thing begins to be where it was not only by moving there or by something's being converted into it; the body stays in heaven and in one place; what is converted no longer remains; only the bread could be converted (Aquinas III.75.2)",
+  "result": "The bread does not remain",
+  "verdict": "Follows",
+  "thms": [
+   "Conversion.bread_does_not_remain"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The same premises, with the bread remaining (Epitome VII aff. 2; Trent canon 2)",
+  "result": "Cannot all hold",
+  "verdict": "Exclusive",
+  "thms": [
+   "Conversion.union_excluded"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The same, but the body does not begin to be on the altar (Zwingli, Calvin)",
+  "result": "The premises hold with the bread remaining; the argument has nothing to work on",
+  "verdict": "Consistent",
+  "thms": [
+   "Conversion.no_new_presence_no_argument"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The same, but a third way to begin to be present, which neither moves the body nor converts anything (Epitome VII aff. 5 (4); Solid Declaration VII 100)",
+  "result": "Consistent, with the bread remaining",
+  "verdict": "Consistent",
+  "thms": [
+   "Conversion.third_mode"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "Every accident that is there inheres in something that is there; the species remain; the bread is gone; only the bread or the body could be the subject; the body cannot",
+  "result": "Cannot all hold",
+  "verdict": "Exclusive",
+  "thms": [
+   "Conversion.species_need_a_subject"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The common law with an exception for what God sustains (Aquinas III.77.1 ad 1)",
+  "result": "Consistent; the common law itself fails",
+  "verdict": "Consistent",
+  "thms": [
+   "Conversion.privilege_consistent"
+  ]
+ },
+ {
+  "section": "conversion",
+  "premises": "The bread remains and the species inhere in it",
+  "result": "Consistent, with the common law",
+  "verdict": "Consistent",
+  "thms": [
+   "Conversion.bread_stays_law_holds"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Each bundle of premises, read from the tradition's own documents",
+  "result": "Each is consistent; Catholic and Orthodox can be held together on the atoms read",
+  "verdict": "Consistent",
+  "thms": [
+   "Traditions.all_consistent",
+   "Traditions.catholic_orthodox_compatible"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Catholic and Lutheran",
+  "result": "Part on the bread (Trent canon 2) and on the presence outside the use (Trent canon 4; Solid Declaration VII 108)",
+  "verdict": "Exclusive",
+  "thms": [
+   "Traditions.catholic_lutheran_clash",
+   "Traditions.catholic_lutheran_persistence"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Lutheran and Reformed",
+  "result": "Share the bread, the confinement to the use and the gift to faith; part on the body on the altar, the mouth, the unbelievers and the literal words",
+  "verdict": "Exclusive",
+  "thms": [
+   "Traditions.lutheran_reformed_differ"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Orthodox, with Lutheran and with Reformed",
+  "result": "Part from both on the bread",
+  "verdict": "Exclusive",
+  "thms": [
+   "Traditions.lutheran_orthodox_clash",
+   "Traditions.orthodox_reformed_clash"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Reformed and memorialist",
+  "result": "Part on one thing, whether the supper gives the body to faith",
+  "verdict": "Exclusive",
+  "thms": [
+   "Traditions.reformed_memorialist_clash"
+  ]
+ }
+]

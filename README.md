@@ -15,7 +15,7 @@ The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
 Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
-The doctrines: justification, Catholic and Lutheran; and the Trinity.
+The doctrines: justification, Catholic and Lutheran; the Trinity; and the Eucharist.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
@@ -52,6 +52,16 @@ a.2) and the Greek church does not (Photios, the *Tomus* of 1285), and what
 Results: `Trinity/writeup.md`; texts and what was read: `Trinity/literature.md`
 (primary texts only); page: `theology/trinity/`. Not read: Maximus, Palamas,
 Basil, the *Formula of Concord*, and the Greek of Photios and the *Tomus*.
+
+## The Eucharist
+
+What "this is my body" says, where the body is if it is at the altar and in heaven,
+and whether the bread remains: Lateran IV, Trent, Aquinas III q.75–78, the
+Lutheran confessions, Calvin and the Reformed confessions, Zwingli, the Baptist
+Confession, Dositheus and Damascus. Results: `Eucharist/writeup.md`; texts and
+what was read: `Eucharist/literature.md` (primary texts only); page:
+`theology/eucharist/`. Not read: the Latin and German, Solid Declaration VIII,
+the *epiclesis*, and Aquinas III q.80.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 
