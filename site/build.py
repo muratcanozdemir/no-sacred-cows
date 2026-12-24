@@ -367,7 +367,7 @@ def home():
 <p class="lead">What Christian traditions say, and condemn in one another.</p>
 <div class="prose">
 <h2><a href="theology/justification/">Justification</a></h2>
-<p>Catholic and Lutheran: do the condemnations of the sixteenth century still apply?</p>
+<p>Catholic, Lutheran, Reformed, Orthodox and Wesleyan: do the sixteenth-century condemnations still apply, and where do the traditions part?</p>
 <h2><a href="theology/trinity/">The Trinity</a></h2>
 <p>Why the Latin church says the Spirit is from the Son and the Greek church does not, and what “is” must mean if each person is God.</p>
 <h2><a href="theology/eucharist/">The Eucharist</a></h2>

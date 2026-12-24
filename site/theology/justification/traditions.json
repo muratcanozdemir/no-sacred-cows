@@ -1,0 +1,95 @@
+[
+ {
+  "premises": "Catholic (Trent VI) and Lutheran (Formula) bundles",
+  "result": "Cannot be held together: Trent denies faith alone and that the will is passive, the Formula asserts them",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.catholic_lutheran_clash"
+  ]
+ },
+ {
+  "premises": "Catholic and Reformed (Westminster IX–XVIII) bundles",
+  "result": "Cannot be held together",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.catholic_reformed_clash"
+  ]
+ },
+ {
+  "premises": "Catholic and Wesleyan (sermons 1, 5, 6, 10, 11, 43) bundles",
+  "result": "Cannot be held together: Wesley's justification is pardon and by faith as the only condition; Trent denies both",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.catholic_wesleyan_clash"
+  ]
+ },
+ {
+  "premises": "Catholic and Orthodox (Dositheus 3, 9, 13, 14, 16) bundles",
+  "result": "Can be held together: every atom both settle agrees. Dositheus is silent on imputation and on assurance, where Trent speaks",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.catholic_orthodox_compatible"
+  ]
+ },
+ {
+  "premises": "Lutheran and Orthodox bundles",
+  "result": "Cannot be held together: Dositheus 13 denies faith alone and the Formula asserts it",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.lutheran_orthodox_clash"
+  ]
+ },
+ {
+  "premises": "Lutheran and Reformed bundles",
+  "result": "Can be held together: the Lutheran texts read say nothing on loss of justification or on assurance",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.lutheran_reformed_compatible"
+  ]
+ },
+ {
+  "premises": "Lutheran and Wesleyan bundles",
+  "result": "Cannot be held together, and the will is the only atom that separates them",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.lutheran_wesleyan_clash",
+   "Traditions.lutheran_wesleyan_only_will"
+  ]
+ },
+ {
+  "premises": "Reformed and Orthodox bundles",
+  "result": "Cannot be held together: faith alone, merit, the will and loss of grace",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.reformed_orthodox_clash"
+  ]
+ },
+ {
+  "premises": "Reformed and Wesleyan bundles",
+  "result": "Cannot be held together, on three atoms any one of which is enough: the will in conversion, loss of grace, and whether assurance is of the essence of faith",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.reformed_wesleyan_clash",
+   "Traditions.reformed_wesleyan_on_will",
+   "Traditions.reformed_wesleyan_on_fall",
+   "Traditions.reformed_wesleyan_on_essence"
+  ]
+ },
+ {
+  "premises": "Orthodox and Wesleyan bundles",
+  "result": "Cannot be held together, and faith alone is the only atom that separates them",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.orthodox_wesleyan_clash",
+   "Traditions.orthodox_wesleyan_only_faith"
+  ]
+ },
+ {
+  "premises": "Orthodox and Wesleyan, without faith alone",
+  "result": "The rest can be held together",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.orthodox_wesleyan_compatible_without_faith_alone"
+  ]
+ }
+]
