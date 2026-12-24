@@ -10,7 +10,7 @@ Build: `lake build`
 
 ## Site
 
-Seven books, six proofs of God and two doctrines in comparative theology so far.
+Seven books, six proofs of God and five doctrines in comparative theology so far.
 The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
@@ -32,7 +32,8 @@ scholar of any of these philosophers.
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom, opaque or unsafe declaration or assumed conclusion (and each `*/assumed.md` is
 current), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
-every `*/literature.md` names its text and translation and says how much was read, `RECURRING.md` is current, the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
+every `*/literature.md` names its text and translation and says how much was read, `RECURRING.md` is current, the counts in this file match the verdicts
+(`site/readme.py`), the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
 our own process.
 
 `RECURRING.md` lists the premises that recur across philosophers (cause or reason for everything, chains end, a cause contains its effect, conceivability, transparency of the mind, copying, order shows an author), generated from `site/recurring.json`; the identifications are ours.
@@ -135,7 +136,7 @@ Project Gutenberg 5682.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 32 | 21 | 8 | 12 | 1 |
+| 31 | 22 | 8 | 12 | 1 |
 
 | Result | Theorem |
 |---|---|
@@ -154,15 +155,15 @@ The main difficulties are known; `Kant/literature.md` says whose. Summary:
 
 ## Descartes, *Meditations on the First Philosophy*
 
-All six Meditations, divided by us into 74 arguments. With the paragraphs listed
-as carrying none, they account for all 124. Each has a theorem or countermodel,
+All six Meditations and Gassendi on the fifth, divided by us into 76 arguments. With the paragraphs listed
+as carrying none, they account for all 126. Each has a theorem or countermodel,
 which is not the same as each being proved. The text is Veitch's translation, as
 published by Standard Ebooks. Descartes's Replies to the first six sets of
 Objections (tr. Haldane and Ross) bear on the premises and repairs.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 19 | 35 | 9 | 11 | 0 |
+| 19 | 37 | 9 | 11 | 0 |
 
 | Result | Theorem |
 |---|---|
@@ -180,13 +181,14 @@ The main difficulties are known; `Descartes/literature.md` says whose. Summary:
 
 ## Leibniz, *Monadology*
 
-All ninety sections, with 53 arguments as divided by us; the other sections are
-listed as carrying none. Each argument has a theorem or countermodel, which is
-not the same as each being proved. The text is Latta's translation.
+All ninety sections, with 55 arguments as divided by us; the other sections are
+listed as carrying none. The count takes in the essay *On the Ultimate Origination
+of Things*. Each argument has a theorem or countermodel, which is not the same as
+each being proved. The text is Latta's translation.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 13 | 27 | 8 | 5 | 0 |
+| 13 | 29 | 8 | 5 | 0 |
 
 | Result | Theorem |
 |---|---|
@@ -203,13 +205,14 @@ in `Leibniz/`. Theorems that assume their point: `Leibniz/assumed.md`.
 
 ## Berkeley, *A Treatise Concerning the Principles of Human Knowledge*
 
-The Introduction and all 156 sections of Part I, with 61 arguments as divided by
+The Introduction and all 156 sections of Part I, with 64 arguments as divided by
 us; the other sections are listed as carrying none. Each argument has a theorem or
-countermodel, which is not the same as each being proved. The text is Project Gutenberg 4723.
+countermodel, which is not the same as each being proved. The count takes in a
+passage of the *Three Dialogues*. The text is Project Gutenberg 4723.
 
 | Follows | Needs a premise | Restates | Fails as written | Not proved |
 |---|---|---|---|---|
-| 17 | 30 | 5 | 5 | 4 |
+| 17 | 33 | 5 | 5 | 4 |
 
 | Result | Theorem |
 |---|---|
@@ -257,12 +260,12 @@ are known; each `literature.md` says whose, and what was read.
 
 | Proof | Text | Follows | Needs a premise | Restates | Fails | Chief finding |
 |---|---|---|---|---|---|---|
-| Anselm, `Anselm/` | *Proslogion* II to IV, Gaunilo, the reply | 4 | 4 | 1 | 2 | The island follows only if what surpasses an island is an island (`parody_not_from_premises`) |
-| Avicenna, `Avicenna/` | excerpts on the Necessary Existent | 2 | 4 | 2 | 0 | The premise is one cause of the whole (`needs_one_cause`) |
-| Aquinas, `Aquinas/` | *Summa* I.2.3 | 1 | 7 | 0 | 3 | The third way shifts its quantifiers (`shift_refutes_third_way`) |
+| Anselm, `Anselm/` | *Proslogion* II to XI, Gaunilo, the reply | 4 | 11 | 0 | 2 | The island follows only if what surpasses an island is an island (`parody_not_from_premises`) |
+| Avicenna, `Avicenna/` | excerpts on the Necessary Existent | 2 | 9 | 1 | 0 | The premise is one cause of the whole (`needs_one_cause`) |
+| Aquinas, `Aquinas/` | *Summa* I.2.3 and I.46, *Contra Gentiles* I.13, *De ente* c.4 | 1 | 14 | 0 | 3 | The third way shifts its quantifiers (`shift_refutes_third_way`) |
 | Clarke, `Clarke/` | *Demonstration* I to III, V to X, XII | 2 | 14 | 2 | 3 | The first argument for unity needs the principle Clarke denies to Leibniz (`unity_needs_indiscernibles`) |
-| Paley, `Paley/` | *Natural Theology* I to III | 1 | 4 | 1 | 0 | A contriver of nature must show no contrivance (`designer_regress`) |
-| Gödel, `Godel/` | the 1970 proof, Scott's version | 3 | 1 | 1 | 1 | The axioms collapse necessity (`modal_collapse`) |
+| Paley, `Paley/` | *Natural Theology* I to III, VI, XXII to XXVI | 1 | 11 | 1 | 0 | A contriver of nature must show no contrivance (`designer_regress`) |
+| Gödel, `Godel/` | the 1970 proof, Scott's version | 4 | 2 | 2 | 1 | The axioms collapse necessity (`modal_collapse`) |
 
 Not treated: the kalām argument, moral arguments, and the variants of Gödel's
 proof by Anderson and Fitting. Arguments for God inside Spinoza, Descartes,
