@@ -58,6 +58,13 @@ written down there is little left to do; the content is in the premise.
 - **Each and all** (`best_whole_not_best_part`). The best whole need not be best
   for each.
 
+- **Best by one measure** (`best_needs_one_measure`). In the essay on the ultimate
+  origination the world that exists is the one with the most essence; with variety
+  and order as two measures, as in the Monadology, no world need beat every other.
+- **Moral and physical perfection** (`most_reality_needs_moral_identification`). That
+  the world of most reality is the one of most joy rests on identifying moral
+  perfection with the reality of minds; a world can have most reality and least joy.
+
 ## What was known
 
 The main difficulties are old, several of them Leibniz's own; `literature.md`
