@@ -70,6 +70,34 @@ way the sentences are put into Lean, and no theologian has reviewed it.
   sides, exactly one of the two condemnations lands (`one_sense_one_side`). With
   each side keeping its own, neither does.
 
+### Where five traditions part
+
+Bundles in `Justification/Traditions.lean`: Catholic (Trent VI), Lutheran
+(*Augsburg*, *Apology*, *Formula*), Reformed (*Westminster* IX–XVIII), Orthodox
+(*Dositheus* 3, 9, 13, 14, 16, and Jeremias II) and Wesleyan (sermons 1, 5, 6,
+10, 11, 43). Each lists only what its documents say; a pair clashes when a
+listed atom is denied by the other.
+
+| Pair | Result | Theorem |
+|---|---|---|
+| Catholic, Lutheran | clash | `catholic_lutheran_clash` |
+| Catholic, Reformed | clash | `catholic_reformed_clash` |
+| Catholic, Wesleyan | clash | `catholic_wesleyan_clash` |
+| Catholic, Orthodox | compatible | `catholic_orthodox_compatible` |
+| Lutheran, Orthodox | clash | `lutheran_orthodox_clash` |
+| Lutheran, Reformed | compatible | `lutheran_reformed_compatible` |
+| Lutheran, Wesleyan | clash on the will alone | `lutheran_wesleyan_only_will` |
+| Reformed, Orthodox | clash | `reformed_orthodox_clash` |
+| Reformed, Wesleyan | clash on the will, on loss, and on whether assurance is of the essence of faith, each enough | `reformed_wesleyan_on_will`, `…_on_fall`, `…_on_essence` |
+| Orthodox, Wesleyan | clash on faith alone only | `orthodox_wesleyan_only_faith`, `…_compatible_without_faith_alone` |
+
+**Verdict: needs a premise.** Which atom to give up is not decided by the
+proofs. Catholic and Orthodox agree on every atom both settle, because the
+Orthodox texts read are silent where Trent speaks (imputation, assurance).
+Lutheran and Reformed are compatible only because the Lutheran texts read are
+silent on loss and assurance. The Orthodox and Wesleyan bundles differ by one
+atom, faith alone.
+
 ## Limits
 
 - The arguments are short. What the models add is that each “open” and each
@@ -80,4 +108,9 @@ way the sentences are put into Lean, and no theologian has reviewed it.
   premise (`certainty_clash_needs_same_sense`); given it, the two exclude each
   other (`certainty_clash`). §36's “concerned about his salvation” is read as
   doubt arising from one's weakness.
+- The Reformed bundle is Westminster only: Heidelberg, Dort, Calvin and the
+  Belgic Confession were not read. The Wesleyan bundle is the sermons only: the
+  Methodist Articles and the *Minutes* were not read, so merit is open. The
+  Orthodox texts were read in English only, and the Palamite account of theosis
+  was not read.
 - §21 is taken to say what the Formula says about the will.

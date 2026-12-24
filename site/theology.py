@@ -277,7 +277,7 @@ def build_justification(site):
     write(top / "index.html", "Comparative theology", """<h1>Doctrines, compared.</h1>
 <p class="lead">What Christian traditions say, and condemn in one another, written in Lean.</p>
 <div class="prose"><h2><a href="justification/">Justification</a></h2>
-<p>Catholic and Lutheran: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999.</p>
+<p>Catholic, Lutheran, Reformed, Orthodox and Wesleyan: the Council of Trent, the Lutheran confessions and the Joint Declaration of 1999, and where the five traditions part.
 <h2><a href="trinity/">The Trinity</a></h2>
 <p>Greek and Latin: the filioque, and what “is” means in “each person is God”.</p>
 <h2><a href="eucharist/">The Eucharist</a></h2>
@@ -286,6 +286,23 @@ def build_justification(site):
 <p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p>
 <h2><a href="predestination/">Predestination and free will</a></h2>
 <p>Catholic, Orthodox, Lutheran and Reformed: foreknowledge, the decree, election and the freedom of the will.</p></div>""", 1)
+
+    trows = json.loads((here / "traditions.json").read_text(encoding="utf-8"))
+    for r in trows:
+        for t in r["thms"]:
+            assert "Justification." + t in thms or t in thms, t
+    tlines = ""
+    for r in trows:
+        links = ""
+        for t in r["thms"]:
+            x = thms.get(t) or thms["Justification." + t]
+            url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+            links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                      f'<a href="{url}">{escape(t)}</a></details>')
+        tlines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                   f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+    ttable = ("<h2>Where the five traditions part</h2><div class='scroll'><table><thead><tr><th>Bundles</th>"
+              "<th>Result</th><th>Verdict</th></tr></thead><tbody>" + tlines + "</tbody></table></div>")
 
     tables = ""
     for direction, title in DIRECTIONS:
@@ -301,7 +318,7 @@ def build_justification(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Condemns</th><th>Held against</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
 
-    write(out / "index.html", "Justification: Catholic and Lutheran", f"""<h1>Do the condemnations still apply?</h1>
+    write(out / "index.html", "Justification", f"""<h1>Do the condemnations still apply?</h1>
 <p class="lead">In 1999 the Catholic Church and the Lutheran World Federation declared that the condemnations each had pronounced on justification do not apply to the other’s teaching as their <cite>Joint Declaration</cite> presents it. Here the condemnations and the teachings are written in Lean and tried against each other.</p>
 <p><a href="explorer/">Choose the readings yourself</a></p>
 <div class="prose">
@@ -315,6 +332,7 @@ def build_justification(site):
 <p>A side <strong>falls under</strong> a condemnation if what it says entails what is condemned, is <strong>clear</strong> of it if it entails the denial, and otherwise <strong>leaves it open</strong>.</p>
 </div>
 {tables}
+{ttable}
 <div class="prose">
 <h2>Texts</h2>
 <p>Trent was read in Latin, as were the <cite>Augsburg Confession</cite> and, in part, the Epitome of the <cite>Formula</cite>. The <cite>Apology</cite>, the <cite>Smalcald Articles</cite> and the Solid Declaration were read in the English of <a href="https://bookofconcord.org/">bookofconcord.org</a>, the <cite>Joint Declaration</cite> in the <a href="https://ecumenism.net/archive/docu/1999_lwf_pcpcu_joint_declaration_on_justification.php">official English text</a>. The paraphrases on this page are ours.</p>

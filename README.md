@@ -15,7 +15,7 @@ The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
 Locke's *Essay*. The proofs: Anselm, Avicenna, Aquinas, Clarke, Paley and Gödel.
-The doctrines: justification, Catholic and Lutheran; the Trinity; the Eucharist; baptism; and predestination and free will.
+The doctrines: justification, Catholic, Lutheran, Reformed, Orthodox and Wesleyan; the Trinity; the Eucharist; baptism; and predestination and free will.
 
 `premises.json` gathers every "needs a premise" into premises with sources, and
 `repairs.json` retries every "fails as written"; the build fails if one is
