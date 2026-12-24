@@ -1,0 +1,183 @@
+[
+ {
+  "section": "foreknowledge",
+  "premises": "God's foreknowledge is infallible and is a fact of the past, fixed now (Boethius V.3; Aquinas I q.14 a.13 obj. 2)",
+  "result": "The event is necessary now",
+  "verdict": "Follows",
+  "thms": [
+   "Foreknowledge.fatalism_from_hard_foreknowledge"
+  ]
+ },
+ {
+  "section": "foreknowledge",
+  "premises": "Infallible foreknowledge, and “if He foreknows it, it will be” necessary, without foreknowledge fixed beforehand (Boethius V.6, the two necessities)",
+  "result": "Consistent, with an open alternative where the event does not happen",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Foreknowledge.foreknowledge_not_hard"
+  ]
+ },
+ {
+  "section": "foreknowledge",
+  "premises": "God's knowing is a seeing of the event as present (Aquinas I q.14 a.13; Boethius V.6)",
+  "result": "Infallible, complete, and not fixed before the event",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Foreknowledge.eternal_seeing_is_factive_complete_and_soft"
+  ]
+ },
+ {
+  "section": "foreknowledge",
+  "premises": "The conditional necessity of Boethius V.6",
+  "result": "“If He sees it, it is” holds always; the event is necessary only if foreknowledge is fixed beforehand",
+  "verdict": "Follows",
+  "thms": [
+   "Foreknowledge.conditional_necessity_needs_hard_fact"
+  ]
+ },
+ {
+  "section": "sovereignty",
+  "premises": "The decree fixes every act (Westminster III.1)",
+  "result": "No creature could have done otherwise, the decree being as it is",
+  "verdict": "Follows",
+  "thms": [
+   "Sovereignty.decree_excludes_open_under_decree"
+  ]
+ },
+ {
+  "section": "sovereignty",
+  "premises": "The decree fixes every act, and the act is within the creature's own power (Westminster IX.1)",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Sovereignty.decree_with_voluntary_act"
+  ]
+ },
+ {
+  "section": "sovereignty",
+  "premises": "The decree fixes the act, and the creature can refuse in the power of its nature (Trent 6 canon 4)",
+  "result": "Consistent: refusal is in the creature's power and not in the decree",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Sovereignty.refusal_in_power_not_in_decree"
+  ]
+ },
+ {
+  "section": "sovereignty",
+  "premises": "God ordains every act, and is not the author of sin (Westminster III.1; Trent 6 canon 6)",
+  "result": "Consistent exactly if ordaining is not proper causing",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Sovereignty.decree_does_not_settle_authorship"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "God wills all to be saved (Dositheus 3; Formula XI.9), His will comes about (Aquinas I q.19 a.8), some are lost (Westminster III.7; Formula XI.11)",
+  "result": "Cannot all hold",
+  "verdict": "Excluded",
+  "thms": [
+   "Election.triad_inconsistent"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "As above, with the will that comes about only for the elect (Westminster III.6, Dort I.6, 15)",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Election.exit_will_of_decree_only"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "As above, with the will to save depending on the creature (Dositheus 3)",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Election.exit_will_conditional"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "As above, with no one lost",
+  "result": "Consistent; no document read takes it",
+  "verdict": "Possible",
+  "thms": [
+   "Election.exit_all_saved"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "Election because of foreseen faith (Dositheus 3) and faith because of election (Dort I.6), explanation being asymmetric",
+  "result": "Cannot both hold of the same two facts",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Election.election_order_needs_different_faith"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "Unconditional election, with faith given because of it",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Election.unconditional_order_consistent"
+  ]
+ },
+ {
+  "section": "election",
+  "premises": "Conditional election, with election because of the foreseen faith",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Election.conditional_order_consistent"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Reformed and Orthodox bundles",
+  "result": "Cannot both hold: Dositheus 3 says election follows foreseen faith, Westminster III.5 that it does not",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.reformed_orthodox_clash"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Catholic and Reformed bundles",
+  "result": "Cannot both hold only if a will that may refuse has some ability to spiritual good; consistent without it",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Traditions.catholic_reformed_clash",
+   "Traditions.catholic_reformed_compatible_without_ident"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "Trent 6 canon 17 and Westminster III.3, 7",
+  "result": "No clash unless “predestined unto evil” is identified with “foreordained to everlasting death”",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Traditions.canon17_westminster_compatible_without_ident"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Lutheran and Orthodox bundles",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.lutheran_orthodox_compatible"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Lutheran and Reformed bundles",
+  "result": "Consistent: the Epitome does not say whether election is conditional",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.lutheran_reformed_compatible"
+  ]
+ }
+]
