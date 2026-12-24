@@ -187,3 +187,63 @@ Catholic one has to be a named premise.
 - Malloy, *Engrafted into Christ*; Lane, *Justification by Faith in
   Catholic-Protestant Dialogue*; Rinderknecht, *Mapping the Differentiated
   Consensus*: summaries only.
+
+## Added 24 December 2026: Reformed, Orthodox and Wesleyan
+
+Read for the bundles in `Justification/Traditions.lean`. The source pages
+limited quotation, so quotes are short and the rest is paraphrase.
+
+### Primary texts
+
+| Text | Read | Language and source |
+|---|---|---|
+| *Westminster Confession* IX, X, XI, XIV, XVI, XVII, XVIII | full | English, [OPC page](https://www.opc.org/wcf.html), no translator or edition named |
+| *Heidelberg Catechism* 21, 59–64; *Canons of Dort* III/IV and V; *Belgic Confession* 22–24 | not read | |
+| Calvin, *Antidote to the Council of Trent*, *Institutes* III.11 | not read | |
+| *Confession of Dositheus* (Jerusalem, 1672), decrees 3, 9, 13, 14, 16 | full | English, [crivoice.org](https://www.crivoice.org/creeddositheus.html): Robertson's 1899 translation, language updated by Bratcher; no Greek read |
+| Jeremias II, *Answers* to the Tübingen theologians: First Reply §6 and §29; Second Reply, section C, §§1–9 | part | English, in Mastrantonis, *Augsburg and Constantinople* (1982), on [orthodoxinfo.com](https://www.orthodoxinfo.com/ecumenism/jeremiah); the Third Answer only in a summary |
+| Palamas on theosis and the energies | not read | |
+| Wesley, sermons 1, 5, 6, 10, 11, 43, 58 | full | English, [Wesley Center](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/), a transcription of Jackson's 1872 edition |
+| Wesley, *Minutes*, *Predestination Calmly Considered*, Methodist Articles VII–XII | not read | |
+
+### Readings of the contested points
+
+- **What justifies.** Trent VI.7: renewal of the inner person, one formal cause
+  inherent in the justified. Westminster XI.1: “not by infusing righteousness”,
+  but imputing Christ's obedience and satisfaction. Wesley 5 II.5: “pardon, the
+  forgiveness of sins”, not being made righteous; he uses “faith … imputed for
+  righteousness” (6 §8) but not the phrase “imputed righteousness of Christ” in
+  the sermons read. Dositheus 13 rejects faith as a hand that lays hold of
+  Christ's righteousness and applies it to us, and says the faith in us
+  “justifies through works, with Christ”; it does not discuss imputation. The
+  Orthodox bundle therefore leaves `forensic` open.
+- **Faith alone.** Westminster XI.2: faith “the alone instrument”, and “not
+  alone in the person justified”. Wesley 5 IV.5, 43 III.1: the only condition of
+  justification; works are conditions only of sanctification and continuance (43
+  III.5). Dositheus 13 and Jeremias (Second Reply §6, citing James 2): not by
+  faith alone. The sense of “alone” differs, and Trent canon 9 condemns it in
+  its own stated sense.
+- **Merit.** Westminster XVI.5: no merit, “unprofitable servants”. Dositheus 13:
+  works “meriting, through the Divine promises”; Jeremias: “reward and honor in
+  everlasting life”, and also “nothing in comparison”. Wesley: not settled in
+  the sermons read.
+- **The will.** Westminster IX.3, X.2: lost all ability, “altogether passive”
+  until quickened. Dositheus 14: free will “living and operating”, power to will
+  or not to will to cooperate with grace. Wesley 43 I.2: preventing grace which,
+  “if we yield to them”, increases; most “stifle them”.
+- **Loss.** Westminster XI.5, XVII.1: never totally or finally. Dositheus 16: the
+  baptized apostate receives again, through penance, the adoption he had lost.
+  Wesley 1 II.4: saved from “the fear, though not from the possibility, of
+  falling away”; 6 §9 conditions salvation on enduring.
+- **Assurance.** Westminster XVIII.1–3: infallible assurance possible, not of the
+  essence of faith. Wesley 43 II.3: faith “necessarily implies an assurance”;
+  11 V.4: the privilege of all the children of God. Trent VI.9 and canon 16
+  deny it; the Lutheran and Orthodox texts read do not settle it.
+
+### Already known
+
+No secondary literature on these pairings was read. From general knowledge,
+not checked here: that Reformed and Wesleyan teaching part on the will, loss
+and assurance, and that Orthodox and Catholic teaching both reject faith alone,
+are standard points in the history of doctrine. What is added here is that each
+pairing is checked against named texts, with its deciding atom named.
