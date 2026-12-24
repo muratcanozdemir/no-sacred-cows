@@ -1,0 +1,196 @@
+[
+ {
+  "section": "efficacy",
+  "premises": "Baptism gives the benefit to the baptized who put no obstacle (Trent, sacraments VI–VIII); the benefit needs the person's own faith (Small Catechism IV); infants have no faith of their own (Trent, baptism XIII); an infant is baptized with no obstacle",
+  "result": "Impossible: the four cannot hold together",
+  "verdict": "Excluded",
+  "thms": [
+   "Efficacy.tetrad_inconsistent"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "As above, without “the benefit needs the person's own faith” (Trent)",
+  "result": "Consistent, on one infant baptized, without faith and with the benefit",
+  "verdict": "Possible",
+  "thms": [
+   "Efficacy.drop_only_by_faith"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "As above, without “infants have no faith of their own” (Dositheus 16, faith of those who bring them; the Lutheran answer is not in the texts read)",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Efficacy.drop_infant_no_faith"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "As above, without “baptism gives the benefit to the unobstructed” (Westminster XXVIII.5–6, Heidelberg 72)",
+  "result": "Consistent: the infant is baptized and the benefit is not tied to it",
+  "verdict": "Possible",
+  "thms": [
+   "Efficacy.drop_confers"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "As above, without baptizing infants",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Efficacy.drop_infant_clear"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "An obstacle is a sin of one's own, and an infant has none (Cyprian, Epistle 58.5; Trent, sacraments VI)",
+  "result": "No infant has an obstacle",
+  "verdict": "Follows",
+  "thms": [
+   "Efficacy.infant_clear_if_obstacle_is_own_sin"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "As above, with an obstacle in every baptized infant",
+  "result": "Consistent, but needs a premise Trent does not grant: that an infant carries an obstacle",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Efficacy.obex_exit"
+  ]
+ },
+ {
+  "section": "efficacy",
+  "premises": "Baptism confers on the unobstructed, and the benefit excludes an obstacle (Trent, sacraments VI)",
+  "result": "A baptized person has an obstacle exactly when the benefit is missing",
+  "verdict": "Follows",
+  "thms": [
+   "Efficacy.obstructed_valid_no_benefit"
+  ]
+ },
+ {
+  "section": "faith",
+  "premises": "Baptism is necessary for salvation (Trent V, Dositheus 16, Augsburg IX)",
+  "result": "A saved infant is a baptized one, and an unbaptized one is not saved",
+  "verdict": "Follows",
+  "thms": [
+   "Faith.saved_infant_baptized",
+   "Faith.unbaptized_not_saved"
+  ]
+ },
+ {
+  "section": "faith",
+  "premises": "Westminster XXVIII.5: salvation is not so annexed to baptism that no one can be saved without it",
+  "result": "Consistent: someone unbaptized is saved",
+  "verdict": "Possible",
+  "thms": [
+   "Faith.reformed_denies_necessity"
+  ]
+ },
+ {
+  "section": "faith",
+  "premises": "Baptism forgives the sins before it and is not repeated; sins do not decrease (Tertullian 18)",
+  "result": "The later the baptism, the smaller the sins left unforgiven",
+  "verdict": "Follows",
+  "thms": [
+   "Faith.later_baptism_smaller_residue",
+   "Faith.last_moment_clean"
+  ]
+ },
+ {
+  "section": "faith",
+  "premises": "As above, and death comes after the delayed baptism",
+  "result": "Delay is never worse than baptism at birth",
+  "verdict": "Follows",
+  "thms": [
+   "Faith.delay_not_worse_if_alive"
+  ]
+ },
+ {
+  "section": "faith",
+  "premises": "As above, and death comes before it, and dying unbaptized costs more than the sins accumulated (baptism necessary)",
+  "result": "Baptism at birth is strictly better",
+  "verdict": "Follows",
+  "thms": [
+   "Faith.delay_loses_if_death_first",
+   "Faith.delay_depends_on_death_time"
+  ]
+ },
+ {
+  "section": "validity",
+  "premises": "Trent: water, form and the intention of doing what the Church does; the minister's sin is irrelevant (sacraments XII)",
+  "result": "Validity is the same for two baptisms that differ only in the minister's state",
+  "verdict": "Follows",
+  "thms": [
+   "Validity.sin_irrelevant"
+  ]
+ },
+ {
+  "section": "validity",
+  "premises": "Trent baptism IV and Dositheus 16: a heretic who has the intention, the water and the form",
+  "result": "Valid for Trent, not valid for Dositheus's lay baptizer",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Validity.heretic_split",
+   "Validity.dositheus_stronger"
+  ]
+ },
+ {
+  "section": "validity",
+  "premises": "Westminster XXVIII.2 lists a lawfully called minister and does not mention intention; Trent lists intention and not the minister",
+  "result": "Each has an act valid for it and not for the other",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Validity.westminster_trent_differ"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Catholic and Reformed bundles",
+  "result": "Impossible together: the act confers, and it does not",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.catholic_reformed_clash"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Lutheran and Reformed bundles",
+  "result": "Impossible together: baptism is necessary, and it is not",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.lutheran_reformed_clash"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Reformed and Orthodox bundles",
+  "result": "Impossible together, on necessity",
+  "verdict": "Excluded",
+  "thms": [
+   "Traditions.reformed_orthodox_clash"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Catholic and Orthodox bundles",
+  "result": "Impossible only if an Orthodox-only lay baptizer excludes heretical ones; consistent without it",
+  "verdict": "Needs a premise",
+  "thms": [
+   "Traditions.catholic_orthodox_clash",
+   "Traditions.catholic_orthodox_compatible_without_ident"
+  ]
+ },
+ {
+  "section": "traditions",
+  "premises": "The Lutheran and Orthodox bundles",
+  "result": "Consistent",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.lutheran_orthodox_compatible"
+  ]
+ }
+]

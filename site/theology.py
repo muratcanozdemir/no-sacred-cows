@@ -14,6 +14,7 @@ def build(site):
     build_justification(site)
     build_trinity(site)
     build_eucharist(site)
+    build_baptism(site)
 
 
 def build_trinity(site):
@@ -133,6 +134,65 @@ def build_eucharist(site):
     (out / "index.html").write_text(site.page("The Eucharist", body, 2, "", nav, foot), encoding="utf-8")
 
 
+def build_baptism(site):
+    here = site.ROOT / "site" / "theology" / "baptism"
+    rows = json.loads((here / "results.json").read_text(encoding="utf-8"))
+    thms = site.theorems("Baptism")
+    for r in rows:
+        for t in r["thms"]:
+            assert t in thms, t
+    out = site.OUT / "theology" / "baptism"
+    out.mkdir(parents=True, exist_ok=True)
+    nav = (f'<a href="../../theology/">Theology</a> <a href="./">Baptism</a> '
+           f'<a href="{site.REPO}">Source</a>')
+    foot = ('<span>English texts, listed with what was read. Not reviewed by a theologian.</span>'
+            f'<a href="{site.REPO}/blob/{site.SHA}/Baptism/literature.md">What was read</a>')
+    tables = ""
+    for key, title in (("efficacy", "What does baptism give, and what has faith to do with it?"),
+                       ("faith", "Is it necessary, and when?"), ("validity", "When is a baptism valid?"),
+                       ("traditions", "Where the traditions part")):
+        lines = ""
+        for r in (r for r in rows if r["section"] == key):
+            links = ""
+            for t in r["thms"]:
+                x = thms[t]
+                url = f"{site.REPO}/blob/{site.SHA}/{x['file']}#L{x['line']}"
+                links += (f"<details><summary>Lean</summary><pre><code>{escape(x['source'])}</code></pre>"
+                          f'<a href="{url}">{escape(t)}</a></details>')
+            lines += (f"<tr><th>{r['premises']}</th><td>{r['result']}</td>"
+                      f"<td><strong>{escape(r['verdict'])}</strong>{links}</td></tr>")
+        tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
+                   f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
+    body = f"""<h1>Baptism.</h1>
+<p class="lead">What four traditions say baptism gives, whether the baptized person's own faith is needed, and what that does to the baptism of infants, tried in Lean.</p>
+<div class="prose">
+<h2>What it comes to</h2>
+<ul>
+<li><strong>Four sentences cannot all hold, and each tradition gives up a different one.</strong> Baptism gives the benefit to the unobstructed; the benefit needs the person's own faith; infants have no faith of their own; an infant is baptized and puts no obstacle in the way.</li>
+<li><strong>Trent gives up that faith of one's own is needed.</strong> Grace is conferred “through the act performed” (sacraments VIII), and infants are baptized “in the faith alone of the Church” (baptism XIII).</li>
+<li><strong>The Reformed give up that baptism confers.</strong> It is a sign and seal, and “grace and salvation are not so inseparably annexed unto it” (Westminster XXVIII.5).</li>
+<li><strong>Dositheus gives up that the infant's faith must be its own.</strong> The benefits are guaranteed “by the faith of those that bring them” (decree 16). The Lutheran texts read do not say how an infant believes.</li>
+<li><strong>Necessity decides who can agree.</strong> Trent, Augsburg IX and Dositheus say baptism is necessary and Westminster says it is not, so the Reformed bundle cannot be held with any of the others.</li>
+<li><strong>Tertullian's delay is the best plan only if death time is known.</strong> If baptism forgives the sins before it, the later the better; if dying unbaptized is lost, baptism at birth is strictly better in every world where death comes first.</li>
+<li><strong>Trent and Dositheus divide on baptism by a heretic only given a premise.</strong> It is that Dositheus's rule for the lay emergency baptizer covers a heretical one.</li>
+</ul>
+<p><strong>Verdict: needs a premise.</strong> Which sentence to give up is not decided by the proofs. The models say what each choice costs.</p>
+</div>
+{tables}
+<div class="prose">
+<h2>Texts</h2>
+<p>In English: Trent session 7 (canons on the sacraments in general and on baptism), the <cite>Augsburg Confession</cite> IX, Luther's <cite>Small Catechism</cite> IV, the Heidelberg Catechism 69–74, the Westminster Confession XXVIII, the Confession of Dositheus decree 16, Tertullian <cite>On Baptism</cite> 18, and Cyril of Jerusalem, <cite>Catechetical Lectures</cite> 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<h2>Limits</h2>
+<ul>
+<li>No Latin, German or Greek was read. The Baptist confessions, the Large Catechism, Calvin, Augustine and Cyprian's letters were not read, so there is no Baptist bundle and no account of how an infant believes in the Lutheran books.</li>
+<li>The models say nothing of the mode of baptism, of the Spirit's part, of the baptism of desire, or of the sins after baptism beyond what is counted.</li>
+<li>The bundles are our reading of the documents.</li>
+<li>Nothing here says whether any of these teachings is true.</li>
+</ul>
+</div>"""
+    (out / "index.html").write_text(site.page("Baptism", body, 2, "", nav, foot), encoding="utf-8")
+
+
 def build_justification(site):
     here = site.ROOT / "site" / "theology" / "justification"
     claims = json.loads((here / "claims.json").read_text(encoding="utf-8"))
@@ -163,7 +223,9 @@ def build_justification(site):
 <h2><a href="trinity/">The Trinity</a></h2>
 <p>Greek and Latin: the filioque, and what “is” means in “each person is God”.</p>
 <h2><a href="eucharist/">The Eucharist</a></h2>
-<p>Catholic, Orthodox, Lutheran, Reformed and memorialist: what “this is my body” says, where the body is, and whether the bread remains.</p></div>""", 1)
+<p>Catholic, Orthodox, Lutheran, Reformed and memorialist: what “this is my body” says, where the body is, and whether the bread remains.</p>
+<h2><a href="baptism/">Baptism</a></h2>
+<p>Catholic, Orthodox, Lutheran and Reformed: what baptism gives, what faith has to do with it, and who may be baptized.</p></div>""", 1)
 
     tables = ""
     for direction, title in DIRECTIONS:
