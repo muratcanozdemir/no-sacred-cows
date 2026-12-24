@@ -1,4 +1,4 @@
-# Justification, Catholic and Lutheran: first results
+# Justification: first results
 
 A doctrine **falls under** a canon if it entails what the canon condemns, is
 **clear** of it if it entails the denial, and otherwise **leaves it open**. The
@@ -85,7 +85,7 @@ listed atom is denied by the other.
 | Catholic, Wesleyan | clash | `catholic_wesleyan_clash` |
 | Catholic, Orthodox | compatible | `catholic_orthodox_compatible` |
 | Lutheran, Orthodox | clash | `lutheran_orthodox_clash` |
-| Lutheran, Reformed | compatible | `lutheran_reformed_compatible` |
+| Lutheran, Reformed | clash on loss of grace | `lutheran_reformed_clash` |
 | Lutheran, Wesleyan | clash on the will alone | `lutheran_wesleyan_only_will` |
 | Reformed, Orthodox | clash | `reformed_orthodox_clash` |
 | Reformed, Wesleyan | clash on the will, on loss, and on whether assurance is of the essence of faith, each enough | `reformed_wesleyan_on_will`, `…_on_fall`, `…_on_essence` |
@@ -94,8 +94,8 @@ listed atom is denied by the other.
 **Verdict: needs a premise.** Which atom to give up is not decided by the
 proofs. Catholic and Orthodox agree on every atom both settle, because the
 Orthodox texts read are silent where Trent speaks (imputation, assurance).
-Lutheran and Reformed are compatible only because the Lutheran texts read are
-silent on loss and assurance. The Orthodox and Wesleyan bundles differ by one
+Lutheran and Reformed agree on faith alone, the will and assurance, and part on
+whether the justified can lose the Spirit (Augsburg XII.7). The Orthodox and Wesleyan bundles differ by one
 atom, faith alone.
 
 ## Limits

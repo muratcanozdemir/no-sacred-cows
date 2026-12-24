@@ -204,6 +204,7 @@ limited quotation, so quotes are short and the rest is paraphrase.
 | Jeremias II, *Answers* to the Tübingen theologians: First Reply §6 and §29; Second Reply, section C, §§1–9 | part | English, in Mastrantonis, *Augsburg and Constantinople* (1982), on [orthodoxinfo.com](https://www.orthodoxinfo.com/ecumenism/jeremiah); the Third Answer only in a summary |
 | Palamas on theosis and the energies | not read | |
 | Wesley, sermons 1, 5, 6, 10, 11, 43, 58 | full | English, [Wesley Center](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/), a transcription of Jackson's 1872 edition |
+| *Augsburg Confession* XI, XII, XVIII; *Formula*, Epitome III.6, IV.19, XI; Solid Declaration XI | full | English, [bookofconcord.org](https://bookofconcord.org/), translation not named on the page; read for loss of grace, certainty and election |
 | Wesley, *Minutes*, *Predestination Calmly Considered*, Methodist Articles VII–XII | not read | |
 
 ### Readings of the contested points
@@ -235,10 +236,14 @@ limited quotation, so quotes are short and the rest is paraphrase.
   baptized apostate receives again, through penance, the adoption he had lost.
   Wesley 1 II.4: saved from “the fear, though not from the possibility, of
   falling away”; 6 §9 conditions salvation on enduring.
+- **Loss, Lutheran.** Augsburg XII.7 condemns “the Anabaptists, who deny that
+  those once justified can lose the Holy Ghost”; Epitome IV.19 rejects that
+  faith and the indwelling are not lost by wilful sin; Solid Declaration XI.32
+  has God preserve the elect “if we ourselves do not turn from Him”.
 - **Assurance.** Westminster XVIII.1–3: infallible assurance possible, not of the
   essence of faith. Wesley 43 II.3: faith “necessarily implies an assurance”;
   11 V.4: the privilege of all the children of God. Trent VI.9 and canon 16
-  deny it; the Lutheran and Orthodox texts read do not settle it.
+  deny it; Epitome XI.12 and III.6 affirm it for Lutherans; the Orthodox texts read do not settle it.
 
 ### Already known
 

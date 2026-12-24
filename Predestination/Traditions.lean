@@ -45,9 +45,12 @@ def Catholic (d : Doctrine) : Prop :=
   d.willSurvivesAndMayRefuse ∧ ¬ d.predestinedToEvil
 
 /-- Formula of Concord XI, affirmative theses: foreknowledge is not the cause of evil, election
-is the cause of salvation, God is in earnest that all be saved. -/
+is the cause of salvation, God is in earnest that all be saved (Epitome XI.2–4, 9). Solid
+Declaration XI.87–88: God elects "out of pure mercy, without any merits", and there is no
+"cause of God's election" in us, so election is not on foreseen faith. -/
 def Lutheran (d : Doctrine) : Prop :=
-  d.foreknowledgeNotCause ∧ d.electionCauseOfSalvation ∧ d.willsAllSaved
+  d.foreknowledgeNotCause ∧ d.electionCauseOfSalvation ∧ d.willsAllSaved ∧
+    d.unconditionalElection ∧ ¬ d.foreseenFaithElection
 
 /-- Westminster III, IX, X and Dort I. -/
 def Reformed (d : Doctrine) : Prop :=
@@ -83,15 +86,15 @@ theorem canon17_westminster_compatible_without_ident :
     ∃ d : Doctrine, d.reprobation ∧ ¬ d.predestinedToEvil :=
   ⟨⟨False, False, False, True, False, False, False, False, False, False, False⟩, trivial, id⟩
 
-/-- Lutheran and Orthodox agree on God's will to save all. -/
-theorem lutheran_orthodox_compatible : ∃ d : Doctrine, Lutheran d ∧ Orthodox d :=
-  ⟨⟨False, True, False, False, True, False, True, False, False, True, True⟩,
-    ⟨trivial, trivial, trivial⟩, ⟨trivial, trivial, trivial, id⟩⟩
+/-- Lutheran and Orthodox agree on God's will to save all and part on the cause of election:
+Solid Declaration XI.88 (no cause in us) and Dositheus 3 (the foreseen right use of free will). -/
+theorem lutheran_orthodox_clash (d : Doctrine) : ¬ (Lutheran d ∧ Orthodox d) :=
+  fun ⟨l, o⟩ => o.2.2.2 l.2.2.2.1
 
-/-- Reformed and Lutheran are compatible on every atom both settle: the Epitome does not say
-whether election is conditional. -/
+/-- Reformed and Lutheran are compatible on every atom both settle: both hold election
+unconditional, the Reformed hold the decree fixes all and the Lutherans are silent on it. -/
 theorem lutheran_reformed_compatible : ∃ d : Doctrine, Lutheran d ∧ Reformed d :=
   ⟨⟨True, False, True, True, True, True, False, True, False, True, True⟩,
-    ⟨trivial, trivial, trivial⟩, ⟨trivial, trivial, trivial, trivial, trivial, trivial, id⟩⟩
+    ⟨trivial, trivial, trivial, trivial, id⟩, ⟨trivial, trivial, trivial, trivial, trivial, trivial, id⟩⟩
 
 end Predestination.Traditions

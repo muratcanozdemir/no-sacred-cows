@@ -1,7 +1,7 @@
 /-! The traditions as named bundles on justification, and where they part.
 
-Catholic: Trent session 6 (Latin, as in `literature.md`). Lutheran: *Augsburg Confession* IV,
-*Apology* IV, *Formula of Concord* Epitome II and III and Solid Declaration III, IV, VII.
+Catholic: Trent session 6 (Latin, as in `literature.md`). Lutheran: *Augsburg Confession* IV, XII,
+*Apology* IV, *Formula of Concord* Epitome II, III, IV.19, XI and Solid Declaration III, IV, VII.
 Reformed: the Westminster Confession IX, X, XI, XIV, XVI, XVII, XVIII (the OPC page, no
 translator named); Heidelberg, Dort, Calvin and the Belgic Confession could not be read.
 Orthodox: the Confession of Dositheus, decrees 3, 9, 13, 14 and 16 (Robertson's 1899 English,
@@ -56,11 +56,12 @@ certainty of faith without revelation). -/
 def Catholic (d : Doctrine) : Prop :=
   ¬ d.forensic ∧ ¬ d.faithAlone ∧ d.meritAfter ∧ ¬ d.willPassive ∧ d.canFall ∧ ¬ d.certainOfGrace
 
-/-- Augsburg IV, Apology IV, Formula Epitome II–III. Loss of justification and certainty are
-not settled by the texts read (the Formula's article on perseverance and Epitome XI were not
-read), so they are left open. Merit as worth is denied by the Apology. -/
+/-- Augsburg IV, Apology IV, Formula Epitome II–III. Augsburg XII.7 condemns those who deny
+that the justified can lose the Holy Spirit, and Epitome IV.19 that faith is not lost by wilful
+sin, so `canFall`; Epitome XI.12 and III.6 have the believer know assuredly, so `certainOfGrace`.
+Merit as worth is denied by the Apology. -/
 def Lutheran (d : Doctrine) : Prop :=
-  d.forensic ∧ d.faithAlone ∧ ¬ d.meritAfter ∧ d.willPassive
+  d.forensic ∧ d.faithAlone ∧ ¬ d.meritAfter ∧ d.willPassive ∧ d.canFall ∧ d.certainOfGrace
 
 /-- Westminster IX–XVIII. -/
 def Reformed (d : Doctrine) : Prop :=
@@ -121,7 +122,7 @@ theorem reformed_wesleyan_on_essence (d : Doctrine) : Reformed d → Wesleyan d 
 
 /-- The Lutheran bundle clashes with Wesley's on one atom only, the will. -/
 theorem lutheran_wesleyan_only_will (d : Doctrine) (l : Lutheran d) (w : Wesleyan d) : False :=
-  w.2.2.1 l.2.2.2
+  w.2.2.1 l.2.2.2.1
 
 /-! ### Pairs that can be held together -/
 
@@ -129,10 +130,10 @@ theorem lutheran_wesleyan_only_will (d : Doctrine) (l : Lutheran d) (w : Wesleya
 theorem catholic_orthodox_compatible : ∃ d : Doctrine, Catholic d ∧ Orthodox d :=
   ⟨⟨False, False, True, False, True, False, False⟩, by simp [Catholic], by simp [Orthodox]⟩
 
-/-- The Lutheran texts read leave loss and certainty open, so a Lutheran can hold the
-Westminster answers on both. -/
-theorem lutheran_reformed_compatible : ∃ d : Doctrine, Lutheran d ∧ Reformed d :=
-  ⟨⟨True, True, False, True, False, True, False⟩, by simp [Lutheran], by simp [Reformed]⟩
+/-- Lutheran and Reformed part on loss of grace: Augsburg XII.7 against Westminster XI.5,
+XVII.1. -/
+theorem lutheran_reformed_clash (d : Doctrine) : ¬ (Lutheran d ∧ Reformed d) := by
+  simp only [Lutheran, Reformed]; grind
 
 /-- Wesley leaves merit open, so the one thing keeping him from Dositheus is faith alone. -/
 theorem orthodox_wesleyan_only_faith (d : Doctrine) (o : Orthodox d) (w : Wesleyan d) : False :=
