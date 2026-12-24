@@ -41,10 +41,10 @@
  },
  {
   "premises": "Lutheran and Reformed bundles",
-  "result": "Can be held together: the Lutheran texts read say nothing on loss of justification or on assurance",
-  "verdict": "Possible",
+  "result": "Cannot be held together: Augsburg XII.7 says the justified can lose the Holy Spirit, Westminster XI.5 and XVII.1 that they cannot fall",
+  "verdict": "Excluded",
   "thms": [
-   "Traditions.lutheran_reformed_compatible"
+   "Traditions.lutheran_reformed_clash"
   ]
  },
  {

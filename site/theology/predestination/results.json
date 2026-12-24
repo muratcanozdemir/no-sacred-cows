@@ -165,16 +165,16 @@
  {
   "section": "traditions",
   "premises": "The Lutheran and Orthodox bundles",
-  "result": "Consistent",
-  "verdict": "Possible",
+  "result": "Cannot be held together: the Solid Declaration puts no cause of election in us, Dositheus makes foreseen use of free will the cause",
+  "verdict": "Excluded",
   "thms": [
-   "Traditions.lutheran_orthodox_compatible"
+   "Traditions.lutheran_orthodox_clash"
   ]
  },
  {
   "section": "traditions",
   "premises": "The Lutheran and Reformed bundles",
-  "result": "Consistent: the Epitome does not say whether election is conditional",
+  "result": "Consistent: both hold election unconditional; the Lutheran texts read are silent on the decree fixing all",
   "verdict": "Possible",
   "thms": [
    "Traditions.lutheran_reformed_compatible"

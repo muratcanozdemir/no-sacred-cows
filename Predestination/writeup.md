@@ -47,8 +47,8 @@ not. Catholic and Reformed meet only given the identification that a will that m
 some ability to spiritual good (`catholic_reformed_clash`,
 `catholic_reformed_compatible_without_ident`). Trent canon 17 and Westminster III.3, 7 meet only
 if “predestined unto evil” is “foreordained to death for sin”
-(`canon17_westminster_compatible_without_ident`). Lutheran is consistent with both Orthodox and
-Reformed on the atoms the Epitome settles. There is no Arminian bundle.
+(`canon17_westminster_compatible_without_ident`). Lutheran is consistent with Reformed, since both hold election unconditional (Solid
+Declaration XI.87–88), and clashes with Orthodox on that atom (`lutheran_orthodox_clash`). There is no Arminian bundle.
 
 ## Limits
 
