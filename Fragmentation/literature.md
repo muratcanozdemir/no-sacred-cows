@@ -53,9 +53,20 @@ Declaration* XI, in full, in the English of bookofconcord.org (translation not n
 settle the Lutheran cells on loss of grace (Augsburg XII.7, Epitome IV.19), certainty (Epitome XI.12,
 III.6) and election (Solid Declaration XI.87–88, 81).
 
+## Texts that fill cells outside justification
+
+| Text | Read | Edition | What it settles |
+|---|---|---|---|
+| Methodist *Articles of Religion* (Wesley's revision of the Thirty-nine) | full | English, [Wikisource](https://en.wikisource.org/wiki/Articles_of_Religion_(Methodist)) | V: scripture suffices. XII: grace can be departed from. XVI, XVIII: sacraments are "certain signs of grace"; the body is given "only after a heavenly and spiritual manner", received by faith; transubstantiation repugnant to scripture |
+| Council of Trent, session 4, decree on the scriptures | part (the decree on books and traditions) | Latin, [Wikisource](https://la.wikisource.org/wiki/Concilium_Tridentinum) | truth and discipline are in written books "et sine scripto traditionibus", received with equal reverence |
+| Westminster Confession I | part (§§6–10) | English, [OPC](https://opc.org/wcf.html) | nothing is to be added to scripture, by revelation or tradition |
+| Formula of Concord, Epitome, Summary, Rule and Norm | full (that part) | English, [bookofconcord.org](https://bookofconcord.org/epitome/) | scripture is "the sole rule and standard" |
+| Confession of Dositheus, decrees 1–3 and 15–17 | part | English, [catholicity.elcore.net](https://www.catholicity.elcore.net/ConfessionOfDositheus.html); the Greek not read | 2: the Church's witness is not inferior to scripture's. 15: sacraments are not bare signs and of necessity give grace. 17: the reserved bread is the body before, in and after use |
+| Wesley, *A Treatise on Baptism* (in Holden's 1871 reprint) | part (I–III and the start of IV) | English, [wesleyscholar.com](https://wesleyscholar.com/wp-content/uploads/2018/11/Tracts-on-Baptism-Godparents-1756-1752-reprint.pdf) | baptism washes away original sin and is necessary "in the ordinary way". Not used: the Articles (XVII) call it only "a sign of regeneration", and the Wesleyan baptism cells are left open until Wesley's sermons on the new birth are read |
+
 ## Not obtained
 
-Gregory's book, Harding Meyer's account of differentiated consensus, the Methodist Articles and
-Wesley's *Minutes* (so the Wesleyan cells outside justification are empty), Calvin, Dort and the
-Heidelberg Catechism, Palamas. Orthodox and Wesleyan positions on the Trinity, and the Lutheran and
-Reformed ones, are not in the Trinity bundles.
+Gregory's book, Harding Meyer's account of differentiated consensus, Wesley's *Minutes*,
+Palamas. Calvin, Dort, the Heidelberg Catechism and the Baptist confessions are not yet read
+for this page. Orthodox and Wesleyan positions on the Trinity, and the Lutheran and Reformed
+ones, are not in the Trinity bundles.

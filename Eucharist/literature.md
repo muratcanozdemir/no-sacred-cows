@@ -55,7 +55,9 @@ the Thirty-Nine Articles; Trent session 22 on the Mass; Aquinas III q.80 on who
 receives; Ignatius, Justin, Ambrose, Augustine, Chrysostom, Paschasius Radbertus,
 Ratramnus, Berengar; the Orthodox liturgy and the *epiclesis*; Philaret's
 catechism; the Council of Constantinople (754) and Nicaea II on the Eucharist as
-image; Vatican II and the *Catechism of the Catholic Church*; Wesley. The Orthodox
+image; Vatican II and the *Catechism of the Catholic Church*; Wesley’s own writings on the supper
+(the Methodist Articles XVI and XVIII were read, for the Wesleyan bundle, in the English of
+[Wikisource](https://en.wikisource.org/wiki/Articles_of_Religion_(Methodist))). The Orthodox
 side is therefore Dositheus and Damascus alone, and the memorialist side Zwingli
 and the Baptist Confession.
 
