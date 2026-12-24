@@ -30,7 +30,7 @@ in my mind".
 |---|---|
 | Descartes, *Meditations*, tr. Veitch | all six, with the Dedication, Preface and Synopsis |
 | First to Fourth and Sixth Objections and Replies, tr. Haldane and Ross | all, with the geometrical exposition |
-| Fifth Replies, the announcement and the letter to Clerselier, same volume | all; Gassendi's own objections only as Descartes reports them |
+| Fifth Replies, the announcement and the letter to Clerselier, same volume | all; Gassendi's own Fifth Objections to the fifth Meditation (§§1 and 2: essences, existence and perfection, the compatibility of perfections, certainty without God) read in full, the rest of them by heading |
 | Seventh Objections and Replies | the basket of apples only |
 | *Principles of Philosophy*, Part I, §1 to §66, tr. Veitch ([Gutenberg 4391](https://www.gutenberg.org/ebooks/4391)) | all of that stretch |
 | *Discourse on Method*, Part IV ([Gutenberg 59](https://www.gutenberg.org/ebooks/59)) | all |
