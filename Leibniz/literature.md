@@ -240,6 +240,8 @@ Mesrobian.
 **At second hand, from the sources above:** Adams, Levey, Maher, Hawthorne and
 Cover, Mates, Rescher, Hacking, Russell, Wilson, Lenzen, Lodge and Bobro.
 
+**Also read in full:** “On the ultimate origination of things” (1697) in Jonathan Bennett's translation ([earlymoderntexts.com](https://www.earlymoderntexts.com/assets/pdfs/leibniz1697b.pdf); the Latin was not consulted), the shortest statement of the argument from the series and of the best world by the greatest amount of essence.
+
 **Not read:** most of the *Theodicy*; the rest of the Arnauld and Clarke
 correspondence; "On Contingency" and "On Freedom" (texts on infinite analysis,
 known here through the SEP and Rodriguez-Pereyra and Lodge); the other letters
