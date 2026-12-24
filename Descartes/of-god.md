@@ -53,6 +53,8 @@ memory (V.6).
 | V.6 | premise | The rule covers what was perceived. That my memory of perceiving it is sound is a further premise. | `D5.a6`, `D5.a6_needs_memory`, `Circle.remembered_needs_memory` |
 | V.7 | restates | Given that perfect knowledge admits no doubt and the atheist has one. | `D5.a7` |
 | V.8 | premise | The circle yields nothing unless one member is certain on its own; one suffices. | `Circle.any_one`, `Circle.needs_a_start`, `Circle.inside_cannot_exclude` |
+| Obj. V.1 | premise | If only what exists can be imperfect, a thing that does not exist is imperfect in no respect, so the supremely perfect, read as imperfect in no respect, need not exist. Descartes' step needs existence to be a perfection whose lack is a lack. | `Obj5.nonexistent_not_imperfect`, `Obj5.supreme_perfection_needs_existence_as_perfection` |
+| Obj. V.2 | premise | Listing properties of a nature and concluding it has them all needs that they are compatible. Properties each possible and none had together refute the inference; that existence can belong to a nature is the possibility Descartes later argues by power. | `Obj5.listing_properties_needs_compatibility`, `D5.a3_by_power_needs_possible` |
 
 ## Premises, repairs and sources
 
@@ -82,3 +84,5 @@ What was read for each source is in `literature.md`.
 | V.5 | Among the perfections is one that no two can both have. | none found in what was read |
 | V.6 | What I remember having clearly perceived I did clearly perceive. | Second and Fourth Replies: God is needed for conclusions recalled without their proofs. |
 | V.8 | At least one of the premises of the proofs, God's existence, or the rule, is certain without the others. | Second Replies: there are truths we cannot think of without believing. Van Cleve (the premises, while attended to); Newman and Nelson (God, self-evident); at second hand through Newman and DeRose. |
+| Obj. V.1 | Existence is a perfection, a property whose absence is an imperfection. | Gassendi, Fifth Objections (read in Haldane and Ross); Descartes, fifth Meditation. |
+| Obj. V.2 | The properties of a supremely perfect being can be had together, existence among them. | Gassendi, Fifth Objections (read in Haldane and Ross). |

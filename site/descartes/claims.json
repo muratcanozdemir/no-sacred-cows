@@ -825,5 +825,23 @@
    "3a22",
    "veracity"
   ]
+ },
+ {
+  "id": "7a1",
+  "paras": [
+   125
+  ],
+  "claim": "Existence is not a perfection but what perfection presupposes, so lacking it is not lacking a perfection.",
+  "quote": "existence is a perfection neither in God nor in anything else",
+  "uses": []
+ },
+ {
+  "id": "7a2",
+  "paras": [
+   126
+  ],
+  "claim": "The perfections listed must be shown compatible with existence, as the rhombus is shown incompatible with the circle.",
+  "quote": "You must show that existence is not incompatible with God",
+  "uses": []
  }
 ]

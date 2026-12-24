@@ -82,5 +82,19 @@
   "title": "The defence of the nerves is a correct theorem about one signal and two causes",
   "thm": "D6.a15",
   "note": "Not a fault: one of the arguments that needs nothing added."
+ },
+ {
+  "prop": "7a1",
+  "status": "known",
+  "title": "Existence is not a perfection",
+  "thm": "Obj5.supreme_perfection_needs_existence_as_perfection",
+  "note": "Gassendi's objection, before Kant's; the argument that a nonexistent is imperfect in no respect is his."
+ },
+ {
+  "prop": "7a2",
+  "status": "known",
+  "title": "The compossibility of perfections",
+  "thm": "Obj5.listing_properties_needs_compatibility",
+  "note": "Gassendi puts it with the rhombus; it is usually credited to Leibniz (second hand)."
  }
 ]

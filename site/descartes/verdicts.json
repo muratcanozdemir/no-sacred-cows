@@ -92,7 +92,11 @@
  "2a4": {
   "v": "follows",
   "note": "Conceiving it is thinking, and what thinks exists, as II.3 says of being persuaded.",
-  "thm": ["D2.a4_text", "D2.a4", "D2.a4_refutes_necessary"]
+  "thm": [
+   "D2.a4_text",
+   "D2.a4",
+   "D2.a4_refutes_necessary"
+  ]
  },
  "2a5": {
   "v": "fails",
@@ -189,7 +193,10 @@
  "3a4": {
   "v": "follows",
   "note": "An idea referred to nothing beyond itself claims nothing, so it cannot be false.",
-  "thm": ["D3.a4_text", "D3.a4"]
+  "thm": [
+   "D3.a4_text",
+   "D3.a4"
+  ]
  },
  "3a5": {
   "v": "follows",
@@ -309,7 +316,10 @@
  "3a20": {
   "v": "follows",
   "note": "Giving the idea of the unity gives the ideas of all that is united, and a cause has what it gives.",
-  "thm": ["D3.a20_text", "D3.a20"]
+  "thm": [
+   "D3.a20_text",
+   "D3.a20"
+  ]
  },
  "3a21": {
   "v": "premise",
@@ -561,6 +571,22 @@
    "D6.a17",
    "D6.a17_needs_no_coherent_dream",
    "Minds.dream_passes"
+  ]
+ },
+ "7a1": {
+  "v": "premise",
+  "note": "If only what exists can be imperfect, a thing that does not exist is imperfect in no respect, so the supremely perfect, read as imperfect in no respect, need not exist. Descartes' step needs existence to be a perfection whose lack is a lack.",
+  "thm": [
+   "Obj5.nonexistent_not_imperfect",
+   "Obj5.supreme_perfection_needs_existence_as_perfection"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "Listing properties of a nature and concluding it has them all needs that they are compatible. Properties each possible and none had together refute the inference; that existence can belong to a nature is the possibility Descartes later argues by power.",
+  "thm": [
+   "Obj5.listing_properties_needs_compatibility",
+   "D5.a3_by_power_needs_possible"
   ]
  }
 }
