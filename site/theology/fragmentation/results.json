@@ -1,8 +1,8 @@
 [
  {
   "section": "count",
-  "premises": "Five atoms, no two of which one root can express: faith alone, the will in conversion, loss of grace, whether the supper gives the body to faith, and the Latin account of the persons",
-  "result": "Pairwise incompatible: each of the ten pairs is parted by some tradition's answers",
+  "premises": "Six atoms, no two of which one root can express: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, and the Latin account of the persons",
+  "result": "Pairwise incompatible: each of the fifteen pairs is parted by some tradition's answers",
   "verdict": "Proved",
   "thms": [
    "clique_incompatible"
@@ -10,31 +10,31 @@
  },
  {
   "section": "count",
-  "premises": "Any family of roots that expresses all 21 atoms",
-  "result": "Has at least five members",
+  "premises": "Any family of roots that expresses all 22 atoms",
+  "result": "Has at least six members",
   "verdict": "Proved",
   "thms": [
-   "at_least_five"
+   "at_least_six"
   ]
  },
  {
   "section": "count",
-  "premises": "The five roots of the table",
-  "result": "Express every one of the 21 atoms, so five are enough",
+  "premises": "The six roots of the table",
+  "result": "Express every one of the 22 atoms, so six are enough",
   "verdict": "Proved",
   "thms": [
-   "five_suffice",
-   "exactly_five"
+   "six_suffice",
+   "exactly_six"
   ]
  },
  {
   "section": "shape",
-  "premises": "The first three roots, each tradition's answer read from a document",
-  "result": "Catholic and Orthodox hold none, Wesleyan the first, Lutheran the first two, Reformed all three",
+  "premises": "Four roots that divide the western traditions, each tradition's answer read from a document",
+  "result": "The Reformed hold all that the others hold; the Wesleyan and the Lutheran are not comparable",
   "verdict": "Proved",
   "thms": [
    "cells_read",
-   "chain"
+   "not_a_ladder"
   ]
  },
  {
@@ -48,8 +48,8 @@
  },
  {
   "section": "limits",
-  "premises": "The bread remains; the presence persists outside the use",
-  "result": "Move with two of the roots on the traditions read; no text read links them to either",
+  "premises": "The bread remains; the presence persists outside the use; scripture suffices",
+  "result": "Move with the first root on the traditions read; no text read links them to it",
   "verdict": "Needs a premise",
   "thms": [
    "residue_is"
@@ -57,11 +57,12 @@
  },
  {
   "section": "limits",
-  "premises": "Authority of tradition beyond scripture, as commonly stated for four traditions",
-  "result": "Exactly the denial of the second root there; the table cannot tell them apart",
+  "premises": "Scripture suffices, read for five traditions",
+  "result": "Not the will in conversion under another name; goes exactly with reckoned righteousness, with no text read linking the two",
   "verdict": "Needs a premise",
   "thms": [
-   "authority_not_separable_from_mono"
+   "scripture_not_will",
+   "scripture_with_reckoning"
   ]
  }
 ]

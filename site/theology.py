@@ -121,7 +121,7 @@ def build_eucharist(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>Greek: the words of institution. In English: Lateran IV, Trent session 13, Aquinas III q.75–78, the <cite>Augsburg Confession</cite> X, the <cite>Formula of Concord</cite> (Epitome VII, parts of the Solid Declaration), the Marburg Articles, Zwingli's <cite>Account of the Faith</cite>, Calvin's <cite>Institutes</cite> IV.17 (parts), the Belgic, Heidelberg, Westminster and Second Helvetic confessions, the Baptist Confession of 1689, the Confession of Dositheus, John of Damascus and Cyril of Jerusalem. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<p>Greek: the words of institution. In English: Lateran IV, Trent session 13, Aquinas III q.75–78, the <cite>Augsburg Confession</cite> X, the <cite>Formula of Concord</cite> (Epitome VII, parts of the Solid Declaration), the Marburg Articles, Zwingli's <cite>Account of the Faith</cite>, Calvin's <cite>Institutes</cite> IV.17 (parts), the Belgic, Heidelberg, Westminster and Second Helvetic confessions, the Baptist Confession of 1689, the Confession of Dositheus, the Methodist Articles XVI and XVIII, John of Damascus and Cyril of Jerusalem. No secondary literature is relied on. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
 <p>That the five sentences conflict is Aquinas's own objection, and the Lutheran modes of presence are Luther's, quoted in the Solid Declaration. What is added is that each text's reply is exactly one door, and that each step is checked.</p>
 <h2>Limits</h2>
@@ -380,7 +380,7 @@ def build_fragmentation(site):
     foot = ('<span>Built on the documents read for the five doctrines. Not reviewed by a theologian.</span>'
             f'<a href="{site.REPO}/blob/{site.SHA}/Fragmentation/literature.md">What was read</a>')
     tables = ""
-    for key, title in (("count", "How many premises"), ("shape", "The order"), ("limits", "What it does not say")):
+    for key, title in (("count", "How many premises"), ("shape", "Who holds what"), ("limits", "What it does not say")):
         lines = ""
         for r in (r for r in rows if r["section"] == key):
             links = ""
@@ -394,33 +394,34 @@ def build_fragmentation(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
     body = f"""<h1>Why the traditions divide.</h1>
-<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed and Wesleyan traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, at least five independent premises are needed, and five are enough.</p>
+<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed and Wesleyan traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, and on whether scripture suffices, at least six independent premises are needed, and six are enough.</p>
 <div class="prose">
 <h2>What it comes to</h2>
 <ul>
-<li><strong>Twenty-one atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
-<li><strong>Five of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, whether the supper gives the body to faith, and the Latin counting of the persons are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least five members. Five do express all twenty-one.</li>
-<li><strong>The Reformation divisions are a ladder.</strong> On three of the premises each tradition holds all those held by the one before it, and every cell is read from a document.</li>
+<li><strong>Twenty-two atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
+<li><strong>Six of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, and the Latin counting of the persons are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least six members. Six do express all twenty-two.</li>
+<li><strong>There is no single ladder.</strong> The Reformed hold what the Lutheran and the Wesleyan hold. The Wesleyan stands with the Reformed on how the body is given, the Lutheran on who converts the will.</li>
+<li><strong>Scripture’s sufficiency is not the question of the will.</strong> The Wesleyan holds that scripture suffices and that the will is not passive. It goes with reckoned righteousness on every tradition read, though no text read derives one from the other.</li>
 <li><strong>The Trinitarian split is on its own.</strong> Nothing else in the table moves with the Latin and Greek counting of causes.</li>
 </ul>
-<table><thead><tr><th></th><th>Righteousness reckoned, not made</th><th>Conversion is God’s alone</th><th>The gift follows the decree, not the outward means</th></tr></thead>
-<tbody><tr><th>Catholic, Orthodox</th><td>no</td><td>no</td><td>no</td></tr>
-<tr><th>Wesleyan</th><td>yes</td><td>no</td><td>no</td></tr>
-<tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td></tr>
-<tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td></tr></tbody></table>
+<table><thead><tr><th></th><th>Righteousness reckoned, not made</th><th>Conversion is God’s alone</th><th>Grace is not tied to the means or lost</th><th>The body is given spiritually only</th></tr></thead>
+<tbody><tr><th>Catholic, Orthodox</th><td>no</td><td>no</td><td>no</td><td>no</td></tr>
+<tr><th>Wesleyan</th><td>yes</td><td>no</td><td>no</td><td>yes</td></tr>
+<tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td><td>no</td></tr>
+<tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr></tbody></table>
 <p><strong>Verdict: needs a premise.</strong> The count is proved on the table of atoms. Calling the atoms of one root a single principle is ours.</p>
 </div>
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. The paraphrases on this page are ours.</p>
+<p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. Beyond them, the Methodist Articles of Religion, the decree of Trent’s fourth session on scripture, Westminster I, the Epitome’s rule and norm, and Dositheus 1–3 and 15–17. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
-<p>That the Reformed, Lutheran and Wesleyan positions fall in such an order is familiar from the history of doctrine. What is added is that each cell is read from a document and the lower bound is proved. No earlier formal comparison across doctrines was found in three searches.</p>
+<p>That Methodist and Reformed teaching on the supper are close, and that Lutherans side with the Reformed on grace in conversion, is familiar from the history of doctrine. What is added is that each cell is read from a document and the lower bound is proved. No earlier formal comparison across doctrines was found in three searches.</p>
 <h2>Limits</h2>
 <ul>
 <li>The count is a minimum on the documents read. More reading can raise it.</li>
-<li>Authority of tradition is, on the four traditions where it is commonly stated, exactly the denial of the second premise. The table cannot say whether it is a further premise, the same one, or its cause.</li>
-<li>The Wesleyan cells are the sermons on justification only, the Memorialist cells Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
+<li>No text read links the bread remaining, the presence lasting, or the sufficiency of scripture to any of the six premises.</li>
+<li>The Wesleyan baptism cells are open, the Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
 <li>Nothing here says whether any of these teachings is true, or that the splits were caused by these premises.</li>
 </ul>
 </div>"""

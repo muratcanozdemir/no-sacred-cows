@@ -64,6 +64,9 @@ Seven atoms, each cited to the documents. The bundles are our reading.
 | Reformed and memorialist | whether the supper gives the body to faith | `reformed_memorialist_clash` |
 | Catholic and Orthodox | none, on the atoms read | `catholic_orthodox_compatible` |
 
+The Wesleyan bundle (Methodist Articles XVI and XVIII) keeps the bread, denies the body on the
+altar and by the mouth, and gives it to faith.
+
 Each bundle is consistent (`all_consistent`).
 
 **Not proved:** that Catholic and Orthodox agree. The Orthodox side is two texts,
