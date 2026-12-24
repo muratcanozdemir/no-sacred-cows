@@ -15,11 +15,15 @@ very short: the content is in the premise.
 3. If every intelligent being is itself contrived and contrivers do not go back without end, nothing is contrived at all (`designer_regress`): the contriver of nature must show no contrivance (`unmade_designer`).
 4. One contriver each is not one for all (`one_contriver_not_given`).
 5. Read as likelihoods, the watch favours design without making it probable (`likelihood_needs_priors`); and where small gains lead to a result, keeping them reaches it unplanned (`selection_reaches`, `selection_needs_path`).
+6. The argument is cumulative: one instance that entails a contriver is not weakened by others (`entailed_stays`); read as evidence it can be (`evidence_can_detract_not_entail`).
+7. The argument from astronomy, that few of endlessly many laws would do, needs a measure over the laws, and equal weight to endlessly many cannot be one (`endless_laws_needs_a_measure`).
+8. That the universe cannot be eternal needs the contriver to be earlier in time (`contrived_not_eternal_needs_temporal_priority`); a law with an agent that is only a power has no mind (`power_agent_needs_mind`); uniformity of plan goes no further than unity of counsel, as Paley says (`one_designer_needs_more_than_uniformity`, `uniform_by_copying`).
+9. Goodness: beneficial use is what a designer of survival leaves too (`beneficial_use_needs_more_than_survival_aim`); the added pleasure favours goodness by a likelihood that vanishes if pleasure serves as well as pain (`superadded_pleasure_favours_goodness`, `superadded_pleasure_needs_pain_to_serve_as_well`).
 
 ## What is not ours
 
-Hume, Sober, Darwin, and the usual reconstructions. See `literature.md`. We claim nothing as new.
+Hume, Sober, Darwin, McGrew and others on fine-tuning, and the usual reconstructions. See `literature.md`. We claim nothing as new.
 
 ## Limits
 
-Three chapters. The later chapters' cases and the chapters on God's attributes are not treated. The selection model is a toy. Verdicts are one reading, not reviewed by a scholar.
+Eleven chapters. The anatomical cases, the chapters on providence and natural evil beyond the opening propositions, and the conclusion are not treated. The selection model is a toy. Verdicts are one reading, not reviewed by a scholar.
