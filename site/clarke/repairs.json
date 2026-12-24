@@ -12,5 +12,12 @@
   "text": "Add that there might have been nothing, as the second argument does. The whole is then contingent, at the price of assuming the possibility that the atheist who holds the world necessary denies.",
   "thm": "empty_world_blocks",
   "source": "Clarke, II"
+ },
+ {
+  "prop": "6a2",
+  "outcome": "resolved",
+  "text": "Give the argument from place instead: distinct things differ in place, and the necessary being is at every place (Proposition VI).",
+  "thm": "one_by_place",
+  "source": "Clarke, VI and VII; Fourth Reply"
  }
 ]

@@ -52,6 +52,37 @@
  },
  "4a1": {
   "v": "premise",
+  "note": "It needs that every alteration of a thing's existence comes from outside. A being may be independent and have a lifespan of its own.",
+  "thm": [
+   "eternal_of_unaffected",
+   "eternity_needs_outside_alteration"
+  ]
+ },
+ "4a2": {
+  "v": "follows",
+  "note": "Given that alteration comes from outside, what nothing acts on exists at every time if at one.",
+  "thm": [
+   "eternal_of_unaffected"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "It needs that the necessity is indifferent to place, not only that it has no outside cause. An indifferent ground holds everywhere or nowhere.",
+  "thm": [
+   "indifferent_ground_all_or_none",
+   "uniqueness_needs_omnipresence"
+  ]
+ },
+ "5a2": {
+  "v": "premise",
+  "note": "It needs that a cause has the perfections of its effect and that being infinite is one. Applied to every property the principle contradicts the simplicity Clarke derives next.",
+  "thm": [
+   "original_has_perfection",
+   "adequacy_needs_restriction"
+  ]
+ },
+ "6a1": {
+  "v": "premise",
   "note": "Two arguments, each with a premise. One needs that independent beings can exist apart, which a necessary being does not allow. The other, from the uniformity of absolute necessity, becomes sound once distinct things are said to differ in place and the necessary being is everywhere (Proposition VI); that rests on the sixth proposition and on Clarke's reply to Leibniz that numerical difference needs no difference in quality.",
   "thm": [
    "uniqueness_needs_separability",
@@ -60,6 +91,85 @@
    "uniqueness_needs_place",
    "uniqueness_needs_omnipresence",
    "place_not_quality"
+  ]
+ },
+ "6a2": {
+  "v": "fails",
+  "note": "As written it needs Leibniz's principle that things alike in every quality are one, which Clarke denies in his Fourth Reply to Leibniz. Indifference among individuals gives all or none, never one. The argument from place avoids the principle.",
+  "thm": [
+   "unity_by_indiscernibles",
+   "unity_needs_indiscernibles",
+   "indifference_over_individuals_is_not_unity"
+  ]
+ },
+ "7a1": {
+  "v": "premise",
+  "note": "It needs that a positive perfection in the effect is in the cause, with figure and divisibility counted as limitations, and intelligence as positive. Without the principle intelligence may emerge.",
+  "thm": [
+   "original_has_perfection",
+   "restricted_adequacy_allows_effect_limits",
+   "intelligent_origin_needs_adequacy",
+   "adequacy_needs_restriction"
+  ]
+ },
+ "7a2": {
+  "v": "premise",
+  "note": "Composition adds nothing to the qualities of the parts, but it does add properties of the arrangement, such as number. The argument needs intelligence to be unlike these, which is what Hobbes denies.",
+  "thm": [
+   "no_intelligence_from_parts",
+   "structural_property_not_inherited"
+  ]
+ },
+ "7a3": {
+  "v": "premise",
+  "note": "It needs the same uniformity as for place: a ground that does not choose a direction gives no net motion. A directed motion needs a ground that is not uniform.",
+  "thm": [
+   "uniform_motion_is_rest",
+   "directed_motion_not_uniform"
+  ]
+ },
+ "8a1": {
+  "v": "premise",
+  "note": "It needs that to act is to have power to do otherwise. Spinoza's God is the cause of all things and has one thing it can do.",
+  "thm": [
+   "source_is_free",
+   "liberty_needs_agency_premise"
+  ]
+ },
+ "8a2": {
+  "v": "premise",
+  "note": "The regress argument gives an independent source of action. That the source is free is the premise of the previous step.",
+  "thm": [
+   "independence_not_liberty",
+   "independent_exists"
+  ]
+ },
+ "8a3": {
+  "v": "premise",
+  "note": "With a unique best option, moral necessity fixes the world, and Clarke's own twelfth proposition makes God do what is best. The argument from the arbitrariness of the planets needs ties among the best options, which Leibniz denies.",
+  "thm": [
+   "arbitrary_world_needs_ties",
+   "unique_best_fixes_choice",
+   "free_and_necessitated"
+  ]
+ },
+ "9a1": {
+  "v": "premise",
+  "note": "It holds if foreknowledge is a fact that depends on what happens (a soft fact). If it is a state at the earlier time, as when a wise man foresees from a disposition, it fixes the outcome.",
+  "thm": [
+   "hard_foreknowledge_is_not_free",
+   "soft_foreknowledge_allows_liberty",
+   "foreknowledge_from_the_past_not_free",
+   "consequence_not_consequent"
+  ]
+ },
+ "10a1": {
+  "v": "premise",
+  "note": "Free and morally necessitated are consistent, as Leibniz agrees. The consistency depends on what 'free' means: the source of the action in the agent, or power to do otherwise, which the unique best leaves idle.",
+  "thm": [
+   "free_and_necessitated",
+   "unique_best_fixes_choice",
+   "arbitrary_world_needs_ties"
   ]
  }
 }

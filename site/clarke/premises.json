@@ -23,10 +23,84 @@
   "title": "Independent things come apart",
   "premise": "Either of two independent beings could exist without the other; or else distinct things differ in place, and the necessary being is at every place.",
   "props": [
-   "4a1"
+   "6a1"
   ],
   "source": "Hume's principle that distinct existences are separable (Treatise I.iii.6); Scotus argues for unity otherwise. Discourse VII and VI, read in the 1705 text; Clarke's Fourth Reply to Leibniz (1716, Bennett's edition), where two drops of water exactly alike would still be two, “their locations would be different”.",
   "cost": "Hume turns the same principle against necessary existence. The place version gives up the claim that the necessary being has no variety: it must have no place of its own, and so needs the premise of Proposition VI.",
   "thm": "only_one_necessary"
+ },
+ {
+  "title": "Alteration comes from outside",
+  "premise": "Whether a thing exists differs between two times only if something other than the thing acted on it.",
+  "props": [
+   "4a1"
+  ],
+  "source": "Clarke, V; the scholastic principle that what is moved is moved by another (Aquinas, Summa I q.2 a.3, first way).",
+  "cost": "Excludes a being with a lifespan of its own, as radioactive decay is not caused from outside.",
+  "thm": "eternal_of_unaffected"
+ },
+ {
+  "title": "A necessary ground is indifferent to place",
+  "premise": "The necessity of a thing's existing does not mention any place, so it holds at every place or at none.",
+  "props": [
+   "5a1",
+   "7a3"
+  ],
+  "source": "Clarke, VI (“a necessity absolutely such in itself, has no relation to time or place”).",
+  "cost": "The same indifference over individuals gives all or none, so it cannot by itself give unity.",
+  "thm": "indifferent_ground_all_or_none"
+ },
+ {
+  "title": "Perfections pass from cause to effect",
+  "premise": "Whatever positive perfection an effect has, its cause has, actually or in a higher degree.",
+  "props": [
+   "5a2",
+   "7a1"
+  ],
+  "source": "Clarke, VIII; Descartes, Meditation III, “at least as much reality in the cause as in the effect”.",
+  "cost": "It needs a division of properties into positive perfections and limitations, with figure and divisibility among the limitations.",
+  "thm": "original_has_perfection"
+ },
+ {
+  "title": "Composition adds no new kind",
+  "premise": "If a composite has a quality, some part of it has that quality.",
+  "props": [
+   "7a2"
+  ],
+  "source": "Clarke, VIII; Hobbes holds the opposite for sensation, at second hand through Clarke's report.",
+  "cost": "False of properties of arrangement, such as number; intelligence would then have to be unlike them.",
+  "thm": "no_intelligence_from_parts"
+ },
+ {
+  "title": "To act is to be able to do otherwise",
+  "premise": "Whatever is an agent has power to do each of two different things.",
+  "props": [
+   "8a1",
+   "8a2"
+  ],
+  "source": "Clarke, IX, and the Fifth Reply to Leibniz, where liberty is placed in the source of action.",
+  "cost": "Spinoza's God, the cause of all things, has one thing it can do.",
+  "thm": "source_is_free"
+ },
+ {
+  "title": "Indifferent options can be chosen",
+  "premise": "Where two options are equally good, there can be a will that chooses one of them.",
+  "props": [
+   "8a3",
+   "10a1"
+  ],
+  "source": "Clarke, Third and Fourth Replies to Leibniz (Bennett's edition); denied by Leibniz, Fourth Paper §§1-3.",
+  "cost": "A choice without a reason; Leibniz holds that God never produces indiscernibles for this reason.",
+  "thm": "arbitrary_world_needs_ties"
+ },
+ {
+  "title": "Foreknowledge is a soft fact",
+  "premise": "What God believed at an earlier time depends on what then happens, not on the past alone.",
+  "props": [
+   "9a1"
+  ],
+  "source": "The Ockhamist reply, and Boethius on eternal knowledge; Pike (1965) presses the fixity of the past, both at second hand.",
+  "cost": "Gives up foreseeing by inference from the present, which Clarke also appeals to.",
+  "thm": "soft_foreknowledge_allows_liberty"
  }
 ]
