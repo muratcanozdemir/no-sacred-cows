@@ -267,5 +267,25 @@
   "source": "¶121: the nature of body is that the parts of a nerve move together.",
   "cost": "It limits what God can make, against ¶109.",
   "thm": "D6.a16_needs_one_channel"
+ },
+ {
+  "title": "Lacking existence is lacking a perfection",
+  "premise": "Existence is a perfection, a property whose absence is an imperfection.",
+  "props": [
+   "7a1"
+  ],
+  "source": "Gassendi, Fifth Objections (read in Haldane and Ross); Descartes, fifth Meditation.",
+  "cost": "Gassendi: what does not exist is neither perfect nor imperfect.",
+  "thm": "Obj5.supreme_perfection_needs_existence_as_perfection"
+ },
+ {
+  "title": "The perfections are compatible",
+  "premise": "The properties of a supremely perfect being can be had together, existence among them.",
+  "props": [
+   "7a2"
+  ],
+  "source": "Gassendi, Fifth Objections (read in Haldane and Ross).",
+  "cost": "Descartes answers in the Replies by what the idea shows; Leibniz later says it must be proved (second hand).",
+  "thm": "Obj5.listing_properties_needs_compatibility"
  }
 ]
