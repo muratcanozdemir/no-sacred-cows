@@ -75,5 +75,26 @@
   "title": "Having an idea and causing it are run together",
   "thm": "owned_not_caused",
   "note": "Bennett, 'Berkeley and God' (1965)."
+ },
+ {
+  "prop": "6a1",
+  "status": "unsearched",
+  "title": "Perceived at once is not identical",
+  "thm": "one_sensation_needs_one_quality",
+  "note": "The step from one sensation to one quality was not looked for in the literature."
+ },
+ {
+  "prop": "6a2",
+  "status": "unsearched",
+  "title": "The threshold reply and the uniformity of a quality",
+  "thm": "degrees_needs_same_status",
+  "note": "Not looked for."
+ },
+ {
+  "prop": "6a3",
+  "status": "unsearched",
+  "title": "Warmth as indolence",
+  "thm": "warmth_in_mind_needs_pleasure",
+  "note": "Not looked for."
  }
 ]

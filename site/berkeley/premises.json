@@ -262,5 +262,35 @@
   "source": "Related: Malebranche's general volitions; Leibniz, Theodicy.",
   "cost": "It is the whole of the theodicy.",
   "thm": "general_laws_not_need_pain"
+ },
+ {
+  "title": "One sensation, one quality",
+  "premise": "What is perceived as one simple sensation is one quality, so heat and pain are identical.",
+  "props": [
+   "6a1"
+  ],
+  "source": "Three Dialogues I, read in Gutenberg 4724.",
+  "cost": "Heat and pain can be aspects of one sensation without being the same thing.",
+  "thm": "one_sensation_needs_one_quality"
+ },
+ {
+  "title": "A quality has one status at every degree",
+  "premise": "If a degree of heat exists only in a mind, so does every other degree.",
+  "props": [
+   "6a2"
+  ],
+  "source": "Three Dialogues I (Philonous's pressure on Hylas).",
+  "cost": "Hylas's threshold: a quality that is in the mind from some degree up and in bodies below it.",
+  "thm": "degrees_needs_same_status"
+ },
+ {
+  "title": "Warmth is pleasant",
+  "premise": "A gentle degree of heat is a pleasure, not an indolence.",
+  "props": [
+   "6a3"
+  ],
+  "source": "Three Dialogues I (Hylas calls it indolence).",
+  "cost": "If warmth is a privation of pleasure and pain, nothing puts it in the mind.",
+  "thm": "warmth_in_mind_needs_pleasure"
  }
 ]

@@ -694,5 +694,36 @@
   "uses": [
    "0a3"
   ]
+ },
+ {
+  "id": "6a1",
+  "paras": [
+   2001
+  ],
+  "claim": "Intense heat is nothing distinct from a sort of pain, so it is only in a mind.",
+  "quote": "the intense heat immediately perceived is nothing distinct from a particular sort of pain",
+  "uses": []
+ },
+ {
+  "id": "6a2",
+  "paras": [
+   2002
+  ],
+  "claim": "Only the degrees of heat that are pain are in the mind; the lesser degrees may be in bodies.",
+  "quote": "nothing obliges us to think the same of them",
+  "uses": [
+   "6a1"
+  ]
+ },
+ {
+  "id": "6a3",
+  "paras": [
+   2003
+  ],
+  "claim": "Warmth is an indolence, neither pain nor pleasure, and may be in an unthinking thing.",
+  "quote": "a privation of both pain and pleasure",
+  "uses": [
+   "6a2"
+  ]
  }
 ]
