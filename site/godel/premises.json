@@ -8,5 +8,15 @@
   "source": "Leibniz on perfections as simple positive qualities whose compatibility must be shown (Monadology §45).",
   "cost": "The axioms do not say which properties, or which being.",
   "thm": "any_individual_can_be_god"
+ },
+ {
+  "title": "Possibility and what could not be contingent",
+  "premise": "Perfection could not exist contingently, and the worlds open from one are open back to it.",
+  "props": [
+   "4a2"
+  ],
+  "source": "Hartshorne (1962), as reproduced by Kanckos and Lethen (read); Anselm, Proslogion III.",
+  "cost": "Symmetry, and the possibility premise that Hartshorne calls an intuitive postulate.",
+  "thm": "hartshorne_needs_symmetry"
  }
 ]

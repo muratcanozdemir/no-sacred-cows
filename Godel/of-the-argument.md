@@ -16,6 +16,9 @@ and repairs with their sources.
 | T.1 | follows | From axioms 1 and 2. | `positive_possible` |
 | T.2 | follows | Valid from the five axioms in the modal logic KB; S5 is not needed. | `necessarily_god`, `godlike_essence` |
 | C.1 | follows | Sobel's collapse, from the same axioms. It follows from the completeness half of the first axiom. With only the other half, and Godlike defined as having necessarily just the positive properties, a necessary Godlike being still follows and nothing collapses (a reconstruction in the spirit of Anderson's emendation, which was not read). | `modal_collapse`, `necessarily_god_a`, `no_collapse` |
+| Notes.1 | follows | Gödel's own remark, and it overgenerates: if every property is rigid, anything describable and possibly instanced is instanced. A property instanced at one world and not another is not rigid, so the rigidity cannot be assumed for all. | `rigid_possible_instance`, `rigid_everything_overgenerates`, `rigid_everything_needs_no_contingent_instance` |
+| Notes.2 | premise | Valid in a frame where whatever is open from one world is open back, and in that frame Anselm's two chapters, if it is possible it is, and what is so is necessarily so, say the same. Without the symmetry the premises leave it unreal. | `hartshorne_kb`, `anselm_two_ways_equivalent`, `hartshorne_needs_symmetry` |
+| Notes.3 | restates | With the first axiom and a symmetric frame this is the same premise as: what is possibly positive is positive, Gödel's lifting of the second chapter of the Proslogion. | `a4_iff_possibly_positive` |
 
 ## Premises, repairs and sources
 
@@ -25,3 +28,4 @@ What was read for each source is in `literature.md`.
 |---|---|---|
 | A.1 | Positivity takes exactly one of each property and its negation, and passes to whatever is necessarily entailed. | Leibniz on perfections as simple positive qualities whose compatibility must be shown (Monadology §45). |
 | A.2 | Resolved by a charitable reading. Add, as Scott does, that an essence of x is had by x. The axioms are then consistent. | Scott's notes; Benzmüller and Woltzenlogel Paleo (2016). |
+| Notes.2 | Perfection could not exist contingently, and the worlds open from one are open back to it. | Hartshorne (1962), as reproduced by Kanckos and Lethen (read); Anselm, Proslogion III. |

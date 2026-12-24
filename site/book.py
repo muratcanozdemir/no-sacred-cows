@@ -84,9 +84,9 @@ BOOKS = [
      "accounts": {"of-the-argument": [1, 2, 3]}},
     {"slug": "godel", "folder": "Godel", "name": "Gödel", "work": "ontological", "short": "Ontological proof", "proof": True,
      "title": "The ontological proof of 1970, with Scott’s version", "text": "", "translator": "", "extent": "the axioms and theorems",
-     "foot": "<span>The axioms are stated in our words after Scott’s version; Gödel’s manuscript is not quoted</span>",
-     "sections": {1: ("A", "The axioms"), 2: ("T", "What follows"), 3: ("C", "Collapse")},
-     "accounts": {"of-the-argument": [1, 2, 3]}},
+     "foot": "<span>The axioms are stated in our words after Scott’s version; the notes are quoted from Kanckos and Lethen</span>",
+     "sections": {1: ("A", "The axioms"), 2: ("T", "What follows"), 3: ("C", "Collapse"), 4: ("Notes", "Gödel on Anselm and Hartshorne")},
+     "accounts": {"of-the-argument": [1, 2, 3, 4]}},
 ]
 
 

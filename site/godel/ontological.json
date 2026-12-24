@@ -54,5 +54,32 @@
   "section": 3,
   "text": "From the axioms it follows that whatever is true is necessarily true.",
   "notes": []
+ },
+ {
+  "n": 9,
+  "label": "MaxPhil XIV, p. 107",
+  "section": 4,
+  "text": "If φ(x) ⊃ Nφ(x) is assumed [as following from the essence of x], then it is easily provable that for every compatible system of properties there is a thing, but that is the inferior way. Rather φ(x) ⊃ Nφ(x) should follow first from the existence of God.",
+  "notes": [
+   "Kanckos and Lethen (2021), who transcribe the notes and give the translation of Collected Works III, Appendix B; Hartshorne's annotations as they reproduce them from The Logic of Perfection (1962)."
+  ]
+ },
+ {
+  "n": 10,
+  "label": "Hartshorne's proof",
+  "section": 4,
+  "text": "“Anselm's principle”; perfection could not exist contingently. Intuitive postulate (or conclusion from other theistic arguments): perfection is not impossible.",
+  "notes": [
+   "Kanckos and Lethen (2021), who transcribe the notes and give the translation of Collected Works III, Appendix B; Hartshorne's annotations as they reproduce them from The Logic of Perfection (1962)."
+  ]
+ },
+ {
+  "n": 11,
+  "label": "MaxPhil, c. 1954",
+  "section": 4,
+  "text": "That the necessity of a positive property is positive is the essential presupposition for the ontological proof.",
+  "notes": [
+   "Kanckos and Lethen (2021), who transcribe the notes and give the translation of Collected Works III, Appendix B; Hartshorne's annotations as they reproduce them from The Logic of Perfection (1962)."
+  ]
  }
 ]
