@@ -79,6 +79,16 @@ general both is and is not the boy.
   and §26 say that "nothing but consciousness" unites, which reads as necessary
   too. This tension is what the models should settle.
 
+**Thinking matter (IV.iii.6).** Locke says we cannot know from our ideas whether God has
+given some systems of matter, “fitly disposed”, a power to think, or joined a thinking
+immaterial substance to them, and that he sees no contradiction in either; yet it is a
+contradiction that matter, “void of sense and thought” in its own nature, should be the
+eternal first thinking being (IV.x). The bearing on II.xxvii is the one the chapter itself
+gives (§§9 to 14): the criterion of the person by consciousness is neutral between the
+two, which is what the models of same consciousness in different substances show; the
+section adds that Locke holds the neutrality to be a matter of what we can know, not of
+what is the case.
+
 **Circularity.** Butler (1736): consciousness of identity presupposes identity
 and cannot constitute it, as knowledge presupposes truth. Reid agrees: it
 confuses the testimony with the thing testified. Replies are reported by SEP
@@ -189,6 +199,7 @@ analyses are many: Grice (1941), Perry, Noonan.
 | SEP, [Locke on Personal Identity](https://plato.stanford.edu/entries/locke-personal-identity/) | sections 1 to 4; not the notes |
 | SEP, [Reid on Memory and Personal Identity](https://plato.stanford.edu/entries/reid-memory-identity/) | the criticisms of Locke and the start of Reid's own view |
 | Locke, *Essay* II.i.10 to 14 | those sections |
+| Locke, *Essay* IV.iii.6, on thinking matter ([Gutenberg 10616](https://www.gutenberg.org/ebooks/10616)) | the section, in full |
 | Leibniz, *New Essays* II.xxvii, in [Bennett's adapted text](https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf) | the chapter; a modernised and abridged wording |
 | Berkeley, *Alciphron* VII.8, [scan of the Works](https://archive.org/stream/in.ernet.dli.2015.23659/2015.23659.Works-Of-George-Berkeley--Vol2_djvu.txt) | that section |
 
