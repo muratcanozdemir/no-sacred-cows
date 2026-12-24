@@ -89,5 +89,59 @@
    "conceived_reading_needs_actuality",
    "actual_reading"
   ]
+ },
+ "4a4": {
+  "v": "premise",
+  "note": "Valid where whatever is open from one world is open back, and where the unsurpassed could not fail to be if it existed. Without the symmetry the same premises leave it unreal, and without the necessity symmetry is not enough. The same premises, run backward from the possibility of its not existing, give that it does not exist.",
+  "thm": [
+   "modal_reply",
+   "modal_reply_needs_symmetry",
+   "modal_reply_needs_necessity",
+   "necessary_if_any_of_third",
+   "reverse_reply"
+  ]
+ },
+ "4a5": {
+  "v": "premise",
+  "note": "The half that what has a beginning, an end or parts can be conceived not to be is plain. The other half, that nothing else can, says that whatever has none of these exists necessarily, and a number or an everlasting simple thing that is merely there is conceived not to be by anyone who takes it as fiction.",
+  "thm": [
+   "sola_is_necessity",
+   "sola_needs_necessity"
+  ]
+ },
+ "4a6": {
+  "v": "premise",
+  "note": "What is conceived as unable to fail to be is the object only if conceiving is factive for that content. Given that the thing is such that existence goes with being unable to fail to be, the factivity at that object is its existence.",
+  "thm": [
+   "ix_valid",
+   "ix_needs_factivity",
+   "factivity_is_the_conclusion"
+  ]
+ },
+ "5a1": {
+  "v": "premise",
+  "note": "Follows if having one more perfection makes greater and if what lacks one can be added to without losing the others. If two perfections cannot be had together, nothing is unsurpassed.",
+  "thm": [
+   "has_every_perfection",
+   "incompossible_perfections_refute",
+   "perfection_needs_fit"
+  ]
+ },
+ "5a2": {
+  "v": "premise",
+  "note": "Mercy read as being moved by compassion excludes impassibility; read as the relief that others feel, both can be had. The reading is Anselm's, and it makes mercy something other than the feeling that made it a perfection.",
+  "thm": [
+   "merciful_impassible_refutes",
+   "merciful_impassible_fit"
+  ]
+ },
+ "5a3": {
+  "v": "premise",
+  "note": "On desert alone sparing the wicked is unjust. Justice as what befits the supremely good allows it, and that is a second measure. Anselm says in XI that no reason can be seen why of two equally wicked one is spared and the other not; with justice as like for like, that is unjust.",
+  "thm": [
+   "sparing_refutes_desert",
+   "fit_not_desert",
+   "unlike_treatment_refutes_like"
+  ]
  }
 }

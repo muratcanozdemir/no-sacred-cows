@@ -33,5 +33,40 @@
   "title": "IV saves the fool but does not bridge III to II",
   "thm": "bridge_is_the_conclusion",
   "note": "The two ways of thinking are standard in the commentaries; that the bridge premise is the conclusion for the unsurpassed was not looked for."
+ },
+ {
+  "prop": "4a4",
+  "status": "known",
+  "title": "The Reply's modal step needs a symmetric frame",
+  "thm": "modal_reply_needs_symmetry",
+  "note": "That the Reply contains a second, modal argument is Malcolm's (1960) and Hartshorne's; that it needs symmetry of the accessibility relation is the standard condition for such arguments (Plantinga 1974). All second hand."
+ },
+ {
+  "prop": "4a5",
+  "status": "unsearched",
+  "title": "The criterion of IV, read as a claim about necessity",
+  "thm": "sola_is_necessity",
+  "note": "That the converse of the criterion is a premise about necessary existence was not looked for in the literature."
+ },
+ {
+  "prop": "4a6",
+  "status": "unsearched",
+  "title": "Reply IX needs conceiving to be factive",
+  "thm": "ix_needs_factivity",
+  "note": "The step from the content of the thought to its object has been discussed as an equivocation on “thought of”; this form was not looked for."
+ },
+ {
+  "prop": "5a1",
+  "status": "unsearched",
+  "title": "Chapter V's perfections must fit together",
+  "thm": "incompossible_perfections_refute",
+  "note": "Leibniz raised the point against Descartes; that Proslogion VI to XI answer it for Anselm was not looked for."
+ },
+ {
+  "prop": "4a4",
+  "status": "known",
+  "title": "The modal argument can be reversed",
+  "thm": "reverse_reply",
+  "note": "The symmetry problem for modal ontological arguments: the same premises with “possibly God does not exist” give the opposite conclusion (Stanford Encyclopedia, section on modal ontological arguments, read; Leftow 2005 for the weaker logic B, cited there)."
  }
 ]
