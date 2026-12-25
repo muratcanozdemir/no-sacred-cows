@@ -58,7 +58,8 @@ theorem drop_only_by_faith : ∃ F : Frame, Confers F ∧ InfantNoFaith F ∧ In
   · intro x hi hf; exact hf
   · exact ⟨(), trivial, trivial, id⟩
 
-/-- Drop `InfantNoFaith` (infants have faith, or the faith of the Church is theirs). -/
+/-- Drop `InfantNoFaith`: infants have faith (Large Catechism, Baptism §55, reading "faith" as
+Trent's canon does), or the faith of the Church counts as theirs. -/
 theorem drop_infant_no_faith : ∃ F : Frame, Confers F ∧ OnlyByFaith F ∧ InfantClear F := by
   refine ⟨one True True True False True, ?_, ?_, ?_⟩
   · intro x hb ho; exact trivial

@@ -62,9 +62,9 @@ def build_trinity(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>Greek: the Creed of Constantinople. Latin: the <cite>Quicumque</cite> and the <cite>Augsburg Confession</cite> I. In English: Lateran IV, Florence’s <cite>Cantate Domino</cite>, Aquinas, Augustine, Gregory of Nazianzus, Photios’s <cite>Mystagogy</cite>, the <cite>Tomus</cite> of 1285 (Papadakis’s translation), the Confession of Dositheus, the <cite>Belgic Confession</cite> 8 and 9 and the <cite>Westminster Confession</cite> II.3. No secondary literature is relied on. The Greek of the Creed is Dossetti’s edition. The paraphrases on this page are ours.</p>
+<p>Greek: the Creed of Constantinople. Latin: the <cite>Quicumque</cite> and the <cite>Augsburg Confession</cite> I. In English: Lateran IV, Florence’s <cite>Cantate Domino</cite>, Aquinas, Augustine, Gregory of Nazianzus, Photios’s <cite>Mystagogy</cite>, the <cite>Tomus</cite> of 1285 (Papadakis’s translation), the Confession of Dositheus, the <cite>Belgic Confession</cite> 8 and 9 and the <cite>Westminster Confession</cite> II.3. The Greek of the Creed is Dossetti’s edition. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
-<p>That the Latin argument rests on the opposition of relations, and that the Greek side counts causes by person, are stated in the texts themselves. What is added here is that each step is checked and the premise on which the two sides part is named.</p>
+<p>That the sentences cannot all hold if “is” is identity is where the modern discussion starts (H. E. Baber in the <cite>Internet Encyclopedia of Philosophy</cite>; Richard Cartwright), and Peter van Inwagen gave a model in which they are consistent with identity made relative. The Latin argument for the filioque has been formalised before, by Fábio Bertato (2020, seen only in abstract) and by Luis Callén Duque (2026), whose premises are in substance those here and who also finds that what is said of the Father does no work. What is added here is that each step is machine-checked and the premise on which the two sides part is named.</p>
 <h2>Limits</h2>
 <ul>
 <li>Photios, the <cite>Tomus</cite>, Gregory and Dositheus were read in English, and the Greek of the last three was not seen. Photios’s first eighteen paragraphs were not read.</li>
@@ -121,9 +121,9 @@ def build_eucharist(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>Greek: the words of institution. In English: Lateran IV, Trent session 13, Aquinas III q.75–78, the <cite>Augsburg Confession</cite> X, the <cite>Formula of Concord</cite> (Epitome VII, parts of the Solid Declaration), the Marburg Articles, Zwingli's <cite>Account of the Faith</cite>, Calvin's <cite>Institutes</cite> IV.17 (parts), the Belgic, Heidelberg, Westminster and Second Helvetic confessions, the Baptist Confession of 1689, the Confession of Dositheus, the Methodist Articles XVI and XVIII, John of Damascus and Cyril of Jerusalem. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<p>Greek: the words of institution. In English: Lateran IV, Trent session 13, Aquinas III q.75–78, the <cite>Augsburg Confession</cite> X, the <cite>Formula of Concord</cite> (Epitome VII, parts of the Solid Declaration), the Marburg Articles, Zwingli's <cite>Account of the Faith</cite>, Calvin's <cite>Institutes</cite> IV.17 (parts), the Belgic, Heidelberg, Westminster and Second Helvetic confessions, the Baptist Confession of 1689, the Confession of Dositheus, the Methodist Articles XVI and XVIII, John of Damascus and Cyril of Jerusalem. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
-<p>That the five sentences conflict is Aquinas's own objection, and the Lutheran modes of presence are Luther's, quoted in the Solid Declaration. What is added is that each text's reply is exactly one door, and that each step is checked.</p>
+<p>That the five sentences conflict is Aquinas's own objection, and the Lutheran modes of presence are Luther's, quoted in the Solid Declaration. One body in many places is a standing problem in the recent literature (H. E. Baber; Martin Pickup), and the accounts have been sorted by the mode of presence and whether the bread remains (James Arcadi); Travis Dumsday argues that accidents without a subject rest on a theory of space that may be given up. Most of this was seen only in abstract. What we have not found stated, and add, is that each text's reply to the five sentences is exactly one door, with each step checked.</p>
 <h2>Limits</h2>
 <ul>
 <li>The Latin of Aquinas, Trent and the Lutheran books was not read, nor was the German of Luther. Solid Declaration VIII, on the person of Christ, was not read, and the Lutheran account of the body's presence rests on it.</li>
@@ -173,7 +173,7 @@ def build_baptism(site):
 <li><strong>Four sentences cannot all hold, and each tradition gives up a different one.</strong> Baptism gives the benefit to the unobstructed; the benefit needs the person's own faith; infants have no faith of their own; an infant is baptized and puts no obstacle in the way.</li>
 <li><strong>Trent gives up that faith of one's own is needed.</strong> Grace is conferred “through the act performed” (sacraments VIII), and infants are baptized “in the faith alone of the Church” (baptism XIII).</li>
 <li><strong>The Reformed give up that baptism confers.</strong> It is a sign and seal, and “grace and salvation are not so inseparably annexed unto it” (Westminster XXVIII.5).</li>
-<li><strong>Dositheus gives up that the infant's faith must be its own.</strong> The benefits are guaranteed “by the faith of those that bring them” (decree 16). The Lutheran texts read do not say how an infant believes.</li>
+<li><strong>The Lutherans give up that infants have no faith.</strong> Luther says that infants' not believing “is not the case” (<cite>Large Catechism</cite>, Baptism §55), though baptism's validity rests on God's command and not on their faith (§57). This reads “faith” in Luther as it is read in Trent. Dositheus guarantees the benefits “by the faith of those that bring them” (decree 16), which answers the puzzle if that faith counts as the infant's.</li>
 <li><strong>The Baptists give up baptizing infants.</strong> Those who profess faith “are the only proper subjects” of baptism (Confession of 1689, 29.2). That parts them from the Reformed, whose confession baptizes the infants of believers.</li>
 <li><strong>Necessity decides who can agree.</strong> Trent, Augsburg IX and Dositheus say baptism is necessary and Westminster says it is not, so the Reformed bundle cannot be held with any of the others.</li>
 <li><strong>Tertullian's delay is the best plan only if death time is known.</strong> If baptism forgives the sins before it, the later the better; if dying unbaptized is lost, baptism at birth is strictly better in every world where death comes first.</li>
@@ -184,10 +184,12 @@ def build_baptism(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>In English: Trent session 7 (canons on the sacraments in general and on baptism), the <cite>Augsburg Confession</cite> IX, Luther's <cite>Small Catechism</cite> IV, the Heidelberg Catechism 69–74, the Westminster Confession XXVIII, the Baptist Confession of 1689 (28–29), the Methodist Article XVII, the Confession of Dositheus decree 16, Tertullian <cite>On Baptism</cite> 18, and Cyril of Jerusalem, <cite>Catechetical Lectures</cite> 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<p>In English: Trent session 7 (canons on the sacraments in general and on baptism), the <cite>Augsburg Confession</cite> IX, Luther's <cite>Small Catechism</cite> IV and <cite>Large Catechism</cite> on baptism, the Heidelberg Catechism 69–74, the Westminster Confession XXVIII, the Baptist Confession of 1689 (28–29), the Methodist Article XVII, the Confession of Dositheus decree 16, Tertullian <cite>On Baptism</cite> 18, and Cyril of Jerusalem, <cite>Catechetical Lectures</cite> 3. The paraphrases on this page are ours.</p>
+<h2>Known before</h2>
+<p>The dispute over infant faith is old, and that Luther held that infants believe without making baptism depend on it is well known; David Scaer sets it against Zwingli, Calvin and Barth. Oliver Crisp argues that the Scots and Westminster confessions allow that the Spirit gives infants faith, or a disposition to it, in baptism: a Reformed reply that the bundle used here does not take. No earlier formalisation was found.</p>
 <h2>Limits</h2>
 <ul>
-<li>No Latin, German or Greek was read. The Large Catechism, Calvin, Augustine and Cyprian's letters were not read, so there is no account of how an infant believes in the Lutheran books.</li>
+<li>No Latin, German or Greek was read. Calvin, Augustine and Cyprian's letters on heretical baptism were not read.</li>
 <li>The models say nothing of the mode of baptism, of the Spirit's part, of the baptism of desire, or of the sins after baptism beyond what is counted.</li>
 <li>The bundles are our reading of the documents.</li>
 <li>Nothing here says whether any of these teachings is true.</li>
@@ -233,7 +235,7 @@ def build_predestination(site):
 <li><strong>Infallible foreknowledge makes the event necessary only if it is fixed beforehand.</strong> Boethius's two necessities and Aquinas's reply to the objection are one move: “if He foreknows it, it will be” is necessary in every case, and the event is necessary only if the foreknowledge is already settled when it is made. Aquinas and Boethius deny that by putting God's knowing in an eternal present.</li>
 <li><strong>A decree that fixes every act leaves no room for “could have done otherwise, the decree being as it is”.</strong> Westminster III.1 and IX.1 are consistent if freedom is acting from one's own will, and Trent's canon 4 is consistent with them if “can refuse” is a power that reaches beyond what the decree leaves open.</li>
 <li><strong>God's will to save all, its being effective, and some being lost cannot all hold.</strong> Westminster takes the will that comes about to be a will for the elect, Dositheus makes the will depend on the creature's use of free will, and no document read denies that some are lost.</li>
-<li><strong>Dositheus and Westminster cannot both be right about why God elects.</strong> Dositheus 3 has election follow the foreseen use of free will, Westminster III.5 has it not. The Lutheran Epitome does not decide it.</li>
+<li><strong>Dositheus and Westminster cannot both be right about why God elects.</strong> Dositheus 3 has election follow the foreseen use of free will, Westminster III.5 has it not, and the Lutheran <cite>Solid Declaration</cite> (XI.88) sides with Westminster: there is no cause of election in us.</li>
 <li><strong>Trent canon 17 and Westminster III.3 meet only given an identification.</strong> It is that being “foreordained to everlasting death” for sin is “predestined unto evil”.</li>
 </ul>
 <p><strong>Verdict: needs a premise.</strong> The proofs say what each choice costs; they do not say which is true.</p>
@@ -241,7 +243,9 @@ def build_predestination(site):
 {tables}
 <div class="prose">
 <h2>Texts</h2>
-<p>In English: Boethius, <cite>Consolation</cite> V (H. R. James); Augustine, <cite>City of God</cite> V.9 (Dods); Aquinas, <cite>Summa</cite> I q.14 a.13 and q.19 a.8; Trent session 6 (chapters 12–13, canons 3–6, 15–17); the Westminster Confession III and IX; the Canons of Dort, Head I and Head III/IV art. 16; the Formula of Concord, Epitome XI; the Confession of Dositheus decree 3. No secondary literature is relied on. The paraphrases on this page are ours.</p>
+<p>In English: Boethius, <cite>Consolation</cite> V (H. R. James); Augustine, <cite>City of God</cite> V.9 (Dods); Aquinas, <cite>Summa</cite> I q.14 a.13 and q.19 a.8; Trent session 6 (chapters 12–13, canons 3–6, 15–17); the Westminster Confession III and IX; the Canons of Dort, Head I and Head III/IV art. 16; the Formula of Concord, Epitome XI and Solid Declaration XI.75 and 86–88; the Baptist Confession of 1689 (3 and 10); the Confession of Dositheus decree 3. The paraphrases on this page are ours.</p>
+<h2>Known before</h2>
+<p>The argument from foreknowledge to necessity in its modern form is Nelson Pike’s (1965), and the replies to it are old: Boethius and Aquinas put God’s knowing in eternity, the followers of Ockham call His past beliefs “soft” facts, and Norman Swartz holds that the argument simply commits a modal fallacy. Linda Zagzebski argues that the eternity reply meets a parallel argument, which is not tried here. That a decree fixing every act raises the charge that God is the author of sin, and that there are replies to it, is also long known. No earlier formalisation of the dispute between these confessions was found.</p>
 <h2>Limits</h2>
 <ul>
 <li>No Arminian document could be read, so there is no Arminian bundle, and Molina's <cite>Concordia</cite>, Luther's <cite>Bondage of the Will</cite>, Calvin's <cite>Institutes</cite> III.21–24 and Augustine on grace were not read. No Latin, Greek or German was read.</li>
@@ -420,7 +424,7 @@ def build_fragmentation(site):
 <h2>Texts</h2>
 <p>The primary texts of the five doctrine pages, and for the Lutheran cells on loss of grace, certainty and election, the <cite>Augsburg Confession</cite> XI, XII and XVIII, the Epitome III.6, IV.19 and XI, and the Solid Declaration XI. Beyond them, the Methodist Articles of Religion, the decree of Trent’s fourth session on scripture, Westminster I, the Epitome’s rule and norm, the Baptist Confession of 1689 (chapters 1–3, 9–11, 16–18 and 29–30 in the parts that bear on the table), and Dositheus 1–3 and 15–17. The paraphrases on this page are ours.</p>
 <h2>Known before</h2>
-<p>That Methodist and Reformed teaching on the supper are close, and that Lutherans side with the Reformed on grace in conversion, is familiar from the history of doctrine. What is added is that each cell is read from a document and the lower bound is proved on the condition stated. No earlier formal comparison across doctrines was found in three searches.</p>
+<p>That Methodist and Reformed teaching on the supper are close, and that Lutherans side with the Reformed on grace in conversion, is familiar from the history of doctrine. Karl-Heinz Menke and Gisbert Greshake hold that one fundamental difference unfolds into the rest; on this table no single yes-or-no premise does that work. Sinan Ibaguner has set out Catholic and Orthodox differences in symbolic logic, and V. W. Couey has mapped the two-sided questions on which religious disputes turn; both were seen only in abstract. What is added here is that each cell is read from a document and the lower bound is proved on the condition stated.</p>
 <h2>Limits</h2>
 <ul>
 <li>The count of seven is a minimum on the documents read, when each atom turns on one premise. More reading can raise it.</li>

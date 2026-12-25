@@ -1,6 +1,6 @@
 # The Trinity: first results
 
-Two questions, tried on the texts in `literature.md`, which are primary only. Each
+Two questions, tried on the texts in `literature.md`. Each
 result is only as good as the way the sentences are put into Lean, and no
 theologian has reviewed it.
 

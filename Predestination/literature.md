@@ -1,7 +1,9 @@
-# Literature survey: predestination and free will, in the fathers, councils and confessions (24 December 2026)
+# Literature survey: predestination and free will, in the fathers, councils and confessions (25 December 2026)
 
-Primary texts only. No secondary literature is relied on. “Full” means the text was read,
-“part” the relevant sections. Everything is read in English, in the translation named;
+First sources first: the results are drawn from the documents themselves; secondary
+literature, listed with how much of each item was read, is used for what is already known
+and for readings we did not think of. “Full” means the text was read, “part” the relevant
+sections. Everything is read in English, in the translation named;
 quotations are as translated, and no translator is named on several of the pages used, which is
 said where it is so. No Greek, Latin or German text was read.
 
@@ -28,7 +30,9 @@ meaningful human freedom can coexist. Three problems come out of the texts.
 | Council of Trent, session 6 (1547), chapters 12–13, canons 3–6 and 15–17 | part | English, translator not named on the page, [papalencyclicals.net](https://www.papalencyclicals.net/councils/trent/sixth-session.htm) |
 | *Westminster Confession* III (decree), IX (free will), X (effectual calling) | full | English, [opc.org](https://opc.org/wcf.html) |
 | *Canons of Dort*, Head I arts. 6, 7, 15, 16; Head III/IV art. 16 | part | English, [CRC](https://www.crcna.org/welcome/beliefs/confessions/canons-dort), translator not named |
-| *Formula of Concord*, Epitome XI, affirmative theses 1–11 | part | English, [bookofconcord.org](https://bookofconcord.org/epitome/), translator not named; the negative theses and Solid Declaration XI were not read |
+| *Formula of Concord*, Epitome XI, affirmative theses 1–11 | part | English, [bookofconcord.org](https://bookofconcord.org/epitome/), translator not named; the negative theses were not read |
+| *Formula of Concord*, Solid Declaration XI.75, 86–88 | part | English, [bookofconcord.org](https://bookofconcord.org/solid-declaration/election/), translator not named |
+| Second London Baptist Confession (1689) 3.5–6, 10.2 | part | English, [Wikisource](https://en.wikisource.org/wiki/1689_Baptist_Confession_of_Faith) |
 | Confession of Dositheus (1672), decree 3 | full | English, [crivoice.org](https://www.crivoice.org/creeddositheus.html), translator not named; the page also carries editorial notes, which were not taken for the text |
 
 **Not read.** Any Arminian text (the Remonstrance of 1610 could not be had), so there is no
@@ -72,7 +76,8 @@ contingents; Anselm, *De concordia*; the Dort rejections of errors; the Latin of
   foreknowledge "is not the cause of evil"; election "extends only over the godly ... being a
   cause of their salvation"; Christ "is in earnest" that all should come; "many are called and few
   chosen" does not mean God is unwilling. The Epitome does not say whether election is
-  conditional on foreseen faith.
+  conditional on foreseen faith; Solid Declaration XI.88 does: it is false that “in us there
+  is a cause of God's election”.
 - **Dositheus 3.** God "would have all men to be saved", "foreknew the one would make a right use
   of their free-will, and the other a wrong", and so "predestinated the one, or condemned the
   other"; prevenient grace is "imparted to all", "of use only to the willing".
@@ -89,6 +94,19 @@ contingents; Anselm, *De concordia*; the Dort rejections of errors; the Latin of
   depends on the creature (`Election.exit_will_*`).
 - **“Predestined unto evil” (Trent 17) and “foreordained to everlasting death” (Westminster
   III.3, 7).** Different unless identified.
+
+## Secondary literature and earlier formalisations
+
+| Work | Read | What it holds |
+|---|---|---|
+| [Stanford Encyclopedia, “Foreknowledge and Free Will”](https://plato.stanford.edu/entries/free-will-foreknowledge/) | part (§1, §§2.1–2.4) | The standard argument is Pike's (1965): the past is necessary, foreknowledge is past and infallible, so the act is necessary. The replies: deny that there are truths about the future, limit God's knowledge, put God outside time (Boethius, Aquinas), hold that God's past beliefs are “soft” facts (Ockham; Adams, Plantinga), middle knowledge (Molina), or deny that freedom needs the ability to do otherwise (Augustine, on one reading). Zagzebski argues that the eternity reply meets a parallel argument. |
+| [Internet Encyclopedia of Philosophy, “Foreknowledge and Free Will”](https://iep.utm.edu/foreknow/) (Norman Swartz) | part (§§1–4, 6–8) | The argument from foreknowledge commits a modal fallacy: it moves from the necessity of “if God knows it, it happens” to the necessity of what happens. |
+| [Stanford Encyclopedia, “Providence”](https://plato.stanford.edu/entries/providence-divine/) | part (§§4–7) | Molinism and the objection that nothing grounds the truths it needs; views on which God causes every act (Aquinas's first cause, McCann's author and character, Edwards); the objection that such views make God the author of sin, and replies to it (Alexander and Johnson 2016; Grant 2019). |
+
+Our two theorems on fixed and unfixed foreknowledge are these old points checked: Pike's
+argument needs foreknowledge to be a fixed past fact, and without that premise only the
+necessity of the consequence is left. No formalisation of the confessional dispute was found;
+the search was not exhaustive.
 
 ## Known before
 
