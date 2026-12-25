@@ -26,6 +26,27 @@ premise: it is one root or its negation. Without that, the number is three, beca
 positions that all differ can be told apart by three yes-or-no answers and not by two. Three
 such answers are only labels; the seven are worth naming because each can be tied to texts.
 
+### The count depends on who is included
+
+Seven is the count for the seven positions read: seven patterns of dissent among these seven. It is
+not a count of the premises that divide Christians. Leave a position out, drop the atoms on which the
+rest then agree, and take one root for each atom that remains:
+
+| Positions compared | Least number of roots | Theorem |
+|---|---|---|
+| All seven | 7 | `exactly_seven` |
+| Without the Catholic | 6 | `without_cath` |
+| Without the Lutheran | 5 | `without_luth` |
+| Without the Reformed | 6 | `without_ref` |
+| Without the Orthodox | 6 | `without_orth` |
+| Without the Wesleyan | 5 | `without_wes` |
+| Without the memorialist | 6 | `without_mem` |
+| Without the Baptist | 6 | `without_bapt` |
+| Without the memorialist and the Baptist | 5 | `without_mem_bapt` |
+| Without the Orthodox, the memorialist and the Baptist | 4 | `without_orth_mem_bapt` |
+
+A position not yet read could raise the count, as these show by running the other way.
+
 ### What the seven are called
 
 | Root | Atoms it expresses | Texts |
@@ -89,7 +110,7 @@ document holds is not forced onto the nearest one (`classify_sound`,
 ## Limits
 
 - The count is a minimum on the documents read. A new cell can show that two atoms one root
-  expressed cannot share it, so more reading can raise the number, and cannot lower it below seven, so long as each atom turns on one root.
+  expressed cannot share it, so more reading can raise the number, and cannot lower it below seven for the same seven positions, so long as each atom turns on one root.
 - Apart from infant baptism the Wesleyan and Baptist baptism cells are open. The Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
   Trinitarian split; the Protestant bundles are silent.
 - Which atoms a tradition's bundle includes is our reading, and the table is kept in step with the

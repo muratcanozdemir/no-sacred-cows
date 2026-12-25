@@ -84,7 +84,9 @@ theorem unsensed_not_ideas :
 /-- §79 to §81: something can lack every feature a definition denies it, and be
 something. -/
 theorem negations_not_nothing :
-    ∃ (thinks acts perceived : Bool → Prop), ∃ x, ¬ thinks x ∧ ¬ acts x ∧ ¬ perceived x :=
-  ⟨(· = true), (· = true), (· = true), false, by decide, by decide, by decide⟩
+    ∃ (thinks acts perceived somewhere : Bool → Prop),
+      ∃ x, ¬ thinks x ∧ ¬ acts x ∧ ¬ perceived x ∧ ¬ somewhere x :=
+  ⟨(· = true), (· = true), (· = true), (· = true), false,
+    by decide, by decide, by decide, by decide⟩
 
 end Berkeley

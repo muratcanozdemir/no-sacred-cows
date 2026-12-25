@@ -29,6 +29,31 @@
  },
  {
   "section": "count",
+  "premises": "The same table with any one of the seven positions left out",
+  "result": "The least number is five without the Lutheran or the Wesleyan, and six without any one of the others",
+  "verdict": "Proved",
+  "thms": [
+   "without_cath",
+   "without_luth",
+   "without_ref",
+   "without_orth",
+   "without_wes",
+   "without_mem",
+   "without_bapt"
+  ]
+ },
+ {
+  "section": "count",
+  "premises": "The same table with the memorialist and the Baptist left out, and then the Orthodox too",
+  "result": "Five, and then four",
+  "verdict": "Proved",
+  "thms": [
+   "without_mem_bapt",
+   "without_orth_mem_bapt"
+  ]
+ },
+ {
+  "section": "count",
   "premises": "Roots that may be combined: an atom is any function of their answers",
   "result": "Three express all 23 atoms and two do not",
   "verdict": "Proved",

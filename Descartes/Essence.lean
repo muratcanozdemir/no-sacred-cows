@@ -12,11 +12,29 @@ theorem a1 {Figure : Type} (nature property : Figure → Prop)
     (demonstrated : ∀ f, nature f → property f) : ¬ ∃ f, nature f ∧ ¬ property f :=
   fun ⟨f, n, lacks⟩ => lacks (demonstrated f n)
 
-def next (n : Nat) : Nat := if n % 2 = 0 then n / 2 else 3 * n + 1
+/-- A rule I make up: a piece starts at square 0 and moves two squares at a time. -/
+inductive Reaches : Nat → Prop
+  | start : Reaches 0
+  | move {n} : Reaches n → Reaches (n + 2)
+
+/-- What I had in mind in making it: the first few squares. -/
+def ThoughtOf (n : Nat) : Prop := n ≤ 4
+
+theorem reaches_even {n : Nat} (h : Reaches n) : n % 2 = 0 := by
+  induction h with
+  | start => rfl
+  | move _ ih => omega
+
+theorem reaches_double : ∀ k, Reaches (2 * k)
+  | 0 => .start
+  | k + 1 => .move (reaches_double k)
 
 /-- That I discover in a thing what I did not put there does not show I did not
-make it. A rule of my own has consequences I did not think of when I made it. -/
-theorem a1_refutes_discovery : next (next (next (next 6))) = 16 := by decide
+make it. My rule never lands on an odd square and does reach the hundredth, neither
+of which I had in mind in making it. -/
+theorem a1_refutes_discovery :
+    (∀ n, Reaches n → n % 2 = 0) ∧ Reaches 100 ∧ ¬ ThoughtOf 100 :=
+  ⟨fun _ => reaches_even, reaches_double 50, by unfold ThoughtOf; omega⟩
 
 /-- ¶91. The supreme being has every perfection, and existence is one; so what is
 a supreme being exists. -/
@@ -26,10 +44,10 @@ theorem a2 {Being P : Type} (supreme : Being → Prop) (perfection : P → Prop)
   all _ is _ one
 
 /-- The rule is met where there is no such thing: "every supreme being exists" is
-true of an empty world. -/
+true of a world in which nothing is supreme. -/
 theorem a2_refutes_existence :
-    ∃ (supreme exists_ : Empty → Prop), (∀ b, supreme b → exists_ b) ∧ ¬ ∃ b, supreme b :=
-  ⟨fun _ => True, fun _ => True, fun _ _ => trivial, fun ⟨b, _⟩ => nomatch b⟩
+    ∃ (supreme exists_ : Unit → Prop), (∀ b, supreme b → exists_ b) ∧ ¬ ∃ b, supreme b :=
+  ⟨fun _ => False, fun _ => True, fun _ _ => trivial, fun ⟨_, h⟩ => h⟩
 
 /-- ¶93-94. That existence cannot be separated from God says that no god lacks
 it. -/

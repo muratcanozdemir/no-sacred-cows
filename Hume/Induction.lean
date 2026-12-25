@@ -222,10 +222,15 @@ and Maher's objection. -/
 theorem a8_needs_prior :
     1000000 * samples 10 10 > 1 * samples 20 10 ∧ 0 < samples 20 10 := by decide
 
+/-- Laplace's rule: after `n` instances, all one way, the probability that the next goes the
+same way, as numerator and denominator. -/
+def succession (n : Nat) : Nat × Nat := (n + 1, n + 2)
+
 /-- §4 ¶31. "If this conclusion were formed by reason, it would be as perfect
 upon one instance." Reason of Laplace's kind gives 2/3 after one instance and
 101/102 after a hundred. -/
-theorem a9_refutes_invariance : (1 + 1) * (100 + 2) ≠ (100 + 1) * (1 + 2) := by decide
+theorem a9_refutes_invariance :
+    (succession 1).1 * (succession 100).2 ≠ (succession 100).1 * (succession 1).2 := by decide
 
 /-- Read of demonstration, ¶31 holds: a hundred instances entail no more about
 the next than one does. -/

@@ -29,7 +29,7 @@
  {
   "section": "foreknowledge",
   "premises": "The conditional necessity of Boethius V.6",
-  "result": "“If He sees it, it is” holds always; the event is necessary only if foreknowledge is fixed beforehand",
+  "result": "“If He sees it, it is” holds always; it makes the event necessary when the foreknowledge is also fixed beforehand",
   "verdict": "Follows",
   "thms": [
    "Foreknowledge.conditional_necessity_needs_hard_fact"
@@ -65,7 +65,7 @@
  {
   "section": "sovereignty",
   "premises": "God ordains every act, and is not the author of sin (Westminster III.1; Trent 6 canon 6)",
-  "result": "Consistent exactly if ordaining is not proper causing",
+  "result": "The decree does not settle whether God properly causes the act; the two are consistent if ordaining is not proper causing",
   "verdict": "Needs a premise",
   "thms": [
    "Sovereignty.decree_does_not_settle_authorship"

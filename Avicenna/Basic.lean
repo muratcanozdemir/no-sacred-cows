@@ -91,6 +91,13 @@ theorem needs_realisation (x : Nat) : ¬ Realised (fun y x : Nat => y = x + 1) x
   | first n => exact n ⟨_, rfl⟩
   | from_ e _ ih => exact ih
 
+/-- So without that premise: on such a chain every thing is caused, none by itself, and nothing
+is necessary of existence. -/
+theorem endless_without_necessary : ∃ c : Nat → Nat → Prop,
+    (∀ x, Possible c x) ∧ NoSelfCause c ∧ ¬ ∃ y, Necessary c y :=
+  ⟨fun y x => y = x + 1, fun _ => ⟨_, rfl⟩, fun x h => Nat.succ_ne_self x h.symm,
+    fun ⟨_, n⟩ => n ⟨_, rfl⟩⟩
+
 /-! ### "The possible in itself must become necessary through a cause" -/
 
 section Modal

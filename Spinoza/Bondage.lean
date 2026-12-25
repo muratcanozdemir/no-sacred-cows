@@ -660,8 +660,8 @@ theorem p68 {K : Type} (mind ofGood ofEvil : K → Prop)
 
 /-- By P4 no man is wholly free, so read of actual men P68 is empty. -/
 theorem p68_vacuous {Man : Type} (free concept : Man → Prop) (p4 : ∀ m, ¬ free m) :
-    ∀ m, free m → ¬ concept m :=
-  fun m h => absurd h (p4 m)
+    ∀ m, ¬ (free m ∧ concept m) :=
+  fun m h => p4 m h.1
 
 /-- P69: as much virtue declines a danger as overcomes it, daring and fear being
 possibly equal. -/

@@ -265,7 +265,8 @@
 "v": "fails",
 "note": "A world satisfies the other premises used while a thing causes nothing.",
 "thm": [
-"p36_fails"
+"p36_fails",
+"chain_satisfies"
 ]
 },
 "2p1": {

@@ -11,7 +11,8 @@ What is proved here is arithmetic on the table: (1) any cover has at least seven
 seven atoms are pairwise incompatible; (2) seven roots cover every atom. Both are about covers in
 which each atom is one root; (3) if an atom may combine roots, three suffice and two do not. Identifying a root with a
 doctrinal principle is a premise, stated in `Premises.lean`; so is the reading of the texts that
-made the table. -/
+made the table. The number also depends on which
+traditions are compared; the last section counts it again with some left out. -/
 
 namespace Fragmentation
 open Tradition
@@ -250,5 +251,156 @@ theorem baptist_reformed :
     ([0, 1, 2, 3, 5] : List (Fin 7)).all (fun i => cell bapt i == cell ref i) = true ∧
     cell ref 6 = some true ∧ cell bapt 6 = some false := by
   decide
+
+/-! ### The count depends on who is included
+
+The same question asked of some of the traditions only. An atom still needs a premise if two of
+those kept answer it differently. -/
+
+/-- Two of the traditions `ts` part on `a`. -/
+def splits (ts : List Tradition) (a : Atom) : Bool :=
+  ts.any fun s => ts.any fun t =>
+    match sign s a, sign t a with
+    | some x, some y => x != y
+    | _, _ => false
+
+/-- `Expresses`, asked only of the traditions `ts`. -/
+def ExpressesOn (ts : List Tradition) (r : Tradition → Bool) (f : Bool) (a : Atom) : Prop :=
+  ∀ t ∈ ts, ∀ b, sign t a = some b → b = xor (r t) f
+
+/-- The least number of roots that express every atom on which the traditions `ts` part is `k`. -/
+def Needs (ts : List Tradition) (k : Nat) : Prop :=
+  (∀ (n : Nat) (roots : Fin n → Tradition → Bool),
+    (∀ a, splits ts a = true → ∃ i f, ExpressesOn ts (roots i) f a) → k ≤ n) ∧
+  ∃ roots : Fin k → Tradition → Bool, ∀ a, splits ts a = true → ∃ i f, ExpressesOn ts (roots i) f a
+
+/-- A root with a flip expresses `a` on `ts`, as a computation. -/
+def fitsOn (ts : List Tradition) (r : Tradition → Bool) (f : Bool) (a : Atom) : Bool :=
+  ts.all fun t => match sign t a with
+    | some b => b == xor (r t) f
+    | none => true
+
+theorem fitsOn_iff (ts r f a) : fitsOn ts r f a = true ↔ ExpressesOn ts r f a := by
+  unfold fitsOn ExpressesOn
+  rw [List.all_eq_true]
+  refine forall_congr' fun t => imp_congr_right fun _ => ?_
+  cases sign t a <;> simp
+
+/-- No root, on any choice of who holds it, expresses both `a` and `b` on `ts`. -/
+def apart (ts : List Tradition) (a b : Atom) : Bool :=
+  [false, true].all fun g => ts.all (fun s => ts.all fun t =>
+    match sign s a, sign s b, sign t a, sign t b with
+    | some w, some x, some y, some z => w == xor x g && y == xor z g
+    | _, _, _, _ => true) == false
+
+theorem not_both {ts r f g a b} (ha : ExpressesOn ts r f a) (hb : ExpressesOn ts r g b)
+    (h : apart ts a b = true) : False := by
+  have h' := (List.all_eq_true.mp h) (xor f g) (by cases f <;> cases g <;> decide)
+  rw [beq_iff_eq, List.all_eq_false] at h'
+  obtain ⟨s, hs, h'⟩ := h'
+  rw [Bool.not_eq_true, List.all_eq_false] at h'
+  obtain ⟨t, ht, h'⟩ := h'
+  have key : ∀ u ∈ ts, ∀ x y, sign u a = some x → sign u b = some y → x = xor y (xor f g) := by
+    intro u hu x y hx hy
+    have h1 := ha u hu x hx
+    have h2 := hb u hu y hy
+    subst h1; subst h2
+    cases r u <;> cases f <;> cases g <;> rfl
+  split at h'
+  · rename_i w x y z hw hx hy hz
+    simp [key s hs w x hw hx, key t ht y z hy hz] at h'
+  · exact h' rfl
+
+/-- `clique` shows that `k` roots are needed on `ts`, and `roots` that they suffice. -/
+theorem needs_of (ts : List Tradition) (clique : List Atom) (roots : List (List Tradition))
+    (split : clique.all (splits ts) = true)
+    (parted : clique.Pairwise fun a b => apart ts a b = true)
+    (covered : (allA.all fun a => !splits ts a || roots.any fun r =>
+      [false, true].any fun f => fitsOn ts (r.contains ·) f a) = true)
+    (same : roots.length = clique.length) : Needs ts clique.length := by
+  constructor
+  · intro n rs hcover
+    have pick : ∀ a ∈ clique, ∃ i : Fin n, ∃ f, ExpressesOn ts (rs i) f a :=
+      fun a h => hcover a (List.all_eq_true.mp split a h)
+    classical
+    let index : Atom → Nat := fun a =>
+      if h : a ∈ clique then (Classical.choose (pick a h)).val else 0
+    have spec : ∀ a ∈ clique, ∃ h : index a < n, ∃ f, ExpressesOn ts (rs ⟨index a, h⟩) f a := by
+      intro a h
+      rw [show index a = (Classical.choose (pick a h)).val from dif_pos h]
+      exact ⟨Fin.isLt _, Classical.choose_spec (pick a h)⟩
+    have nodup : (clique.map index).Nodup := by
+      refine List.pairwise_map.mpr (parted.imp_of_mem ?_)
+      intro a b ma mb hab e
+      obtain ⟨la, f, ha⟩ := spec a ma
+      obtain ⟨lb, g, hb⟩ := spec b mb
+      have : (⟨index a, la⟩ : Fin n) = ⟨index b, lb⟩ := Fin.ext e
+      rw [this] at ha
+      exact not_both ha hb hab
+    have := length_le_of_nodup_lt n _ nodup (fun x hx => by
+      obtain ⟨a, ma, rfl⟩ := List.mem_map.mp hx
+      exact (spec a ma).1)
+    simpa using this
+  · refine ⟨fun i => ((roots[i.val]'(by omega)).contains ·), fun a ha => ?_⟩
+    have h := List.all_eq_true.mp covered a (allA_complete a)
+    rw [ha] at h
+    obtain ⟨r, hr, h⟩ := List.any_eq_true.mp h
+    obtain ⟨f, _, h⟩ := List.any_eq_true.mp h
+    obtain ⟨i, hi, rfl⟩ := List.mem_iff_getElem.mp hr
+    exact ⟨⟨i, by omega⟩, f, (fitsOn_iff _ _ _ _).mp h⟩
+
+/-- 6 on the 19 atoms left. -/
+theorem without_cath : Needs [.luth, .ref, .orth, .wes, .mem, .bapt] 6 :=
+  needs_of _ [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .givesToFaith, .infantsBaptized]
+    [[.orth], [.orth, .wes], [.ref, .bapt], [.ref, .wes, .mem, .bapt], [.mem], [.bapt]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 5 on the 23 atoms left. -/
+theorem without_luth : Needs [.cath, .ref, .orth, .wes, .mem, .bapt] 5 :=
+  needs_of _ [.faithAlone, .willPassive, .givesToFaith, .relationsOnly, .infantsBaptized]
+    [[.ref, .wes, .mem, .bapt], [.ref, .bapt], [.mem], [.orth], [.bapt]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 6 on the 20 atoms left. -/
+theorem without_ref : Needs [.cath, .luth, .orth, .wes, .mem, .bapt] 6 :=
+  needs_of _ [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .givesToFaith, .relationsOnly]
+    [[.luth, .wes, .mem, .bapt], [.luth, .bapt], [.bapt], [.wes, .mem, .bapt], [.mem], [.orth]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 6 on the 19 atoms left. -/
+theorem without_orth : Needs [.cath, .luth, .ref, .wes, .mem, .bapt] 6 :=
+  needs_of _ [.forensic, .willPassive, .canFall, .bodyAtAltar, .givesToFaith, .infantsBaptized]
+    [[.luth, .ref, .wes, .mem, .bapt], [.luth, .ref, .bapt], [.ref, .bapt], [.ref, .wes, .mem, .bapt], [.mem], [.bapt]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 5 on the 22 atoms left. -/
+theorem without_wes : Needs [.cath, .luth, .ref, .orth, .mem, .bapt] 5 :=
+  needs_of _ [.faithAlone, .canFall, .givesToFaith, .relationsOnly, .infantsBaptized]
+    [[.luth, .ref, .mem, .bapt], [.ref, .mem, .bapt], [.mem], [.orth], [.bapt]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 6 on the 22 atoms left. -/
+theorem without_mem : Needs [.cath, .luth, .ref, .orth, .wes, .bapt] 6 :=
+  needs_of _ [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .relationsOnly, .infantsBaptized]
+    [[.luth, .ref, .wes, .bapt], [.luth, .ref, .bapt], [.ref, .bapt], [.ref, .wes, .bapt], [.orth], [.bapt]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 6 on the 22 atoms left. -/
+theorem without_bapt : Needs [.cath, .luth, .ref, .orth, .wes, .mem] 6 :=
+  needs_of _ [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .givesToFaith, .relationsOnly]
+    [[.luth, .ref, .wes, .mem], [.luth, .ref], [.ref], [.ref, .wes, .mem], [.mem], [.orth]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 5 on the 21 atoms left. -/
+theorem without_mem_bapt : Needs [.cath, .luth, .ref, .orth, .wes] 5 :=
+  needs_of _ [.faithAlone, .willPassive, .canFall, .bodyAtAltar, .relationsOnly]
+    [[.luth, .ref, .wes], [.luth, .ref], [.ref], [.ref, .wes], [.orth]]
+    (by decide) (by decide) (by decide) rfl
+
+/-- 4 on the 17 atoms left. -/
+theorem without_orth_mem_bapt : Needs [.cath, .luth, .ref, .wes] 4 :=
+  needs_of _ [.forensic, .willPassive, .canFall, .bodyAtAltar]
+    [[.luth, .ref, .wes], [.luth, .ref], [.ref], [.ref, .wes]]
+    (by decide) (by decide) (by decide) rfl
 
 end Fragmentation
