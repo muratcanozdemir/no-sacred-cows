@@ -1,6 +1,6 @@
 # Baptism: first results
 
-Four questions, tried on the texts in `literature.md`, which are primary only. Each
+Four questions, tried on the texts in `literature.md`. Each
 result is only as good as the way the sentences are put into Lean, and no theologian has
 reviewed it.
 
@@ -10,7 +10,7 @@ reviewed it.
 |---|---|---|
 | Baptism gives to the unobstructed (Trent), the benefit needs own faith (Small Catechism), infants lack it (Trent XIII), an infant is baptized unobstructed | cannot all hold | `tetrad_inconsistent` |
 | Without own faith (Trent) | consistent | `drop_only_by_faith` |
-| Without “infants lack faith” (Dositheus 16) | consistent | `drop_infant_no_faith` |
+| Without “infants lack faith” (Large Catechism §55; or Dositheus 16) | consistent | `drop_infant_no_faith` |
 | Without “baptism confers” (Westminster XXVIII.5–6) | consistent | `drop_confers` |
 | Without baptizing infants (Second London 29.2) | consistent | `drop_infant_clear` |
 | An obstacle is a sin of one's own and infants have none (Cyprian 58) | no infant has an obstacle | `infant_clear_if_obstacle_is_own_sin` |
@@ -54,6 +54,6 @@ and Reformed bundles cannot be held together, on infant baptism (`baptist_reform
 
 ## Limits
 
-The Large Catechism, Calvin, Augustine and Cyprian on heretical
+Calvin, Augustine and Cyprian on heretical
 baptism were not read, and no Latin, Greek or German was. The models say nothing about the
 mode of baptism, the Spirit, desire, or sin after baptism beyond a count.

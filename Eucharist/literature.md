@@ -1,12 +1,13 @@
-# Literature survey: the Eucharist, in the councils, confessions and fathers (24 December 2026)
+# Literature survey: the Eucharist, in the councils, confessions and fathers (25 December 2026)
 
-Primary texts only. No secondary literature is relied on: web searches turned up
-some (listed at the end), none of it was read beyond a search snippet, and nothing
-here depends on it. “Full” means the text was read, “part” the relevant sections.
-The Greek of the words of institution was read in the SBLGNT. Everything else is
-read in English, in the translation named, and quotations are as translated. No
-translator is named on several of the pages used, and that is said where it is so.
-No Latin or German text of any confession or council was read.
+First sources first: the readings below are taken from the documents
+themselves, and the secondary literature, listed at the end with how much of each
+item was read, is used for what is already known. “Full” means the text was read,
+“part” the relevant sections. The Greek of the words of institution was read in
+the SBLGNT. Everything else is read in English, in the translation named, and
+quotations are as translated. No translator is named on several of the pages used,
+and that is said where it is so. No Latin or German text of any confession or
+council was read.
 
 ## The question
 
@@ -185,14 +186,24 @@ and the Baptist Confession.
 
 ## Secondary literature and earlier formalisations
 
-Search snippets only; none of these was read, and nothing depends on them.
+| Work | Read | What it has |
+|---|---|---|
+| J. T. Slotemaker, “Ontology, Theology and the Eucharist: Thomas Aquinas and William of Ockham”, *Saint Anselm Journal* 9.2 (2014) | part (opening, Aquinas on presence and change, the comparison with Ockham) | Aquinas's presence is neither circumscriptive nor definitive; Ockham rejects Aquinas on quantity and agrees that the body is substantially present and the bread's accidents remain without a subject |
+| J. Cockayne and others, “Experiencing the Real Presence of Christ in the Eucharist”, *Journal of Analytic Theology* 5 (2017) | abstract and opening | Accounts of the presence as identity or as symbol; a third, derivative location of Christ in bread and wine as icons |
+| J. M. Arcadi, “Recent Philosophical Work on the Doctrine of the Eucharist”, *Philosophy Compass* (2016) | abstract only | Families of answers, divided by how the body is present and whether bread and wine remain |
+| H. E. Baber, “The Real Presence”, *Religious Studies* 49 (2013), [doi](https://doi.org/10.1017/S0034412512000121) | abstract only | The doctrine appears to need Christ's body multiply located, and present in different ways in different places |
+| M. Pickup, “Omnipresence and Divine Presence in the Eucharist” (Oxford University Press, 2025) | abstract only | How to read the location claims |
+| T. Dumsday, “Transubstantiation Through the Lens of Spacetime Substantivalism”, *Theology and Science* (2024) | abstract only | Accidents existing on their own were motivated by relationism about space; without it they are not needed |
+| K. J. Howell, “Accidents Without Subjects” (SSRN and Zenodo, 2026) | abstract only | Argues transubstantiation coherent within its framework and the most demanding account of the presence |
 
-- Joshua Hochschild, “Substance Made Manifest”, a response to Bruce Marshall's use
-  of logic to clarify the metaphysics of transubstantiation.
-- A Religious Studies article, “Is Transubstantiation without Substance?”.
-- A 2026 Zenodo paper, “Accidents Without Subjects: Classical Logic, Eucharistic
-  Doctrine, and the Limits of Metaphysical Explanation”.
-- A Commonweal essay on accidents grounded in no substance.
+**What is therefore already known.** That real presence raises a problem of one
+body in many places is a standing topic (Baber, Pickup, and Aquinas before them).
+Sorting the accounts by the mode of presence and by whether the bread remains has
+been done (Arcadi). That the accidents without a subject depend on a particular
+natural philosophy is argued by Dumsday: the premise behind III.77 can be
+rejected on grounds our models do not contain.
 
-No earlier formalisation in a proof assistant was found. That is not shown to be
-absent.
+Not found: an earlier formalisation in a proof assistant, or an earlier statement
+of the five sentences with one door for each tradition. The search was a few
+queries in a web search and an index of papers, most items were seen only in
+abstract, and so neither is shown.

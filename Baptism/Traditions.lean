@@ -43,9 +43,11 @@ def Catholic (d : Doctrine) : Prop :=
     ¬ d.infantNeedsOwnFaith ∧ d.faithOfChurchSuffices ∧ d.hereticValid ∧ d.neverRepeated
 
 /-- Augsburg IX: baptism "offers" grace, is necessary, children are received into grace. The
-Small Catechism makes faith the instrument. How an infant believes is not in the texts read
-(the Large Catechism was not read), so `infantNeedsOwnFaith` and `faithOfChurchSuffices` are
-left open, as is `hereticValid`. -/
+Small Catechism makes faith the instrument. The Large Catechism, Holy Baptism, says that
+without faith baptism profits nothing (§34) and that it is not the case that infants do not
+believe (§55). Whether that faith is the "actual faith" which Trent XIII denies to infants is
+an identification not made here, so `infantNeedsOwnFaith` is left open, as are
+`faithOfChurchSuffices` and `hereticValid`. -/
 def Lutheran (d : Doctrine) : Prop :=
   d.necessary ∧ d.infantsBaptized ∧ ¬ d.signAndSeal
 

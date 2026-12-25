@@ -56,7 +56,7 @@ Why the Latin church says the Spirit is from the Son (Aquinas, *Summa* I q.36
 a.2) and the Greek church does not (Photios, the *Tomus* of 1285), and what
 "is" must mean if each person is the one God (the *Quicumque*, Lateran IV).
 Results: `Trinity/writeup.md`; texts and what was read: `Trinity/literature.md`
-(primary texts only); page: `theology/trinity/`. Not read: Maximus, Palamas,
+page: `theology/trinity/`. Not read: Maximus, Palamas,
 Basil, the *Formula of Concord*, and the Greek of Photios and the *Tomus*.
 
 ## The Eucharist
@@ -65,7 +65,7 @@ What "this is my body" says, where the body is if it is at the altar and in heav
 and whether the bread remains: Lateran IV, Trent, Aquinas III q.75–78, the
 Lutheran confessions, Calvin and the Reformed confessions, Zwingli, the Baptist
 Confession, Dositheus and Damascus. Results: `Eucharist/writeup.md`; texts and
-what was read: `Eucharist/literature.md` (primary texts only); page:
+what was read: `Eucharist/literature.md`; page:
 `theology/eucharist/`. Not read: the Latin and German, Solid Declaration VIII,
 the *epiclesis*, and Aquinas III q.80.
 
@@ -75,14 +75,14 @@ What baptism gives, what the baptized person's faith has to do with it, whether 
 is necessary, and when it is valid: Trent session 7, the Augsburg Confession and
 Small Catechism, Heidelberg and Westminster, Dositheus, Tertullian and Cyril.
 Results: `Baptism/writeup.md`; texts and what was read: `Baptism/literature.md`
-(primary texts only); page: `theology/baptism/`. Not read: the Large Catechism, Calvin, Augustine, Cyprian's letters.
+page: `theology/baptism/`. Not read: Calvin, Augustine, Cyprian's letters on heretical baptism.
 
 ## Predestination and free will
 
 Whether foreknowledge, the decree and the creature's freedom can hold together:
 Boethius, Augustine, Aquinas, Trent session 6, the Westminster Confession, the Canons of
 Dort, the Formula of Concord and Dositheus. Results: `Predestination/writeup.md`;
-texts and what was read: `Predestination/literature.md` (primary texts only); page:
+texts and what was read: `Predestination/literature.md`; page:
 `theology/predestination/`. Not read: any Arminian document, Molina, Luther's *Bondage of
 the Will*, Calvin, Augustine on grace.
 

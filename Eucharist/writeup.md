@@ -1,6 +1,6 @@
 # The Eucharist: first results
 
-Four questions, tried on the texts in `literature.md`, which are primary only. Each
+Four questions, tried on the texts in `literature.md`. Each
 result is only as good as the way the sentences are put into Lean, and no
 theologian has reviewed it. “Local presence” is a primitive relation in all the
 models; nothing says how a body occupies a place.

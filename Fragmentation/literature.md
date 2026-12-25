@@ -1,13 +1,14 @@
-# Literature survey: why the traditions divide (24 December 2026)
+# Literature survey: why the traditions divide (25 December 2026)
 
-Not systematic: three web searches, and the primary texts already read for the five doctrines
-(`Justification/`, `Baptism/`, `Eucharist/`, `Predestination/`, `Trinity/`). “Full” means a text
-was read, “summary” that only a search summary was seen, “not read” that nothing of it was seen.
+Not systematic: a handful of web and paper searches, and the primary texts already read for the
+five doctrines (`Justification/`, `Baptism/`, `Eucharist/`, `Predestination/`, `Trinity/`).
+“Full” means a text was read, “abstract” or “summary” that only that was seen, “not read” that
+nothing of it was seen.
 
 The primary texts were read in English, in the translations named in each doctrine's
 `literature.md`; the texts read for this page are those listed under Texts, read in full, in the
-English of bookofconcord.org (translation not named). Secondary sources were seen only as
-summaries, as marked.
+English of bookofconcord.org (translation not named). Most secondary sources were seen only as
+summaries or abstracts, as marked.
 
 ## The question
 
@@ -32,10 +33,25 @@ about, of the many traditions not bundled, or of what is not in the documents re
   carry remaining differences. Summary only (one Springer chapter), and the *Declaration* itself
   was read in part for `Justification/`. Here the unit is not a consensus but the least number of
   independent disagreements.
-- **Formal work on the doctrines.** The search found formal treatments of the Trinity, of
-  Christology and of Gödel's ontological argument in Isabelle, Coq and Lean (summaries). It found
-  no prior formal comparison of Christian traditions across doctrines. That is not proof that
-  there is none: three searches, not a survey.
+- **One fundamental difference.** A line in Catholic and Protestant theology holds that the
+  confessions differ at root in one place, which unfolds into the particular differences:
+  Gisbert Greshake, “Was trennt?” (2006), and Karl-Heinz Menke, *Sakramentalität* (2015), for
+  whom the root is the sacramental tie of Christ to the Church. Neither was read; Menke is quoted
+  here from a review by Leonardo De Chirico (Evangelical Focus, read in full), who agrees. On our
+  table no one yes-or-no premise expresses all the disagreements, since two do not suffice even
+  in combination (`Roots.lean`). That does not refute the thesis, which is about a way of
+  thinking and not a premise that sorts atoms, but it bounds how it can be cashed out.
+- **Differences of language.** Porada, *Religions* (2026), abstract: part of the division is that
+  the same words carry different histories. Legrand, *The Ecumenical Review* (2019), and Chapman,
+  *Ecclesiology* (2012), abstracts: on what “differentiated consensus” achieves and leaves
+  unclear. Here every identification of one tradition's term with another's is a named premise.
+- **Formal work on the doctrines.** The searches found formal treatments of the Trinity, of
+  Christology and of Gödel's ontological argument in Isabelle, Coq and Lean (summaries), and two
+  items of 2026 seen in abstract only: Sinan Ibaguner, “Catholic vs Orthodox Christianity: A
+  Symbolic Logic Analysis” (PhilPapers), with axioms for each side and the contradictions between
+  them, and V. W. Couey, “Hekhal Chakirot” (Zenodo), a map of the two-sided questions on which
+  disputes turn across the Abrahamic traditions. Neither abstract reports a proved lower bound
+  on the number of premises. That is not proof that no earlier one exists.
 
 ## Already known
 

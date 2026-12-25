@@ -1,7 +1,9 @@
-# Literature survey: baptism, in the councils, confessions and fathers (24 December 2026)
+# Literature survey: baptism, in the councils, confessions and fathers (25 December 2026)
 
-Primary texts only. No secondary literature is relied on. “Full” means the text was
-read, “part” the relevant sections. Everything is read in English, in the translation
+First sources first: the results are drawn from the documents themselves; secondary
+literature, listed with how much of each item was read, is used for what is already known
+and for readings we did not think of. “Full” means the text was read, “part” the relevant
+sections. Everything is read in English, in the translation
 named; quotations are as translated, and no translator is named on several of the
 pages used, which is said where it is so. No Greek, Latin or German text was read.
 
@@ -25,6 +27,7 @@ out of the texts.
 | Text | Read | Language and source |
 |---|---|---|
 | Council of Trent, session 7 (1547), canons on the sacraments in general 1–13 and on baptism 1–14 | full (the canons) | English, translator not named on the page, [papalencyclicals.net](https://www.papalencyclicals.net/councils/trent/seventh-session.htm); the decree is not part of the session's canons and was not read |
+| Luther, *Large Catechism*, Holy Baptism | part (infant baptism and the questions of faith and validity, §§23–63) | English, [bookofconcord.org](https://bookofconcord.org/large-catechism/holy-baptism/), translator not named; the German was not read |
 | *Augsburg Confession* IX | full | English, [bookofconcord.org](https://bookofconcord.org/augsburg-confession/), translator not named |
 | Luther, *Small Catechism*, Holy Baptism (four parts) | full | English, [bookofconcord.org](https://bookofconcord.org/small-catechism/), translator not named |
 | *Heidelberg Catechism*, Lord's Day 26–27 (Q&A 69–74) | full | English, [CRC](https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism), translator not named |
@@ -36,8 +39,7 @@ out of the texts.
 | Cyprian, Epistle 58 (to Fidus, ANF numbering; 64 in the Latin numbering) | full | English, ANF vol. 5, [New Advent](https://www.newadvent.org/fathers/050658.htm); the Latin was not read |
 | Cyril of Jerusalem, *Catechetical Lecture* 3 | part (sections 1–14) | English, Gifford in NPNF, [New Advent](https://www.newadvent.org/fathers/310103.htm) |
 
-**Not read.** Schleitheim art. 1; Luther's Large
-Catechism, which is where the Lutheran account of an infant's faith stands; the
+**Not read.** Schleitheim art. 1; the
 *Formula of Concord*; Calvin, *Institutes* IV.15–16; Zwingli on baptism; Augustine
 (*On baptism, against the Donatists*, the letters on infants); Aquinas III q.66–69; Cyprian
 on the baptism of heretics (the letters to Jubaianus, Epistle 72, and Stephen's reply),
@@ -59,7 +61,11 @@ Council of Carthage (418); Orthodox liturgy, chrismation and the baptism of desi
   “who reject the baptism of children, and say that children are saved without Baptism” are
   condemned. Small Catechism IV: baptism “works forgiveness of sins ... to all who believe
   this”; “It is not the water indeed that does them, but the word of God ... and faith,
-  which trusts such word”. How an infant believes is not in these texts.
+  which trusts such word”. The Large Catechism, Holy Baptism: “faith alone makes the person
+  worthy to receive profitably” (§33); validity does not depend on the faith of the baptized
+  (§§52–53); infants’ not believing “is not the case” (§55); the child is brought “in the
+  conviction and hope that it believes”, but is baptized “solely upon the command of God”
+  (§57).
 - **Reformed.** Heidelberg 72: the water does not itself wash away sins; 73: God
   “assures us, by this divine pledge and sign”; 74: infants are in the covenant, and
   baptism replaces circumcision. Westminster XXVIII.1: “a sign and seal of the covenant of
@@ -86,14 +92,30 @@ Council of Carthage (418); Orthodox liturgy, chrismation and the baptism of desi
 - **“Obstacle” (Trent sacraments VI).** Either a sin of one's own, which an infant lacks
   (Cyprian 58.5), or any bar, original sin included. We take the first (`Efficacy.infant_clear_if_obstacle_is_own_sin`); the second would exclude infant baptism from conferring (`obex_exit`).
 - **“Faith” (Small Catechism IV).** Either the baptized person's own, or the Church's.
-  The texts read give the first for adults and are silent on infants.
+  The Large Catechism takes the first, for infants too (§§33–34, 55); it does not rest on the
+  faith of others (§§56–57). Whether this is the “actual faith” that Trent denies to infants
+  is not settled by either text.
 - **Dositheus's “Orthodox” baptizer.** Either any lay baptizer, or any baptizer at all.
   Whether this contradicts Trent baptism IV depends on a named identification
   (`Traditions.catholic_orthodox_clash`).
+
+## Secondary literature and earlier formalisations
+
+| Work | Read | What it holds |
+|---|---|---|
+| Oliver Crisp, “Infant baptism and the disposition to saving faith”, *Scottish Journal of Theology* 75 (2022) 363–373 | full | The Scots Confession and Westminster XXVIII do not exclude baptismal regeneration: the Spirit may normally give infants in baptism a disposition to saving faith, or dispositional saving faith. Some older Reformed divines held infant baptismal regeneration; Barth rejected infant baptism. |
+| David P. Scaer, “Luther, Baptism, and the Church Today”, *Concordia Theological Quarterly* 62.4 (1998) | part | Against Anabaptists, Zwingli, Calvin, Schleiermacher and Barth, Luther holds that infants believe; baptism is constituted by God and not by faith. |
+| R. Gayoba, “Martin Luther’s Understanding of Faith in Relation to Infant Baptism”, *Andrews University Seminary Studies* 58.1 (2020) 65–83 | abstract only | God’s command and promise make infant baptism valid; faith makes it effective. |
+| M. L. Mattox, “Sacraments in the Lutheran Reformation” (Oxford University Press, 2015) | abstract only | A survey of the Lutheran sacramental teaching. |
+
+No formalisation of the baptismal controversy was found; the search was not exhaustive.
 
 ## Known before
 
 That infant baptism sets faith against the act is the standing argument between Trent and
 the Lutheran books, and Dositheus already cites Justin for the faith of the bearers;
-Tertullian's delay and Cyprian's reply are old. What is added is that each tradition's
+Tertullian's delay and Cyprian's reply are old. That Luther held that infants believe, and
+yet did not make baptism depend on it, is in the Large Catechism and in the literature
+above. Crisp argues that Reformed confessions leave room for infants to receive faith, or a
+disposition to it, in baptism, which is a reply our Reformed bundle does not take. What is added is that each tradition's
 reply is exactly one of the four sentences, and that each step is checked.

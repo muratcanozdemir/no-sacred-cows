@@ -1,12 +1,13 @@
-# Literature survey: the Trinity, in the creeds, councils and confessions (24 December 2026)
+# Literature survey: the Trinity, in the creeds, councils and confessions (25 December 2026)
 
-Primary texts only. No secondary literature is relied on: where search results
-mentioned some, it was not read and nothing here depends on it. “Full” means
-the text was read, “part” the relevant sections. The Greek of the Creed of
-Constantinople and the Latin of the Athanasian Creed were read in the original;
-everything else is read in English, in the translation named, and quotations are
-as translated. No translator is named on several of the pages used, and that is
-said where it is so.
+First sources first: the readings below are taken from the documents
+themselves, and the secondary literature, listed with how much of each item was
+read, is used for what is already known. “Full” means the text was read, “part”
+the relevant sections. The Greek of the Creed of Constantinople and the Latin of
+the Athanasian Creed were read in the original; everything else is read in
+English, in the translation named, and quotations are as translated. No
+translator is named on several of the pages used, and that is said where it is
+so.
 
 ## The question
 
@@ -43,6 +44,34 @@ Concord* and the *Smalcald Articles* on the Trinity; the Heidelberg Catechism an
 the Second Helvetic Confession (the pages did not load); Philaret's catechism;
 the Greek of Photios, of the *Tomus* and of Gregory. The Orthodox side is
 therefore Photios, the *Tomus*, Gregory of Nazianzus, the Creed and Dositheus.
+
+## Secondary literature and earlier formalisations
+
+| Work | Read | What it has |
+|---|---|---|
+| H. E. Baber, [Trinity](https://iep.utm.edu/trinity/), *Internet Encyclopedia of Philosophy* | full | The seven sentences are inconsistent if “is” in them is identity; ways out by predication, mass terms and relative identity; Latin and social Trinitarianism; Photios's dilemma |
+| SEP, [Trinity](https://plato.stanford.edu/entries/trinity/) | part: §§1.4–1.7, 2.1, 5.2–5.4 | One-self, three-self and mysterian theories; relative identity pure and impure; constitution; objections to the Athanasian creed; Monarchical Trinitarianism |
+| SEP, [Relative identity](https://plato.stanford.edu/entries/identity-relative/) | part: §§2.7, 3 (opening), 4.7 | Van Inwagen's model in which the sentences are satisfied with two relative identities |
+| F. M. Bertato, “The Logic of the Trinity and the Filioque Question in Thomas Aquinas: A Formal Approach”, in *Beyond Faith and Rationality* (Springer, 2020), 137–151, [doi](https://doi.org/10.1007/978-3-030-43535-6_9) | abstract only | A first-order theory of Aquinas's account, with a model showing it consistent |
+| L. I. Callén Duque, [Relative Opposition and the Filioque](https://doi.org/10.5281/zenodo.24976489) (Zenodo preprint, 2026) | full | A two-sorted modal reconstruction of I.36.2; valid from distinct persons, distinction only by opposition, opposition only by direct origin, and no origin of the Son from the Spirit |
+
+**What is therefore already known.**
+
+- The logical problem, and that identity cannot be what “is” means in all the
+  sentences, is the common starting point of the literature (Baber; SEP, where
+  Cartwright 1987 and Branson 2019 are cited; neither was read).
+- That the sentences are consistent with two relative identities, one for
+  persons and one for God, is van Inwagen's model, reported at second hand.
+  Vohánka's objection that consistency there does not show possibility, and
+  Rea's that relative identity threatens realism about the persons, are also
+  second hand.
+- The Latin argument for the filioque has been formalised at least twice. Callén
+  Duque's premises are in substance those of the Lean here, and the paper notes
+  that two further premises it states, on origin from the Father, do not appear
+  in the derivation. Bertato's theory was not seen beyond the abstract.
+
+Not found: any machine-checked version of either argument. The search was a few
+queries in a web search and an index of papers, so this is not shown.
 
 ## Readings of the contested points
 
@@ -104,8 +133,8 @@ opposed to the Son by origin (Aquinas), and on what is counted as a cause
 
 ## What is planned, and what is known
 
-- The Latin argument (I.36.2) as a finite model. Not known to have been checked
-  in Lean.
+- The Latin argument (I.36.2), checked in Lean. The argument itself has been
+  formalised before (above).
 - The Greek objection as stated by Photios and the *Tomus*: unique cause per
   person, and the nature cannot ground causation.
 - The Athanasian counting.
