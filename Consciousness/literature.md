@@ -200,13 +200,15 @@ every text here was read in English.
 | Barlassina, “Beyond good and bad” (2020) | full (accepted version) | [*Thought*](https://doi.org/10.1002/tht3.471) |
 | Heathwood, “The reduction of sensory pleasure to desire” (2007) | full | [*Philosophical Studies*](https://doi.org/10.1007/s11098-006-9004-9) |
 | Williams, “Do bots feel bad?” (2026, preprint under review) | part (the body, not the appendix) | [arXiv 2610.36962](https://arxiv.org/abs/2610.36962) |
-| *Stanford Encyclopedia*, “Pleasure” | part (§1, §2.3, §3.1–3.3) | [SEP](https://plato.stanford.edu/entries/pleasure/) |
+| Carruthers, “Valence and value” (2018) | full (published version, author’s copy) | [*Philosophy and Phenomenological Research*](https://doi.org/10.1111/phpr.12395) |
+| Carruthers, “On valence: imperative or representation of value?” (2023) | full (online-first version, author’s copy) | [*British Journal for the Philosophy of Science*](https://doi.org/10.1086/714985) |
+| *Stanford Encyclopedia*, “Pleasure" | part (§1, §2.3, §3.1–3.3) | [SEP](https://plato.stanford.edu/entries/pleasure/) |
 | Berridge and Kringelbach, “Pleasure systems in the brain” (2015) | part | [*Neuron*](https://doi.org/10.1016/j.neuron.2015.02.018) |
 | Joffily and Coricelli, “Emotional valence and the free-energy principle” (2013) | part (introduction and model) | [*PLoS Computational Biology*](https://doi.org/10.1371/journal.pcbi.1003094) |
 | Butlin, Long and others (2023) | part (the passages on valence) | [arXiv 2308.08708](https://arxiv.org/abs/2308.08708) |
 | Long, Sebo and others (2024) | part (the passages on valence) | [arXiv 2411.00986](https://arxiv.org/abs/2411.00986) |
 | Adam, Herzig and Longin, a logic of the OCC emotions; Azimipour and Naumov, a logic of happiness and sadness | summary | [*Synthese*](https://doi.org/10.1007/s11229-009-9460-9); [arXiv 2101.00485](https://arxiv.org/abs/2101.00485) |
-| Carruthers, “Valence and value” (2018); Bain (2013); Aydede and Fulkerson (2014); Klein, Martínez (imperativism); Feldman; Crisp; Bramble | second hand (through Barlassina, Williams, Heathwood and SEP) | |
+| Bain (2013); Cochrane (2019); Aydede and Fulkerson (2014); Klein, Martínez (imperativism); Feldman; Crisp; Bramble | second hand (through Barlassina, Carruthers, Williams, Heathwood and SEP) | |
 
 ## The accounts
 
@@ -214,13 +216,16 @@ every text here was read in English.
 |---|---|---|
 | Felt quality | it has a certain felt character, the same in all pleasures or a shared “tone”; nothing further explains it | Moore, Broad and others (Heathwood’s list); Crisp, Bramble |
 | Desire | its subject, while having it, wants it (or wants it not) for its own sake | Heathwood; Parfit, Carson and Brandt in related forms |
-| Evaluativism | it represents something in the world as good or bad for the subject, without concepts | Carruthers, Bain |
+| Evaluativism | it represents something in the world as good or bad for the subject, without concepts | Carruthers, Bain, Cochrane |
 | Reflexive imperativism | it commands “more of me” or “less of me” | Barlassina and Hayward |
-| World-directed imperativism | it commands something about the body or the world | Klein, Martínez |
+| World-directed imperativism | it commands something about the body or the world | Martínez, tentatively |
 
 Desire and reflexive imperativism both make the experience itself the object;
 evaluativism and world-directed imperativism do not. Heathwood’s account is of
-sensory pleasure and unpleasantness, not of pleasure taken in facts.
+sensory pleasure and unpleasantness, not of pleasure taken in facts. Klein has an
+imperative theory of the sensory part of pain and none of its badness, as
+Carruthers (2023) reports. Carruthers also holds that the only fully general
+theories at present are evaluativism and imperativism.
 
 ## Readings of the contested points
 
@@ -244,8 +249,19 @@ sensation one is having without knowing it does not count.
 Barlassina’s cases against evaluativism: an unpleasant craving represents cake
 as good; a proud general and a proud saint represent their deeds alike as good
 and feel opposite things; a dentist’s mirror shows a mouth as bad without
-hurting; a bad mood may be about nothing. Carruthers’s account is the one
-attacked and has a later defence (2023), not obtained.
+hurting; a bad mood may be about nothing. Carruthers (2023) replies case by
+case: a depressed mood appraises the world, or the lack of joy, as bad; the saint
+appraises their own pride a second time; the dentist’s mirror and the injury one
+is used to are represented as bad only with concepts, which is not valence. So
+whether these cases separate the accounts is disputed.
+
+### A command also carries a value
+
+Carruthers (2023): valence reliably carries information about adaptive value, so
+on any informational or teleosemantic theory of content it represents value. An
+imperativist must then say that it both commands and represents, and owes a
+reason why the command is needed. Against reflexive imperativism he also argues
+from where valence is found in the brain and from attention to horrible sights.
 
 ### Function without feeling
 
@@ -258,7 +274,9 @@ attacked and has a later defence (2023), not obtained.
   studies of language models; thicker ones (motivating more or less of itself, a
   common currency, being the subject’s own, biasing cognition) are mostly
   untested, and the findings fit beliefs, desires or role-play as well.
-- Bramble and Carruthers countenance unconscious valence (Williams).
+- Carruthers holds that valence need not be conscious (2018, §4; 2023, §2), and
+  counts that for evaluativism and against a felt-quality account. Bramble
+  countenances unconscious valence too (Williams).
 
 ### A formal definition
 
@@ -272,6 +290,13 @@ that anything is felt.
 Butlin and others: conscious experience with no valence is at least conceivable;
 they set valence aside, call its theories less mature than theories of vision,
 and *suspect* that conscious agents will have it, since they must weigh options.
+Carruthers (2018) holds that valence may underlie all intentional action, a
+claim about the psychology of beings like us, put tentatively and leaving habits
+aside. In decision making it is available to report and planning, and on the
+theory of consciousness Carruthers favours, such a state without concepts is
+felt. So for Carruthers the step from weighing options to feeling goes through;
+it needs that theory or another premise placing the evaluation in experience.
+
 Long, Sebo and others report Chalmers’s Vulcans, conscious without valence, and
 Kagan’s view that such a being may still count.
 
@@ -281,6 +306,8 @@ Kagan’s view that such a being may still count.
 - That experience without valence divides moral views that count experience
   from those that count only good or bad experience.
 - That a functional marker of valence does not establish felt valence.
+- That decision making may run on valence, and that a command about experience
+  would also represent value (Carruthers).
 
 ## Nearby work
 
@@ -310,8 +337,8 @@ Kagan’s view that such a being may still count.
 
 ## Gaps
 
-- Carruthers, Bain, Aydede and Fulkerson, Feldman and the felt-quality theorists
-  have not been read at first hand. Carruthers matters most.
+- Bain, Cochrane, Aydede and Fulkerson, Feldman, Martínez and the felt-quality
+  theorists have not been read at first hand.
 - Theories tying valence to homeostasis (Damasio, Panksepp, Solms, Seth) are not
   surveyed.
 - Meditative and Buddhist analyses of feeling, which SEP reports, are not covered.

@@ -3,8 +3,11 @@ import Consciousness.Table
 /-! What makes an experience feel good or bad. Five accounts from the literature
 (`literature.md`), each read as: an experience is felt that way exactly when the
 being has the fact the account asks for. Which being has which fact is
-stipulated, not found. Only whether an experience feels good or bad is modelled,
-not which of the two, since no principle here depends on it. -/
+stipulated, not found. Each fact is one about the being's experiences: a state
+that does the same work outside experience is not counted, and Carruthers, for
+one, holds that valence can be unconscious. Only whether an experience feels
+good or bad is modelled, not which of the two, since no principle here depends
+on it. -/
 
 namespace Consciousness.Valence
 
@@ -211,7 +214,7 @@ theorem only_felt_quality_looks_past_function (s s' : Signs)
 Butlin and others suspect that conscious agents will have felt good and bad,
 "since agents must evaluate options in order to select actions". The premise
 below is one reading of that reason: weighing options is representing them as
-good or bad. -/
+good or bad, in experience. -/
 
 def AgentsEvaluate (f : Facts) (s : Signs) : Prop := f.agent = true → s.evaluates = true
 
