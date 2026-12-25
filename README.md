@@ -84,20 +84,15 @@ the Will*, Calvin, Augustine on grace.
 ## Why the traditions divide
 
 Across the five doctrines and the rule of faith, 23 atoms divide the traditions'
-documents. At least seven independent premises are needed to express them, and seven
-are enough (`Fragmentation/Roots.lean`). The Reformed hold what the Lutheran and
+documents. If each disagreement turns on exactly one premise, at least seven premises
+are needed, and seven are enough (`Fragmentation/Roots.lean`). If a disagreement may
+turn on several premises at once, three are enough and two are not, so the seven rests
+on that condition. The Reformed hold what the Lutheran and
 the Wesleyan hold, and those two are not comparable. The Baptists are parted from the
 Reformed by infant baptism alone. A decision tree over the seven
 premises sorts the positions read (`Fragmentation/Tree.lean`). Results:
 `Fragmentation/writeup.md`; what was read: `Fragmentation/literature.md`; the page
 is `theology/fragmentation/`.
-
-## Roadmap
-
-- **Publishing the decision tree** as a page, once the Wesleyan baptism cells are
-  read.
-- Reading Heidelberg, Dort, Calvin, Palamas and Wesley on the new birth,
-  which would fill cells now empty.
 
 ## Hume, *An Enquiry concerning Human Understanding*
 

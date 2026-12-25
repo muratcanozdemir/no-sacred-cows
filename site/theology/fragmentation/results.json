@@ -10,7 +10,7 @@
  },
  {
   "section": "count",
-  "premises": "Any family of roots that expresses all 23 atoms",
+  "premises": "Any family of roots that expresses all 23 atoms, each atom by one root or its negation",
   "result": "Has at least seven members",
   "verdict": "Proved",
   "thms": [
@@ -25,6 +25,16 @@
   "thms": [
    "seven_suffice",
    "exactly_seven"
+  ]
+ },
+ {
+  "section": "count",
+  "premises": "Roots that may be combined: an atom is any function of their answers",
+  "result": "Three express all 23 atoms and two do not",
+  "verdict": "Proved",
+  "thms": [
+   "three_suffice_combined",
+   "two_do_not"
   ]
  },
  {

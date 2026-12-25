@@ -17,9 +17,14 @@ its negation.
 | Seven atoms, no two expressible by one root: faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons, infant baptism | `clique_incompatible` |
 | Any family of roots that expresses every atom has at least seven | `at_least_seven` |
 | Seven roots express every atom | `seven_suffice`, `exactly_seven` |
+| Every two of the seven positions are parted by some atom | `all_parted` |
+| If an atom may be any combination of roots, three express every atom | `three_suffice_combined` |
+| and two do not | `two_do_not` |
 
-**Verdict: proved, on the table.** At least seven independent premises are needed, and seven
-are enough.
+**Verdict: needs a premise.** The count of seven needs that each atom turns on exactly one
+premise: it is one root or its negation. Without that, the number is three, because seven
+positions that all differ can be told apart by three yes-or-no answers and not by two. Three
+such answers are only labels; the seven are worth naming because each can be tied to texts.
 
 ### What the seven are called
 
@@ -84,7 +89,7 @@ document holds is not forced onto the nearest one (`classify_sound`,
 ## Limits
 
 - The count is a minimum on the documents read. A new cell can show that two atoms one root
-  expressed cannot share it, so more reading can raise the number, and cannot lower it below seven.
+  expressed cannot share it, so more reading can raise the number, and cannot lower it below seven, so long as each atom turns on one root.
 - Apart from infant baptism the Wesleyan and Baptist baptism cells are open. The Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only. Catholic–Orthodox is the only
   Trinitarian split; the Protestant bundles are silent.
 - Which atoms a tradition's bundle includes is our reading, and the table is kept in step with the

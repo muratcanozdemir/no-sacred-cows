@@ -8,7 +8,8 @@ atom). Two atoms that no single root can express are *incompatible*. A set of ro
 atoms if each atom is expressed by one of them.
 
 What is proved here is arithmetic on the table: (1) any cover has at least seven roots, because
-seven atoms are pairwise incompatible; (2) seven roots cover every atom. Identifying a root with a
+seven atoms are pairwise incompatible; (2) seven roots cover every atom. Both are about covers in
+which each atom is one root; (3) if an atom may combine roots, three suffice and two do not. Identifying a root with a
 doctrinal principle is a premise, stated in `Premises.lean`; so is the reading of the texts that
 made the table. -/
 
@@ -136,6 +137,82 @@ theorem exactly_seven :
     (∀ n (roots : Fin n → Tradition → Bool), (∀ a, ∃ i f, Expresses (roots i) f a) → 7 ≤ n) ∧
     (∀ a, ∃ i f, Expresses (root i) f a) :=
   ⟨at_least_seven, fun a => ⟨(cover a).1, (cover a).2, seven_suffice a⟩⟩
+
+/-! ### If an atom may turn on several roots at once
+
+The count of seven holds when each atom is one root or its negation. If an atom may be any
+combination of the roots (and, or, not), the number is three: seven positions that all differ need
+three yes/no answers to tell apart, and three are enough for any atom. -/
+
+/-- The roots express `a` in combination: its sign is some function of their answers. -/
+def Combined {n : Nat} (roots : Fin n → Tradition → Bool) (a : Atom) : Prop :=
+  ∃ g : (Fin n → Bool) → Bool, ∀ t b, sign t a = some b → b = g (fun i => roots i t)
+
+/-- Some atom parts the two traditions. -/
+def Parted (s t : Tradition) : Bool :=
+  allA.any fun a => match sign s a, sign t a with
+    | some x, some y => x != y
+    | _, _ => false
+
+/-- Every two of the seven positions are parted by some atom. -/
+theorem all_parted : allT.all (fun s => allT.all fun t => s == t || Parted s t) = true := by
+  decide
+
+/-- A number for each tradition, read back by the three roots `bits`. -/
+def code : Tradition → Nat
+  | .cath => 0 | .luth => 1 | .ref => 2 | .orth => 3 | .wes => 4 | .mem => 5 | .bapt => 6
+
+def bits (i : Fin 3) (t : Tradition) : Bool := (code t).testBit i.val
+
+/-- Three roots express every atom in combination. -/
+theorem three_suffice_combined : ∀ a, Combined bits a := by
+  intro a
+  refine ⟨fun v => allT.any fun t => bits 0 t == v 0 && bits 1 t == v 1 && bits 2 t == v 2 && sign t a == some true, ?_⟩
+  intro t b h
+  revert h
+  revert b
+  cases a <;> cases t <;> decide
+
+/-- Two roots give only four profiles, so they cannot. -/
+theorem two_do_not (roots : Fin 2 → Tradition → Bool) : ¬ ∀ a, Combined roots a := by
+  intro h
+  have same : ∀ s t, (∀ i, roots i s = roots i t) → Parted s t = false := by
+    intro s t e
+    simp only [Parted, List.any_eq_false]
+    intro a _
+    obtain ⟨g, hg⟩ := h a
+    have ev : (fun i => roots i s) = (fun i => roots i t) := funext e
+    split
+    · rename_i x y hx hy
+      have := hg s x hx
+      have := hg t y hy
+      simp_all
+    · simp
+  let p : Tradition → Nat := fun t => (roots 0 t).toNat * 2 + (roots 1 t).toNat
+  have inj : ∀ s t, p s = p t → s = t := by
+    intro s t e
+    have e2 : ∀ i, roots i s = roots i t := by
+      have h01 : roots 0 s = roots 0 t ∧ roots 1 s = roots 1 t := by
+        revert e
+        simp only [p]
+        cases roots 0 s <;> cases roots 1 s <;> cases roots 0 t <;> cases roots 1 t <;> decide
+      intro i
+      match i with
+      | 0 => exact h01.1
+      | 1 => exact h01.2
+    have hp := same s t e2
+    revert hp
+    cases s <;> cases t <;> decide
+  have nodup : (allT.map p).Nodup := by
+    refine List.pairwise_map.mpr (List.Pairwise.imp (S := fun a b => p a ≠ p b) ?_
+      (show allT.Nodup by decide))
+    intro a b hab e
+    exact hab (inj a b e)
+  have := length_le_of_nodup_lt 4 _ nodup (fun x hx => by
+    obtain ⟨t, _, rfl⟩ := List.mem_map.mp hx
+    simp only [p]
+    cases roots 0 t <;> cases roots 1 t <;> decide)
+  simp [allT] at this
 
 /-! ### Which positions include which -/
 
