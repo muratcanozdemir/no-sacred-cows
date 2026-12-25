@@ -22,10 +22,11 @@
  },
  "2a2": {
   "v": "premise",
-  "note": "It needs that the series as a whole has a ground. Nothing in logic requires one.",
+  "note": "It needs that the series as a whole has a ground. Nothing in logic requires one. Asking only that the whole could have had a ground does not help, if explanation behaves in two ordinary ways: that gives the strong principle back.",
   "thm": [
    "series_needs_ground",
-   "independent_exists"
+   "independent_exists",
+   "weak_psr_is_strong"
   ]
  },
  "2a3": {

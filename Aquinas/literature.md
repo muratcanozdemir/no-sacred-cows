@@ -68,6 +68,27 @@ The quantifier shifts, the assumed first in the regress, and that the five
 conclusions are not shown to be one being. None of the countermodels is offered
 as new.
 
+## Further secondary literature (25 December 2026)
+
+Read in part: section 4 of the Stanford Encyclopedia's *Cosmological Argument*.
+The works it names are second hand here.
+
+- **What an essentially ordered series is.** Asymmetric, irreflexive, derivative
+  and transitive; Cohoe (2013) holds that it is closer to ontological dependence
+  than to causation as now understood.
+- **Whether an endless one explains anything.** Cameron: each account succeeds only
+  if the next does, so the explanation is never given. Oberle (2022, 2024): an
+  endless series is not a finite one with its first member removed, and taken
+  member by member there is no vicious regress. Cook (2022) argues from a powers
+  theory of possibility that conferred powers need one had of itself.
+- **The same premise elsewhere.** Deng (2020) assumes that grounding chains are
+  well founded and takes uniqueness from a principle of parsimony: the first and
+  the one are both premises there.
+
+What the Lean files show agrees with Oberle on the logic and takes no side on the
+metaphysics: a regress without end has a model, so Cameron's requirement is a
+premise.
+
 ## Sources
 
 - [Stanford Encyclopedia: Cosmological Argument](https://plato.stanford.edu/entries/cosmological-argument/) (part)

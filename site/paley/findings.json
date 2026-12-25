@@ -82,5 +82,12 @@
   "title": "The superadded pleasure as a likelihood",
   "thm": "superadded_pleasure_favours_goodness",
   "note": "The likelihood form, and that it depends on pain serving as well, was not looked for."
+ },
+ {
+  "prop": "1a2",
+  "status": "known",
+  "title": "The observer's share",
+  "thm": "given_existence_no_favour",
+  "note": "Sober's objection from observation selection (2003, 2009) and Weisberg's reply (2005), at second hand from the Stanford Encyclopedia."
  }
 ]

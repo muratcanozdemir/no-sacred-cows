@@ -64,6 +64,26 @@ and Leibniz's point about ties are known. The overgeneration of the adequacy pri
 and the dependence of the first argument for unity on Leibniz's principle were not
 looked for in the literature. No formalisation of Clarke's version turned up in one search.
 
+## A weaker principle (25 December 2026)
+
+Read: section 7 of the Stanford Encyclopedia's *Cosmological Argument*; the
+entry *Principle of Sufficient Reason* was searched, not read. The papers are
+second hand.
+
+- Gale and Pruss (1999) replace "every truth has an explanation" by "every truth
+  possibly has one" and argue from the conjunction of all contingent truths, with
+  S5, to a necessary being that is not shown to be perfectly good.
+- Oppy (2000): the weak principle gives the strong one, applied to "p, and nothing
+  explains p". Gale and Pruss (2002) concede this and hold that there is still no
+  independent reason to refuse the weak principle. Oppy replies that the strength
+  of what follows is itself a reason.
+- Almeida and Judisch (2002) argue that the explaining proposition can be neither
+  contingent nor necessary. Gale and Pruss (2002) and Rutten (2012) reply.
+
+`Clarke/Weak.lean` formalises Oppy's step. It uses two things about explanation,
+that what is explained is true and that what explains a conjunction explains its
+first conjunct, and has a model showing the second is needed. The result is known.
+
 ## Sources
 
 - [Stanford Encyclopedia: Cosmological Argument](https://plato.stanford.edu/entries/cosmological-argument/) (part)
