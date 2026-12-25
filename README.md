@@ -55,7 +55,8 @@ pages under `theology/`.
 
 Which verdicts about a being (an adult, an animal, a brain-damaged patient, a
 machine) follow from which theory of consciousness joined to which moral
-principle, and what the standards of death say. Results:
+principle, what each account of valence adds, and what the standards of death
+say. Results:
 `Consciousness/writeup.md`; texts and what was read:
 `Consciousness/literature.md`; page: `consciousness/`. The beings' facts are
 stipulations.
