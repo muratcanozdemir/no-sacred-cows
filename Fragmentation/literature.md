@@ -5,14 +5,14 @@ Not systematic: three web searches, and the primary texts already read for the f
 was read, “summary” that only a search summary was seen, “not read” that nothing of it was seen.
 
 The primary texts were read in English, in the translations named in each doctrine's
-`literature.md`; the text read for this page are those listed under Texts, read in full, in the
+`literature.md`; the texts read for this page are those listed under Texts, read in full, in the
 English of bookofconcord.org (translation not named). Secondary sources were seen only as
 summaries, as marked.
 
 ## The question
 
 `docs/chat-2.md` asks whether a minimal set of axioms explains why Christianity fragmented into
-its major traditions. Here that is made exact on what was read: the 21 atoms on which two
+its major traditions. Here that is made exact on what was read: the 23 atoms on which two
 traditions' documents disagree, and how few independent yes-or-no premises can express all of the
 disagreements (`Fragmentation/Roots.lean`). It says nothing of the history of how the splits came
 about, of the many traditions not bundled, or of what is not in the documents read.

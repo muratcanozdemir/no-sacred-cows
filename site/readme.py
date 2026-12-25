@@ -52,6 +52,26 @@ def proof(text, folder):
                f"{folder}'s row in the table of proofs")
 
 
+def atoms():
+    """The number of atoms in the table, which the prose states in several files."""
+    table = (SITE.parent / "Fragmentation" / "Table.lean").read_text(encoding="utf-8")
+    decl = re.search(r"(?s)inductive Atom\n(.*?)deriving", table)[1]
+    return len(re.findall(r"\b\w+\b", decl.replace("|", " ")))
+
+
+def stale_atoms():
+    n, bad = atoms(), []
+    for name in ["README.md", "Fragmentation/writeup.md", "Fragmentation/literature.md",
+                 "site/theology/fragmentation/results.json", "site/theology.py"]:
+        text = (SITE.parent / name).read_text(encoding="utf-8")
+        found = re.findall(r"(\d+|[Tt]wenty-\w+)\s+atoms", text)
+        words = {f"twenty-{w}": 20 + i for i, w in
+                 enumerate("one two three four five six seven eight nine".split(), 1)}
+        bad += [f"{name}: says {m} atoms, the table has {n}" for m in found
+                if (int(m) if m.isdigit() else words.get(m.lower())) != n]
+    return bad
+
+
 def build(text):
     parts = re.split(r"(?m)^(?=## )", text)
     for name, work in BOOKS.items():
@@ -65,6 +85,8 @@ def build(text):
     return text
 
 
+if stale := stale_atoms():
+    sys.exit("\n".join(stale))
 old = README.read_text(encoding="utf-8")
 new = build(old)
 if "--check" in sys.argv:
