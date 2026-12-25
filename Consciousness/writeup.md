@@ -1,4 +1,4 @@
-# Consciousness, moral status and death: first results
+# Consciousness, moral status and death
 
 The question and the sources are in `literature.md`. Every fact about an entity
 below is a stipulation. The proofs are short: the work is in saying which
@@ -29,7 +29,8 @@ For every theory here and every profile:
 - Principles that only say what suffices never deny status.
 - Principles that only say what is necessary never grant it.
 - Where only felt experience counts, no verdict is “yes”: none of these
-  theories says when experience feels good or bad.
+  theories says when experience feels good or bad. That takes an account of
+  valence (below).
 
 Biological naturalism, the necessity of experience and the sufficiency of agency
 are inconsistent of an agent that is not alive. So someone who holds to
@@ -44,6 +45,34 @@ suffices: it counts everything, a stone included. Read “a realistic possibilit
 of experience” as “some live theory affirms it”: a stone is not counted. The
 first rule needs a premise about what is necessary before it can be carried from
 death to moral status. Both readings are ours, not the authors'.
+
+## Feeling good or bad (`Valence.lean`)
+
+Five accounts, each read as: an experience feels good or bad exactly when the
+being has one fact. A felt character nothing explains (felt quality); being
+wanted or not for its own sake (desire); representing something as good or bad
+(evaluativism); commanding more or less of itself, or something about body or
+world (the two imperativisms). Which being has which fact is stipulated.
+
+- Where the fact is present, a principle about felt experience gives exactly the
+  verdicts on status of the same principle about experience. So the position
+  that only felt experience counts gets the grid of the position that experience
+  counts. Where the fact is absent it denies status to everything.
+- An adult who is conscious by the workspace theory and has none of the facts has
+  status if experience suffices and none if only felt experience counts.
+- The accounts agree about a being exactly when it has all five facts or none.
+- Only felt quality can tell apart two beings alike in every functional fact.
+- Butlin and others suspect that conscious agents feel good and bad because they
+  must evaluate options. Read as “an agent represents its options as good or
+  bad”, the reason carries them there on evaluativism and on none of the others.
+
+These are short. The five facts are independent in the model: any link between
+them (that whatever commands more of itself is wanted, say) would be a further
+premise. Which of good or bad an experience feels is not modelled, so
+Barlassina's proud general and proud saint, who represent alike and feel
+opposite things, are not stated. Heathwood's account is of sensory experience
+only. Joffily and Coricelli's quantity is a definition inside a model and is not
+taken as an account of feeling.
 
 ## Carrying a theory over (`Transfer.lean`)
 
@@ -96,7 +125,8 @@ has the same definition and step. Their substitution theorem
 
 ## Not done
 
-- A theory of valence, and probabilities: verdicts here are not degrees of belief.
+- Probabilities: verdicts here are not degrees of belief.
+- Accounts of valence from homeostasis, and which of good or bad is felt.
 - Higher-order, recurrent-processing and predictive theories.
 - Death and moral status are not yet joined in one system.
 - Birch's framework, unread at first hand.
