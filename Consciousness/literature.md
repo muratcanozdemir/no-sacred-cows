@@ -186,3 +186,132 @@ theorems there.
 - Religious and non-Western accounts of life, death and moral status are not
   covered.
 - The law read is only what the Council and the *Encyclopedia* report.
+
+# Valence: what makes an experience feel good or bad (25 December 2026)
+
+The verdict table has no account of this, so where only experience that feels
+good or bad counts, no verdict there is “yes”. Same scope and labels as above;
+every text here was read in English.
+
+## Texts
+
+| Text | Read | Source |
+|---|---|---|
+| Barlassina, “Beyond good and bad” (2020) | full (accepted version) | [*Thought*](https://doi.org/10.1002/tht3.471) |
+| Heathwood, “The reduction of sensory pleasure to desire” (2007) | full | [*Philosophical Studies*](https://doi.org/10.1007/s11098-006-9004-9) |
+| Williams, “Do bots feel bad?” (2026, preprint under review) | part (the body, not the appendix) | [arXiv 2610.36962](https://arxiv.org/abs/2610.36962) |
+| *Stanford Encyclopedia*, “Pleasure” | part (§1, §2.3, §3.1–3.3) | [SEP](https://plato.stanford.edu/entries/pleasure/) |
+| Berridge and Kringelbach, “Pleasure systems in the brain” (2015) | part | [*Neuron*](https://doi.org/10.1016/j.neuron.2015.02.018) |
+| Joffily and Coricelli, “Emotional valence and the free-energy principle” (2013) | part (introduction and model) | [*PLoS Computational Biology*](https://doi.org/10.1371/journal.pcbi.1003094) |
+| Butlin, Long and others (2023) | part (the passages on valence) | [arXiv 2308.08708](https://arxiv.org/abs/2308.08708) |
+| Long, Sebo and others (2024) | part (the passages on valence) | [arXiv 2411.00986](https://arxiv.org/abs/2411.00986) |
+| Adam, Herzig and Longin, a logic of the OCC emotions; Azimipour and Naumov, a logic of happiness and sadness | summary | [*Synthese*](https://doi.org/10.1007/s11229-009-9460-9); [arXiv 2101.00485](https://arxiv.org/abs/2101.00485) |
+| Carruthers, “Valence and value” (2018); Bain (2013); Aydede and Fulkerson (2014); Klein, Martínez (imperativism); Feldman; Crisp; Bramble | second hand (through Barlassina, Williams, Heathwood and SEP) | |
+
+## The accounts
+
+| Account | An experience feels good or bad when | Held by (as reported) |
+|---|---|---|
+| Felt quality | it has a certain felt character, the same in all pleasures or a shared “tone”; nothing further explains it | Moore, Broad and others (Heathwood’s list); Crisp, Bramble |
+| Desire | its subject, while having it, wants it (or wants it not) for its own sake | Heathwood; Parfit, Carson and Brandt in related forms |
+| Evaluativism | it represents something in the world as good or bad for the subject, without concepts | Carruthers, Bain |
+| Reflexive imperativism | it commands “more of me” or “less of me” | Barlassina and Hayward |
+| World-directed imperativism | it commands something about the body or the world | Klein, Martínez |
+
+Desire and reflexive imperativism both make the experience itself the object;
+evaluativism and world-directed imperativism do not. Heathwood’s account is of
+sensory pleasure and unpleasantness, not of pleasure taken in facts.
+
+## Readings of the contested points
+
+### One feeling or many
+
+Pleasures of a bath, of music and of finishing a proof seem to share no one
+feeling (the “heterogeneity problem”, Sidgwick). Felt-quality theorists reply
+that they all feel good (a determinable with determinates); attitude theorists
+that what they share is how they are taken (SEP; Heathwood). Heathwood adds that
+only an attitude explains why pleasure and unpleasantness are opposites. SEP
+doubts that an attitude unifies pleasure better than a feeling does.
+
+### Wanted because pleasant, or pleasant because wanted
+
+Heathwood takes the second and says this is the cost of the reduction. His
+analysis needs the subject to be acquainted with the sensation: a wish for a
+sensation one is having without knowing it does not count.
+
+### Good-and-bad represented, or commanded
+
+Barlassina’s cases against evaluativism: an unpleasant craving represents cake
+as good; a proud general and a proud saint represent their deeds alike as good
+and feel opposite things; a dentist’s mirror shows a mouth as bad without
+hurting; a bad mood may be about nothing. Carruthers’s account is the one
+attacked and has a later defence (2023), not obtained.
+
+### Function without feeling
+
+- Berridge and Kringelbach separate “liking” (an objective hedonic reaction)
+  from felt pleasure: it can occur with none felt. They separate both from
+  “wanting”, and find that dopamine drives the latter and not the former.
+- Williams separates *functional* valence from felt valence: necessary for
+  sentience (or for one sufficient condition of it), not sufficient. Thin
+  criteria (a graded, signed state with systematic triggers) are met in three
+  studies of language models; thicker ones (motivating more or less of itself, a
+  common currency, being the subject’s own, biasing cognition) are mostly
+  untested, and the findings fit beliefs, desires or role-play as well.
+- Bramble and Carruthers countenance unconscious valence (Williams).
+
+### A formal definition
+
+Joffily and Coricelli define valence as the negative rate of change of free
+energy. It is a definition of a quantity in a model of an agent, used to set a
+learning rate. It applies to any system so modelled, and does not by itself say
+that anything is felt.
+
+### Experience and valence come apart, or do not
+
+Butlin and others: conscious experience with no valence is at least conceivable;
+they set valence aside, call its theories less mature than theories of vision,
+and *suspect* that conscious agents will have it, since they must weigh options.
+Long, Sebo and others report Chalmers’s Vulcans, conscious without valence, and
+Kagan’s view that such a being may still count.
+
+## Already known
+
+- The accounts and the cases that separate them: all of the above.
+- That experience without valence divides moral views that count experience
+  from those that count only good or bad experience.
+- That a functional marker of valence does not establish felt valence.
+
+## Nearby work
+
+- Logics of emotion (Adam, Herzig and Longin; Azimipour and Naumov) formalise
+  joy, distress, happiness and sadness from beliefs and goals or knowledge.
+  Going by their summaries, the question is what an agent feels *about* what,
+  not which things feel anything.
+- Computational accounts (Joffily and Coricelli and successors) give a quantity
+  to compute, not a criterion for feeling.
+- A few searches found no machine-checked comparison of accounts of valence.
+  This is not a claim that none exists.
+
+## Planned results
+
+1. **Closing the gap.** An account of valence joined to a theory of
+   consciousness answers “does it feel good or bad?”, so principles that count
+   only that can say “yes”.
+2. **What each account asks.** One named fact about the being for each. For felt
+   quality the fact is no functional one, so it cannot be read off a
+   description of what the being does.
+3. **Where they part.** For each pair of accounts, a being that one counts as
+   feeling and the other does not (Barlassina’s cases give several).
+4. **Neither half alone.** The fact without experience gives no feeling;
+   experience without the fact is neutral experience.
+5. **The agency suspicion.** What premise takes “a conscious agent that weighs
+   options” to “feels good or bad”, and which accounts supply it.
+
+## Gaps
+
+- Carruthers, Bain, Aydede and Fulkerson, Feldman and the felt-quality theorists
+  have not been read at first hand. Carruthers matters most.
+- Theories tying valence to homeostasis (Damasio, Panksepp, Solms, Seth) are not
+  surveyed.
+- Meditative and Buddhist analyses of feeling, which SEP reports, are not covered.
