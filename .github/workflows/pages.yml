@@ -19,8 +19,12 @@ jobs:
         run: |
           lake env lean Audit.lean
           git diff --exit-code -- '*/assumed.md'
-      - name: Every set of premises behind "needs a premise" has a model
-        run: lake env lean -M 4000 Models.lean
+      - name: The hypotheses of every theorem the site shows have a model
+        run: |
+          for i in $(seq 0 7); do
+            echo "share $i of 8"
+            MODELS_SHARD=$i/8 lake env lean -M 4000 Models.lean
+          done
       - name: Literature surveys name their text and say how much was read
         run: python3 site/check_literature.py
       - name: Recurring premises exist and RECURRING.md is current

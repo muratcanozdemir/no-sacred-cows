@@ -1,41 +1,78 @@
 import Witnesses
 
-/-! Every set of premises behind a "needs a premise" verdict can be true together.
+/-! The hypotheses of every theorem the site shows can be true together.
 
-A theorem with contradictory hypotheses proves anything. For each theorem cited by such a verdict,
-this file asks for values of all its variables that satisfy all its hypotheses, with every domain
-inhabited, and has the kernel check them. It first searches small models itself; where that fails,
-a model written by hand is required (see `Witnesses.lean`). A theorem concluding `False` is left
-out: its point is that there is no model.
+A theorem with contradictory hypotheses proves anything. For each theorem cited by a verdict, a
+premise, a repair or a finding, this file asks for values of all its variables that satisfy all its
+hypotheses, with every domain inhabited, and has the kernel check them. It first searches small
+models itself; where that fails, a model written by hand is required (see `Witnesses.lean`). A
+theorem concluding `False` is left out: its point is that there is no model.
+
+`MODELS_SHARD=i/n` checks the `i`th of `n` shares, so that one run of Lean holds less in memory.
 
 It shows consistency only. A model may be degenerate (a predicate true of nothing), and it says
-nothing about whether the premises are true. -/
+nothing about whether the hypotheses are true. -/
 
 open Lean Meta Elab Term
 
 namespace Models
 
-/-- The theorems cited by a verdict that says a premise is needed. -/
-def cited : IO (List (String × String)) := do
+/-- The strings under `thm` or `thms`, whether one or a list. -/
+def thmsOf (v : Json) : List String :=
+  ["thm", "thms"].flatMap fun k =>
+    match v.getObjVal? k with
+    | .ok (.str s) => if s.isEmpty then [] else [s]
+    | .ok (.arr a) => a.toList.filterMap fun x => x.getStr?.toOption
+    | _ => []
+
+/-- The entries of a JSON object or array. -/
+def entries (f : String) : IO (List Json) := do
+  let .ok j := Json.parse (← IO.FS.readFile f) | throw (IO.userError f)
+  match j with
+  | .obj m => return m.toList.map (·.2)
+  | .arr a => return a.toList
+  | _ => throw (IO.userError f)
+
+/-- `site/build.py` also shows under Spinoza's Part `k`, proposition `n` every theorem named
+`Ek.pn`, with an optional corollary or suffix. The same rule here. -/
+def namedFor (props : List String) (n : Name) : Bool :=
+  match n.components.map (·.toString) with
+  | ["Spinoza", part, thm] =>
+      props.any fun p => match p.splitOn "p" with
+        | [k, m] => part == s!"E{k}" &&
+            (thm == s!"p{m}" || thm.startsWith s!"p{m}_" ||
+              match (thm.dropPrefix? s!"p{m}c").map (·.toString) with
+              | some rest =>
+                  let tail := rest.toList.dropWhile Char.isDigit
+                  tail.isEmpty || tail.head? == some '_'
+              | none => false)
+        | _ => false
+  | _ => false
+
+/-- Every theorem the site shows: under a verdict, a premise, a repair or a finding. -/
+def cited : MetaM (List (String × String)) := do
   let mut out := []
-  let books := [("Spinoza", "site/verdicts.json")] ++
+  let books := [("Spinoza", "site")] ++
     ["Hume", "Kant", "Descartes", "Leibniz", "Berkeley", "Locke", "Anselm", "Avicenna", "Aquinas",
-      "Clarke", "Paley", "Godel"].map (fun (n : String) => (n, s!"site/{n.toLower}/verdicts.json"))
-  for (root, f) in books do
-    let .ok j := Json.parse (← IO.FS.readFile f) | throw (IO.userError f)
-    let .obj m := j | throw (IO.userError f)
-    for (_, v) in m.toList do
-      if (v.getObjValAs? String "v").toOption == some "premise" then
-        for t in (v.getObjValAs? (List String) "thm").toOption.getD [] do out := (root, t) :: out
+      "Clarke", "Paley", "Godel"].map (fun (n : String) => (n, s!"site/{n.toLower}"))
+  for (root, dir) in books do
+    for f in ["verdicts", "premises", "repairs", "findings"] do
+      for v in ← entries s!"{dir}/{f}.json" do
+        for t in thmsOf v do out := (root, t) :: out
   for d in ["baptism", "eucharist", "fragmentation", "predestination", "trinity"] do
-    let .ok j := Json.parse (← IO.FS.readFile s!"site/theology/{d}/results.json")
-      | throw (IO.userError d)
-    let .ok a := j.getArr? | throw (IO.userError d)
-    for r in a do
-      if (r.getObjValAs? String "verdict").toOption == some "Needs a premise" then
-        for t in (r.getObjValAs? (List String) "thms").toOption.getD [] do
-          out := (d.capitalize, t) :: out
-  return out.eraseDups.reverse
+    for r in ← entries s!"site/theology/{d}/results.json" do
+      for t in thmsOf r do out := (d.capitalize, t) :: out
+  for r in ← entries "site/theology/justification/claims.json" do
+    for t in thmsOf r do out := ("Justification", t) :: out
+  let .ok (.obj m) := Json.parse (← IO.FS.readFile "site/verdicts.json")
+    | throwError "site/verdicts.json"
+  let props := m.toList.map (·.1)
+  let env ← getEnv
+  for (n, info) in env.constants.toList do
+    if let .thmInfo _ := info then
+      if namedFor props n then
+        out := ("Spinoza", (n.toString.drop "Spinoza.".length).toString) :: out
+  return out.eraseDups
 
 def resolve (root t : String) : MetaM (Option Name) := do
   let env ← getEnv
@@ -164,9 +201,18 @@ partial def search (goal : Expr) (budget : IO.Ref Nat) : TermElabM (Option Expr)
       return none
   | none => return some (Lean.mkConst ``True.intro)
 
-/-- A theorem concluding `False` says that its premises cannot all be true. -/
+/-- The parts of a conjunction. -/
+partial def conjuncts (e : Expr) : List Expr :=
+  match e.and? with
+  | some (a, b) => conjuncts a ++ conjuncts b
+  | none => [e]
+
+/-- A theorem concluding `False`, or `p` together with `¬p`, says that its premises cannot all
+be true. -/
 def reductio (type : Expr) : MetaM Bool :=
-  forallTelescope type fun _ b => return b.isConstOf ``False
+  forallTelescope type fun _ b => do
+    let cs := conjuncts b
+    return b.isConstOf ``False || cs.any fun c => cs.any fun d => d.not? == some c
 
 /-- A witness found by search and accepted by the kernel. -/
 def found (name : Name) (goal : Expr) : TermElabM Bool := do
@@ -183,16 +229,32 @@ def found (name : Name) (goal : Expr) : TermElabM Bool := do
       return true)
     (fun _ => do s.restore; return false)
 
+/-- The share to check, from `MODELS_SHARD`; all of them when it is unset. -/
+def shard : IO (Nat × Nat) := do
+  let some s ← IO.getEnv "MODELS_SHARD" | return (0, 1)
+  match (s.splitOn "/").map String.toNat? with
+  | [some i, some n] =>
+    if i < n then return (i, n) else throw <| IO.userError s!"MODELS_SHARD={s}: need i < n"
+  | _ => throw <| IO.userError s!"MODELS_SHARD={s}: expected i/n"
+
 def check : TermElabM Unit := do
+  let (i, shards) ← shard
+  let mut index := 0
   let mut total := 0
   let mut withH := 0
   let mut bySearch := 0
   let mut byHand := 0
   let mut reductios := 0
   let mut missing : Array Name := #[]
+  let mut seen : NameSet := {}
   for (root, t) in ← cited do
-    total := total + 1
     let some n ← resolve root t | throwError "no theorem {t} in {root}"
+    if seen.contains n then continue
+    seen := seen.insert n
+    let mine := index % shards == i
+    index := index + 1
+    unless mine do continue
+    total := total + 1
     let info ← getConstInfo n
     unless ← hasHypotheses info.type do continue
     withH := withH + 1

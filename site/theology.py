@@ -399,12 +399,13 @@ def build_fragmentation(site):
         tables += (f"<h2>{title}</h2><div class='scroll'><table><thead><tr><th>Premises</th><th>Result</th>"
                    f"<th>Verdict</th></tr></thead><tbody>{lines}</tbody></table></div>")
     body = f"""<h1>Why the traditions divide.</h1>
-<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed, Wesleyan and Baptist traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, and on whether scripture suffices: if each disagreement turns on exactly one premise, at least seven premises are needed, and seven are enough. If a disagreement may turn on several at once, three are enough.</p>
+<p class="lead">Is there a small set of premises that explains the divisions between the Catholic, Orthodox, Lutheran, Reformed, Wesleyan and Baptist traditions? On the documents read for justification, baptism, the eucharist, predestination and the Trinity, and on whether scripture suffices: among the seven positions read, if each disagreement turns on exactly one premise, at least seven premises are needed, and seven are enough. The number depends on which positions are compared. If a disagreement may turn on several at once, three are enough.</p>
 <div class="prose">
 <h2>What it comes to</h2>
 <ul>
 <li><strong>Twenty-three atoms divide the traditions.</strong> Each is one statement that two traditions' documents answer differently: that justification is a reckoning, that the will is passive in conversion, that the justified can lose grace, that the body is at the altar, that persons differ by relation only.</li>
 <li><strong>Seven of them cannot share a premise.</strong> Faith alone, the will in conversion, loss of grace, the body on the altar, whether the supper gives the body to faith, the Latin counting of the persons, and infant baptism are parted pairwise by some tradition’s answers, so any set of premises that expresses them has at least seven members. Seven do express all twenty-three.</li>
+<li><strong>The seven belongs to these seven positions.</strong> It counts patterns of dissent among the Catholic, Orthodox, Lutheran, Reformed, Wesleyan, memorialist and Baptist answers read. Leave out the Lutheran or the Wesleyan and five premises are enough; leave out any one of the others and six are; leave out the Orthodox, the memorialist and the Baptist and four are. Each is also the least possible.</li>
 <li><strong>The seven depends on one premise per disagreement.</strong> The seven positions read all differ, so three yes-or-no answers are enough to tell them apart, and any atom is then some combination of the three. Two are not enough. Three such answers are only labels; the seven are named because each can be tied to texts.</li>
 <li><strong>There is no single ladder.</strong> The Reformed hold what the Lutheran and the Wesleyan hold. The Wesleyan stands with the Reformed on how the body is given, the Lutheran on who converts the will.</li>
 <li><strong>Infant baptism stands alone.</strong> The Baptists answer as the Reformed do on reckoned righteousness, conversion, perseverance and the supper, and refuse to baptize infants. No other premise separates the two.</li>
@@ -417,7 +418,7 @@ def build_fragmentation(site):
 <tr><th>Lutheran</th><td>yes</td><td>yes</td><td>no</td><td>no</td><td>yes</td></tr>
 <tr><th>Reformed</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
 <tr><th>Baptist</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>no</td></tr></tbody></table>
-<p><strong>Verdict: needs a premise.</strong> The count of seven is proved on the table of atoms for premises that each settle an atom alone. That each atom turns on one premise, and calling the atoms of one root a single principle, are ours.</p>
+<p><strong>Verdict: needs a premise.</strong> The count of seven is proved on the table of atoms, for these seven positions and for premises that each settle an atom alone. That each atom turns on one premise, and calling the atoms of one root a single principle, are ours.</p>
 </div>
 {tables}
 <div class="prose">
@@ -427,7 +428,7 @@ def build_fragmentation(site):
 <p>That Methodist and Reformed teaching on the supper are close, and that Lutherans side with the Reformed on grace in conversion, is familiar from the history of doctrine. Karl-Heinz Menke and Gisbert Greshake hold that one fundamental difference unfolds into the rest; on this table no single yes-or-no premise does that work. Sinan Ibaguner has set out Catholic and Orthodox differences in symbolic logic, and V. W. Couey has mapped the two-sided questions on which religious disputes turn; both were seen only in abstract. What is added here is that each cell is read from a document and the lower bound is proved on the condition stated.</p>
 <h2>Limits</h2>
 <ul>
-<li>The count of seven is a minimum on the documents read, when each atom turns on one premise. More reading can raise it.</li>
+<li>The count of seven is a minimum for these seven positions on the documents read, when each atom turns on one premise. More reading of them can raise it; comparing fewer of them lowers it.</li>
 <li>No text read links the bread remaining, the presence lasting, or the sufficiency of scripture to any of the seven premises.</li>
 <li>Apart from infant baptism the Wesleyan baptism cells are open, the Baptist ones too, the Memorialist cells are Zwingli on the supper only, and the Trinitarian atoms Latin and Greek only.</li>
 <li>Nothing here says whether any of these teachings is true, or that the splits were caused by these premises.</li>

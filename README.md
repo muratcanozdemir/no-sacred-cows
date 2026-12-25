@@ -31,8 +31,8 @@ scholar of any of these philosophers.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom, opaque or unsafe declaration or assumed conclusion (and each `*/assumed.md` is
-current), `Models.lean` finds a model of every set of premises behind a "needs a premise"
-verdict (except where the cited theorem concludes `False`), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
+current), `Models.lean` finds a model of the hypotheses of every theorem the site shows (except
+where the theorem's point is that they cannot all be true), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
 every `*/literature.md` names its text and translation and says how much was read, `RECURRING.md` is current, the counts in this file match the verdicts
 (`site/readme.py`), the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
 our own process.
@@ -89,10 +89,12 @@ the Will*, Calvin, Augustine on grace.
 ## Why the traditions divide
 
 Across the five doctrines and the rule of faith, 23 atoms divide the traditions'
-documents. If each disagreement turns on exactly one premise, at least seven premises
-are needed, and seven are enough (`Fragmentation/Roots.lean`). If a disagreement may
-turn on several premises at once, three are enough and two are not, so the seven rests
-on that condition. The Reformed hold what the Lutheran and
+documents. Among the seven positions read, if each disagreement turns on exactly one
+premise, the dissents fall into seven patterns: at least seven premises are needed, and
+seven are enough (`Fragmentation/Roots.lean`). The number belongs to that choice of
+positions. Leaving out any one of them gives five or six, and leaving out the Orthodox,
+the memorialist and the Baptist gives four. It also rests on the one-premise condition:
+if a disagreement may turn on several premises at once, three are enough and two are not. The Reformed hold what the Lutheran and
 the Wesleyan hold, and those two are not comparable. The Baptists are parted from the
 Reformed by infant baptism alone. A decision tree over the seven
 premises sorts the positions read (`Fragmentation/Tree.lean`). Results:

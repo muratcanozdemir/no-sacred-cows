@@ -16,10 +16,18 @@ theorem a1_needs_no_adding : ∃ strong weak₁ weak₂ : Nat,
     weak₁ < strong ∧ weak₂ < strong ∧ strong < weak₁ + weak₂ :=
   ⟨3, 2, 2, by decide, by decide, by decide⟩
 
+/-- What is left when the smaller number is deducted from the greater. -/
+def remainder (a b : Nat) : Nat := a - b
+
+/-- `a` to `b` is a greater proportion than `c` to `d`, for positive `b` and `d`. -/
+def Outweighs (a b c d : Nat) : Prop := c * b < a * d
+
 /-- §10 ¶87. "Deduct the smaller number from the greater, in order to know the
 exact force." 100 against 50 and 51 against 1 leave the same remainder, but one
 is two to one and the other fifty-one to one. -/
-theorem a2_refutes_subtraction : 100 - 50 = 51 - 1 ∧ 100 * 1 < 51 * 50 := by decide
+theorem a2_refutes_subtraction :
+    remainder 100 50 = remainder 51 1 ∧ Outweighs 51 1 100 50 := by
+  unfold remainder Outweighs; decide
 
 /-- §10 ¶88. If testimony has no authority but what observation gives it, then
 with nothing observed about witnesses it has none. -/

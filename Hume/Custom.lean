@@ -43,9 +43,10 @@ theorem a2_needs_only_two :
 /-- §5 ¶36. Custom is said to be the only hypothesis that explains why a
 thousand instances teach what one does not. Probability reckoned by Laplace's
 rule also grows with the instances. -/
-theorem a3_refutes_only :
-    (∀ n, n < n + 1) ∧ ∀ n : Nat, (n + 1) * (n + 3) < (n + 2) * (n + 2) := by
-  refine ⟨fun n => Nat.lt_succ_self n, fun n => ?_⟩
+theorem a3_refutes_only (n : Nat) :
+    (H4.succession n).1 * (H4.succession (n + 1)).2 <
+      (H4.succession (n + 1)).1 * (H4.succession n).2 := by
+  show (n + 1) * (n + 1 + 2) < (n + 1 + 1) * (n + 2)
   simp only [Nat.mul_add, Nat.add_mul]
   omega
 
@@ -117,8 +118,12 @@ is alike probable, the first figure is the more probable. -/
 theorem a1 : [true, true, true, true, false, false].count false <
     [true, true, true, true, false, false].count true := by decide
 
-/-- §6 ¶46. The premise is needed: a loaded die favours the two faces. -/
-theorem a1_needs_equal_chances : [1, 1, 1, 1].sum < [5, 5].sum := by decide
+/-- §6 ¶46. The premise is needed: a loaded die favours the two faces. Each face is its figure
+(`true` for the one on four faces) and its weight. -/
+theorem a1_needs_equal_chances : ∃ die : List (Bool × Nat),
+    die.countP (·.1) = 4 ∧ die.countP (!·.1) = 2 ∧
+    ((die.filter (·.1)).map (·.2)).sum < ((die.filter (!·.1)).map (·.2)).sum :=
+  ⟨[(true, 1), (true, 1), (true, 1), (true, 1), (false, 5), (false, 5)], by decide⟩
 
 /-- §6 ¶47. Carrying a uniform past forward, if the cause goes on as it has. -/
 theorem a2 (burned : History) (goesOn : ∀ i, burned i = burned 0) (first : burned 0 = true)

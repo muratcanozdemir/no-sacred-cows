@@ -58,8 +58,10 @@ theorem creatures_limited {B : Type} (limited : B → Prop) (god b : B)
 
 /-- §43 and §44: a necessary truth holds where there is nothing at all, so that
 it needs an existing ground is a further premise. -/
-theorem truths_not_grounded_in_beings : (Empty → False) ∧ ∀ n : Nat, n + 0 = n :=
-  ⟨fun x => (nomatch x), fun _ => rfl⟩
+theorem truths_not_grounded_in_beings :
+    ∃ (beingIn : Bool → Unit → Prop) (truth : Bool → Prop),
+      (∀ w, truth w) ∧ ∃ w, ¬ ∃ b, beingIn w b :=
+  ⟨fun w _ => w = true, fun _ => True, fun _ => trivial, false, fun ⟨_, h⟩ => Bool.noConfusion h⟩
 
 /-- §45: if a being that exists exists necessarily, and possibility goes both
 ways, a possible one exists. -/

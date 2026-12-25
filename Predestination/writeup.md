@@ -22,7 +22,7 @@ before the act. Aquinas and Boethius deny that; the models show the denial is co
 | The decree fixes every act (Westminster III.1) | no one could do otherwise, the decree being as it is | `decree_excludes_open_under_decree` |
 | And the act is within the creature's power (IX.1) | consistent | `decree_with_voluntary_act` |
 | And the creature can refuse in its nature's power (Trent canon 4) | consistent | `refusal_in_power_not_in_decree` |
-| God ordains all, and is not the author of sin | consistent exactly if ordaining is not proper causing | `decree_does_not_settle_authorship` |
+| God ordains all, and is not the author of sin | consistent if ordaining is not proper causing | `decree_does_not_settle_authorship` |
 
 **Verdict: needs a premise.** Trent's canon 4 and Westminster's chapters III and IX agree if
 “can refuse” is a power of the creature's nature that the decree does not remove.

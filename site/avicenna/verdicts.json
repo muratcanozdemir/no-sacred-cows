@@ -47,6 +47,7 @@
   "note": "It needs that a thing exists only if its series of causes is complete. That the cause of existence exists along with the effect puts the whole chain in existence at once; this does not stop an endless chain, and finitely many things at once is a further premise.",
   "thm": [
    "needs_realisation",
+   "endless_without_necessary",
    "possibles_terminate",
    "endless_chain_coexists",
    "necessary_among_coexisting"

@@ -2,7 +2,7 @@
  {
   "section": "words",
   "premises": "“This” stands for one thing throughout, “is” is identity, and the words are to make the sentence true (Aquinas III.78.5)",
-  "result": "Impossible: the sentence has the same truth value at every time",
+  "result": "Impossible: if the sentence is true once said, it was true before",
   "verdict": "Excluded",
   "thms": [
    "Words.rigid_identity_not_effective",
