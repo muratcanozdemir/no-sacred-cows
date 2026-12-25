@@ -31,10 +31,15 @@ scholar of any of these philosophers.
 
 GitHub Actions publishes it only if `lake build` passes, `Audit.lean` finds no
 `sorry`, custom axiom, opaque or unsafe declaration or assumed conclusion (and each `*/assumed.md` is
-current), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
+current), `Models.lean` finds a model of every set of premises behind a "needs a premise"
+verdict (except where the cited theorem concludes `False`), every `Explorer.lean` under `site/` agrees with its page's JavaScript,
 every `*/literature.md` names its text and translation and says how much was read, `RECURRING.md` is current, the counts in this file match the verdicts
 (`site/readme.py`), the site builds, and `site/check_site.py` finds the shared theme bar on every page, no broken link and no account of
 our own process.
+
+These checks are narrower than the claims they guard. A model shows only that premises do not
+contradict each other, and it may be trivial; the audit catches only a conclusion assumed
+outright; the literature check matches phrases and cannot tell whether a survey is good.
 
 `RECURRING.md` lists the premises that recur across philosophers (cause or reason for everything, chains end, a cause contains its effect, conceivability, transparency of the mind, copying, order shows an author), generated from `site/recurring.json`; the identifications are ours.
 
