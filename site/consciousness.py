@@ -112,7 +112,7 @@ def build(site):
 <ul>
 <li><strong>A “no” always rests on a premise about what is necessary.</strong> Principles that only say what is enough for status never deny it to anything.</li>
 <li><strong>A “yes” always rests on a premise about what is enough.</strong> Principles that only say what is necessary never grant it.</li>
-<li><strong>Whether experience must feel good or bad is the gap none of these theories fills.</strong> Where only felt experience counts, no verdict is “yes”, for any being.</li>
+<li><strong>No theory of consciousness says which experience feels good or bad.</strong> Where only felt experience counts, none of them alone yields a “yes”, for any being. An account of valence has to be added.</li>
 <li><strong>Agency moves the argument off consciousness.</strong> If agency is enough, every agent counts on every theory. Holding that too with biological naturalism and the need for experience is contradictory for an agent that is not alive.</li>
 <li><strong>A rule of doubt taken from death needs a limit.</strong> “Treat as having status whatever is not known to lack it”, with principles that only say what is enough, counts a stone. “Some live theory affirms experience” does not count it.</li>
 </ul>
@@ -139,6 +139,23 @@ def build(site):
 <div class="prose">
 <p>On these profiles, requiring that experience be felt, and taking felt experience to be enough, gives the same grid as requiring experience without saying it is enough. Adding felt-experience-is-needed to agency gives the same grid as “Agency, but experience is needed”.</p>
 {lean("Table.felt_as_necessity", "Table.felt_agency_as_experience_agency")}
+<h2>Feeling good or bad</h2>
+<p>Five accounts of what makes an experience feel good or bad, each read as asking for one fact about the being:</p>
+<dl>
+<dt><strong>Felt quality</strong></dt><dd>A felt character that nothing further explains.</dd>
+<dt><strong>Desire</strong></dt><dd>The subject wants the experience, or wants it not, for its own sake (Heathwood).</dd>
+<dt><strong>Evaluativism</strong></dt><dd>The experience represents something as good or bad for the subject (Carruthers, Bain).</dd>
+<dt><strong>Reflexive imperativism</strong></dt><dd>It commands more of itself, or less (Barlassina and Hayward).</dd>
+<dt><strong>World-directed imperativism</strong></dt><dd>It commands something about the body or the world (Klein, Martínez).</dd>
+</dl>
+<ul>
+<li><strong>With the fact, “felt” reads as “experienced”.</strong> Each verdict on status is the one got by writing experience for felt experience in the principles. So “only felt experience counts” then gives the grid of “Experience”. Without the fact it denies status to every being.</li>
+<li><strong>Experience without valence divides two positions.</strong> A conscious being lacking the fact has status if experience is enough, and none if only felt experience counts.</li>
+<li><strong>The accounts agree about a being only if it has all five facts or none.</strong> Only felt quality can tell apart two beings alike in every function.</li>
+<li><strong>“An agent must weigh its options” reaches feeling on one account.</strong> Butlin, Long and others suspect for that reason that conscious agents will feel good and bad. If weighing options is representing them as good or bad, this follows on evaluativism and not on the other four.</li>
+</ul>
+<p>Which being has which fact is stipulated. The model treats the five facts as independent, so any link between them would be a further premise, and it does not say whether an experience feels good or feels bad. The cases that separate the accounts are the philosophers’ own, Barlassina’s among them.</p>
+{lean("Valence.feltView_with_the_fact", "Valence.feltView_without_the_fact", "Valence.felt_reads_as_experience", "Valence.where_the_two_views_part", "Valence.accounts_agree_iff", "Valence.only_felt_quality_looks_past_function", "Valence.conscious_agent_feels", "Valence.premise_alone_is_not_enough")}
 <h2>Death</h2>
 <p>The President’s Council on Bioethics (2008) sets out the rival standards. Here are the two cases on which they part.</p>
 <div class="scroll"><table><thead><tr><th>Patient</th><th>Circulation has stopped</th><th>“Vital work” has stopped</th><th>Capacity for consciousness is lost</th></tr></thead><tbody>
@@ -158,9 +175,9 @@ def build(site):
 <h2>Limits</h2>
 <ul>
 <li>A verdict says what follows from premises, not how likely anything is.</li>
-<li>Higher-order, recurrent-processing and predictive theories are left out, and there is no theory of what makes experience feel good or bad.</li>
+<li>Higher-order, recurrent-processing and predictive theories are left out, as are accounts of valence from homeostasis.</li>
 <li>Death and moral status are treated separately.</li>
-<li>Birch, Block, Jonas, Lizza, McMahan and Shewmon were not read at first hand, and religious and non-Western accounts are not covered.</li>
+<li>Bain, Birch, Block, Carruthers, Crisp, Bramble, Jonas, Klein, Lizza, Martínez, McMahan and Shewmon were not read at first hand, and religious and non-Western accounts are not covered.</li>
 <li>Nothing here says whether any of these theories or principles is true.</li>
 </ul>
 </div>"""

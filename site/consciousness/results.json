@@ -1,6 +1,7 @@
 [
   {"id": "grids", "thms": ["Table.grid_experience", "Table.grid_experienceSuffices", "Table.grid_experienceNecessary", "Table.grid_experienceOrAgency", "Table.grid_feltOrAgency", "Table.grid_agencyNeedingExperience", "Table.felt_as_necessity", "Table.felt_agency_as_experience_agency"]},
   {"id": "general", "thms": ["Table.no_denial_without_necessity", "Table.no_grant_without_sufficiency", "Table.sentientist_never_gets_yes", "Table.first_rule_counts_everything", "Table.second_rule_spares_the_stone", "Table.routes_clash", "Table.yes_sound", "Table.no_sound"]},
+  {"id": "valence", "thms": ["Valence.felt_reads_as_experience", "Valence.feltView_with_the_fact", "Valence.feltView_without_the_fact", "Valence.neutral_experience", "Valence.where_the_two_views_part", "Valence.no_feeling_without_experience", "Valence.accounts_agree_iff", "Valence.only_felt_quality_looks_past_function", "Valence.conscious_agent_feels", "Valence.premise_alone_is_not_enough"]},
   {"id": "death", "thms": ["Death.vegetative", "Death.brain_failure", "Death.conscious_is_alive", "Death.consciousness_not_needed_for_life", "Death.cortex_lost_cortical", "Death.cortex_lost_midbrain"]},
   {"id": "transfer", "thms": ["carries_over", "does_not_carry_unaided"]},
   {"id": "falsification", "thms": ["Falsification.falsified_or_unfalsifiable", "Falsification.neither_without_it", "Falsification.all_pairings_force_constant"]}
