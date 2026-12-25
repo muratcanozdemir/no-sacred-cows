@@ -86,7 +86,7 @@
    "5a1"
   ],
   "source": "Anselm, Proslogion V and Reply X, read in Latin: “quidquid melius est esse quam non esse”.",
-  "cost": "It is Leibniz's objection to Descartes, raised against Anselm: if two perfections exclude each other, nothing is unsurpassed. Chapters VI to XI are Anselm's attempts to show that the apparent conflicts are not real.",
+  "cost": "It is Leibniz's objection to Descartes, raised against Anselm: if two perfections exclude each other, this premise is false. Chapters VI to XI are Anselm's attempts to show that the apparent conflicts are not real.",
   "thm": "perfection_needs_fit"
  },
  {

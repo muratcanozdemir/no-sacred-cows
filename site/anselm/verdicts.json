@@ -120,10 +120,10 @@
  },
  "5a1": {
   "v": "premise",
-  "note": "Follows if having one more perfection makes greater and if what lacks one can be added to without losing the others. If two perfections cannot be had together, nothing is unsurpassed.",
+  "note": "Follows if having one more perfection makes greater and if what lacks one can be added to without losing the others. The second already requires that any two perfections can be had together.",
   "thm": [
    "has_every_perfection",
-   "incompossible_perfections_refute",
+   "fit_needs_compossible",
    "perfection_needs_fit"
   ]
  },
