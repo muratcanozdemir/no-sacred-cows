@@ -10,7 +10,8 @@ Build: `lake build`
 
 ## Site
 
-Seven books, six proofs of God and five doctrines in comparative theology so far.
+Seven books, six proofs of God, five doctrines in comparative theology and one
+open question (consciousness and moral status) so far.
 The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
@@ -49,6 +50,15 @@ Justification, five traditions: the Council of Trent, the Lutheran
 confessions, the 1999 Joint Declaration, Westminster, Dositheus and Wesley. The results are in
 `Justification/writeup.md`, the texts in `Justification/literature.md`, and the
 pages under `theology/`.
+
+## Consciousness and moral status
+
+Which verdicts about a being (an adult, an animal, a brain-damaged patient, a
+machine) follow from which theory of consciousness joined to which moral
+principle, and what the standards of death say. Results:
+`Consciousness/writeup.md`; texts and what was read:
+`Consciousness/literature.md`; page: `consciousness/`. The beings' facts are
+stipulations.
 
 ## The Trinity
 
