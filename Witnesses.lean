@@ -17,6 +17,7 @@ import Eucharist
 import Baptism
 import Predestination
 import Fragmentation
+import Consciousness
 import Lean
 
 /-! Hand-written models for `Models.lean`, where its search finds none.
@@ -383,6 +384,10 @@ witness Predestination.Traditions.catholic_reformed_clash :=
     fun h => h.elim, trivial⟩
 
 -- The body comes to be on the altar, the bread is converted into it and is gone.
+witness Consciousness.Table.first_rule_counts_everything :=
+  ⟨[.workspace], [], Consciousness.Table.stone, .workspace, List.mem_singleton.2 rfl,
+    (fun _ h => nomatch h), trivial⟩
+
 witness Eucharist.Conversion.bread_does_not_remain :=
   ⟨Bool, Bool,
     ⟨fun t x p => if x then p = true else p = false ∧ t = false,
