@@ -29,12 +29,16 @@ theorem has_every_perfection (m : Monotone G Perf) (f : Fits Perf) (x : α)
     obtain ⟨y, hy⟩ := f P x p np
     exact u y (m P x y p np hy)
 
-/-- If two perfections cannot be had together, nothing is unsurpassed. -/
-theorem incompossible_perfections_refute (m : Monotone G Perf) (f : Fits Perf)
-    (P Q : α → Prop) (hp : Perf P) (hq : Perf Q) (no : ∀ x, ¬ (P x ∧ Q x)) :
-    ¬ Conceivable G :=
-  fun ⟨x, u⟩ => no x ⟨has_every_perfection G Perf m f x u P hp,
-    has_every_perfection G Perf m f x u Q hq⟩
+/-- The fit already says that the perfections can be had together: given anything
+at all, some one thing has any two of them. So it cannot be assumed for perfections
+that exclude each other; there it is false. -/
+theorem fit_needs_compossible (f : Fits Perf) (P Q : α → Prop) (hp : Perf P) (hq : Perf Q)
+    (x : α) : ∃ y, P y ∧ Q y := by
+  obtain ⟨y, py⟩ : ∃ y, P y :=
+    (Classical.em (P x)).elim (fun h => ⟨x, h⟩) (fun h => (f P x hp h).imp fun _ a => a.2)
+  refine (Classical.em (Q y)).elim (fun h => ⟨y, py, h⟩) (fun h => ?_)
+  obtain ⟨z, keeps, qz⟩ := f Q y hq h
+  exact ⟨z, keeps P hp py, qz⟩
 
 /-- Without the fit, the unsurpassed may lack a perfection: two perfections, `P`
 and `Q`, that nothing has together; each thing has one, and neither is greater. -/
