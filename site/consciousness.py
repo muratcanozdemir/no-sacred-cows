@@ -140,21 +140,21 @@ def build(site):
 <p>On these profiles, requiring that experience be felt, and taking felt experience to be enough, gives the same grid as requiring experience without saying it is enough. Adding felt-experience-is-needed to agency gives the same grid as “Agency, but experience is needed”.</p>
 {lean("Table.felt_as_necessity", "Table.felt_agency_as_experience_agency")}
 <h2>Feeling good or bad</h2>
-<p>Five accounts of what makes an experience feel good or bad, each read as asking for one fact about the being:</p>
+<p>Five accounts of what makes an experience feel good or bad, each read as asking for one fact about the being’s experiences:</p>
 <dl>
 <dt><strong>Felt quality</strong></dt><dd>A felt character that nothing further explains.</dd>
 <dt><strong>Desire</strong></dt><dd>The subject wants the experience, or wants it not, for its own sake (Heathwood).</dd>
 <dt><strong>Evaluativism</strong></dt><dd>The experience represents something as good or bad for the subject (Carruthers, Bain).</dd>
 <dt><strong>Reflexive imperativism</strong></dt><dd>It commands more of itself, or less (Barlassina and Hayward).</dd>
-<dt><strong>World-directed imperativism</strong></dt><dd>It commands something about the body or the world (Klein, Martínez).</dd>
+<dt><strong>World-directed imperativism</strong></dt><dd>It commands something about the body or the world (Martínez, tentatively).</dd>
 </dl>
 <ul>
 <li><strong>With the fact, “felt” reads as “experienced”.</strong> Each verdict on status is the one got by writing experience for felt experience in the principles. So “only felt experience counts” then gives the grid of “Experience”. Without the fact it denies status to every being.</li>
 <li><strong>Experience without valence divides two positions.</strong> A conscious being lacking the fact has status if experience is enough, and none if only felt experience counts.</li>
 <li><strong>The accounts agree about a being only if it has all five facts or none.</strong> Only felt quality can tell apart two beings alike in every function.</li>
-<li><strong>“An agent must weigh its options” reaches feeling on one account.</strong> Butlin, Long and others suspect for that reason that conscious agents will feel good and bad. If weighing options is representing them as good or bad, this follows on evaluativism and not on the other four.</li>
+<li><strong>“An agent must weigh its options” reaches feeling on one account.</strong> Butlin, Long and others suspect for that reason that conscious agents will feel good and bad. If weighing options is representing them as good or bad in experience, this follows on evaluativism and not on the other four. Representing alone is not enough, since valence may be unconscious (Carruthers).</li>
 </ul>
-<p>Which being has which fact is stipulated. The model treats the five facts as independent, so any link between them would be a further premise, and it does not say whether an experience feels good or feels bad. The cases that separate the accounts are the philosophers’ own, Barlassina’s among them.</p>
+<p>Which being has which fact is stipulated. The model treats the five facts as independent, so any link between them would be a further premise (Carruthers argues for one: a state that commands more or less of itself also represents value), and it does not say whether an experience feels good or feels bad. The cases meant to separate the accounts are the philosophers’ own, Barlassina’s among them, and Carruthers disputes those brought against evaluativism.</p>
 {lean("Valence.feltView_with_the_fact", "Valence.feltView_without_the_fact", "Valence.felt_reads_as_experience", "Valence.where_the_two_views_part", "Valence.accounts_agree_iff", "Valence.only_felt_quality_looks_past_function", "Valence.conscious_agent_feels", "Valence.premise_alone_is_not_enough")}
 <h2>Death</h2>
 <p>The President’s Council on Bioethics (2008) sets out the rival standards. Here are the two cases on which they part.</p>
@@ -177,7 +177,7 @@ def build(site):
 <li>A verdict says what follows from premises, not how likely anything is.</li>
 <li>Higher-order, recurrent-processing and predictive theories are left out, as are accounts of valence from homeostasis.</li>
 <li>Death and moral status are treated separately.</li>
-<li>Bain, Birch, Block, Carruthers, Crisp, Bramble, Jonas, Klein, Lizza, Martínez, McMahan and Shewmon were not read at first hand, and religious and non-Western accounts are not covered.</li>
+<li>Bain, Birch, Block, Crisp, Bramble, Jonas, Lizza, Martínez, McMahan and Shewmon were not read at first hand, and religious and non-Western accounts are not covered.</li>
 <li>Nothing here says whether any of these theories or principles is true.</li>
 </ul>
 </div>"""
