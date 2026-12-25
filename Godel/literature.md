@@ -31,8 +31,11 @@ Benzmüller and Woltzenlogel Paleo ([arXiv 1308.4526](https://arxiv.org/pdf/1308
 was read in full: it gives Scott's axioms, definitions and theorems in the order
 used here. The Stanford Encyclopedia's *Ontological Arguments*, the section on
 Gödel's argument and on what positive properties could be, was read. Anderson's
-paper of 1990 was not, and `Godel/Variant.lean` is a reconstruction in its spirit,
-not Anderson's definitions.
+paper of 1990 was not. `Godel/Variant.lean` follows the definitions of Fuenmayor
+and Benzmüller's Isabelle theory `AndersonProof` (read in full), which verifies
+the emendation as presented in Fitting's textbook, pp. 169–171; the textbook was
+not read. Their theory of Fitting's own variant was read in part and is not
+formalised here.
 
 ## Readings of the contested points
 
@@ -55,11 +58,14 @@ not Anderson's definitions.
 
 This proof is one of the most formalised arguments there is: Benzmüller and
 Woltzenlogel Paleo in Isabelle and Coq (2014), with the inconsistency of the
-manuscript's version (2016), and Benzmüller's simplified variant (2022). No
-result here is new. Anderson's and Fitting's variants are not formalised here.
+manuscript's version (2016), and Benzmüller's simplified variant (2022). Fuenmayor
+and Benzmüller (2017) verify Anderson's and Fitting's variants and find the modal
+collapse countersatisfiable. No result here is new. Fitting's variant is not
+formalised here.
 
 ## Sources
 
 - [Benzmüller, “A simplified variant of Gödel's ontological argument”](https://arxiv.org/pdf/2202.06264) (part)
 - [Benzmüller and Woltzenlogel Paleo, “Formalization, mechanization and automation”](https://arxiv.org/pdf/1308.4526) (summary)
 - [Kirchner, Benzmüller and Zalta on computer-explored variants](https://arxiv.org/pdf/2001.04701) (not read beyond search)
+- [Fuenmayor and Benzmüller, “Types, Tableaus and Gödel's God in Isabelle/HOL”](https://isa-afp.org/entries/Types_Tableaus_and_Goedels_God.html) (the Anderson theory in full)

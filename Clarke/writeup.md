@@ -20,10 +20,11 @@ very short: the content is in the premise.
 8. Liberty (IX): the regress argument gives an independent source of action (`independent_exists`); that it is free needs the premise that to act is to be able to do otherwise (`independence_not_liberty`, `liberty_needs_agency_premise`).
 9. IX and XII pull against each other. If God necessarily does what is best and the best is unique, the world is fixed (`unique_best_fixes_choice`); the arbitrariness of the planets then needs ties among the best options (`arbitrary_world_needs_ties`), and the power to choose among indifferent options is what Leibniz denies. A unique best and a free source are consistent (`free_and_necessitated`).
 10. Foreknowledge (X): it leaves the outcome open if it is a fact that depends on what happens (`soft_foreknowledge_allows_liberty`), and fixes it if it is a state at the earlier time (`hard_foreknowledge_is_not_free`). Foreseeing from a disposition, Clarke's analogy of the wise man, is of the second kind (`foreknowledge_from_the_past_not_free`).
+11. A weaker principle of sufficient reason, that every truth could have had an explanation, does not stay weak: if what is explained is true, and what explains a conjunction explains its first part, it gives every truth an explanation (`weak_psr_is_strong`; without the second condition it does not, `weak_psr_needs_distribution`).
 
 ## What is not ours
 
-Rowe's and Hume's objections, the dilemma for sufficient reason, Leibniz's point about ties, and the hard/soft distinction on foreknowledge. See `literature.md`. We found no source for the overgeneration of the adequacy principle or for the dependence of the first argument for unity on Leibniz's principle; that is not a claim of novelty.
+Rowe's and Hume's objections, the dilemma for sufficient reason, Leibniz's point about ties, the hard/soft distinction on foreknowledge, and Oppy's collapse of the weak principle into the strong. See `literature.md`. We found no source for the overgeneration of the adequacy principle or for the dependence of the first argument for unity on Leibniz's principle; that is not a claim of novelty.
 
 ## Limits
 

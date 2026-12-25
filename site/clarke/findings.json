@@ -68,5 +68,12 @@
   "title": "Foreknowledge fixes the outcome only if it is a fact about the past",
   "thm": "hard_foreknowledge_is_not_free",
   "note": "The Ockhamist reply to the fixity of the past; Pike (1965), at second hand."
+ },
+ {
+  "prop": "2a2",
+  "status": "known",
+  "title": "A weaker sufficient reason is not weaker",
+  "thm": "weak_psr_is_strong",
+  "note": "Oppy (2000) against Gale and Pruss (1999), who concede it (2002); at second hand from the Stanford Encyclopedia."
  }
 ]

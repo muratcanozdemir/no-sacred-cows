@@ -37,7 +37,7 @@ says of the survivors answer and of imperfection and ignorance.
   attraction was indifferent to laws, the admissible laws lie in narrow limits among
   infinitely many, and the actual law is the best. The standing objection is that equal
   weight to infinitely many laws is no probability (McGrew, McGrew and Vestrup, 2001, second
-  hand). Paley himself considers the emanation account that would fix the law by necessity.
+  hand; restated in the Stanford Encyclopedia's *Fine-Tuning*, section 2.2, read). Paley himself considers the emanation account that would fix the law by necessity.
 - **Unity.** Paley says the argument “goes no further than to a unity of counsel” and does
   not exclude subordinate agents. Hume's *Dialogues* V presses many designers (second hand).
 - **Goodness.** Two propositions: contrivances are mostly beneficial, and pleasure was added
@@ -48,7 +48,24 @@ says of the survivors answer and of imperfection and ignorance.
 
 All of it. The selection model is a toy and shows only the form of the point.
 
+## The observer's share (25 December 2026)
+
+Read: sections 2.2 and 3.1 to 3.2 of the Stanford Encyclopedia's *Fine-Tuning*.
+The papers are second hand.
+
+- Sober (2003, 2009): the likelihoods must be taken given that we exist, and then
+  both are one, so the mark favours neither hypothesis.
+- Leslie (1989): a prisoner who survives a firing squad may still ask whether the
+  marksmen meant to miss. Weisberg (2005): the selection effect is only "if we
+  exist, the constants are right", which leaves the inequality standing. Kotzen
+  (2012) counts information about how we came to observe as evidence.
+
+`Paley/Observer.lean` shows both halves: given existence the likelihoods tie
+whatever the hypotheses are; given the conditional nothing is removed. The dispute
+is over which to condition on, and neither calculation settles it.
+
 ## Sources
 
 - [Stanford Encyclopedia: Teleological Arguments](https://plato.stanford.edu/entries/teleological-arguments/) (part)
 - [Sober, “The design argument”](https://typeset.io/pdf/the-design-argument-ibc92n09pw.pdf) (summary)
+- [Stanford Encyclopedia: Fine-Tuning](https://plato.stanford.edu/entries/fine-tuning/) (part)

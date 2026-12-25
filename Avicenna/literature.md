@@ -53,6 +53,23 @@ of necessitarianism. A verification of an Avicennian proof in PVS is listed
 [at SRI](https://fm.csl.sri.com/SSFT14/Avicenna%E2%80%99s%20Proof%20.pdf); it was
 not read.
 
+## Further secondary literature (25 December 2026)
+
+Read in part: the Stanford Encyclopedia's *Ibn Sina's Metaphysics*, the sections
+on the proof and on creation. The works it names are second hand here.
+
+- **What kind of argument.** The *Ishārāt* version has been called a priori or
+  ontological (Mayer 2001; compare Marmura 1980), since it starts from every
+  existent considered in itself. It still needs that something exists and that a
+  collection of things possible in themselves is possible in itself.
+- **Outside the series.** The cause of the collection must cause the series, its
+  members and their relations; a cause of some members only would not be the
+  first. The entry states this as Avicenna's requirement; it is the premise that
+  Davidson and Morvarid question.
+- **Creation.** An eternal world caused to exist without beginning: possible in
+  itself, necessary through another. An endless past is therefore no objection to
+  the proof.
+
 ## Sources
 
 - [Morvarid, “Varieties of Avicennian arguments”, *Religious Studies* 58](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/70F2B4828AA2E1977A71667025635CF2/S0034412522000361a.pdf/varieties-of-avicennian-arguments-for-the-existence-of-god.pdf) (part)

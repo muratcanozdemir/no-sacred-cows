@@ -78,6 +78,21 @@ Validity of II from two premises; that the premises carry the conclusion; that
 the argument needs connectedness for “the” being. The countermodels here are
 elementary and are not offered as new.
 
+## Further secondary literature (25 December 2026)
+
+From the Stanford Encyclopedia's *Ontological Arguments* (read in part; the works
+are second hand unless listed above).
+
+- **Lewis's verdict.** Every ontological argument is invalid or question-begging,
+  and many have two readings, one of each kind. `actual_reading` and
+  `conceived_reading_needs_actuality` in `Anselm/Modal.lean` are that pattern for
+  II.
+- **Defenders.** Matthews and Baker (2010), Lowe (2007), Nagasawa (2017),
+  Campbell (2018) and Leftow (2022) defend versions. None of these was read.
+- **General critiques.** Oppy (1996) and Sobel (2004). Not read.
+- **Parodies.** The entry holds that each parody is tied to one formulation and
+  bears only on it.
+
 ## Sources
 
 - [Oppenheimer and Zalta 1991](https://mally.stanford.edu/Papers/ontological.pdf)

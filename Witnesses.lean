@@ -189,6 +189,10 @@ witness Clarke.source_is_free :=
   ⟨Unit, Bool, fun _ => True, fun _ _ => True,
     fun _ _ => ⟨false, true, Bool.false_ne_true, trivial, trivial⟩, (), trivial, trivial⟩
 
+witness Clarke.weak_psr_is_strong :=
+  ⟨Unit, fun _ p w => p w, fun _ _ _ h => h, fun _ _ _ _ h => h.1,
+    fun p w h => ⟨p, w, h⟩, trivial⟩
+
 witness Clarke.arbitrary_world_needs_ties :=
   ⟨Bool, fun _ => 0, Bool, id,
     ⟨false, true, fun _ => Nat.le_refl _, fun _ => Nat.le_refl _, Bool.false_ne_true⟩, trivial⟩

@@ -13,7 +13,7 @@ and repairs with their sources.
 | I.1 | follows | At every past moment something was, if nothing comes from nothing and moments come one after another. | `something_always` |
 | I.2 | restates | Read as “at every time something”, it repeats 1. Read as one thing at every time, it does not follow; Clarke leaves that to II. | `something_always_needs_no_eternal_thing` |
 | II.1 | fails | There may also be several independent beings, or beings that depend on one another in a circle. | `one_needs_more` |
-| II.2 | premise | It needs that the series as a whole has a ground. Nothing in logic requires one. | `series_needs_ground`, `independent_exists` |
+| II.2 | premise | It needs that the series as a whole has a ground. Nothing in logic requires one. Asking only that the whole could have had a ground does not help, if explanation behaves in two ordinary ways: that gives the strong principle back. | `series_needs_ground`, `independent_exists`, `weak_psr_is_strong` |
 | II.3 | fails | The series may be there in every world though no member is. | `composition_refutes_whole` |
 | II.4 | restates | That there could have been nothing is assumed. | `empty_world_blocks` |
 | III.1 | premise | It needs that whatever has no external ground has one in its own necessity. | `self_existence_needs_ground`, `independent_is_necessary` |

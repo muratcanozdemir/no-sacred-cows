@@ -32,7 +32,7 @@
   "status": "known",
   "title": "Dropping completeness avoids the collapse",
   "thm": "no_collapse",
-  "note": "Anderson (1990), Anderson and Gettings (1996) and Fitting (2002) change axioms or definitions to avoid Sobel's collapse; this reconstruction and its small model are not taken from them."
+  "note": "Anderson (1990), Anderson and Gettings (1996) and Fitting (2002) change axioms or definitions to avoid Sobel's collapse. The definitions here follow Fuenmayor and Benzmüller's (2017) verification of Anderson's; the small model is not taken from it."
  },
  {
   "prop": "4a2",
