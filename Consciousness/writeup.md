@@ -52,7 +52,8 @@ Five accounts, each read as: an experience feels good or bad exactly when the
 being has one fact. A felt character nothing explains (felt quality); being
 wanted or not for its own sake (desire); representing something as good or bad
 (evaluativism); commanding more or less of itself, or something about body or
-world (the two imperativisms). Which being has which fact is stipulated.
+world (the two imperativisms). Each fact is about the being's experiences. Which
+being has which is stipulated.
 
 - Where the fact is present, a principle about felt experience gives exactly the
   verdicts on status of the same principle about experience. So the position
@@ -64,11 +65,13 @@ world (the two imperativisms). Which being has which fact is stipulated.
 - Only felt quality can tell apart two beings alike in every functional fact.
 - Butlin and others suspect that conscious agents feel good and bad because they
   must evaluate options. Read as “an agent represents its options as good or
-  bad”, the reason carries them there on evaluativism and on none of the others.
+  bad, in experience”, the reason carries them there on evaluativism and on none
+  of the others. “In experience” is needed: Carruthers holds that valence can be
+  unconscious.
 
 These are short. The five facts are independent in the model: any link between
-them (that whatever commands more of itself is wanted, say) would be a further
-premise. Which of good or bad an experience feels is not modelled, so
+them would be a further premise. Carruthers argues for one: a state commanding
+more or less of itself also represents value. Which of good or bad an experience feels is not modelled, so
 Barlassina's proud general and proud saint, who represent alike and feel
 opposite things, are not stated. Heathwood's account is of sensory experience
 only. Joffily and Coricelli's quantity is a definition inside a model and is not
