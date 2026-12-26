@@ -178,8 +178,8 @@ theorems there.
 
 ## Gaps
 
-- Birch, Block, Jonas, Lizza, McMahan and Shewmon have not been read at first
-  hand. Birch matters most: his framework is the fullest account of acting under
+- Birch, Block, Jonas and Shewmon, and the books of Lizza and McMahan, have not
+  been read at first hand. Birch matters most: his framework is the fullest account of acting under
   doubt about sentience.
 - Higher-order theories and global workspace theory are known here only through
   Butlin and others and Chalmers.
@@ -339,6 +339,226 @@ Kagan’s view that such a being may still count.
 
 - Bain, Cochrane, Aydede and Fulkerson, Feldman, Martínez and the felt-quality
   theorists have not been read at first hand.
-- Theories tying valence to homeostasis (Damasio, Panksepp, Solms, Seth) are not
-  surveyed.
 - Meditative and Buddhist analyses of feeling, which SEP reports, are not covered.
+
+# Feeling and homeostasis (25 December 2026)
+
+A second family of views ties feeling to a body regulating itself. It matters for
+the table because it asks for facts that none of the five accounts above asks
+for, and because it says something about which beings are conscious at all.
+
+## Texts
+
+| Text | Read | Source |
+|---|---|---|
+| Solms, “The hard problem of consciousness and the free energy principle” (2019) | full | [*Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2018.02714) |
+| Solms and others, live presentation of the 2018 paper with Friston (transcript, 2022) | full (both sessions) | [Zenodo](https://zenodo.org/records/7267746) |
+| Panksepp, “Cross-species affective neuroscience decoding of the primal affective experiences” (2011) | full | [*PLoS ONE*](https://doi.org/10.1371/journal.pone.0021236) |
+| Singer and Damasio, “The physiology of interoception and its adaptive role in consciousness” (2025) | full | [*Phil. Trans. R. Soc. B*](https://doi.org/10.1098/rstb.2024.0305) |
+| Man, Damasio and Neven, “Need is all you need” (2024 version) | full | [arXiv 2205.08645](https://arxiv.org/abs/2205.08645) |
+| Seth, “Conscious AI and biological naturalism” (preprint) | full (the preprint) | [*Behavioral and Brain Sciences*](https://doi.org/10.1017/S0140525X25000032) |
+| Damasio (1994, 2018); Damasio and Carvalho (2013); Man and Damasio (2019); Solms and Friston (2018); Solms, *The Hidden Spring* (2021) | second hand (through the texts above) | |
+
+## What each asks for
+
+| View | Feeling needs | A machine could have it |
+|---|---|---|
+| Solms | several separate needs, ranked by how they feel in situations with no ready response; a form of homeostasis | yes: he says it should be possible to build, and reports trying |
+| Singer and Damasio | continuous mapping of the body's state by a particular physiology, centred on the brainstem | not with present designs |
+| Man, Damasio and Neven | something resembling homeostasis, with the machine's own working at stake, might give a “feeling-like device” | they claim the device, not the feeling |
+| Panksepp | emotional networks below the cortex, shared by mammals | not discussed |
+| Seth | plausibly, being alive (self-producing, metabolising); he does not claim proof | only as “living” AI, not necessarily carbon-based |
+
+## Readings of the contested points
+
+### Is homeostasis enough?
+
+No one read here says so. Solms is explicit: “I do not claim (and nor did
+Panksepp or Damasio) that feeling arises from homeostasis in and of itself”;
+thermostats are not conscious, not every living thing is, and much human
+regulation, such as of blood pressure, is unfelt. What he adds is a plurality of
+needs that must be ranked where no automatic response will do. Seth denies that
+all life is conscious, and leaves open what distinguishes the living systems that
+are.
+
+### Is feeling the root of all consciousness?
+
+Solms: “consciousness is fundamentally affective”; the elementary experiencing
+subject is constituted by affect. Singer and Damasio: homoeostatic feelings are
+“the foundational substrate of subjectivity and the grounding for
+consciousness”. If so, there is no conscious being that never feels anything good
+or bad. This denies what Butlin and others and Long, Sebo and others hold to be
+at least conceivable (above), and what Chalmers's Vulcans suppose. Seth says
+emotional experiences are shaped by valence and suggests a ground state of
+feeling alive, but says that by “feeling” any kind of conscious experience will
+do, that visual experiences need not have valence, and that consciousness
+“valenced or not” can be argued to give moral status. Panksepp has two kinds of
+primary consciousness, one tied to the outer senses and one affective, and only
+conjectures that the first grew out of the second. So neither holds the premise.
+Solms calls affect a “prerequisite” for every other form of consciousness, and
+derives perceptual consciousness from it.
+Foundation is also not the same as accompaniment: a view on which feeling
+*grounds* consciousness could allow a later being whose experience has no
+valence. The reading used here is the stronger one.
+
+### Life, or organisation
+
+Seth sets out the options: the relevant functions might be realised in other
+matter, or might belong to living matter itself, and he is drawn to the second,
+saying that his case “is not watertight”. Robots with energy and integrity
+requirements would have “real though non-biological forms of homeostasis and
+allostasis (but not autopoiesis)”. Solms notes that all conscious things are
+generally assumed to be alive, and also that he expects consciousness to be
+built artificially.
+
+### Where in the body
+
+Solms and Singer and Damasio place the source in the upper brainstem against
+cortex-centred theories, on evidence from decorticate animals, children born
+without a cortex and brainstem lesions; this is the ground of the midbrain theory
+already in the table (Merker). Singer and Damasio add a claim about the neurons:
+unmyelinated fibres with graded, non-synaptic signalling, which present machines
+do not copy.
+
+### Is feeling perception of the body?
+
+Seth is taken by Solms to hold that affect is interoceptive inference. Solms
+denies it: much interoception is unfelt or indifferent, and much affect, pain
+from a pin among it, starts outside the body. Nothing modelled here turns on
+this.
+
+### Direction of valence
+
+For Solms, moving away from a homeostatic settling point, which is rising
+uncertainty, is felt as unpleasure, and moving back as pleasure. This is near
+Joffily and Coricelli's definition above, with the claim added that the quantity
+is felt. An engagement with uncertainty that feels good (seeking) he treats as
+its own need. This modelling records only whether something feels good or bad,
+not which.
+
+## Already known
+
+- That homeostatic views split over whether a machine could qualify, and that the
+  split turns on whether life or a kind of organisation is required (Seth).
+- That these views put affect at the root of consciousness (Solms; Singer and
+  Damasio; Panksepp for the primary affects of mammals).
+- That homeostasis alone is not sufficient (Solms).
+
+## Planned results
+
+1. **The premise.** “Whatever is experienced by a conscious being is felt at the
+   root”, stated as one named premise: what it does to the verdicts of a view
+   that counts only felt experience, and which accounts of valence it cannot be
+   combined with.
+2. **Three demands.** Ranked needs (Solms), a brainstem (Singer and Damasio, with
+   Merker), life (Seth): the verdicts each gives on the same beings, including a
+   built agent with ranked needs and a single cell.
+3. **Together.** What holding Solms's and Seth's conditions at once commits one
+   to.
+
+## Gaps
+
+- Damasio's books, the 2019 paper with Man, Solms and Friston (2018) and *The
+  Hidden Spring* were not read at first hand.
+- Seth's text is the preprint, without the published commentaries and reply.
+- The enactive tradition (Thompson; Di Paolo) and Godfrey-Smith, which also tie
+  mind to life, are not surveyed.
+- Critics of homeostatic accounts of valence in particular were not searched for.
+
+# Death and moral status together (25 December 2026)
+
+## Texts
+
+| Text | Read | Where |
+|---|---|---|
+| Nowak, “Death as the extinction of the source of value” (2024) | full | [*Theoretical Medicine and Bioethics* 45](https://doi.org/10.1007/s11017-023-09656-w) |
+| Nowak, “Death as the Cessation of an Organism and the Moral Status Alternative” (2023) | full | [*Journal of Medicine and Philosophy* 48](https://doi.org/10.1093/jmp/jhad018) |
+| McMahan, “An Alternative to Brain Death” (2006) | full | *Journal of Law, Medicine and Ethics* 34 |
+| McMahan, “Brain Death: Metaphysics, Morality, and Law” (2006) | full | chapter, pp. 151–162 |
+| Lizza, “Defining Death: Beyond Biology” (2018) | full | [*Diametros* 55](https://doi.org/10.13153/diam.1172) |
+| Nair-Collins and Miller, “Do the ‘brain dead’ merely appear to be alive?” (2017) | full | [*Journal of Medical Ethics* 43](https://doi.org/10.1136/medethics-2016-103867) |
+| Nair-Collins, “A Biological Theory of Death” (2018) | full | [*Diametros* 55](https://doi.org/10.13153/diam.1174) |
+| Nair-Collins, “Can the Brain-Dead Be Harmed or Wronged?” (2017) | summary (the abstract); the argument as Nowak reports and quotes it | [*Kennedy Institute of Ethics Journal* 27](https://doi.org/10.1353/ken.2017.0041) |
+| Veatch, “The death of whole-brain death” (2005) | summary (abstract) | [*Journal of Medicine and Philosophy* 30](https://doi.org/10.1080/03605310591008504) |
+| Veatch, “Killing by organ procurement” (2015) | summary (abstract) | [*Journal of Medicine and Philosophy* 40](https://doi.org/10.1093/jmp/jhv007) |
+| *Stanford Encyclopedia*, “The Definition of Death” (revised 2026) | full | [SEP](https://plato.stanford.edu/entries/death-definition/) |
+| *Stanford Encyclopedia*, “Death” | part (§2 death itself, §4 its time, §6 posthumous harm) | [SEP](https://plato.stanford.edu/entries/death/) |
+| President’s Council, *Controversies in the Determination of Death* | part (searched for the dead donor rule; chapter four in full, above) | above |
+| Veatch’s other work; McMahan, *The Ethics of Killing*; Lizza’s and DeGrazia’s books; Gervais; Pitcher; Feinberg | second hand | |
+
+## Positions joining the two
+
+| Position | What it says |
+|---|---|
+| The moral view (Nowak; SEP traces the appeal to morality to Veatch and Gervais) | When someone has died is a moral question, of when the behaviour due to the dead is in place. Nowak: to die is to lose moral status irreversibly, for any being, “whatever A is”. |
+| Biological views (Bernat and others; the Council; Nair-Collins; DeGrazia) | Death is the end of an organism. What may be done to the being is a further question. |
+| Higher-brain views | Death is irreversible loss of the capacity for consciousness. Defended from what we essentially are (McMahan, Lizza, Veatch 1993) or from morality. Veatch: loss of “embodied consciousness”. |
+| Two things that end (McMahan; Lizza) | We are not identical to our organisms’ biological life. McMahan: we are embodied minds; brain death is neither necessary nor sufficient for the organism’s death. Lizza: the person dies on losing every mental function, and the brain-dead body is remains. |
+| No status, yet restrictions (McMahan) | A corpse, or an organism with no capacity for consciousness, has no rights and cannot be harmed; respect for the one who animated it still rules some treatment out, though not organ removal consented to before. |
+| Relational status (Nair-Collins 2018, as a possibility) | An irreversibly unconscious patient who is cared for may remain “one of us”. |
+| No definition (Chiong, reported by SEP) | “Death” has no necessary and sufficient conditions. |
+
+## The contested premises
+
+- **Is death a moral matter?** Nowak and others: yes. Marquis, Capron and Kass,
+  reported by SEP, and Nair-Collins: it is a biological fact, and what it
+  permits is argued separately.
+- **What grounds the status that death ends?** Nowak: the capacity to have
+  affective attitudes, necessary and sufficient. He says himself that there is
+  no consensus on this. Nair-Collins urges pluralism about persons and status.
+- **Do past investments ground status now?** Nair-Collins: the brain-dead are
+  morally equivalent to patients with severe dementia as regards precedent
+  autonomy and surviving investment interests. Nowak: past desires of one who
+  can no longer value ground only indirect duties. McMahan: they restrict what
+  may be done without giving the body any rights.
+- **Can the dead be harmed or wronged?** Pitcher, Feinberg and others: yes, the
+  person who lived is the one harmed. Partridge: wronged, perhaps, but not
+  harmed. Taylor: neither (SEP).
+- **May death and permission come apart?** The Council keeps the rule that vital
+  organs come only from the dead. Truog, Miller, Nair-Collins, DeGrazia and
+  others would give it up. Veatch keeps it by giving “death” a second meaning
+  for public policy.
+- **Where the capacity sits.** McMahan: if patients now called vegetative keep
+  the capacity for consciousness, they remain alive. So the higher-brain verdict
+  waits on a theory of experience.
+
+## Already known
+
+Not to be presented as findings:
+
+- A definition of death by moral status, and the objection that it builds the
+  verdict into the word (Veatch; Nair-Collins, as Nowak quotes him).
+- That past investment interests, if they ground status, keep the brain-dead
+  morally alive on such a definition (the argument Nowak attributes to
+  Nair-Collins), and Nowak’s reply.
+- That the higher-brain standard fits a view on which consciousness is what
+  matters morally (SEP).
+- That whether a vegetative patient has died on that standard turns on where the
+  capacity for consciousness sits (McMahan).
+- That something may be forbidden to do to a body that has no status (McMahan).
+
+## Planned results
+
+1. **A moral definition needs a necessary condition.** With premises that only
+   say what suffices for status, it declares no one dead, a corpse included.
+2. **Past interests.** What Nair-Collins’s premise implies for a corpse, and
+   which premise of Nowak’s it contradicts.
+3. **Fit.** Which standards of death agree with status on every patient, for
+   each theory of experience and each moral position. This is a test of a
+   standard only for someone who holds death to be a moral matter.
+4. **Feeling.** What the moral view says of a healthy adult when only felt
+   experience grounds status.
+5. **Restrictions.** That McMahan’s restriction on the treatment of the dead can
+   be held with their death, which counting it as status does not allow.
+
+All five are done in a first form; see `writeup.md`.
+
+The searches were few. None found a machine-checked treatment of these, or a
+table of standards of death against theories of consciousness.
+
+## Gaps
+
+- The books of McMahan, Lizza and DeGrazia, Veatch beyond two abstracts, and
+  Nair-Collins’s 2017 paper on harm beyond its abstract have not been read.
+- Relational grounds of status are not among the modelled principles.
+- Religious and non-Western accounts of the status of the dead are not surveyed.
