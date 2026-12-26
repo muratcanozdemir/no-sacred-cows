@@ -391,6 +391,17 @@ witness Consciousness.Valence.felt_reads_as_experience :=
   ⟨.workspace, .feltQuality, [], Consciousness.Table.adult,
     ⟨true, false, false, false, false⟩, rfl, trivial⟩
 
+witness Consciousness.Homeostasis.only_the_living_rank :=
+  ⟨Consciousness.Table.adult, ⟨true, true⟩, ⟨true, true, true⟩, rfl, rfl, rfl, trivial⟩
+
+witness Consciousness.Joined.never_known_dead :=
+  ⟨Consciousness.Joined.experiencePast, .workspace, Consciousness.Joined.corpse, by decide, trivial⟩
+witness Consciousness.Joined.higher_brain_is_moral :=
+  ⟨.workspace, Consciousness.Joined.adult, ⟨true, false, true⟩, by decide, trivial⟩
+witness Consciousness.Joined.past_interests_outlive_the_body :=
+  ⟨Consciousness.Table.Theory.workspace, List.mem_cons_self .., trivial⟩
+witness Consciousness.Joined.corpse_dead_yet_restricted :=
+  ⟨Consciousness.Table.Theory.workspace, List.mem_cons_self .., trivial⟩
 -- The body comes to be on the altar, the bread is converted into it and is gone.
 witness Eucharist.Conversion.bread_does_not_remain :=
   ⟨Bool, Bool,
