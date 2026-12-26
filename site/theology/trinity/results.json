@@ -14,7 +14,8 @@
   "result": "Only that one is from the other",
   "verdict": "Does not follow",
   "thms": [
-   "Origin.either_way"
+   "Origin.either_way",
+   "Origin.either_way_needs_denial"
   ]
  },
  {
