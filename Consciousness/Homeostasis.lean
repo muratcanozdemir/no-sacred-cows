@@ -52,6 +52,31 @@ theorem premise_clashes_with_neutral_experience (a : Account) :
       (·.status) = .inconsistent := by
   cases a <;> decide
 
+/-- With the premise, counting only felt experience gives, theory by theory and entity
+by entity, the verdicts of counting experience. -/
+theorem felt_at_root_reads_as_experience (t : Theory) (ps : List Principle) (f : Facts) :
+    verdictOf (fun x => Table.Allowed t ps f x && FeltAtRoot x) (·.status) =
+      verdict t (ps.map asExperience) f (·.status) := by
+  rw [verdict_eq]
+  refine verdictOf_congr (fun x hx => ⟨x, ?_, rfl⟩)
+    (fun y hy => ⟨{ y with felt := y.experiences }, ?_, rfl⟩)
+  · simp only [Table.Allowed, FeltAtRoot, Bool.and_eq_true, beq_iff_eq] at hx
+    obtain ⟨⟨⟨v, ht⟩, hp⟩, e⟩ := hx
+    simp only [Table.Allowed, Bool.and_eq_true, List.all_eq_true, List.mem_map,
+      forall_exists_index, and_imp, forall_apply_eq_imp_iff₂]
+    refine ⟨⟨v, ht⟩, fun p hm => ?_⟩
+    rw [admits_asExperience p f x e]
+    exact List.all_eq_true.1 hp p hm
+  · simp only [Table.Allowed, Bool.and_eq_true, List.all_eq_true, List.mem_map,
+      forall_exists_index, and_imp, forall_apply_eq_imp_iff₂] at hy
+    obtain ⟨⟨_, ht⟩, hp⟩ := hy
+    simp only [Table.Allowed, FeltAtRoot, Bool.and_eq_true, beq_self_eq_true, and_true,
+      List.all_eq_true]
+    refine ⟨⟨by simp, ?_⟩, fun p hm => ?_⟩
+    · rw [(admits_felt_irrelevant t .agencySuffices f y _).1]; exact ht
+    · rw [← admits_asExperience p f _ rfl, (admits_felt_irrelevant t p f y _).2]
+      exact hp p hm
+
 /-! ### Three demands -/
 
 inductive Demand

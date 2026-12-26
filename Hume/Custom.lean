@@ -94,9 +94,9 @@ theorem a7 : ∃ enlivens : Fin 3 → Prop, enlivens 0 ∧ enlivens 1 ∧ ¬ enl
 /-- §5 ¶45. Nature would not trust so needful an act to fallible reason: if she
 never trusts a needful act to anything fallible, this one is not reason's. -/
 theorem a8 {M : Type} (needful fallible usedFor : M → Prop) (reason : M)
-    (wisdom : ∀ m, usedFor m → ¬ fallible m) (errs : fallible reason)
-    (_vital : needful reason) : ¬ usedFor reason :=
-  fun h => wisdom reason h errs
+    (wisdom : ∀ m, needful m → usedFor m → ¬ fallible m) (errs : fallible reason)
+    (vital : needful reason) : ¬ usedFor reason :=
+  fun h => wisdom reason vital h errs
 
 structure Faculty where
   errorsPerHundred : Nat

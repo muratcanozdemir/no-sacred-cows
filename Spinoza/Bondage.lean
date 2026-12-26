@@ -664,7 +664,8 @@ theorem p68_vacuous {Man : Type} (free concept : Man → Prop) (p4 : ∀ m, ¬ f
   fun m h => p4 m h.1
 
 /-- P69: as much virtue declines a danger as overcomes it, daring and fear being
-possibly equal. -/
+possibly equal. The virtue needed to check an affect is read as the least power
+that exceeds it (P7), here one more. -/
 theorem p69 (daring fear checkDaring checkFear : Nat) (equal : daring = fear)
     (p7d : checkDaring = daring + 1) (p7f : checkFear = fear + 1) :
     checkDaring = checkFear := by omega
