@@ -32,7 +32,7 @@ def Totality : Prop := ∃ t, ∀ x, Part x t
 
 /-- If everything has a cause, the cause of the totality is part of it, and by transfer
 causes itself. -/
-theorem some_thing_uncaused (_refl : ∀ x, Part x x) (tot : Totality Part)
+theorem some_thing_uncaused (tot : Totality Part)
     (tr : Transfer Part Cause) (irr : ∀ x, ¬ Cause x x) :
     ¬ ∀ x, ∃ y, Cause y x := by
   obtain ⟨t, ht⟩ := tot

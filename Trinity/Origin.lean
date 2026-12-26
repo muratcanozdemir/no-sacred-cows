@@ -84,6 +84,26 @@ theorem either_way (t : Tri P) (d : Distinct t) (o : OnlyOpposition t) :
     t.org t.s t.h ∨ Filioque t :=
   o t.s t.h (Or.inr (Or.inl rfl)) (Or.inr (Or.inr rfl)) d.2.2
 
+/-- And the disjunction does not settle the direction: with the Son from the Spirit
+instead, the three are distinct, every two are related by origin, the Son and the Spirit
+are each from the Father, and the Spirit is not from the Son. -/
+theorem either_way_needs_denial : ∃ t : Tri (Fin 3),
+    Distinct t ∧ FatherFirst t ∧ FromFather t ∧ Irreflexive t ∧ OnlyOpposition t ∧
+      t.org t.s t.h ∧ ¬ Filioque t := by
+  refine ⟨⟨0, 1, 2, fun x y => (y = 0 ∧ x ≠ 0) ∨ (x = 1 ∧ y = 2)⟩,
+    ⟨by decide, by decide, by decide⟩, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · intro y; simp
+  · simp [FromFather]
+  · intro x h
+    rcases h with ⟨a, b⟩ | ⟨a, b⟩
+    · exact b a
+    · exact absurd (a.symm.trans b) (by decide)
+  · intro x y hx hy hne
+    simp only [Person] at hx hy
+    rcases hx with rfl | rfl | rfl <;> rcases hy with rfl | rfl | rfl <;> simp_all
+  · simp
+  · simp [Filioque]
+
 /-- The derivation uses neither what is said of the Father nor irreflexivity. -/
 theorem filioque_without_father_premises (t : Tri P) :
     Distinct t → OnlyOpposition t → SonNotFromSpirit t → Filioque t :=

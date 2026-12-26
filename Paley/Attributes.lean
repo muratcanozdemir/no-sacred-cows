@@ -125,12 +125,24 @@ end Unity
 
 section Goodness
 
-/-- A designer that aims at survival and one that aims at the creature's happiness leave
-the same traces if pleasure is attached to what keeps animals alive: two aims, one
-observation. -/
-theorem beneficial_use_needs_more_than_survival_aim :
-    ∃ (obs : Bool → Nat), (∃ a b : Bool, a ≠ b) ∧ ∀ a b, obs a = obs b :=
-  ⟨fun _ => 1, ⟨true, false, by decide⟩, fun _ _ => rfl⟩
+/-- What a designer is after. -/
+inductive Aim
+  | survival
+  | happiness
+
+/-- Whether using a function is pleasant. A designer of happiness makes it so outright; one
+of survival alone attaches pleasure to what keeps the animal alive, and to nothing else. -/
+def pleasant (keepsAlive : Nat → Bool) : Aim → Nat → Bool
+  | .survival, f => keepsAlive f
+  | .happiness, _ => true
+
+/-- On every function that keeps its bearer alive the two designers leave the same trace:
+two aims, one observation. Beneficial use does not tell them apart. -/
+theorem beneficial_use_needs_more_than_survival_aim (keepsAlive : Nat → Bool) (f : Nat)
+    (beneficial : keepsAlive f = true) :
+    Aim.survival ≠ Aim.happiness ∧
+      pleasant keepsAlive .survival f = pleasant keepsAlive .happiness f :=
+  ⟨fun h => Aim.noConfusion h, beneficial⟩
 
 /-- Let a designer of survival alone pick pleasure with weight `p` out of `q` at each
 function, and a good one always. Then `k` pleasures favour goodness, as `q^k` to `p^k`,
