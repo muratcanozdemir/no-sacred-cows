@@ -77,6 +77,39 @@ opposite things, are not stated. Heathwood's account is of sensory experience
 only. Joffily and Coricelli's quantity is a definition inside a model and is not
 taken as an account of feeling.
 
+## Feeling and homeostasis (`Homeostasis.lean`)
+
+One premise and three demands. The premise, `FeltAtRoot`: whatever has
+experiences has some that feel good or bad (Solms; Singer and Damasio, on our
+reading that nothing conscious lacks it). Seth and
+Panksepp do not hold it. The demands: several needs that must be
+ranked (Solms), the brainstem theory of the table, and life (Seth, necessary
+only).
+
+- With the premise, an account of valence whose fact a being lacks leaves no room
+  for that being to be conscious. Where a theory says it is conscious, the three
+  are inconsistent. So the premise decides between these: give up the neutral
+  experience or give up the account.
+- With the premise, a view counting only felt experience no longer differs from
+  one counting experience, so `sentientist_never_gets_yes` does not apply.
+
+Status, where only felt experience counts:
+
+| Being | Ranked needs | Brainstem | Life |
+|---|---|---|---|
+| Built agent with several needs | yes | no | no |
+| Thermostat | no | no | no |
+| Single cell | no | no | open |
+| Adult | yes | yes | open |
+
+Two views that both start from homeostasis give opposite answers on the built
+agent. Held together they say that only the living rank several needs of their
+own, so whoever holds both must say that no built agent does unless it is alive.
+
+These are short. The work is in saying which fact each view asks for. “Ranked
+needs” flattens Solms's mechanism, which is precision-weighting of prediction
+errors, into one yes-or-no fact.
+
 ## Carrying a theory over (`Transfer.lean`)
 
 A theory found to hold in humans does not reach the machine without a premise
@@ -107,6 +140,69 @@ patient who has lost the cortex and kept the midbrain, it gives “dead” on a
 cortical theory and “alive” on Merker's. Its verdict waits on a theory of
 consciousness, as the verdicts on machines do.
 
+## Death and moral status together (`Joined.lean`)
+
+A standard of death, a moral position, a theory of experience and a patient. The
+five patients are stipulated: a healthy adult, one in end-stage dementia, one
+vegetative and breathing, one with total brain failure on a ventilator, and a
+corpse. Each is stipulated to have had wishes about their treatment. The
+vegetative patient is stipulated to have the midbrain activity and no workspace,
+and the patient with brain failure to have neither.
+
+The *moral view* (Nowak; the appeal to morality goes back to Veatch) says that to
+die is to lose moral status. It is read here at one time, without
+irreversibility. McMahan and Lizza defend the higher-brain standard from what we
+are, not from status.
+
+- **It needs a necessary condition.** With premises that only say what suffices
+  for status, no one is ever known to be dead, a corpse included. Nowak supplies
+  one: there is no moral status without evaluative capacities.
+- **Past interests.** Nair-Collins argues that the brain-dead and the severely
+  demented are on a par as to surviving interests. If such interests are enough
+  for status, then on the moral view neither the brain-dead patient nor
+  the invested corpse is dead, on any of the theories. Added to Nowak's
+  necessary condition, the premises clash, except that naturalism alone leaves
+  room for the patient with brain failure to be feeling.
+- **Restrictions without status.** McMahan holds that a corpse has no rights and
+  that some treatment of it is still ruled out. Kept apart from status, the
+  restriction goes with death: the invested corpse is dead and protected on every
+  theory, and so is the patient with brain failure except on naturalism, which
+  leaves the death open. Counted as status, it leaves no one of them dead.
+- **A healthy adult.** Where only felt experience counts, none of the theories
+  says that a healthy adult is morally alive. The premise that experience is
+  felt at root does, except on naturalism.
+
+A standard *fits* when on every patient it says dead exactly of those without
+status. The moral view fits by definition. For the other three:
+
+| Position | Standard | Workspace | Integration | Naturalism | Midbrain |
+|---|---|---|---|---|---|
+| Experience | circulatory | no | no | open | no |
+| | vital work | no | no | open | **yes** |
+| | higher-brain | yes | yes | yes | yes |
+| Felt only | circulatory | no | no | open | no |
+| | vital work | no | no | open | open |
+| | higher-brain | open | open | open | open |
+| Experience, or past interests | all three | no | no | no | no |
+| Felt only, and past interests | all | clash | clash | clash | clash |
+
+So on these patients the Council's standard agrees with "status goes with
+experience" on the midbrain theory and on no other theory here, and the
+higher-brain standard agrees with it on all of them. It parts from a view on
+which only feeling counts: a conscious being that feels nothing good or bad is
+alive by the one and dead by the other.
+
+A standard that does not fit is thereby faulted only for someone who holds death
+to be a moral matter. Nair-Collins holds that the brain-dead are alive as
+organisms and argues what may be done to them separately; McMahan has two deaths,
+and does not ask the organism's to track status.
+
+Already argued in the literature: that the higher-brain standard suits a view on
+which consciousness is what matters; that where the capacity for consciousness
+sits settles whether a vegetative patient has died on it (McMahan); that
+restrictions can outlast status (McMahan); and that past interests keep the
+brain-dead alive on the moral view, with Nowak's reply.
+
 ## Kleiner and Hoel, Theorem 4.3 (`Falsification.lean`)
 
 The theorem: if inference and prediction data are strictly dependent, the theory
@@ -129,7 +225,9 @@ has the same definition and step. Their substitution theorem
 ## Not done
 
 - Probabilities: verdicts here are not degrees of belief.
-- Accounts of valence from homeostasis, and which of good or bad is felt.
+- Which of good or bad is felt.
 - Higher-order, recurrent-processing and predictive theories.
-- Death and moral status are not yet joined in one system.
+- Irreversibility, and the time at which status is had: whether the dead can be
+  wronged in the person who lived is not modelled.
+- Relations of care as a ground of status.
 - Birch's framework, unread at first hand.
