@@ -12,7 +12,7 @@ Latin: Aquinas, *Summa* I q.36 a.2. Greek: Photios, *Mystagogy* §§32–64, and
 | Question | Result | Theorem |
 |---|---|---|
 | Distinct persons, opposition required, Son not from Spirit | the Spirit is from the Son | `filioque_follows` |
-| Without denying the Son is from the Spirit | one is from the other | `either_way` |
+| Without denying the Son is from the Spirit | one is from the other, and not which | `either_way`, `either_way_needs_denial` |
 | One cause per person, Spirit from the Father | the Spirit is not from the Son | `unique_cause_denies_filioque` |
 | Both the Latin premises and one cause per person | cannot hold | `latin_greek_exclusive` |
 | Greek and Latin models | each consistent | `greek_consistent`, `latin_consistent` |
