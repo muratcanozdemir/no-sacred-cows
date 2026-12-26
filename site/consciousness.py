@@ -192,7 +192,7 @@ def build(site):
 <tr><th>Adult</th><td>status</td><td>status</td><td>open</td></tr>
 </tbody></table></div>
 <p>Solms’s condition and Seth’s, held together, say that only the living rank several needs of their own. The brainstem column is the midbrain theory above, taken by us to stand for Singer and Damasio’s view, and life is “living matter” above. Which being has which fact is stipulated, and each demand is one yes-or-no fact where its author gives a mechanism.</p>
-{lean("Homeostasis.premise_and_missing_fact", "Homeostasis.premise_clashes_with_neutral_experience", "Homeostasis.builtAgent_row", "Homeostasis.thermostat_row", "Homeostasis.cell_row", "Homeostasis.person_row", "Homeostasis.only_the_living_rank", "Homeostasis.builtAgent_splits_them")}
+{lean("Homeostasis.premise_and_missing_fact", "Homeostasis.premise_clashes_with_neutral_experience", "Homeostasis.felt_at_root_reads_as_experience", "Homeostasis.builtAgent_row", "Homeostasis.thermostat_row", "Homeostasis.cell_row", "Homeostasis.person_row", "Homeostasis.only_the_living_rank", "Homeostasis.builtAgent_splits_them")}
 <h2>Death</h2>
 <p>The President’s Council on Bioethics (2008) sets out the rival standards. Here are the two cases on which they part.</p>
 <div class="scroll"><table><thead><tr><th>Patient</th><th>Circulation has stopped</th><th>“Vital work” has stopped</th><th>Capacity for consciousness is lost</th></tr></thead><tbody>
@@ -206,7 +206,7 @@ def build(site):
 <ul>
 <li><strong>A moral definition of death needs a premise about what is necessary.</strong> With premises that only say what is enough for status, no one is ever known to be dead, a corpse included. Nowak supplies one: no status without the capacity to value.</li>
 <li><strong>Past wishes outlive the body.</strong> Nair-Collins argues that the brain-dead and the severely demented are on a par as to surviving interests. If such interests are enough for status, then on this view neither the brain-dead patient nor the corpse is dead. Held with “only felt experience counts”, the premises clash, except that naturalism leaves room for the patient with brain failure to be feeling.</li>
-<li><strong>A restriction need not be status.</strong> McMahan holds that a corpse has no rights and that respect for the one who lived in it still rules some treatment out. Kept apart from status, this leaves the corpse dead and protected on every theory, and likewise the patient with brain failure except on naturalism, which leaves the death open.</li>
+<li><strong>A restriction need not be status.</strong> McMahan holds that a corpse has no rights and that respect for the one who lived in it still rules some treatment out. Kept apart from status, with experience as what status goes with, this leaves the corpse dead and protected on every theory, and likewise the patient with brain failure except on naturalism, which leaves the death open.</li>
 <li><strong>A healthy adult.</strong> Where only felt experience counts, none of these theories says that a healthy adult is morally alive. That experience is felt at root does, except on naturalism.</li>
 </ul>
 <p>Which standard agrees with which position? Below, a standard fits when on every patient it says “dead” of exactly those without status. The moral view fits by definition wherever its premises can all hold.</p>
@@ -215,7 +215,7 @@ def build(site):
 <div class="picker row" role="group" aria-label="Position on status" hidden>{fit_buttons}</div>
 <div class="heats">{fits}</div>
 <div class="prose">
-<p>The Council’s “vital work” standard agrees with “status goes with experience” on the midbrain theory and on no other theory here. The higher-brain standard agrees with it on all of them, and parts from a view on which only feeling counts.</p>
+<p>The Council’s “vital work” standard agrees with “status goes with experience” on the midbrain theory. Naturalism leaves that open, and on the workspace and integration theories the two part. The higher-brain standard agrees with it on all of them, and parts from a view on which only feeling counts.</p>
 <p>A standard that does not fit is faulted by this only if death is a moral matter. Nair-Collins holds that the brain-dead are alive as organisms and argues separately what may be done to them. McMahan holds that the organism and we die separately, and rests the higher-brain standard on what we are.</p>
 {lean("Joined.never_known_dead", "Joined.past_interests_outlive_the_body", "Joined.past_interests_against_affect", "Joined.corpse_dead_yet_restricted", "Joined.brain_failure_restricted", "Joined.healthy_adult", "Joined.higher_brain_is_moral", "Joined.higher_brain_is_not_affect", "Joined.standards_match")}
 <h2>From humans to others</h2>

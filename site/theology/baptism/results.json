@@ -93,7 +93,7 @@
  {
   "section": "faith",
   "premises": "Baptism forgives the sins before it and is not repeated; sins do not decrease (Tertullian 18)",
-  "result": "The later the baptism, the smaller the sins left unforgiven",
+  "result": "A later baptism leaves no more sins unforgiven",
   "verdict": "Follows",
   "thms": [
    "Faith.later_baptism_smaller_residue",
