@@ -164,10 +164,11 @@ are, not from status.
   necessary condition, the premises clash, except that naturalism alone leaves
   room for the patient with brain failure to be feeling.
 - **Restrictions without status.** McMahan holds that a corpse has no rights and
-  that some treatment of it is still ruled out. Kept apart from status, the
-  restriction goes with death: the invested corpse is dead and protected on every
-  theory, and so is the patient with brain failure except on naturalism, which
-  leaves the death open. Counted as status, it leaves no one of them dead.
+  that some treatment of it is still ruled out. Kept apart from status, with
+  experience as what status goes with, the restriction goes with death: the
+  invested corpse is dead and protected on every theory, and so is the patient
+  with brain failure except on naturalism, which leaves the death open. Counted
+  as status, it leaves no one of them dead.
 - **A healthy adult.** Where only felt experience counts, none of the theories
   says that a healthy adult is morally alive. The premise that experience is
   felt at root does, except on naturalism.
@@ -187,9 +188,9 @@ status. The moral view fits by definition. For the other three:
 | Felt only, and past interests | all | clash | clash | clash | clash |
 
 So on these patients the Council's standard agrees with "status goes with
-experience" on the midbrain theory and on no other theory here, and the
-higher-brain standard agrees with it on all of them. It parts from a view on
-which only feeling counts: a conscious being that feels nothing good or bad is
+experience" on the midbrain theory (naturalism leaves it open, and on the other
+two they part), and the higher-brain standard agrees with it on all of them. It
+parts from a view on which only feeling counts: a conscious being that feels nothing good or bad is
 alive by the one and dead by the other.
 
 A standard that does not fit is thereby faulted only for someone who holds death
