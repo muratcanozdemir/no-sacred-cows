@@ -28,6 +28,15 @@ POSITIONS = [
     ("grid_agencyNeedingExperience", "Agency, but experience is needed",
      "Agency is enough, and nothing without experience has status."),
 ]
+# theorem, title, what is assumed, for the standards of death
+FITS = [
+    ("fits_experience", "Experience", "Status if and only if there is experience."),
+    ("fits_felt", "Felt experience only", "Status if and only if some experience feels good or bad."),
+    ("fits_experiencePast", "Experience or past interests", "Experience is enough, and so are wishes once held."),
+    ("fits_feltPast", "Felt only, and past interests", "Nothing without felt experience counts, and wishes once held are enough."),
+]
+STANDARDS = ["Circulation", "Vital work", "Higher brain", "Moral view"]
+FIT = {"yes": "fits", "no": "breaks", "openQ": "open", "inconsistent": "clash"}
 CELL = {"yes": "yes", "no": "no", "openQ": "open", "inconsistent": "clash"}
 STYLE = """<style>
 .heats { max-width: 42rem; }
@@ -45,14 +54,16 @@ STYLE = """<style>
 </style>"""
 # without scripts the buttons stay hidden and every table shows, one under another
 SCRIPT = """<script>
-const picker = document.querySelector(".picker"), heats = [...document.querySelectorAll(".heats > div")];
-function show(i) {
-  heats.forEach((heat, j) => heat.hidden = j !== i);
-  [...picker.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+for (const picker of document.querySelectorAll(".picker")) {
+  const heats = [...picker.nextElementSibling.children];
+  const show = i => {
+    heats.forEach((heat, j) => heat.hidden = j !== i);
+    [...picker.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  };
+  picker.addEventListener("click", e => e.target.dataset.i && show(+e.target.dataset.i));
+  picker.hidden = false;
+  show(0);
 }
-picker.addEventListener("click", e => e.target.dataset.i && show(+e.target.dataset.i));
-picker.hidden = false;
-show(0);
 </script>"""
 
 
@@ -100,6 +111,21 @@ def build(site):
             body += f'<tr><th scope="row">{label}</th>{cells}</tr>'
         heats += (f"<div><h3>{title}</h3><p>{said}</p><table class='heat'><thead><tr><th>Profile</th>{head}</tr></thead>"
                   f"<tbody>{body}</tbody></table>{lean('Table.' + name)}</div>")
+
+    fits, fit_buttons = "", ""
+    for i, (name, title, said) in enumerate(FITS):
+        fit_buttons += f'<button type="button" data-i="{i}">{title}</button>'
+        head = "".join(f'<th scope="col" title="{full}">{short}</th>' for full, short in THEORIES)
+        body = ""
+        # the statement lists a line for each standard, so it is as wide as `THEORIES` and as long as `STANDARDS`
+        said_fits = re.findall(r"\.(yes|no|openQ|inconsistent)\b", thms[f"Joined.{name}"]["source"].split(":=")[0])
+        assert len(said_fits) == len(STANDARDS) * len(THEORIES), name
+        for j, label in enumerate(STANDARDS):
+            line = said_fits[j * len(THEORIES):(j + 1) * len(THEORIES)]
+            cells = "".join(f'<td class="c-{v}">{FIT[v]}</td>' for v in line)
+            body += f'<tr><th scope="row">{label}</th>{cells}</tr>'
+        fits += (f"<div><h3>{title}</h3><p>{said}</p><table class='heat'><thead><tr><th>Standard</th>{head}</tr></thead>"
+                 f"<tbody>{body}</tbody></table>{lean('Joined.' + name)}</div>")
 
     nav = f'<a href="./">Consciousness</a> <a href="{site.REPO}">Source</a>'
     foot = ('<span>Not reviewed by a scholar of consciousness, ethics or law.</span>'
@@ -156,6 +182,17 @@ def build(site):
 </ul>
 <p>Which being has which fact is stipulated. The model treats the five facts as independent, so any link between them would be a further premise (Carruthers argues for one: a state that commands more or less of itself also represents value), and it does not say whether an experience feels good or feels bad. The cases meant to separate the accounts are the philosophers’ own, Barlassina’s among them, and Carruthers disputes those brought against evaluativism.</p>
 {lean("Valence.feltView_with_the_fact", "Valence.feltView_without_the_fact", "Valence.felt_reads_as_experience", "Valence.where_the_two_views_part", "Valence.accounts_agree_iff", "Valence.only_felt_quality_looks_past_function", "Valence.conscious_agent_feels", "Valence.premise_alone_is_not_enough")}
+<h2>Feeling and homeostasis</h2>
+<p>Another family of views ties feeling to a body keeping itself within bounds. No one read here holds that this is enough: thermostats regulate and do not feel. They differ on what must be added. Solms asks for several needs that have to be ranked where no ready response will do, and expects such a thing can be built. Singer and Damasio place feeling in a mapping of the body centred on the brainstem, by a physiology present machines do not copy. Seth is drawn, without claiming proof, to the view that only living systems qualify, and counts experience with no emotional content as experience.</p>
+<p>Some of these add that consciousness is affective at its root. Read as “nothing is conscious without feeling anything good or bad”, that is a premise with consequences: counting only felt experience then comes to the same as counting experience, and an account of valence whose fact a being lacks cannot be held together with that being’s being conscious. Where only felt experience counts, the three demands give:</p>
+<div class="scroll"><table><thead><tr><th>Being</th><th>Ranked needs</th><th>Brainstem</th><th>Life</th></tr></thead><tbody>
+<tr><th>A built agent with several needs</th><td>status</td><td>none</td><td>none</td></tr>
+<tr><th>Thermostat</th><td>none</td><td>none</td><td>none</td></tr>
+<tr><th>Single cell</th><td>none</td><td>none</td><td>open</td></tr>
+<tr><th>Adult</th><td>status</td><td>status</td><td>open</td></tr>
+</tbody></table></div>
+<p>Solms’s condition and Seth’s, held together, say that only the living rank several needs of their own. The brainstem column is the midbrain theory above, taken by us to stand for Singer and Damasio’s view, and life is “living matter” above. Which being has which fact is stipulated, and each demand is one yes-or-no fact where its author gives a mechanism.</p>
+{lean("Homeostasis.premise_and_missing_fact", "Homeostasis.premise_clashes_with_neutral_experience", "Homeostasis.builtAgent_row", "Homeostasis.thermostat_row", "Homeostasis.cell_row", "Homeostasis.person_row", "Homeostasis.only_the_living_rank", "Homeostasis.builtAgent_splits_them")}
 <h2>Death</h2>
 <p>The President’s Council on Bioethics (2008) sets out the rival standards. Here are the two cases on which they part.</p>
 <div class="scroll"><table><thead><tr><th>Patient</th><th>Circulation has stopped</th><th>“Vital work” has stopped</th><th>Capacity for consciousness is lost</th></tr></thead><tbody>
@@ -164,6 +201,23 @@ def build(site):
 </tbody></table></div>
 <p>The second row needs the loss of openness to the world as well as the loss of consciousness: for the Council, consciousness is enough for life but not needed for it. The higher-brain standard does not say which tissue carries consciousness. For a patient who has lost the cortex and kept the midbrain it says “dead” on a cortical theory and “alive” on Merker’s. So it waits on a theory of consciousness, as the verdicts on machines do.</p>
 {lean("Death.vegetative", "Death.brain_failure", "Death.consciousness_not_needed_for_life", "Death.cortex_lost_cortical", "Death.cortex_lost_midbrain")}
+<h2>Death and moral status together</h2>
+<p>On one view, argued lately by Nowak in a line going back to Veatch, to die is to lose moral status. Put the standards of death beside the positions above, and take five patients: a healthy adult, one in end-stage dementia, one vegetative and breathing, one with total brain failure on a ventilator, and a corpse, each of whom once had wishes about their treatment. The vegetative patient is taken to have the midbrain activity and no workspace, and the patient with brain failure to have neither.</p>
+<ul>
+<li><strong>A moral definition of death needs a premise about what is necessary.</strong> With premises that only say what is enough for status, no one is ever known to be dead, a corpse included. Nowak supplies one: no status without the capacity to value.</li>
+<li><strong>Past wishes outlive the body.</strong> Nair-Collins argues that the brain-dead and the severely demented are on a par as to surviving interests. If such interests are enough for status, then on this view neither the brain-dead patient nor the corpse is dead. Held with “only felt experience counts”, the premises clash, except that naturalism leaves room for the patient with brain failure to be feeling.</li>
+<li><strong>A restriction need not be status.</strong> McMahan holds that a corpse has no rights and that respect for the one who lived in it still rules some treatment out. Kept apart from status, this leaves the corpse dead and protected on every theory, and likewise the patient with brain failure except on naturalism, which leaves the death open.</li>
+<li><strong>A healthy adult.</strong> Where only felt experience counts, none of these theories says that a healthy adult is morally alive. That experience is felt at root does, except on naturalism.</li>
+</ul>
+<p>Which standard agrees with which position? Below, a standard fits when on every patient it says “dead” of exactly those without status. The moral view fits by definition wherever its premises can all hold.</p>
+<p class="legend"><span class="c-yes">fits</span> on every patient. <span class="c-no">breaks</span> on some patient. <span class="c-openQ">open</span> the premises allow both. <span class="c-inconsistent">clash</span> the premises cannot all hold.</p>
+</div>
+<div class="picker row" role="group" aria-label="Position on status" hidden>{fit_buttons}</div>
+<div class="heats">{fits}</div>
+<div class="prose">
+<p>The Council’s “vital work” standard agrees with “status goes with experience” on the midbrain theory and on no other theory here. The higher-brain standard agrees with it on all of them, and parts from a view on which only feeling counts.</p>
+<p>A standard that does not fit is faulted by this only if death is a moral matter. Nair-Collins holds that the brain-dead are alive as organisms and argues separately what may be done to them. McMahan holds that the organism and we die separately, and rests the higher-brain standard on what we are.</p>
+{lean("Joined.never_known_dead", "Joined.past_interests_outlive_the_body", "Joined.past_interests_against_affect", "Joined.corpse_dead_yet_restricted", "Joined.brain_failure_restricted", "Joined.healthy_adult", "Joined.higher_brain_is_moral", "Joined.higher_brain_is_not_affect", "Joined.standards_match")}
 <h2>From humans to others</h2>
 <p>A condition found to go with experience in humans does not reach a machine or an animal without a further premise: that nothing else in the human background matters.</p>
 {lean("carries_over", "does_not_carry_unaided")}
@@ -171,13 +225,13 @@ def build(site):
 <p>Their Theorem 4.3 says that if inference and prediction data are strictly dependent, a theory of consciousness is already falsified or cannot be falsified. Strict dependence is defined over all possible datasets, while the proof takes these to contain only reports that arise in experiments. On the definition as stated, a theory can pass every report that occurs and fail on one that does not. Adding that every possible report occurs gives the theorem. This may be a misreading on our part.</p>
 {lean("Falsification.falsified_or_unfalsifiable", "Falsification.neither_without_it")}
 <h2>Known before</h2>
-<p>That describing functions does not settle experience is Chalmers’s hard problem. That verdicts on machines depend on the theory assumed is set out by Butlin, Long and others, by Chalmers, and by Chandaria and others, who also attach probabilities. That a condition sufficient in humans may not carry over is stated by Butlin and others, citing Birch and Carruthers. That agency is a second route to moral status is argued by Long, Sebo and others. That the standards of death disagree about vegetative patients is the point of the debate. What is added here is that each verdict is machine-checked and the premises it uses are named.</p>
+<p>That describing functions does not settle experience is Chalmers’s hard problem. That verdicts on machines depend on the theory assumed is set out by Butlin, Long and others, by Chalmers, and by Chandaria and others, who also attach probabilities. That a condition sufficient in humans may not carry over is stated by Butlin and others, citing Birch and Carruthers. That agency is a second route to moral status is argued by Long, Sebo and others. That the standards of death disagree about vegetative patients is the point of the debate. That the higher-brain standard suits a view on which consciousness is what matters, that where consciousness sits settles whether a vegetative patient has died on it, that restrictions can outlast status, and that past interests would keep the brain-dead alive on the moral view, with an answer to it, are in the literature. What is added here is that each verdict is machine-checked and the premises it uses are named.</p>
 <h2>Limits</h2>
 <ul>
 <li>A verdict says what follows from premises, not how likely anything is.</li>
-<li>Higher-order, recurrent-processing and predictive theories are left out, as are accounts of valence from homeostasis.</li>
-<li>Death and moral status are treated separately.</li>
-<li>Bain, Birch, Block, Crisp, Bramble, Jonas, Lizza, Martínez, McMahan and Shewmon were not read at first hand, and religious and non-Western accounts are not covered.</li>
+<li>Higher-order, recurrent-processing and predictive theories are left out.</li>
+<li>Death and status are compared at one time. Irreversibility, and whether the dead can be wronged in the person who lived, are not modelled.</li>
+<li>Bain, Birch, Block, Crisp, Bramble, Jonas, Martínez, Shewmon and Veatch, and the books of Damasio, DeGrazia, Lizza and McMahan, were not read at first hand, and religious and non-Western accounts are not covered.</li>
 <li>Nothing here says whether any of these theories or principles is true.</li>
 </ul>
 </div>"""
