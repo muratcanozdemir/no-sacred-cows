@@ -1,0 +1,6 @@
+[
+  {"id": "hands", "thms": ["Hands.dictatorial", "Hands.Chooser.premises", "Hands.Unanimity.two_outcomes", "Hands.Sharpness.needs_regularity"]},
+  {"id": "capacity", "thms": ["Capacity.as_worded", "Capacity.knowing_read_as_capacity", "Capacity.nature_before_wrong_alone", "Capacity.both_bridges", "Capacity.without_intoxication", "Capacity.aristotle_within_kansas", "Capacity.dog", "Capacity.clark", "Capacity.knowing_is_not_capacity"]},
+  {"id": "tracing", "thms": ["Tracing.origin", "Tracing.all_blame_is_from_knowing_wrong", "Tracing.nobody", "Tracing.needs_a_first_act", "Tracing.one_start_is_enough"]},
+  {"id": "joined", "thms": ["Joined.none_accountable_unowed_iff", "Joined.owed_not_accountable"]}
+]

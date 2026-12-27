@@ -18,6 +18,7 @@ import Baptism
 import Predestination
 import Fragmentation
 import Consciousness
+import Responsibility
 import Lean
 
 /-! Hand-written models for `Models.lean`, where its search finds none.
@@ -53,6 +54,14 @@ elab "witness " n:ident " := " t:term : command => liftTermElabM do
   let goal ← instantiateMVars goal
   addDecl <| .thmDecl
     { name := `Witnesses ++ name, levelParams := [], type := goal, value := ← instantiateMVars v }
+
+/-! ### Responsibility -/
+
+-- One player choosing among three outcomes.
+witness Responsibility.Hands.dictatorial :=
+  ⟨1, fun _ => Fin 3, Fin 3, Responsibility.Hands.Chooser.game, Responsibility.Hands.Chooser.ranking,
+    Responsibility.Hands.Chooser.premises.1, Responsibility.Hands.Chooser.premises.2.1,
+    Responsibility.Hands.Chooser.premises.2.2.1, Responsibility.Hands.Chooser.premises.2.2.2, trivial⟩
 
 end Models
 
