@@ -88,6 +88,17 @@ def Baptist (d : Doctrine) : Prop :=
   d.forensic ∧ d.faithAlone ∧ ¬ d.meritAfter ∧ d.willPassive ∧ ¬ d.canFall ∧
     d.certainOfGrace ∧ ¬ d.assuranceOfEssence
 
+/-- Each bundle can be held, so that no clash below is empty. -/
+theorem all_consistent :
+    (∃ d, Catholic d) ∧ (∃ d, Lutheran d) ∧ (∃ d, Reformed d) ∧ (∃ d, Orthodox d) ∧
+      (∃ d, Wesleyan d) ∧ (∃ d, Baptist d) :=
+  ⟨⟨⟨False, False, True, False, True, False, False⟩, by simp [Catholic]⟩,
+    ⟨⟨True, True, False, True, True, True, False⟩, by simp [Lutheran]⟩,
+    ⟨⟨True, True, False, True, False, True, False⟩, by simp [Reformed]⟩,
+    ⟨⟨False, False, True, False, True, False, False⟩, by simp [Orthodox]⟩,
+    ⟨⟨True, True, False, False, True, True, True⟩, by simp [Wesleyan]⟩,
+    ⟨⟨True, True, False, True, False, True, False⟩, by simp [Baptist]⟩⟩
+
 /-! ### Pairs that clash -/
 
 theorem catholic_lutheran_clash (d : Doctrine) : ¬ (Catholic d ∧ Lutheran d) := by
@@ -121,8 +132,8 @@ theorem reformed_wesleyan_on_will (d : Doctrine) : Reformed d → Wesleyan d →
 theorem reformed_wesleyan_on_fall (d : Doctrine) : Reformed d → Wesleyan d → False :=
   fun r w => r.2.2.2.2.1 w.2.2.2.1
 
-/-- On `assuranceOfEssence` alone the two are compatible only if `certainOfGrace` does not
-collapse them: given the link, Westminster's "not of the essence" still excludes Wesley's. -/
+/-- The third atom: Westminster says assurance is not of the essence of faith, Wesley that
+it is. -/
 theorem reformed_wesleyan_on_essence (d : Doctrine) : Reformed d → Wesleyan d → False :=
   fun r w => r.2.2.2.2.2.2 w.2.2.2.2.2
 
@@ -131,6 +142,12 @@ theorem lutheran_wesleyan_only_will (d : Doctrine) (l : Lutheran d) (w : Wesleya
   w.2.2.1 l.2.2.2.1
 
 /-! ### Pairs that can be held together -/
+
+/-- Without the will, the Lutheran and Wesleyan bundles can be held together. -/
+theorem lutheran_wesleyan_compatible_without_will :
+    ∃ d : Doctrine, (d.forensic ∧ d.faithAlone ∧ ¬ d.meritAfter ∧ d.canFall ∧ d.certainOfGrace) ∧
+      (d.forensic ∧ d.faithAlone ∧ d.canFall ∧ d.certainOfGrace ∧ d.assuranceOfEssence) :=
+  ⟨⟨True, True, False, False, True, True, True⟩, by simp⟩
 
 /-- Trent and Dositheus agree on every atom both settle. -/
 theorem catholic_orthodox_compatible : ∃ d : Doctrine, Catholic d ∧ Orthodox d :=
@@ -145,9 +162,11 @@ theorem lutheran_reformed_clash (d : Doctrine) : ¬ (Lutheran d ∧ Reformed d) 
 theorem orthodox_wesleyan_only_faith (d : Doctrine) (o : Orthodox d) (w : Wesleyan d) : False :=
   o.1 w.2.1
 
-/-- Dropping `faithAlone` from the Orthodox bundle, the two can be held together. -/
+/-- Dropping `faithAlone` from the Orthodox bundle, what is left can be held with the
+whole Wesleyan bundle, less Wesley's faith alone. -/
 theorem orthodox_wesleyan_compatible_without_faith_alone :
-    ∃ d : Doctrine, d.canFall ∧ ¬ d.willPassive ∧ d.forensic ∧ d.certainOfGrace ∧ d.assuranceOfEssence := 
+    ∃ d : Doctrine, (d.meritAfter ∧ ¬ d.willPassive ∧ d.canFall) ∧
+      (d.forensic ∧ ¬ d.willPassive ∧ d.canFall ∧ d.certainOfGrace ∧ d.assuranceOfEssence) :=
   ⟨⟨True, True, True, False, True, True, True⟩, by simp⟩
 
 end Justification.Traditions

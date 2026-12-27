@@ -66,6 +66,19 @@ def Baptist (d : Doctrine) : Prop :=
 def Orthodox (d : Doctrine) : Prop :=
   d.foreseenFaithElection ∧ d.willsAllSaved ∧ d.willSurvivesAndMayRefuse ∧ ¬ d.unconditionalElection
 
+/-- Each bundle can be held, so that no clash below is empty. -/
+theorem all_consistent :
+    (∃ d, Catholic d) ∧ (∃ d, Lutheran d) ∧ (∃ d, Reformed d) ∧ (∃ d, Baptist d) ∧
+      (∃ d, Orthodox d) :=
+  ⟨⟨⟨False, False, False, False, False, False, True, False, False, False, False⟩, trivial, id⟩,
+    ⟨⟨True, False, False, False, True, False, False, False, False, True, True⟩,
+      trivial, trivial, trivial, trivial, id⟩,
+    ⟨⟨True, False, True, True, False, True, False, True, False, False, True⟩,
+      trivial, trivial, trivial, trivial, trivial, trivial, id⟩,
+    ⟨⟨True, False, False, False, False, False, False, False, False, False, False⟩, trivial, id⟩,
+    ⟨⟨False, True, False, False, True, False, True, False, False, False, False⟩,
+      trivial, trivial, trivial, id⟩⟩
+
 /-- Reformed and Orthodox on the cause of election: Dositheus 3 and Westminster III.5. -/
 theorem reformed_orthodox_clash (d : Doctrine) : ¬ (Reformed d ∧ Orthodox d) :=
   fun ⟨r, o⟩ => o.2.2.2 r.1

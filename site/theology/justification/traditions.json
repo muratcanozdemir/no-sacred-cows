@@ -1,5 +1,13 @@
 [
  {
+  "premises": "Each bundle of premises, read from the tradition's own documents",
+  "result": "Each is consistent, so no exclusion below is empty",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.all_consistent"
+  ]
+ },
+ {
   "premises": "Catholic (Trent VI) and Lutheran (Formula) bundles",
   "result": "Cannot be held together: Trent denies faith alone and that the will is passive, the Formula asserts them",
   "verdict": "Excluded",
@@ -53,7 +61,8 @@
   "verdict": "Excluded",
   "thms": [
    "Traditions.lutheran_wesleyan_clash",
-   "Traditions.lutheran_wesleyan_only_will"
+   "Traditions.lutheran_wesleyan_only_will",
+   "Traditions.lutheran_wesleyan_compatible_without_will"
   ]
  },
  {

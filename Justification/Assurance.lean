@@ -100,11 +100,19 @@ def EpitomeIII6 (c : Certainty) : Prop := c.mustHold
 theorem certainty_clash : Exclude TrentIX EpitomeIII6 :=
   fun c t m => t (c.ought_can m)
 
-/-- If Epitome III.6's certainty is of the practical sort and Trent's is the
-certainty of faith, they are not the same sentence, and both can be held. The
-premise is that they are. -/
+/-- The two certainties told apart: the certainty of faith, to which nothing false
+can attach, and the certainty Epitome III.6 asks believers to have. -/
+structure TwoSenses where
+  knowableOfFaith : Prop
+  knowableSo : Prop
+  mustHold : Prop
+  /-- Ought implies can, in the sense of what ought to be held. -/
+  ought_can : mustHold → knowableSo
+
+/-- With two senses, Trent's denial and the Epitome's demand can both be true. So
+the clash needs the premise that the sense is one. -/
 theorem certainty_clash_needs_same_sense :
-    ∃ c : Certainty, TrentIX c ∧ ¬ EpitomeIII6 c :=
-  ⟨⟨False, False, fun h => h⟩, fun h => h, fun h => h⟩
+    ∃ c : TwoSenses, ¬ c.knowableOfFaith ∧ c.mustHold :=
+  ⟨⟨False, True, True, id⟩, id, trivial⟩
 
 end Justification.Assurance

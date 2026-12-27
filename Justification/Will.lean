@@ -55,7 +55,7 @@ def Canon4Whole (s : State) : Prop :=
 
 /-- Canon 4 clause by clause: any one of them is condemned. -/
 def Canon4Each (s : State) : Prop :=
-  ¬ s.cooperates ∨ ¬ s.canRefuse ∨ s.lifeless
+  ¬ s.cooperates ∨ ¬ s.canRefuse ∨ s.lifeless ∨ s.passive
 
 def formula : State := ⟨True, True, False, False, True, False, True⟩
 def trent : State := ⟨False, True, True, True, True, False, False⟩

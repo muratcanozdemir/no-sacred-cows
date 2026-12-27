@@ -172,10 +172,11 @@ cause each, irreflexive) are consistent, with a mark for each person, and the
 Spirit is not from the Son. -/
 theorem greek_consistent :
     Distinct greek ∧ FatherFirst greek ∧ FromFather greek ∧ SonNotFromSpirit greek ∧
-      Irreflexive greek ∧ UniqueCause greek ∧ ¬ Filioque greek ∧ ¬ OnlyOpposition greek :=
+      Irreflexive greek ∧ UniqueCause greek ∧ ¬ Filioque greek ∧ ¬ OnlyOpposition greek ∧
+      Nonempty (Modes greek) :=
   ⟨greek_distinct, greek_father.1, greek_father.2.1, greek_father.2.2.1, greek_father.2.2.2,
     greek_unique_cause, unique_cause_denies_filioque greek greek_distinct greek_father.2.1
-      greek_unique_cause, greek_not_opposed⟩
+      greek_unique_cause, greek_not_opposed, ⟨greekModes⟩⟩
 
 /-- In the Latin model the Father and the Son are one principle of the Spirit. -/
 def latinSame : Fin 3 → Fin 3 → Prop := fun x y => x = y ∨ (x.val < 2 ∧ y.val < 2)
