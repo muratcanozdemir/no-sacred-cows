@@ -33,10 +33,8 @@ def produces : Hyp → Kind → Prop
 instance (h : Hyp) (k : Kind) : Decidable (produces h k) := by
   cases h <;> simp [produces] <;> infer_instance
 
-/-- Likelihood of the observed kind on each: one if it is produced. (The
-indifferent source has four kinds to choose from, so each is a quarter, and the
-others are scaled likewise; here only whether the likelihood is positive matters
-for the ranking, and the indifferent has the one positive entry.) -/
+/-- Whether each can produce the kind: one if so, zero if not. This fixes which
+hypotheses keep any weight, not how the weights of two that do compare. -/
 def lik (h : Hyp) (k : Kind) : Nat := if produces h k then 1 else 0
 
 /-- What we see: good and evil mixed, under laws steady and uniform. -/
@@ -56,8 +54,9 @@ theorem only_indifference_has_weight (prior : Nat) :
   simp [Hume.D.weightMind, lik, produces, seen]
 
 /-- The premise is doing it. If opposed principles could give uniform laws (a
-treaty, say), the third hypothesis has the same weight as the fourth, and the
-phenomena do not choose between them. -/
+treaty, say), the third hypothesis keeps weight beside the fourth, and whether the
+phenomena choose between them turns on how likely each makes them, which the text
+does not say. -/
 theorem third_needs_the_combat_premise :
     let produces' : Hyp → Kind → Prop := fun h k =>
       produces h k ∨ (h = .opposite ∧ k = .mixedUniform)

@@ -144,7 +144,7 @@
   "status": "known",
   "title": "Doubt about doubt reduces belief to nothing only if the doubts do not shrink",
   "thm": "Ch.lowering_does_not_give_nothing",
-  "note": "Hume, Treatise 1.4.1; the shrinking-doubt case is checked to thirty levels, not proved for every level."
+  "note": "Hume, Treatise 1.4.1; with doubts that remove a quarter, then an eighth, and so on, belief stays above a half for ever."
  },
  {
   "prop": "6a1",
@@ -240,14 +240,14 @@
  {
   "prop": "10a5",
   "status": "unsearched",
-  "title": "Subtracting the weaker proof from the stronger tracks Bayes only where the proofs are strong",
+  "title": "Subtracting the weaker proof from the stronger tracks Bayes where the proofs are strong",
   "thm": "Te.subtraction_approximates_bayes",
   "note": "Gower on subtraction; the approximation is checked here."
  },
  {
   "prop": "12a6",
   "status": "unsearched",
-  "title": "Repeated doubt about doubt lowers belief by a bounded amount if each revision keeps the answer",
+  "title": "Repeated doubt about doubt lowers belief by a bounded amount if the falls halve",
   "thm": "Rf.falls_bounded",
   "note": "Follows from the model of 1.4.1; no separate search was made."
  }

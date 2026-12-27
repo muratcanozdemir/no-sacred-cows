@@ -215,7 +215,7 @@ witness Hume.Mo.no_archetype_for_the_kind :=
     fun _ _ _ => Iff.rfl, false, true, Bool.false_ne_true, rfl, trivial⟩
 
 witness Hume.Rf.revision_keeps_the_answer :=
-  ⟨2, 95, 92, by decide, by decide, by decide, trivial⟩
+  ⟨2, 92, by decide, by decide, trivial⟩
 
 witness Hume.H5.a2 := ⟨Bool, true, false, true, Or.inr rfl, by decide, trivial⟩
 

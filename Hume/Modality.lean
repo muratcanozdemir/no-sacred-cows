@@ -69,14 +69,14 @@ theorem def2_without_def1 : def2 3 [true, true, true, false] ∧ ¬ def1 [true, 
   have := h false (by simp)
   simp at this
 
-/-- Where the mind has counted every instance, and found them all followed, the two
-coincide: the regularity is then the whole of what it has seen. So the first
-definition dominates in that the second can be corrected by it. -/
-theorem coincide_when_all_noticed (k : Nat) (h : List Bool) (hk : h.length ≤ k) :
-    def2 k h ∧ h.length = k → def1 h := by
-  intro ⟨⟨_, h2⟩, hl⟩ b hb
-  have : h.take k = h := List.take_of_length_le (by omega)
-  exact h2 b (by rw [this]; exact hb)
+/-- Where the mind has noticed every instance, and there are just enough to move
+it, the two definitions agree. -/
+theorem coincide_when_all_noticed (k : Nat) (h : List Bool) (hk : h.length = k) :
+    def2 k h ↔ def1 h := by
+  have e : h.take k = h := List.take_of_length_le (by omega)
+  unfold def1 def2
+  rw [e]
+  exact ⟨fun ⟨_, a⟩ => a, fun a => ⟨by omega, a⟩⟩
 
 /-! ### Consequentiality, and the vulgar against the philosopher
 

@@ -89,20 +89,32 @@ theorem a5_time (n : Nat) : 2 ^ n - 1 < 2 ^ n := by
   have := Nat.two_pow_pos n
   omega
 
-/-- ¶124's own example, the angle of contact between a circle and its tangent.
-Order angles by their size in straight lines first, and by how the curve bends
-second. -/
-def Below (a b : Nat × Nat) : Prop := a.1 < b.1 ∨ (a.1 = b.1 ∧ a.2 < b.2)
+/-- ¶124's own example, the angle of contact between a circle and its tangent:
+no angle, the angle a circle of diameter `d` makes, or an angle between straight
+lines. -/
+inductive Angle | nothing | contact (d : Nat) | straight (size : Nat)
+
+/-- A wider circle makes a smaller angle of contact, and every angle of contact is
+smaller than every angle between straight lines. -/
+def Below : Angle → Angle → Prop
+  | .nothing, .contact _ => True
+  | .nothing, .straight n => 0 < n
+  | .contact d, .contact e => e < d
+  | .contact _, .straight n => 0 < n
+  | .straight m, .straight n => m < n
+  | _, _ => False
 
 /-- Every angle of contact is more than nothing and less than every angle between
 straight lines, and there is no end of smaller ones. It is strange and it is not
-contradictory: no angle is below itself. -/
+contradictory: this is a strict order. -/
 theorem a5_refutes_contradiction :
-    (∀ c, 0 < c → Below (0, 0) (0, c) ∧ ∀ straight, 0 < straight → Below (0, c) (straight, 0)) ∧
-    (∀ c, Below (0, c) (0, c + 1)) ∧ ∀ a, ¬ Below a a := by
-  refine ⟨fun c hc => ⟨Or.inr ⟨rfl, hc⟩, fun _ hs => Or.inl hs⟩,
-    fun c => Or.inr ⟨rfl, Nat.lt_succ_self c⟩, fun a h => ?_⟩
-  rcases h with h | ⟨_, h⟩ <;> exact Nat.lt_irrefl _ h
+    (∀ d, Below .nothing (.contact d) ∧ ∀ n, 0 < n → Below (.contact d) (.straight n)) ∧
+    (∀ d, Below (.contact (d + 1)) (.contact d)) ∧ (∀ a, ¬ Below a a) ∧
+    ∀ a b c, Below a b → Below b c → Below a c := by
+  refine ⟨fun d => ⟨trivial, fun _ h => h⟩, fun d => Nat.lt_succ_self d, fun a h => ?_,
+    fun a b c hab hbc => ?_⟩
+  · cases a <;> simp [Below] at h
+  · cases a <;> cases b <;> cases c <;> simp [Below] at hab hbc ⊢ <;> omega
 
 /-- §12 ¶128. If nothing is done without belief, a doubt that removed all belief
 would end all action. -/

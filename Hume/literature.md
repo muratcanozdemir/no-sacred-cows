@@ -291,8 +291,7 @@ modelling is ours. Nothing here is claimed as new.
   betray contrary causes. `Hume/Chances.lean`.
 - **1.3.13 and 1.4.1.** Evidence fades along a chain unless the links are alike
   (the Caesar objection); doubts about doubts lower belief at every step, and
-  whether they reduce it to nothing depends on their size. `Hume/Chain.lean`. The
-  shrinking-doubt case is checked to thirty levels only.
+  whether they reduce it to nothing depends on their size. `Hume/Chain.lean`.
 - **1.3.15, rules.** Rules 5 to 7 with what each needs. `Hume/Rules.lean`.
 - **1.4.2, coherence.** The porter and the letter; a habit cannot reach what was
   never perceived. `Hume/World.lean`.

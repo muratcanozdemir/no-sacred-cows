@@ -81,20 +81,90 @@ theorem conf_strictly_falls (d : Nat → Nat) (h : ∀ k, 2 ≤ d k) (n : Nat)
         Nat.mul_lt_mul_of_pos_left this (Nat.mul_pos hpos hb)
     _ = (conf d n).1 * ((conf d n).2 * d n) := by rw [Nat.mul_assoc]
 
+private theorem hundredths : ∀ n, 99 ^ n * (99 + n) ≤ 99 * 100 ^ n
+  | 0 => by decide
+  | n + 1 => by
+    have ih := hundredths n
+    have h1 : 99 * (99 + (n + 1)) ≤ 100 * (99 + n) := by omega
+    calc 99 ^ (n + 1) * (99 + (n + 1)) = 99 ^ n * (99 * (99 + (n + 1))) := by
+          rw [Nat.pow_succ, Nat.mul_assoc]
+      _ ≤ 99 ^ n * (100 * (99 + n)) := Nat.mul_le_mul_left _ h1
+      _ = 99 ^ n * (99 + n) * 100 := by rw [Nat.mul_comm 100, Nat.mul_assoc]
+      _ ≤ 99 * 100 ^ n * 100 := Nat.mul_le_mul_right _ ih
+      _ = 99 * 100 ^ (n + 1) := by rw [Nat.pow_succ, Nat.mul_assoc]
+
+private theorem conf_hundredth : ∀ n, conf (fun _ => 100) n = (99 ^ n, 100 ^ n)
+  | 0 => rfl
+  | n + 1 => by simp [conf, conf_hundredth n, Nat.pow_succ]
+
 /-- If each doubt takes the same fraction, say a hundredth, confidence passes below
-a half: Hume's conclusion for doubts that do not shrink. -/
-theorem constant_doubt_reaches_nothing :
-    let c := conf (fun _ => 100) 70
-    2 * c.1 < c.2 := by decide
+every share, one `k`th for any `k`: Hume's "nothing" for doubts that do not shrink. -/
+theorem constant_doubt_reaches_nothing (k : Nat) :
+    ∃ n, k * (conf (fun _ => 100) n).1 < (conf (fun _ => 100) n).2 := by
+  refine ⟨99 * k, ?_⟩
+  rw [conf_hundredth]
+  have h := hundredths (99 * k)
+  have e : 99 + 99 * k = 99 * (k + 1) := by omega
+  rw [e, Nat.mul_left_comm] at h
+  have h' : 99 ^ (99 * k) * (k + 1) ≤ 100 ^ (99 * k) := Nat.le_of_mul_le_mul_left h (by decide)
+  rw [Nat.mul_add, Nat.mul_one, Nat.mul_comm] at h'
+  have pos : 0 < 99 ^ (99 * k) := Nat.pow_pos (by decide)
+  show k * 99 ^ (99 * k) < 100 ^ (99 * k)
+  omega
+
+private theorem fainter_bound : ∀ n,
+    (conf (fun k => 2 ^ (k + 2)) n).2 * (2 ^ n + 1) ≤
+      (conf (fun k => 2 ^ (k + 2)) n).1 * (2 * 2 ^ n)
+  | 0 => by decide
+  | n + 1 => by
+    have ih := fainter_bound n
+    obtain ⟨y, hy⟩ : ∃ y, 2 ^ n = y + 1 := ⟨2 ^ n - 1, by have := Nat.two_pow_pos n; omega⟩
+    have e2 : 2 ^ (n + 2) = 4 * y + 4 := by rw [Nat.pow_add, hy]; omega
+    have e1 : 2 ^ (n + 1) = 2 * y + 2 := by rw [Nat.pow_succ, hy]; omega
+    have e3 : 4 * y + 4 - 1 = 4 * y + 3 := by omega
+    simp only [conf, e1, e2, e3]
+    rw [hy] at ih
+    generalize (conf (fun k => 2 ^ (k + 2)) n).1 = a at *
+    generalize (conf (fun k => 2 ^ (k + 2)) n).2 = b at *
+    have key : b * (2 * y + 3) * (2 * y + 2) ≤ b * (y + 2) * (4 * y + 3) := by
+      rw [Nat.mul_assoc, Nat.mul_assoc]
+      apply Nat.mul_le_mul_left
+      have four : (2 : Nat) * 2 = 4 := rfl
+      simp only [Nat.mul_add, Nat.add_mul, Nat.mul_comm, Nat.mul_left_comm, four]
+      omega
+    have step : b * (2 * y + 3) * (2 * y + 2) ≤ a * (4 * y + 3) * (2 * y + 2) := by
+      refine Nat.le_trans key ?_
+      have := Nat.mul_le_mul_right (4 * y + 3) ih
+      have e4 : y + 1 + 1 = y + 2 := by omega
+      rw [e4] at this
+      refine Nat.le_trans this (Nat.le_of_eq ?_)
+      rw [show 2 * (y + 1) = 2 * y + 2 by omega, Nat.mul_right_comm]
+    have := Nat.mul_le_mul_right 2 step
+    have l : b * (4 * y + 4) * (2 * y + 2 + 1) = b * (2 * y + 3) * (2 * y + 2) * 2 := by
+      rw [show 4 * y + 4 = (2 * y + 2) * 2 by omega, show 2 * y + 2 + 1 = 2 * y + 3 by omega]
+      simp only [Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm]
+    have r : a * (4 * y + 3) * (2 * (2 * y + 2)) = a * (4 * y + 3) * (2 * y + 2) * 2 := by
+      rw [Nat.mul_comm 2 (2 * y + 2), ← Nat.mul_assoc]
+    rw [l, r]
+    exact this
 
 /-- If each doubt is fainter than the last, as Hume says later reflections are
 ("the action of the mind becomes forced and unnatural, and the ideas faint"),
-removing half, then a quarter, then an eighth, and so on, confidence does not fall
-below a half after thirty doubts, and each further doubt takes less. This is
-checked for these thirty; not proved for every level. -/
-theorem fainter_doubt_keeps_belief :
-    let c := conf (fun k => 2 ^ (k + 2)) 30
-    c.2 < 2 * c.1 := by decide
+removing a quarter, then an eighth, then a sixteenth, and so on, confidence stays
+above a half after any number of doubts. -/
+theorem fainter_doubt_keeps_belief (n : Nat) :
+    (conf (fun k => 2 ^ (k + 2)) n).2 < 2 * (conf (fun k => 2 ^ (k + 2)) n).1 := by
+  have h := fainter_bound n
+  have pos : 0 < (conf (fun k => 2 ^ (k + 2)) n).2 :=
+    conf_den_pos _ (fun k => by
+      have : 2 ^ 2 ≤ 2 ^ (k + 2) := Nat.pow_le_pow_right (by decide) (by omega)
+      omega) n
+  generalize (conf (fun k => 2 ^ (k + 2)) n).1 = a at *
+  generalize (conf (fun k => 2 ^ (k + 2)) n).2 = b at *
+  apply Nat.lt_of_mul_lt_mul_right (a := 2 ^ n)
+  rw [Nat.mul_add, Nat.mul_one] at h
+  rw [Nat.mul_comm 2 a, Nat.mul_assoc]
+  omega
 
 /-- So the step from "each doubt lowers it" to "all is lost" needs that the doubts
 do not shrink. It is a premise about the size of the reflex doubts, which Hume
@@ -103,7 +173,7 @@ theorem lowering_does_not_give_nothing :
     (∀ n, 0 < (conf (fun k => 2 ^ (k + 2)) n).1 →
       (conf (fun k => 2 ^ (k + 2)) (n + 1)).1 * (conf (fun k => 2 ^ (k + 2)) n).2 <
         (conf (fun k => 2 ^ (k + 2)) n).1 * (conf (fun k => 2 ^ (k + 2)) (n + 1)).2) ∧
-    (conf (fun k => 2 ^ (k + 2)) 30).2 < 2 * (conf (fun k => 2 ^ (k + 2)) 30).1 :=
+    ∀ n, (conf (fun k => 2 ^ (k + 2)) n).2 < 2 * (conf (fun k => 2 ^ (k + 2)) n).1 :=
   ⟨fun n h => conf_strictly_falls _ (fun k => by
       have : 2 ^ 2 ≤ 2 ^ (k + 2) := Nat.pow_le_pow_right (by decide) (by omega)
       omega) n h, fainter_doubt_keeps_belief⟩

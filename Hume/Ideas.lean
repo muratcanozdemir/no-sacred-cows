@@ -15,7 +15,7 @@ theorem a2 {Op Look : Type} (reflect : Op → Look)
     reflect x ≠ reflect y :=
   fun h => hne (transparent x y h)
 
-/-- Without that premise, two distinct operations can look the same. -/
+/-- Two operations of the mind. -/
 inductive Op | remembering | imagining
   deriving DecidableEq
 

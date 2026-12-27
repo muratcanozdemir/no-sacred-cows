@@ -42,11 +42,11 @@ theorem not_every_man_is_married : ∃ p : Person, p.man = true ∧ ¬ p.husband
 /-- Possible sources of an existence: another thing, the thing itself, or nothing. -/
 inductive Source (T : Type) | other (t : T) | self | nothing
 
-/-- A thing is uncaused when no source at all is src. The demonstration reads
+/-- A thing is uncaused when no source at all is assigned. The demonstration reads
 this as one of the three. -/
 def Uncaused {T : Type} (src : T → Option (Source T)) (x : T) : Prop := src x = none
 
-/-- If everything src has a source among these three, and a thing without any is
+/-- If everything has a source among these three, and a thing without any is
 counted as having one of them, "uncaused" is a contradiction. That is Clarke's and
 Locke's step. It is only the premise that there is no further case. -/
 theorem clarke_locke {T : Type} (src : T → Option (Source T))
@@ -54,7 +54,7 @@ theorem clarke_locke {T : Type} (src : T → Option (Source T))
   fun h => everyThingHasASource x h
 
 /-- Hume's reply: excluding all causes excludes the thing itself and nothing as
-well. A thing with no source src is not self-caused and not caused by nothing. -/
+well. A thing with no source is not self-caused and not caused by nothing. -/
 theorem uncaused_is_none_of_these {T : Type} : ∃ src : T → Option (Source T) ,
     ∀ x, Uncaused src x ∧ src x ≠ some .self ∧ src x ≠ some .nothing :=
   ⟨fun _ => none, fun _ => ⟨rfl, by simp, by simp⟩⟩
@@ -71,14 +71,6 @@ yet each of these worlds has beginnings. -/
 theorem hobbes_times_are_alike (w : Beginnings) (k : Nat) :
     (∀ a b, w a < w b ↔ w a + k < w b + k) ∧ (0 < k → ∀ a, w a + k ≠ w a) := by
   refine ⟨fun a b => by omega, fun hk a => by omega⟩
-
-/-- And if a reason for the time is demanded, the same demand gives a reason for the
-reason's time: "they must stand or fall by the same reasoning". A chain of fixings
-that never stops is not complete at any link. -/
-theorem fixing_regress (fixes : Nat → Nat → Prop) (noStart : ∀ n, ¬ ∀ m, ¬ fixes m n) :
-    ∀ n, ∃ m, fixes m n := by
-  intro n
-  exact Classical.byContradiction fun h => noStart n (fun m hm => h ⟨m, hm⟩)
 
 /-! #### 1.3.2: priority, and "the annihilation of time" -/
 

@@ -38,11 +38,6 @@ theorem cause_transitive (i j k : Moment) (h₁ : sameByCause i j) (h₂ : sameB
 reaches moments that memory does not, "how few of our past actions are there, of which
 we have any memory". Whatever the reach of memory, some earlier moment is not recalled
 and is the same person. -/
-theorem identity_outruns_memory (w : Nat) :
-    ∃ i j : Moment, sameByCause i j ∧ ¬ recalls w i j :=
-  ⟨0, 0, Nat.le_refl 0, by simp [recalls]⟩
-
-/-- And not only the trivial case: a moment further back than memory reaches. -/
 theorem identity_outruns_memory_far (w : Nat) :
     ∃ i j : Moment, j < i ∧ sameByCause i j ∧ ¬ recalls w i j :=
   ⟨w + 1, 0, Nat.succ_pos w, by simp [sameByCause], by simp [recalls]⟩

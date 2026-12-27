@@ -54,13 +54,17 @@ theorem a3_refutes_only (n : Nat) :
 of grounds runs for ever, every belief rests in the end on something present. -/
 theorem a4 {B : Type} (ground : B → B → Prop) (present : B → Prop)
     (grounded : ∀ b, ¬ present b → ∃ g, ground g b) (finite : WellFounded ground) (b : B) :
-    ∃ p, present p := by
+    ∃ p, present p ∧ (p = b ∨ Relation.TransGen ground p b) := by
   induction finite.apply b with
   | intro x _ ih =>
     by_cases h : present x
-    · exact ⟨x, h⟩
+    · exact ⟨x, h, Or.inl rfl⟩
     · obtain ⟨g, hg⟩ := grounded x h
-      exact ih g hg
+      obtain ⟨p, hp, hpg⟩ := ih g hg
+      refine ⟨p, hp, Or.inr ?_⟩
+      rcases hpg with rfl | hpg
+      · exact .single hg
+      · exact .tail hpg hg
 
 /-- An endless chain grounds every belief with nothing present. -/
 theorem a4_needs_finite :

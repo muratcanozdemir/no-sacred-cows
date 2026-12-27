@@ -57,10 +57,4 @@ equal priors the compatible hypothesis is the weaker. -/
 theorem mixed_phenomena_favour_indifference :
     Hume.D.weightMind 1 1 < Hume.D.weightMind 1 5 := by decide
 
-/-- Cleanthes's reply, that the evil is overbalanced elsewhere, adds a hypothesis
-that no phenomenon supports: with the afterlife credited at likelihood zero from
-experience it contributes nothing to the weight. -/
-theorem afterlife_adds_no_weight (prior : Nat) : Hume.D.weightMind prior 0 = 0 := by
-  simp [Hume.D.weightMind]
-
 end Hume.E

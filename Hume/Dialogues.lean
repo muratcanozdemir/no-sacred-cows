@@ -95,11 +95,6 @@ def worlds : Record := []
 
 theorem no_proportion_for_worlds : ordered worlds = 0 := rfl
 
-/-- The same record counted by kind of thing, with the cosmos not among its
-kinds, gives the same count whether or not the cosmos is ordered. Adding the
-cosmos as an unobserved case changes no count. -/
-theorem unobserved_adds_nothing (r : Record) : ordered (r ++ []) = ordered r := by simp
-
 /-! #### Equal possibility before experience, and what updates it -/
 
 /-- Weights of two hypotheses about where order comes from, after a datum: the
@@ -120,14 +115,5 @@ theorem likelihood_breaks_tie (p lm lx : Nat) (hp : 0 < p) (h : lx < lm) :
     weightMind p lx < weightMind p lm := by
   simp only [weightMind]
   exact Nat.mul_lt_mul_of_pos_left h hp
-
-/-- But the likelihoods are what is in dispute. From the craft record the
-likelihood of order on mind is high; on matter alone it is nil *for things of the
-kinds in the record*. Whether the cosmos is such a thing is the question,
-and the weights for the cosmos are the same as the priors until it is answered:
-a likelihood of one in each, as for any datum that does not separate them. -/
-theorem universe_not_in_class_no_update (pm px : Nat) :
-    weightMind pm 1 = pm ∧ weightMind px 1 = px := by
-  simp [weightMind]
 
 end Hume.D
