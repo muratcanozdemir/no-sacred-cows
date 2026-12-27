@@ -298,7 +298,6 @@
    "H6.a2",
    "H6.a2_needs_uniformity",
    "C.any_record_has_a_hidden_cause",
-   "C.three_in_four_is_fixed_by_dust",
    "R.rule6_applies",
    "R.rule6_needs_complete_features"
   ]
@@ -379,7 +378,7 @@
  },
  "7a8": {
   "v": "fails",
-  "note": "The two do not pick out the same pairs. They coincide only when every instance has been noticed. Whether a causal claim is probable or necessary depends on how the instances are classed: pooled instances look probable and each class is uniform.",
+  "note": "The two do not pick out the same pairs. They agree when the mind has noticed every instance and there are just enough to move it, and can come apart otherwise. Whether a causal claim is probable or necessary depends on how the instances are classed: pooled instances look probable and each class is uniform.",
   "thm": [
    "H7.a8_refutes_equivalence",
    "H7.a8_ideal",
@@ -497,7 +496,7 @@
  },
  "10a5": {
   "v": "fails",
-  "note": "Read of one report the maxim is trivial (Earman). Read of a kind of witness, with the falsehood of that kind of testimony compared with the unusualness of that kind of event and no dependence between them, it is a condition on odds: under independence the posterior favours the event exactly when the false-positive rate is below the event's rate (Millican). So read it is not trivial: a test wrong one time in a thousand for a condition that affects one in a million leaves the condition improbable. But it is not needed: it wrongly rejects reports of a lottery winner, a name or a comet that we rightly believe, because the chance of a false report of that particular event is not the general error rate. The sufficient version (the witness kind is more reliable than the event is rare) holds; the necessary one does not. Sobel's formula follows from the maxim but is only necessary, since a worthless tipster's prediction can satisfy it. Hume's subtraction of the weaker proof from the stronger approximates the Bayesian answer where the proofs are strong and is not invariant under change of scale (Gower). Miracles need not be contrary: a report can raise a rival without being a contrary miracle, while a demonstrative case is.",
+  "note": "Read of one report the maxim is trivial (Earman). Read of a kind of witness, with the falsehood of that kind of testimony compared with the unusualness of that kind of event and no dependence between them, it is a condition on odds: under independence the posterior favours the event exactly when the false-positive rate is below the event's rate (Millican). So read it is not trivial: a test wrong one time in a thousand for a condition that affects one in a million leaves the condition improbable. But it is not needed: it wrongly rejects reports of a lottery winner, a name or a comet that we rightly believe, because the chance of a false report of that particular event is not the general error rate. The sufficient version (the witness kind is more reliable than the event is rare) holds; the necessary one does not. Sobel's formula follows from the maxim but is only necessary, since a worthless tipster's prediction can satisfy it. Hume's subtraction of the weaker proof from the stronger approximates the Bayesian answer where the proofs are strong and is not invariant under change of scale (Gower). Miracles of rival religions need not be contrary facts: where an agency that works both is possible, one can make the other more probable; where it is not, each excludes the other.",
   "thm": [
    "H10.a5_token",
    "H10.a5_type",
@@ -627,7 +626,7 @@
    "Cos.some_arrangement_recurs",
    "Cos.adjustment_moves_nothing",
    "Cos.extras_favour_design",
-   "Cos.whole_question_needs_a_premise"
+   "Cos.chain_fixed_by_its_first_member"
   ]
  },
  "11a5": {
@@ -697,7 +696,7 @@
  },
  "12a6": {
   "v": "premise",
-  "note": "Needs that there is no action without belief. In the Treatise (1.4.1) doubts about doubts lower belief at every step; whether they reduce it to nothing depends on whether the doubts shrink, which Hume says later reflections do. In the Treatise (1.4.7) the maxim against refined reasoning is built on refined reasoning; if it is, no threshold both adopts it and excludes the sceptical argument. Higher-order doubt lowers belief by a bounded amount when each revision keeps the preferred answer, so repeating the doubt does not reach nothing.",
+  "note": "Needs that there is no action without belief. In the Treatise (1.4.1) doubts about doubts lower belief at every step; whether they reduce it to nothing depends on whether the doubts shrink, which Hume says later reflections do. In the Treatise (1.4.7) the maxim against refined reasoning is built on refined reasoning; if it is, no threshold both adopts it and excludes the sceptical argument. A higher-order doubt that leaves reliability above the threshold leaves the preferred answer as it was, and if the falls shrink fast enough, say by halves, repeating the doubt does not reach nothing.",
   "thm": [
    "H12.a6",
    "H12.a6_needs_belief",

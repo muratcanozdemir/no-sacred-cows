@@ -56,18 +56,12 @@ abbrev Look := Unit
 
 /-- Whatever record of stoppings there is, a deterministic watch with a hidden
 cause produces it: each day's stopping is fixed by whether there was a grain of
-dust. The look is the same every day; the grain is not on show. -/
+dust. The look is the same every day; the grain is not on show. So the maxim that
+"the connexion betwixt all causes and effects is equally necessary" cannot be
+refuted by any record of events, however irregular. -/
 theorem any_record_has_a_hidden_cause (stops : Nat → Bool) :
     ∃ (dust : Nat → Bool) (law : Look → Bool → Bool), ∀ day, stops day = law () (dust day) :=
   ⟨stops, fun _ d => d, fun _ => rfl⟩
-
-/-- So the maxim that "the connexion betwixt all causes and effects is equally
-necessary" cannot be refuted by any record of events, however irregular: three
-stoppings in four days is as much a record of hidden dust as of a chancy spring. -/
-theorem three_in_four_is_fixed_by_dust :
-    let dust : Nat → Bool := fun d => decide (d % 4 ≠ 0)
-    ((List.range 4).filter fun d => dust d).length = 3 := by
-  decide
 
 /-! #### 1.3.12: ten thousand against ten thousand and one -/
 

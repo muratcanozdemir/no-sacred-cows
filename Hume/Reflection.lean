@@ -19,8 +19,7 @@ instance (k r : Nat) : Decidable (Preferred k r) := inferInstanceAs (Decidable (
 /-- Level-3 reflection revises the level-2 estimate (95 to 92, say). As long as the
 revised reliability stays above `100 / (k + 1)` per cent, the preferred answer is
 unchanged: the revision does not reach the first-order solution (Millican §6). -/
-theorem revision_keeps_the_answer (k r r' : Nat) (hr : r ≤ 100)
-    (h : 100 < (k + 1) * r') (hr' : r' ≤ 100) : Preferred k r' := by
+theorem revision_keeps_the_answer (k r' : Nat) (hr : r' ≤ 100) (h : 100 < (k + 1) * r') : Preferred k r' := by
   unfold Preferred
   have e : (k + 1) * r' = k * r' + r' := by rw [Nat.add_mul, Nat.one_mul]
   have h2 : r' * k = k * r' := Nat.mul_comm r' k
@@ -38,7 +37,7 @@ def falls : Nat → Nat
   | 0 => 95
   | n + 1 => falls n - (40 / 2 ^ n)
 
-/-- Total fall is at most 80, from any starting level, so reliability never goes
+/-- Starting at 95 the total fall is at most 80, so reliability never goes
 below 15. This is what "the falls must shrink" buys; Hume gives no argument that they
 do not. -/
 theorem falls_bounded : ∀ n, 15 ≤ falls n := by

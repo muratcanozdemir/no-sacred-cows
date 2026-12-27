@@ -106,10 +106,4 @@ theorem all_clear_with_colour : ∀ q, Clear withColour q := by
   · exact he
   · exact .mk (by intro r hr; simp [withColour] at hr; subst hr; exact he)
 
-/-- Hume's own reply to the retort "extension is coloured": his argument also
-calls that "a false idea", because colour is one of the qualities that varies
-(part (a)). The two parts together: variation removes colour, and without it
-no primary quality is clear. -/
-theorem variation_then_circle : (∀ q, ¬ Clear noColour q) := nothing_clear_without_colour
-
 end Hume.Mo

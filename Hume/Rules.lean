@@ -63,8 +63,8 @@ theorem pleasure_rises_in_range : ∀ h, h < 5 → pleasure h < pleasure (h + 1)
 theorem variation_needs_the_range : pleasure 8 < pleasure 5 := by decide
 
 /-- No finite run of rising steps gives that it keeps rising: for each stretch there
-is a world (a turning point beyond it) that agrees with this one on the stretch and
-falls after. -/
+is a quantity (with a turning point beyond it) that rises on the stretch and falls
+after. -/
 theorem any_range_can_turn (n : Nat) :
     ∃ f : Nat → Nat, (∀ h, h < n → f h < f (h + 1)) ∧ f (n + 1) < f n :=
   ⟨fun h => if h ≤ n then h + 1 else n + 1 - (h - n), fun h hh => by

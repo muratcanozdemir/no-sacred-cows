@@ -47,7 +47,7 @@ theorem front_tolerant : Tolerant front := by
 /-- Under the flat prior the longer the uniformity has lasted, the less likely it
 is to last a further unit, at every stage observed. That is counter-induction. -/
 theorem flat_is_counter_inductive :
-    Worsens flat 0 1 ∧ Worsens flat 1 1 ∧ Worsens flat 2 1 ∧ Worsens flat 3 1 := by
+    ∀ t, t < 7 → Worsens flat t 1 := by
   decide
 
 /-- Under the front-loaded prior it improves from the first to the second unit

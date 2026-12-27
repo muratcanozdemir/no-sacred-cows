@@ -30,8 +30,8 @@ theorem animal_beats_machine :
     Hume.D.sim (firstFive animal) (firstFive cosmos) >
       Hume.D.sim (firstFive machine) (firstFive cosmos) := by decide
 
-/-- Cleanthes's reply adds three features the world lacks, organs of sense and a seat
-of thought among them. Over all seven, the vegetable is nearest, and the machine
+/-- Cleanthes's reply adds two features the world lacks, organs of sense and a seat
+of thought. Over all seven, the vegetable is nearest, and the machine
 still last or tied. The ranking depends on which features are counted. That choice is
 what neither Philo nor Cleanthes can ground in the likeness itself. -/
 theorem vegetable_beats_animal_on_seven :
@@ -115,11 +115,12 @@ theorem parts_do_not_choose_the_chain :
   ⟨fun n => n, fun n => n + 5, fun _ => rfl, fun n => by show n + 1 + 5 = n + 5 + 1; omega, fun h => by
     have := congrFun h 0; simp at this⟩
 
-/-- Cleanthes's reply, that "the uniting of these parts into a whole is performed by
-an arbitrary act of the mind", is right only if there is nothing further to explain
-beyond each part: here, if the question "which chain?" is not itself a question that
-needs an answer (the principle of sufficient reason for the whole). It is a premise. -/
-theorem whole_question_needs_a_premise (c : Nat → Nat) (hc : Chain c) (n : Nat) :
+/-- Given the rule of the chain, its first member fixes the rest, so the one thing
+left open about which chain exists is where it starts. Cleanthes's reply, that "the
+uniting of these parts into a whole is performed by an arbitrary act of the mind",
+is right only if that needs no further answer (the principle of sufficient reason
+for the whole), which is a premise. -/
+theorem chain_fixed_by_its_first_member (c : Nat → Nat) (hc : Chain c) (n : Nat) :
     c n = c 0 + n := by
   induction n with
   | zero => rfl

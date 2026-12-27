@@ -56,10 +56,8 @@ is the appearance that the vulgar attribute "to such an uncertainty in the cause
 theorem coarse_looks_chancy : coarse 0 0 ∧ coarse 0 1 :=
   ⟨⟨0, 1, by omega, by simp [fine]⟩, ⟨1, 0, by omega, by simp [fine]⟩⟩
 
-/-- So apparent chance is no evidence against a strict law one level down; and
-equally, no amount of coarse regularity is evidence for it. This is the empirical
-basis Hume gives (the philosophers' experience of finding hidden causes) and also
-why it cannot be conclusive. -/
+/-- So apparent chance does not refute a strict law one level down: one law is
+strict on the fine states and chancy to one who sees only part of them. -/
 theorem chance_is_compatible_with_strict_law :
     (∀ vh : Nat × Nat, ∃ t, fine vh t ∧ ∀ u, fine vh u → u = t) ∧ coarse 0 0 ∧ coarse 0 1 :=
   ⟨fine_strict, coarse_looks_chancy⟩

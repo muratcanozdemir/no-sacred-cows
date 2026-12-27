@@ -20,8 +20,20 @@ instance (L x : Nat) : Decidable (ok L x) := by unfold ok; infer_instance
 def successes (L : Nat) : Nat :=
   (((List.range L).map (· + 1)).filter (fun x => decide (ok L x))).length
 
-/-- Ten of every eleven extrapolations come out true, whatever the length. -/
-theorem ten_in_eleven : successes 55 = 50 ∧ successes 110 = 100 := by decide
+private theorem count_le (m : Nat) : ∀ L,
+    (((List.range L).map (· + 1)).filter (fun x => decide (x ≤ m))).length = min L m
+  | 0 => by simp
+  | L + 1 => by
+    rw [List.range_succ, List.map_append, List.filter_append, List.length_append, count_le m L]
+    by_cases h : L + 1 ≤ m <;> simp [h] <;> omega
+
+/-- Ten of every eleven extrapolations come out true, whatever the length (rounded
+down). -/
+theorem ten_in_eleven (L : Nat) : successes L = 10 * L / 11 := by
+  have h : (fun x => decide (ok L x)) = fun x => decide (x ≤ 10 * L / 11) := by
+    funext x; unfold ok; exact decide_eq_decide.2 (by omega)
+  rw [successes, h, count_le]
+  omega
 
 /-- The extrapolations form a queue. If a later one is true, so is every earlier
 one. So the traveller's current extrapolation is true exactly when the series from
