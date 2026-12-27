@@ -59,7 +59,7 @@ past. That avoids the circle and admits the false memory of §15.
 |---|---|---|---|
 | II.1 | premise | The step from a time to across times is not given by the first. A relation between times is assumed. | `snapshot_does_not_fix_persistence` |
 | II.2 | premise | Consciousness can be both sufficient and necessary only if it is already transitive. Chains of consciousness supply a determinate identity. | `officer_refutes_criterion`, `criterion_iff_transitive`, `persons_countable_iff`, `chain_criterion_unique` |
-| II.3 | follows | Self reaches as far as what is felt; the severed hand is not. | `severed_hand`, `persons_and_souls_cross` |
+| II.3 | follows | Self reaches as far as what is felt; the severed hand is not. | `severed_hand` |
 | II.4 | follows | From sufficiency: a chain may run through two souls. | `persons_and_souls_cross` |
 | II.5 | restates | That whatever seems done was done by the same person is assumed. | `recalled_deeds_are_ones_own` |
 | II.6 | premise | Sufficiency alone never makes two persons. It needs that consciousness is necessary. | `separation_needs_more`, `two_persons_iff`, `persons_and_souls_cross` |

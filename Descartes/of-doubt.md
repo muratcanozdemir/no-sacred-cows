@@ -53,7 +53,7 @@ What was read for each source is in `literature.md`.
 | I.2 | The cases where a source errs look like those where it does not. | ¶5, for dreams. |
 | I.4 | Every part of an image is copied from something real. | none found in what was read |
 | I.7 | Resolved by a charitable reading. Read it as: goodness alone does not tell how much error it allows. That is all the doubt needs. | the fourth Meditation draws the line itself |
-| I.8 | Resolved by a charitable reading. Read it as: an imperfect cause gives no assurance of a sound mind. | Newman (SEP) reads the doubt as ignorance of my make, whatever its origin |
+| I.8 | Resolved by a charitable reading. Read it as: where a sound mind takes skill to make, a maker short of that skill cannot make one. | Newman (SEP) reads the doubt as ignorance of my make, whatever its origin |
 | II.1 | Resolved by a charitable reading. Drop the second branch: seek one certain thing, and if none is found, suspend. | none needed |
 | II.2 | Whatever thinks exists. | Principles I.10 and Discourse IV say that one must know that to think one must be, and I.49 counts it an eternal truth; the Second Replies deny that 'I exist' is drawn from it as from a major premise. |
 | II.3 | Whatever thinks exists. | Principles I.10 and Discourse IV say that one must know that to think one must be, and I.49 counts it an eternal truth; the Second Replies deny that 'I exist' is drawn from it as from a major premise. |

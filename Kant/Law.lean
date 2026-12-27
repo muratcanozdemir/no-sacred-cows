@@ -38,10 +38,10 @@ theorem a3 {C : Type} (examples : C → Prop) (new : C) (fresh : ¬ examples new
 
 /-- §II ¶54. A being whose will always does what reason shows to be good is
 under no "ought": there is no gap for a command to close. -/
-theorem a4 {Act : Type} (good does ought : Act → Prop)
-    (command : ∀ a, ought a → good a ∧ ∃ w : Act → Prop, ¬ w a)
-    (holy : ∀ a, good a → does a) (gap : ∀ a, ought a → ¬ does a) : ∀ a, ¬ ought a :=
-  fun a h => gap a h (holy a (command a h).1)
+theorem a4 {World Act : Type} (good ought : Act → Prop) (does : World → Act → Prop)
+    (command : ∀ a, ought a → good a ∧ ∃ w, ¬ does w a)
+    (holy : ∀ w a, good a → does w a) : ∀ a, ¬ ought a :=
+  fun a h => (command a h).2.elim fun w n => n (holy w a (command a h).1)
 
 /-- §II ¶55-56. An imperative presents an act as necessary either for the sake of
 something else or not. -/

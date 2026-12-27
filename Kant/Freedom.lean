@@ -86,14 +86,13 @@ structure Agent (Act : Type) where
   reason : Act
   does : Act → Prop
 
-def Ought {Act : Type} (imperfect : Prop) (g : Agent Act) (a : Act) : Prop := a = g.reason ∧ imperfect
-
 /-- §III ¶145-146. What one would do as a member of the intelligible world alone is
 what one ought to do as also a member of the sensible: the intelligible is the
 ground, so its law governs. -/
-theorem a8 {Act : Type} (g : Agent Act) (governs : Act → Prop) (ground : governs g.reason)
+theorem a8 {Act : Type} (g : Agent Act) (grounds governs : Act → Prop)
+    (priority : ∀ a, grounds a → governs a) (ground : grounds g.reason)
     (imperfect : ¬ ∀ a, g.does a → a = g.reason) : governs g.reason ∧ ∃ a, g.does a ∧ a ≠ g.reason := by
-  refine ⟨ground, ?_⟩
+  refine ⟨priority _ ground, ?_⟩
   obtain ⟨a, h⟩ := Classical.not_forall.1 imperfect
   exact ⟨a, Classical.not_imp.1 h⟩
 

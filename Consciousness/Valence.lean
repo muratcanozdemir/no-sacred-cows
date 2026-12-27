@@ -200,8 +200,8 @@ theorem accounts_agree_iff (s : Signs) :
     cases t <;> simp [none']
   · rintro (rfl | rfl) a b <;> cases a <;> cases b <;> rfl
 
-/-- Two beings alike in every functional fact, told apart by felt quality and by
-no other account. -/
+/-- No account but felt quality can tell apart two beings alike in every
+functional fact. -/
 theorem only_felt_quality_looks_past_function (s s' : Signs)
     (w : s.wanted = s'.wanted) (e : s.evaluates = s'.evaluates)
     (c : s.commandsSelf = s'.commandsSelf) (d : s.commandsWorld = s'.commandsWorld) :

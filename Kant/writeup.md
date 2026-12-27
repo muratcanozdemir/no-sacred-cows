@@ -86,4 +86,4 @@ the hard case of killing from hatred are all in the literature surveyed in
 `literature.md`. The mathematics of the harder proofs is elementary. Much of the
 literature was not read, including O'Neill, Herman and Allison, and no Kant
 scholar has reviewed the translation into Lean. The
-German was not used.
+German was read only at IV 424.

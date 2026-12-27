@@ -119,10 +119,9 @@ theorem best_city {G : Type} (ruler state : G → Nat) (follows : ∀ a b, ruler
 /-- §89: a law of nature may allow no history at all in which every fault is paid
 for. -/
 theorem requital_needs_such_a_world :
-    ∃ law : Bool → Bool, ∀ start, ∀ n, iter law n start = start :=
-  ⟨id, fun s n => by induction n with
-    | zero => rfl
-    | succ n ih => exact ih⟩
+    ∃ (law : Bool → Bool) (requited : Bool → Prop),
+      (∃ s, requited s) ∧ ∀ start, ¬ ∀ n, requited (iter law n start) :=
+  ⟨fun _ => false, (· = true), ⟨true, rfl⟩, fun _ h => Bool.noConfusion (h 1)⟩
 
 /-- §90: the best whole need not be best for each. Here the second world is
 better in sum and worse for the first person. -/

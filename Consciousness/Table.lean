@@ -212,10 +212,15 @@ theorem workspaceRobot_rows :
     row agencyView workspaceRobot = [.yes, .yes, .yes, .yes] ∧
     row feltView workspaceRobot = [.openQ, .no, .no, .no] := by decide
 
-/-- The two routes: these cannot be held together of the robot. -/
-theorem routes_clash :
-    verdict .naturalism [.experienceNecessary, .agencySuffices] workspaceRobot
-      (·.status) = .inconsistent := by decide
+/-- The two routes: these cannot be held together of any agent that is not alive,
+the robot for one. -/
+theorem routes_clash (f : Facts) (dead : f.alive = false) (agent : f.agent = true) :
+    verdict .naturalism [.experienceNecessary, .agencySuffices] f
+      (·.status) = .inconsistent := by
+  obtain ⟨al, w, i, m, g⟩ := f
+  simp only at dead agent
+  subst dead agent
+  cases w <;> cases i <;> cases m <;> decide
 
 /-! ### The whole grid
 
