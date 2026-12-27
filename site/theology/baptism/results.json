@@ -149,6 +149,15 @@
  },
  {
   "section": "traditions",
+  "premises": "Each bundle of premises, read from the tradition's own documents",
+  "result": "Each is consistent, so no exclusion below is empty",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.all_consistent"
+  ]
+ },
+ {
+  "section": "traditions",
   "premises": "The Catholic and Reformed bundles",
   "result": "Impossible together: the act confers, and it does not",
   "verdict": "Excluded",

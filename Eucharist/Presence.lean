@@ -59,8 +59,10 @@ theorem five_inconsistent (s : Scene X Pl) (i : Identity s) (w : Words s)
   have a' : s.loc s.body s.altar := e ▸ a
   exact d (o _ _ _ a' h)
 
-/-- The same by what each denies. If the five held but one, the sixth is the one
-that gives. This is the list of exits, each a theorem below. -/
+/-- With the words true, what they point at on the altar, the body in heaven and the
+two places apart, either "is" is not identity or a body is in more than one place. The
+exits below give up, in turn, each premise of `five_inconsistent` but two: that the
+words are true and that the altar is not heaven. -/
 theorem exit_list (s : Scene X Pl) (w : Words s) (a : ThisOnAltar s) (h : BodyInHeaven s)
     (d : Apart s) : ¬ Identity s ∨ ¬ OnePlace s := by
   by_cases i : Identity s
@@ -128,8 +130,9 @@ theorem exit_many_places :
 
 /-- Exit 4: the body is not locally in heaven. Epitome VII negative 11, and Solid
 Declaration VII 119, reject a body "so enclosed and circumscribed" in heaven that it
-cannot be at the altar; God's right hand is everywhere (aff. 5 (2)). The body is not
-located in a place by its dimensions at all, and is present in the sacrament. -/
+cannot be at the altar; God's right hand is everywhere (aff. 5 (2)). With "is" as
+identity and what the words point at locally on the altar, the body is then locally on
+the altar and not in heaven. -/
 theorem exit_not_enclosed :
     ∃ s : Scene Bool Bool, Identity s ∧ Words s ∧ ThisOnAltar s ∧ ¬ BodyInHeaven s ∧
       OnePlace s ∧ Apart s ∧ RealPresence s :=

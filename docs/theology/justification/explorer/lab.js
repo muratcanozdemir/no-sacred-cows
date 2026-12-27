@@ -37,7 +37,7 @@ const ROWS = [
   [6, () => formula, c => v => (c.gift ? !v[2] : !v[5])],
   [6, declaration, c => v => (c.gift ? !v[2] : !v[5])],
   [7, () => will, c => v => v[0] && !v[c.contribution ? 2 : 1]],
-  [7, () => will, c => v => (c.each ? !v[3] || !v[4] || v[5] : !v[3] && !v[4] && v[5] && v[6])],
+  [7, () => will, c => v => (c.each ? !v[3] || !v[4] || v[5] || v[6] : !v[3] && !v[4] && v[5] && v[6])],
   [4, c => v => growth(v) && (!c.comment || v[3]), c => v => !v[c.effects ? 3 : 2]],
   [6, () => apology, c => v => !v[c.worth ? 4 : 1]],
   [3, () => common, sin],

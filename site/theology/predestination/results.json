@@ -136,6 +136,15 @@
  },
  {
   "section": "traditions",
+  "premises": "Each bundle of premises, read from the tradition's own documents",
+  "result": "Each is consistent, so no exclusion below is empty",
+  "verdict": "Possible",
+  "thms": [
+   "Traditions.all_consistent"
+  ]
+ },
+ {
+  "section": "traditions",
   "premises": "The Reformed and Orthodox bundles",
   "result": "Cannot both hold: Dositheus 3 says election follows foreseen faith, Westminster III.5 that it does not",
   "verdict": "Excluded",

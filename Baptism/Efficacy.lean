@@ -94,8 +94,8 @@ theorem infant_clear_if_obstacle_is_own_sin (F : Frame) (own : F.Person → Prop
 `InfantClear` fails for every infant and the other three hold together. Whether sin is an
 obstacle is a premise Trent does not grant; the point is that the exit exists. -/
 theorem obex_exit : ∃ F : Frame, Confers F ∧ OnlyByFaith F ∧ InfantNoFaith F ∧
-    ∀ x, F.infant x → F.baptized x → F.obex x := by
-  refine ⟨one True True False True False, ?_, ?_, ?_, ?_⟩
+    (∃ x, F.infant x ∧ F.baptized x) ∧ ∀ x, F.infant x → F.baptized x → F.obex x := by
+  refine ⟨one True True False True False, ?_, ?_, ?_, ⟨(), trivial, trivial⟩, ?_⟩
   · intro x hb ho; exact (ho trivial).elim
   · intro x hb; exact hb
   · intro x hi hf; exact hf

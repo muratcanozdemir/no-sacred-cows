@@ -71,6 +71,20 @@ The other Wesleyan baptism atoms are left open. -/
 def Wesleyan (d : Doctrine) : Prop :=
   d.infantsBaptized
 
+/-- Each bundle can be held, so that no clash below is empty. -/
+theorem all_consistent :
+    (∃ d, Catholic d) ∧ (∃ d, Lutheran d) ∧ (∃ d, Reformed d) ∧ (∃ d, Orthodox d) ∧
+      (∃ d, Baptist d) ∧ (∃ d, Wesleyan d) :=
+  ⟨⟨⟨True, False, True, True, False, True, True, False, True⟩,
+      trivial, id, trivial, trivial, id, trivial, trivial, trivial⟩,
+    ⟨⟨True, False, True, True, False, True, True, False, True⟩, trivial, trivial, id⟩,
+    ⟨⟨False, True, False, True, False, False, True, False, True⟩,
+      trivial, id, id, trivial, trivial⟩,
+    ⟨⟨True, False, True, True, False, True, False, True, True⟩,
+      trivial, trivial, trivial, trivial, trivial, id⟩,
+    ⟨⟨False, True, False, False, False, False, True, False, True⟩, id⟩,
+    ⟨⟨True, False, True, True, False, True, True, False, True⟩, trivial⟩⟩
+
 /-- Infant baptism parts the Baptist from the Reformed: Confession 29.2 against
 Westminster XXVIII.4. -/
 theorem baptist_reformed_clash (d : Doctrine) : ¬ (Baptist d ∧ Reformed d) :=

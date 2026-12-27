@@ -98,7 +98,7 @@ def Baptist (d : Doctrine) : Prop :=
 /-- Each bundle is consistent: there is a doctrine that satisfies it. -/
 theorem all_consistent :
     (∃ d, Catholic d) ∧ (∃ d, Orthodox d) ∧ (∃ d, Lutheran d) ∧ (∃ d, Reformed d) ∧
-      (∃ d, Memorialist d) ∧ (∃ d, Wesleyan d) :=
+      (∃ d, Memorialist d) ∧ (∃ d, Wesleyan d) ∧ (∃ d, Baptist d) :=
   ⟨⟨⟨False, True, True, True, True, True, True⟩, id, trivial, trivial, trivial, trivial, trivial⟩,
     ⟨⟨False, True, True, True, True, True, True⟩, id, trivial, trivial, trivial, trivial, trivial,
       trivial⟩,
@@ -106,7 +106,8 @@ theorem all_consistent :
       trivial, trivial⟩,
     ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, id, id, trivial⟩,
     ⟨⟨True, False, False, True, True, False, False⟩, trivial, id, id, id, id⟩,
-    ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, trivial⟩⟩
+    ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, trivial⟩,
+    ⟨⟨True, False, False, False, False, False, True⟩, trivial, id, id, id, id, id, trivial⟩⟩
 
 /-- On these atoms the Catholic and Orthodox bundles can both hold. -/
 theorem catholic_orthodox_compatible : ∃ d, Catholic d ∧ Orthodox d :=
@@ -144,5 +145,13 @@ theorem lutheran_orthodox_clash (d : Doctrine) : Lutheran d → Orthodox d → F
 supper gives the body to faith. -/
 theorem reformed_memorialist_clash (d : Doctrine) : Reformed d → Memorialist d → False :=
   fun r m => m.2.2.2.2 r.2.2.2.2.2.2
+
+/-- Without that atom the two can be held together. -/
+theorem reformed_memorialist_compatible_without_gift :
+    ∃ d : Doctrine, (d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧
+        ¬ d.unbelieversReceiveBody ∧ ¬ d.persistsAfterUse ∧ ¬ d.wordsLiteral) ∧
+      (d.breadRemains ∧ ¬ d.bodyAtAltar ∧ ¬ d.receivedByMouth ∧ ¬ d.wordsLiteral) :=
+  ⟨⟨True, False, False, False, False, False, True⟩, ⟨trivial, id, id, id, id, id⟩,
+    ⟨trivial, id, id, id⟩⟩
 
 end Eucharist.Traditions

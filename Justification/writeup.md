@@ -76,7 +76,7 @@ Bundles in `Justification/Traditions.lean`: Catholic (Trent VI), Lutheran
 (*Augsburg*, *Apology*, *Formula*), Reformed (*Westminster* IX–XVIII), Orthodox
 (*Dositheus* 3, 9, 13, 14, 16, and Jeremias II) and Wesleyan (sermons 1, 5, 6,
 10, 11, 43). Each lists only what its documents say; a pair clashes when a
-listed atom is denied by the other.
+listed atom is denied by the other. Each bundle is consistent (`all_consistent`).
 
 | Pair | Result | Theorem |
 |---|---|---|
@@ -86,7 +86,7 @@ listed atom is denied by the other.
 | Catholic, Orthodox | compatible | `catholic_orthodox_compatible` |
 | Lutheran, Orthodox | clash | `lutheran_orthodox_clash` |
 | Lutheran, Reformed | clash on loss of grace | `lutheran_reformed_clash` |
-| Lutheran, Wesleyan | clash on the will alone | `lutheran_wesleyan_only_will` |
+| Lutheran, Wesleyan | clash on the will alone | `lutheran_wesleyan_only_will`, `…_compatible_without_will` |
 | Reformed, Orthodox | clash | `reformed_orthodox_clash` |
 | Reformed, Wesleyan | clash on the will, on loss, and on whether assurance is of the essence of faith, each enough | `reformed_wesleyan_on_will`, `…_on_fall`, `…_on_essence` |
 | Orthodox, Wesleyan | clash on faith alone only | `orthodox_wesleyan_only_faith`, `…_compatible_without_faith_alone` |

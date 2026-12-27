@@ -72,9 +72,9 @@ theorem delay_loses_if_death_first (s : Nat → Nat) (L t d : Nat) (h : d < t)
   simp only [cost, h0, h1, ite_true, if_false]
   exact hL
 
-/-- Tertullian's advice and Trent's rule on necessity are compatible only if death time is
-known: delaying to `t` is not worse in any world where death is at or after `t`, and worse
-in every world where it is before, if the loss is large. -/
+/-- Whether Tertullian's advice pays turns on when death comes: delaying to `t` is not worse
+than baptism at 0 if death is at or after `t`, and strictly worse if it is before, when the
+loss exceeds any sum of sins. -/
 theorem delay_depends_on_death_time (s : Nat → Nat) (hs : Mono s) (L t : Nat)
     (hL : ∀ d, s d - s 0 < L) :
     (∀ d, t ≤ d → cost s L t d ≤ cost s L 0 d) ∧

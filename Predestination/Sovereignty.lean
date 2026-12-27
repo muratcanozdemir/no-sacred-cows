@@ -44,10 +44,9 @@ necessity of nature): the act is done from the creature's own nature, which does
 that a decree fixes it. A model where the decree fixes the act and the act is within the
 creature's power. -/
 theorem decree_with_voluntary_act :
-    ∃ F : Frame, DecreeFixes F ∧ ∀ w v, F.decreed w v → F.power w v := by
-  refine ⟨⟨Unit, fun _ _ => True, fun _ _ => True, fun _ => True⟩, ?_, ?_⟩
-  · intro w v _; exact Iff.rfl
-  · intro w v _; exact trivial
+    ∃ F : Frame, DecreeFixes F ∧ ∃ w, F.decreed w w ∧ F.act w ∧ F.power w w := by
+  refine ⟨⟨Unit, fun _ _ => True, fun _ _ => True, fun _ => True⟩, ?_, (), trivial, trivial, trivial⟩
+  intro w v _; exact Iff.rfl
 
 /-- Trent canon 4 with Westminster III.1: the creature "can refuse" if "can" is a power that
 reaches beyond what the decree leaves open, and the decree still fixes the act. This is
@@ -65,7 +64,7 @@ theorem refusal_in_power_not_in_decree :
 Himself"): a decree that fixes every act does not settle whether God is the proper cause of it.
 Both are consistent with `DecreeFixes`: one model where God is the proper cause of the act, and
 one where He is not. So "God ordains whatsoever comes to pass" and "God is not the author of
-sin" are jointly consistent exactly if ordaining is not proper causing, and Trent canon 6's
+sin" are jointly consistent if ordaining is not proper causing, and Trent canon 6's
 anathema falls on the other reading. -/
 theorem decree_does_not_settle_authorship :
     (∃ (F : Frame) (cause : F.World → Prop), DecreeFixes F ∧ ∀ w, cause w ↔ F.act w) ∧

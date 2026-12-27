@@ -125,7 +125,7 @@ creed's "et tamen" needs a counting that is not identity of persons. Which one i
 uses is a premise. -/
 theorem counted_by_nature_is_one :
     NumberOne (α := Fin 3) (fun _ _ => True) (fun _ => True) ∧
-      ∀ x y : Fin 3, x ≠ y → ¬ (x = y) :=
-  ⟨fun _ _ _ _ => trivial, fun _ _ h e => h e⟩
+      (0 : Fin 3) ≠ 1 ∧ (0 : Fin 3) ≠ 2 ∧ (1 : Fin 3) ≠ 2 :=
+  ⟨fun _ _ _ _ => trivial, by decide, by decide, by decide⟩
 
 end Trinity.Identity

@@ -29,7 +29,7 @@ def rows : List Row := [
   ⟨6, fun _ => formula, fun c v => if c 0 then !v 2 else !v 5⟩,
   ⟨6, declaration, fun c v => if c 0 then !v 2 else !v 5⟩,
   ⟨7, fun _ => will, fun c v => v 0 && !v (if c 1 then 2 else 1)⟩,
-  ⟨7, fun _ => will, fun c v => if c 2 then !v 3 || !v 4 || v 5 else !v 3 && !v 4 && v 5 && v 6⟩,
+  ⟨7, fun _ => will, fun c v => if c 2 then !v 3 || !v 4 || v 5 || v 6 else !v 3 && !v 4 && v 5 && v 6⟩,
   ⟨4, fun c v => growth v && (!c 10 || v 3), fun c v => !v (if c 3 then 3 else 2)⟩,
   ⟨6, fun _ => apology, fun c v => !v (if c 4 then 4 else 1)⟩,
   ⟨3, fun _ => common, sin⟩,
