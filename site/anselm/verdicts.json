@@ -92,7 +92,7 @@
  },
  "4a4": {
   "v": "premise",
-  "note": "Valid where whatever is open from one world is open back, and where the unsurpassed could not fail to be if it existed. Without the symmetry the same premises leave it unreal, and without the necessity symmetry is not enough. The same premises, run backward from the possibility of its not existing, give that it does not exist.",
+  "note": "Valid where whatever is open from one world is open back, and where the unsurpassed could not fail to be if it existed. Without the symmetry the same premises leave it unreal, and without the necessity symmetry is not enough. Run backward from the possibility of its not existing, the argument gives that it does not exist, where openness also carries over from world to world and the unsurpassed stays unsurpassed where it exists.",
   "thm": [
    "modal_reply",
    "modal_reply_needs_symmetry",

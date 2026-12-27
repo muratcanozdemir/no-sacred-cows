@@ -27,14 +27,14 @@ theorem instrumental_regress_needs_source :
   ⟨fun y x => y = x + 1, fun _ => False, fun _ => True,
     fun n _ => Or.inr ⟨n + 1, rfl, trivial⟩, fun _ => rfl, fun _ h => h, trivial⟩
 
-/-- With the premise that what acts has its action from some member that has its own
-power, an endless series in which no one has it cannot act. -/
-def ActionHasSource : Prop := ∀ x, Act x → ∃ y, Derived c x ∧ Own y
+/-- What acts has its action from a member of its series that has its own power:
+itself, or one that moves it at some remove. -/
+def ActionHasSource : Prop := ∀ x, Act x → Own x ∨ ∃ y, Own y ∧ Relation.TransGen c y x
 
-theorem no_principal_no_action (n : ∀ x, ¬ Own x) (s : ∀ x, Act x → ∃ y, Own y) (x : α)
+/-- With that premise, a series in which none has its own power cannot act. -/
+theorem no_principal_no_action (n : ∀ x, ¬ Own x) (s : ActionHasSource c Own Act) (x : α)
     (a : Act x) : False :=
-  let ⟨y, h⟩ := s x a
-  n y h
+  (s x a).elim (n x) (fun ⟨y, h, _⟩ => n y h)
 
 end Instrumental
 

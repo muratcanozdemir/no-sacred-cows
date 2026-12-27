@@ -54,7 +54,8 @@ theorem series_needs_derivation :
   ⟨fun y x => y = x + 1, fun x h => by simp at h, fun x => ⟨x + 1, rfl⟩,
     fun ⟨y, h⟩ => h ⟨y + 1, rfl⟩⟩
 
-/-- A series that ends in a first is one that is well founded, and conversely:
+/-- Where each has at most one mover, a series that ends in a first is one that
+is well founded, and conversely:
 "cannot go on to infinity" is the premise and not a consequence of "subsequent
 movers move only as moved". -/
 theorem derived_iff_acc (one : ∀ x y z, c y x → c z x → y = z) (x : α) :
@@ -140,15 +141,19 @@ theorem nothing_stays_nothing (ex : α → Nat → Prop) (f : FromSomething ex)
     exact ih y hy
 
 /-- With no first moment after the empty one, everything can begin from
-something earlier and there still have been nothing. Moment `0` is empty; moment
-`n+1` comes later the smaller `n` is; thing `n` exists from moment `n+1` on. -/
+something earlier and there still have been nothing. `later t s`: `t` is later
+than `s`. Moment `0` is empty and before every other; of the others `n+1` comes
+later the smaller `n` is; thing `n` exists from moment `n+1` on. -/
 theorem nothing_then_something_not_excluded :
     ∃ (later : Nat → Nat → Prop) (ex : Nat → Nat → Prop),
-      (∀ x, ¬ ex x 0) ∧ (∃ x t, ex x t) ∧
+      (∀ t, ¬ later t t) ∧ (∀ a b d, later a b → later b d → later a d) ∧
+      (∀ x, ¬ ex x 0) ∧ (∀ x t, ex x t → later t 0) ∧ (∃ x t, ex x t) ∧
       ∀ x t, ex x t → ∃ y s, later t s ∧ ex y s := by
-  refine ⟨fun t s => s ≠ 0 ∧ t < s, fun x t => t ≠ 0 ∧ t ≤ x + 1,
-    fun x h => h.1 rfl, ⟨0, 1, by omega, by omega⟩, fun x t h => ?_⟩
-  exact ⟨t, t + 1, ⟨by omega, by omega⟩, by omega, by omega⟩
+  refine ⟨fun t s => t ≠ 0 ∧ (s = 0 ∨ t < s), fun x t => t ≠ 0 ∧ t ≤ x + 1,
+    fun t h => by omega, fun a b d h k => by omega, fun x h => h.1 rfl,
+    fun x t h => ⟨h.1, .inl rfl⟩, ⟨0, 1, by omega, by omega⟩, fun x t h => ?_⟩
+  have := h.1
+  exact ⟨t, t + 1, ⟨this, .inr (by omega)⟩, by omega, by omega⟩
 
 end Third
 

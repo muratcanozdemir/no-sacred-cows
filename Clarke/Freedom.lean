@@ -122,13 +122,16 @@ theorem arbitrary_world_needs_ties {F : Type} (f : O → F)
     let ⟨c, c', hc, hc', ne⟩ := arb
     ne (by rw [uniq c c' hc hc'])
 
-/-- Leibniz's alternative is consistent: one best, and still every option within
-natural power. The agent is free in Clarke's Fifth-Reply sense (the source of the
-action is in him) and morally necessitated. -/
+/-- Leibniz's alternative is consistent: one best, every option still within
+natural power, so that the agent has power to do otherwise, and is free in
+Clarke's sense and morally necessitated: what he chooses among the best is one
+thing. -/
 theorem free_and_necessitated :
-    ∃ (v : Bool → Nat), IsBest v true ∧ (∀ o, IsBest v o → o = true) :=
-  ⟨fun o => if o then 1 else 0, fun o' => by cases o' <;> simp,
-    fun o h => by have := h true; cases o <;> simp_all⟩
+    ∃ (v : Bool → Nat) (Can : Unit → Bool → Prop),
+      HasLiberty Can () ∧ (∀ o, Can () o) ∧ IsBest v true ∧ (∀ o, IsBest v o → o = true) :=
+  ⟨fun o => if o then 1 else 0, fun _ _ => True,
+    ⟨true, false, by decide, trivial, trivial⟩, fun _ => trivial,
+    fun o' => by cases o' <;> simp, fun o h => by have := h true; cases o <;> simp_all⟩
 
 end Best
 

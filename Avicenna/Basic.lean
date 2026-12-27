@@ -61,9 +61,11 @@ theorem needs_one_cause :
 /-- Two things that keep each other in being do the same with a finite whole. -/
 theorem circle_refutes_one_cause :
     ∃ c : Bool → Bool → Prop, NoSelfCause c ∧ (∀ x, Possible c x) ∧
-      CausedFromWithin c (fun _ => True) :=
-  ⟨fun y x => y ≠ x, fun _ h => h rfl, fun x => ⟨!x, by cases x <;> decide⟩,
-    fun x _ => ⟨!x, trivial, by cases x <;> decide⟩⟩
+      CausedFromWithin c (fun _ => True) ∧ ¬ TotalityHasOneCause c := by
+  refine ⟨fun y x => y ≠ x, fun _ h => h rfl, fun x => ⟨!x, by cases x <;> decide⟩,
+    fun x _ => ⟨!x, trivial, by cases x <;> decide⟩, fun t => ?_⟩
+  obtain ⟨y, hy⟩ := t ⟨true, false, by decide⟩
+  exact hy y ⟨!y, by cases y <;> decide⟩ rfl
 
 /-- "Any cause of the whole is a cause of the members" is what keeps a member
 from being the cause of the whole. -/
@@ -106,12 +108,14 @@ variable {W : Type} (ex : α → W → Prop)
 /-- A cause necessitates: wherever it exists its effect does. -/
 def Necessitates : Prop := ∀ y x, c y x → ∀ w, ex y w → ex x w
 
-/-- Then whatever descends from something in every world is in every world:
-nothing caused could have failed to be. Avicenna calls this necessity through
-another. -/
+/-- Then whatever descends from something in every world, at any remove, is in
+every world: none of it could have failed to be. Avicenna calls this necessity
+through another. -/
 theorem effects_in_every_world (n : Necessitates c ex) (a x : α)
-    (everywhere : ∀ w, ex a w) (h : c a x) : ∀ w, ex x w :=
-  fun w => n a x h w (everywhere w)
+    (everywhere : ∀ w, ex a w) (h : Relation.TransGen c a x) : ∀ w, ex x w := by
+  induction h with
+  | single e => exact fun w => n _ _ e w (everywhere w)
+  | tail _ e ih => exact fun w => n _ _ e w (ih w)
 
 /-- Without necessitation a necessary cause can have an effect that might not
 have been. -/
