@@ -32,7 +32,8 @@ theorem no_substantial_parts {g p : W.Thing} (mono : ∀ s, Substance W s → s 
 
 def modesAsParts (M : Type) (p w : (creation M).Thing) : Prop := w = none ∧ p ≠ none
 
-/-- God is divisible in a world that satisfies every premise used so far. -/
+/-- God is divisible in a world that satisfies the other premises
+(`creation_satisfies`), though not `WholeThroughParts`. -/
 theorem god_divisible : Divisible (creation Unit) (modesAsParts Unit) none :=
   ⟨some (), Option.some_ne_none (), rfl, Option.some_ne_none ()⟩
 

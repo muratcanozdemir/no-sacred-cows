@@ -82,7 +82,8 @@
 "v": "premise",
 "note": "The second proof needs that nothing prevents God; the same steps would prove rivals to God.",
 "thm": [
-"void_godless"
+"void_godless",
+"E1.p11_needs_consistency"
 ]
 },
 "1p12": {
@@ -1037,16 +1038,14 @@
 "v": "follows",
 "note": "From III, P56.",
 "thm": [
-"E4.p33_from_p56",
-"E4.p33"
+"E4.p33_from_p56"
 ]
 },
 "4p34": {
 "v": "follows",
 "note": "From III, P32.",
 "thm": [
-"E4.p34_from_rivalry",
-"E4.p34"
+"E4.p34_from_rivalry"
 ]
 },
 "4p35": {

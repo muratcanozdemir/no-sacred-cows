@@ -159,7 +159,8 @@ theorem p7 {A : Type} (checks contrary stronger : A → A → Prop)
     {x y : A} (h : checks x y) : contrary x y ∧ stronger x y :=
   ⟨p5 x y h, ax x y h⟩
 
-/-- P7 corollary: and in the mind only through the idea of such a state. -/
+/-- P7 corollary: what holds of the states holds of the check in the mind. The
+idea is supplied by `ideaOf`; that the mind works only through it is not proved. -/
 theorem p7c {A I : Type} (checks : A → A → Prop) (ideaOf : A → I)
     (contraryStronger : A → A → Prop) (p7 : ∀ x y, checks x y → contraryStronger x y)
     {x y : A} (h : checks x y) : ∃ i, i = ideaOf x ∧ contraryStronger x y :=
@@ -371,13 +372,7 @@ theorem p32 (passion agreeInThat power : Prop) (inPower : agreeInThat → power)
     (lack : passion → ¬ power) (h : passion) : ¬ agreeInThat :=
   fun a => lack h (inPower a)
 
-/-- P33: by passions men can differ in nature. -/
-theorem p33 : ∃ affect : Bool → Unit → Bool, affect false () ≠ affect true () :=
-  E3.p51
-
-/-- P34: and can be contrary to one another. -/
-theorem p34 : ∃ hates : Bool → Bool → Prop, hates false true ∧ hates true false :=
-  ⟨fun _ _ => True, trivial, trivial⟩
+/-! P33 and P34 are in `Spinoza/Repairs.lean`: from III, P56 and III, P32. -/
 
 /-- P35: living by reason, men necessarily agree: each does what is good for
 human nature, hence for every man. -/
