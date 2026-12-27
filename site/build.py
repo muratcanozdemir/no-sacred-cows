@@ -324,6 +324,7 @@ def main():
         book.build(sys.modules[__name__], b, write="--accounts" in sys.argv)
     theology.build(sys.modules[__name__])
     consciousness.build(sys.modules[__name__])
+    responsibility.build(sys.modules[__name__])
     home()
 
 
@@ -385,6 +386,8 @@ def home():
 <div class="prose">
 <h2><a href="consciousness/">Consciousness and moral status</a></h2>
 <p>What follows about animals, patients and machines from each theory of consciousness and each moral principle.</p>
+<h2><a href="responsibility/">Responsibility</a></h2>
+<p>Who can be blamed: many hands, the legal tests of capacity, two regresses, and whether the blamable are always owed something.</p>
 </div>"""
     foot = '<span>Verdicts not reviewed by a scholar of any of these philosophers</span>'
     (OUT / "index.html").write_text(page("No sacred cows", body, nav=f'<a href="{REPO}">Source</a>', foot=foot), encoding="utf-8")
@@ -394,4 +397,5 @@ if __name__ == "__main__":
     import book
     import theology
     import consciousness
+    import responsibility
     main()

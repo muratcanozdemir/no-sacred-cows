@@ -10,8 +10,8 @@ Build: `lake build`
 
 ## Site
 
-Seven books, six proofs of God, five doctrines in comparative theology and one
-open question (consciousness and moral status) so far.
+Seven books, six proofs of God, five doctrines in comparative theology and two
+open questions (consciousness and moral status; responsibility) so far.
 The books: Spinoza's *Ethics*, Hume's *Enquiry concerning Human Understanding*,
 Kant's *Groundwork of the Metaphysics of Morals*, Descartes's *Meditations*,
 Leibniz's *Monadology*, Berkeley's *Principles* and the chapter on identity in
@@ -61,6 +61,17 @@ with moral status. Results:
 `Consciousness/writeup.md`; texts and what was read:
 `Consciousness/literature.md`; page: `consciousness/`. The beings' facts are
 stipulations.
+
+## Responsibility
+
+Who can be blamed, as opposed to owed something: Braham and van Hees's theorem
+that responsibility among many has voids or fragmentation short of a dictator,
+six tests of when someone is not to blame (Aristotle, M'Naghten, Kansas, German
+law, the Rome Statute and the Model Penal Code), the regress from ignorance and
+Strawson's basic argument, and whether a blamable being is always owed
+something. Results: `Responsibility/writeup.md`; texts and what was read:
+`Responsibility/literature.md`; page: `responsibility/`. The facts about acts
+and beings are stipulations.
 
 ## The Trinity
 

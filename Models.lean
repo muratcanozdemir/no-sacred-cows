@@ -64,6 +64,8 @@ def cited : MetaM (List (String × String)) := do
       for t in thmsOf r do out := (d.capitalize, t) :: out
   for r in ← entries "site/consciousness/results.json" do
     for t in thmsOf r do out := ("Consciousness", t) :: out
+  for r in ← entries "site/responsibility/results.json" do
+    for t in thmsOf r do out := ("Responsibility", t) :: out
   for r in ← entries "site/theology/justification/claims.json" do
     for t in thmsOf r do out := ("Justification", t) :: out
   let .ok (.obj m) := Json.parse (← IO.FS.readFile "site/verdicts.json")
@@ -94,7 +96,7 @@ def ours (env : Environment) (n : Name) : Bool :=
   match env.getModuleIdxFor? n with
   | some m => [`Spinoza, `Hume, `Kant, `Descartes, `Leibniz, `Berkeley, `Locke, `Anselm, `Avicenna,
       `Aquinas, `Clarke, `Paley, `Godel, `Justification, `Trinity, `Eucharist, `Baptism,
-      `Predestination, `Fragmentation, `Consciousness].contains (env.header.moduleNames[m.toNat]!).getRoot
+      `Predestination, `Fragmentation, `Consciousness, `Responsibility].contains (env.header.moduleNames[m.toNat]!).getRoot
   | none => false
 
 /-- Unfold this project's own definitions, so that the tactics can see through them. -/
