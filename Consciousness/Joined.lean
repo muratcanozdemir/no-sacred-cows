@@ -166,7 +166,8 @@ theorem higher_brain_is_not_affect :
 /-! ### A healthy adult -/
 
 /-- On the moral view with only felt experience counting, none of these theories
-says that a healthy adult is alive. That experience is felt at root does. -/
+says that a healthy adult is alive. That experience is felt at root does, on every
+theory but naturalism. -/
 theorem healthy_adult :
     theories.map (fun t => verdictOn feltOnly t adult (dead .moral adult)) =
       [.openQ, .openQ, .openQ, .openQ] ∧

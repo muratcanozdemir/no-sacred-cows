@@ -101,7 +101,7 @@
  "2a3": {
   "v": "follows",
   "note": "Self reaches as far as what is felt; the severed hand is not.",
-  "thm": ["severed_hand", "persons_and_souls_cross"]
+  "thm": ["severed_hand"]
  },
  "2a4": {
   "v": "follows",

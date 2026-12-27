@@ -100,8 +100,8 @@ theorem a37_refutes_equivalence :
     ∃ w : Way, w.usesMerely ∧ ¬ Inconceivable w.maxim everyone ∧ ¬ SelfDefeating w.maxim everyone true :=
   ⟨hatred, trivial, fun h => h trivial, fun h => h trivial⟩
 
-/-- They agree if a will must will that no one be used merely, so that the third
-test condemns what the second does. -/
+/-- If a will must will that no one be used merely, a test of willing condemns
+whatever the formula of humanity does. -/
 theorem a37_needs_end {M : Type} (mereMeans willable : M → Prop)
     (end_ : ∀ m, willable m → ¬ mereMeans m) (m : M) (h : mereMeans m) : ¬ willable m :=
   fun w => end_ m w h

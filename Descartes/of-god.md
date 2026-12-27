@@ -62,7 +62,7 @@ What was read for each source is in `literature.md`.
 
 | § | Premise added, or repair | Source |
 |---|---|---|
-| III.1 | The first certainty is certain only because it is clearly and distinctly perceived, and what is clear is true. | ¶30 and ¶84. Discourse IV: nothing assures me of 'I think, therefore I am' but that I see clearly that to think one must be. |
+| III.1 | The first certainty is certain only because it is clearly and distinctly perceived, and what is certain is true. | ¶30 and ¶84. Discourse IV: nothing assures me of 'I think, therefore I am' but that I see clearly that to think one must be. |
 | III.7 | Whatever is in an effect, or represented by an idea, was formally or eminently in its cause. | ¶42, as known by the natural light; Axiom IV of the geometrical exposition (Second Replies). |
 | III.8 | Whatever is in an effect, or represented by an idea, was formally or eminently in its cause. | ¶42, as known by the natural light; Axiom IV of the geometrical exposition (Second Replies). |
 | III.9 | Every chain of causes, of ideas or of conservers, ends. | ¶43 and ¶62; Fifth Replies, on causes that keep a thing in being. |
@@ -75,7 +75,7 @@ What was read for each source is in `literature.md`.
 | III.22 | Every deceiver has some defect. | ¶66; Sixth Replies: the form of deception is non-being. |
 | IV.2 | Resolved by a charitable reading. Take ¶75 to ¶79 as the explanation: error is the will's assent beyond the understanding. | ¶72 itself rejects the first account |
 | IV.4 | A whole with a flawed part can be better than the same whole with the part mended. | none found in what was read |
-| IV.5 | The first certainty is certain only because it is clearly and distinctly perceived, and what is clear is true. | ¶30 and ¶84. Discourse IV: nothing assures me of 'I think, therefore I am' but that I see clearly that to think one must be. |
+| IV.5 | The first certainty is certain only because it is clearly and distinctly perceived, and what is certain is true. | ¶30 and ¶84. Discourse IV: nothing assures me of 'I think, therefore I am' but that I see clearly that to think one must be. |
 | IV.7 | God neither authors nor leaves standing a falsehood that I cannot but accept and cannot correct. | ¶110 and ¶124; Second Replies: a clear judgment that no other faculty can correct cannot be false; Principles I.30. |
 | V.1 | Resolved by a charitable reading. Claim only that what follows from a nature is not up to me once I think it. That is what the next proof uses. | Nolan (SEP) reports conceptualist readings of Cartesian essences |
 | V.2 | Resolved at a cost. Add that the nature of God is had by something. For necessary existence alone this is the premise of ¶95, and it is the conclusion one step removed. | Caterus, First Objections, and the First Replies |

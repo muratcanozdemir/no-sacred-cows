@@ -46,7 +46,7 @@ theorem same_object_other_manner :
   ⟨id, not, fun _ _ h => h, by decide, fun h => Bool.noConfusion (congrFun h true)⟩
 
 /-- §51: closed things need not be alike to agree for ever. One goes round two
-states and one round four, and they always show the same. -/
+states and one counts on without end, and they always show the same. -/
 theorem agreement_needs_no_likeness (n : Nat) :
     (iter (fun s => !s) n false : Bool) = decide ((iter (· + 1) n 0 : Nat) % 2 = 1) := by
   have flip : ∀ n (b : Bool) (k : Nat), b = decide (k % 2 = 1) →
