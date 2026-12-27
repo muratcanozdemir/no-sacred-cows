@@ -66,6 +66,13 @@ theorem one_needs_more :
     ∃ d : Bool → Bool → Prop, Independent d true ∧ Independent d false :=
   ⟨fun _ _ => False, fun _ h => h, fun _ h => h⟩
 
+/-- And a circle: two beings that depend on each other, so that neither is
+independent and no succession runs on to new members. -/
+theorem or_a_circle :
+    ∃ d : Bool → Bool → Prop, (∀ x, ¬ d x x) ∧ (∀ x, ∃ y, d y x) ∧ ¬ ∃ x, Independent d x :=
+  ⟨fun y x => y ≠ x, fun _ h => h rfl, fun x => ⟨!x, by cases x <;> decide⟩,
+    fun ⟨x, h⟩ => h (!x) (by cases x <;> decide)⟩
+
 /-! ### "Where no part is necessary, the whole cannot be necessary" -/
 
 section Modal

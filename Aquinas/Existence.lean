@@ -68,8 +68,9 @@ for the thing would precede itself. But an essence may ground its existence
 without producing it, which is what is said of God. Without the restriction to
 efficient causes the premise that the cause is another has no force. -/
 theorem formal_ground_needs_efficient_only :
-    ∃ (Efficient Grounds : Unit → Prop), Grounds () ∧ ¬ Efficient () :=
-  ⟨fun _ => False, fun _ => True, trivial, fun h => h⟩
+    ∃ (c Grounds : Unit → Unit → Prop),
+      (∀ x, ¬ c x x) ∧ Grounds () () ∧ ¬ ∃ y, c y () :=
+  ⟨fun _ _ => False, fun _ _ => True, fun _ h => h, trivial, fun ⟨_, h⟩ => h⟩
 
 end Cause
 
